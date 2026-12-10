@@ -297,6 +297,15 @@ code { background: var(--line-soft); padding: .08em .34em; border-radius: 2px; }
 .chip:hover { border-color: var(--ink); color: var(--ink); }
 .chip[aria-pressed="true"] { background: var(--ink); border-color: var(--ink); color: var(--paper); }
 .chip .n { opacity: .6; margin-left: .3rem; font-variant-numeric: tabular-nums; }
+.tiers { display: flex; flex-wrap: wrap; gap: .38rem; margin-bottom: .85rem; }
+.tiers[hidden] { display: none; }
+.chip.tier { font-weight: 500; }
+.entry-count.is-claimable {
+  color: var(--amber); text-transform: uppercase; letter-spacing: .05em;
+  font: 500 .72rem/1 var(--mono);
+}
+.claim-inline { font: 500 .82rem/1 var(--mono); color: var(--amber); text-decoration: none; }
+.claim-inline:hover { text-decoration: underline; }
 
 .result-line { font-size: .82rem; color: var(--muted); margin: .2rem 0 1.2rem; }
 

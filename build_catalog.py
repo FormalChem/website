@@ -158,18 +158,36 @@ def load_catalog() -> dict:
             count += len(names)
             decls.append({"module": block.get("module", ""), "declarations": names})
         path = raw["path"]
-        proved = raw["status"] == "proved"
+        kind = raw["kind"]
+        status = raw["status"]
+        proved = status == "proved"
+        # Two boards, four buckets. The foundation holds what is already
+        # understood as solid ground: the proved base, the core modules nobody
+        # has claimed yet, and classic theorems that were never formalized.
+        # Unresolved chemistry conjectures are problems, not ground, and are
+        # rendered separately so the two are never mixed.
+        if proved:
+            board = "proved"
+        elif kind == "core_library" and status == "planned":
+            board = "bricks"
+        elif kind == "comparator" and status == "statement_audited":
+            board = "challenges"
+        elif kind == "conjecture" and status == "statement_audited":
+            board = "conjectures"
+        else:
+            board = "other"
         entries.append(
             {
                 "id": raw["id"],
                 "title": raw["title"],
                 "domain": raw["domain"],
-                "kind": raw["kind"],
+                "kind": kind,
                 "path": path,
-                "status": raw["status"],
+                "status": status,
                 "axioms": raw["axioms"],
                 "notes": raw.get("notes", ""),
                 "proved": proved,
+                "board": board,
                 # Only status: proved entries carry audited declarations; anything
                 # planned or in progress must never inflate the counters.
                 "theorems": count if proved else 0,
@@ -227,6 +245,23 @@ def load_catalog() -> dict:
         )
 
     scientific = [d for d in domain_rows if d["kind"] == "scientific"]
+    boards = []
+    for bid, bucket, group in (
+        ("proved", "proved", "foundation"),
+        ("bricks", "bricks", "foundation"),
+        ("challenges", "challenges", "foundation"),
+        ("conjectures", "conjectures", "problems"),
+    ):
+        rows = [e for e in entries if e["board"] == bucket]
+        boards.append(
+            {
+                "id": bid,
+                "group": group,
+                "entries": len(rows),
+                "theorems": sum(e["theorems"] for e in rows),
+                "domains": len({e["domain"] for e in rows}),
+            }
+        )
     return {
         "project": data.get("project", "FormalChem"),
         "library": data.get("core_library", "ChemPaperLib"),
@@ -237,6 +272,7 @@ def load_catalog() -> dict:
         "entries": entries,
         "domains": domain_rows,
         "groups": groups,
+        "boards": boards,
         "declarations": declarations,
         "stats": {
             "theorems": sum(e["theorems"] for e in entries),
@@ -248,6 +284,9 @@ def load_catalog() -> dict:
             "planned_scientific": sum(1 for d in scientific if d["state"] == "open"),
             "paper_entries": sum(1 for e in entries if e["kind"] == "paper" and e["proved"]),
             "extra_axioms": undisclosed_axioms(),
+            "bricks": sum(1 for e in entries if e["board"] == "bricks"),
+            "challenges": sum(1 for e in entries if e["board"] == "challenges"),
+            "open_conjectures": sum(1 for e in entries if e["board"] == "conjectures"),
         },
     }
 

@@ -15,6 +15,13 @@ window.FORMALCHE_I18N = {
     "group.applied": "Materials, Interfaces & Applied Chemistry",
     "group.meta": "{domains} domains · {live} live · {theorems} theorems",
 
+    "tier.proved": "Verified base",
+    "tier.bricks": "Unclaimed bricks",
+    "tier.challenges": "Classic challenges",
+    "state.bricks": "unclaimed",
+    "state.challenges": "open challenge",
+    "claim.bricks": "Claim this module",
+    "claim.challenges": "Claim this challenge",
     "kind.core_library": "core library",
     "kind.paper": "paper formalization",
     "kind.conjecture": "conjecture",
@@ -22,8 +29,8 @@ window.FORMALCHE_I18N = {
 
 
     "nav.progress": "Progress",
-    "nav.catalog": "Theorems",
-    "nav.conjectures": "Conjectures",
+    "nav.catalog": "Foundation",
+    "nav.conjectures": "Open problems",
     "nav.ecosystem": "Ecosystem",
     "nav.join": "Join",
     "nav.rigor": "Rigor",
@@ -67,7 +74,7 @@ window.FORMALCHE_I18N = {
     "pipe.5.h": "Review &amp; merge",
     "pipe.5.p": "Headline statements get an independent semantic review, cross-model or by a domain expert, against the chemistry literature. Only then does a maintainer merge to <code>main</code>.",
 
-    "cat.h2": "The theorem catalog",
+    "cat.h2": "The foundation",
     "cat.p": "Every declaration below is listed in <code>formalization.yaml</code> and audited in CI. Search by name, filter by domain, or open an entry to read its declarations and source path.",
     "cat.all": "All domains",
     "cat.scopeAll": "all domains",
@@ -85,7 +92,7 @@ window.FORMALCHE_I18N = {
     "cat.entry": "entry",
     "cat.entries": "entries",
 
-    "conj.h2": "Open conjectures and unclaimed ground",
+    "conj.h2": "Open problems",
     "conj.p": "These are open problems in theoretical chemistry, kept as candidate targets until a Lean statement survives semantic audit. Claim one by opening an issue: that timestamp is what keeps two people from formalizing the same lemma.",
     "conj.read": "Read the statement",
     "conj.collapse": "Collapse",
@@ -162,6 +169,13 @@ window.FORMALCHE_I18N = {
     "group.applied": "材料、界面与应用化学",
     "group.meta": "{domains} 域 · {live} 已点亮 · {theorems} 条定理",
 
+    "tier.proved": "已验证基座",
+    "tier.bricks": "待认领地基",
+    "tier.challenges": "经典硬定理挑战",
+    "state.bricks": "待认领",
+    "state.challenges": "待认领",
+    "claim.bricks": "认领该模块",
+    "claim.challenges": "认领该挑战",
     "kind.core_library": "核心库",
     "kind.paper": "论文形式化",
     "kind.conjecture": "猜想",
@@ -169,8 +183,8 @@ window.FORMALCHE_I18N = {
 
 
     "nav.progress": "进度",
-    "nav.catalog": "定理",
-    "nav.conjectures": "猜想",
+    "nav.catalog": "地基",
+    "nav.conjectures": "开放问题",
     "nav.ecosystem": "生态",
     "nav.join": "加入",
     "nav.rigor": "严谨性",
@@ -214,7 +228,7 @@ window.FORMALCHE_I18N = {
     "pipe.5.h": "评审与合入",
     "pipe.5.p": "核心陈述须经独立语义评审——跨模型或由领域专家完成——对照化学文献核对。只有通过后，维护者才会合入 <code>main</code>。",
 
-    "cat.h2": "定理目录",
+    "cat.h2": "地基",
     "cat.p": "下列每条声明都登记在 <code>formalization.yaml</code> 中并经 CI 审计。可按名称检索、按域筛选，或展开条目查看声明与源文件路径。",
     "cat.all": "全部域",
     "cat.scopeAll": "全部域",
@@ -230,7 +244,7 @@ window.FORMALCHE_I18N = {
     "cat.theorem": "条定理",
     "cat.theorems": "条定理",
 
-    "conj.h2": "开放猜想与未认领的方向",
+    "conj.h2": "开放问题",
     "conj.p": "这些是理论化学中的开放问题，在 Lean 陈述通过语义审计之前，作为候选目标保留。通过开 Issue 认领：这个时间戳正是防止两个人重复形式化同一条引理的方式。",
     "conj.read": "阅读陈述",
     "conj.collapse": "收起",

@@ -46,7 +46,7 @@ Objective: deliver one zero-\`sorry\` contribution that passes the repository's 
    Return the exact declaration names, the final check_repo.py output, and the
    pull request link. State plainly anything you could not complete.`;
 
-const state = { group: "all", domain: "all", query: "", page: 1, lang: "en" };
+const state = { tier: "proved", group: "all", domain: "all", query: "", page: 1, lang: "en" };
 const copyTimers = new WeakMap();
 
 /* ---------- helpers ---------- */
@@ -163,6 +163,7 @@ function setLang(lang) {
   renderBinds();
   renderDomains();
   renderChips();
+  renderTiers();
   renderCatalog();
   renderConjectures();
   renderActivity();
@@ -256,7 +257,7 @@ function visibleEntries() {
   const q = state.query.trim().toLowerCase();
   const members = groupMembers();
   return DATA.entries.filter((e) =>
-    e.proved !== false
+    (e.board || "proved") === state.tier
     && (state.domain === "all" || e.domain === state.domain)
     && (!members || members.has(e.domain))
     && entryMatches(e, q)
@@ -281,8 +282,42 @@ function renderChips() {
   wrap.innerHTML = chips.join("");
 }
 
+/* Tiers only appear once the catalog actually holds them: today the whole
+   catalog is proved, so the row stays out of the page until a planned brick or
+   a statement-audited challenge lands. */
+function renderTiers() {
+  const wrap = $("#tier-chips");
+  if (!wrap) return;
+  const tiers = (DATA.boards || []).filter((b) => b.entries > 0 && b.group === "foundation");
+  if (tiers.length < 2) {
+    wrap.innerHTML = "";
+    wrap.hidden = true;
+    return;
+  }
+  wrap.hidden = false;
+  wrap.innerHTML = tiers.map((b) =>
+    `<button class="chip tier" type="button" data-tier="${esc(b.id)}" aria-pressed="${state.tier === b.id}">${esc(t(`tier.${b.id}`))}<span class="n">${b.entries}</span></button>`
+  ).join("");
+}
+
+function syncTiers() {
+  $$("#tier-chips .chip").forEach((chip) => {
+    chip.setAttribute("aria-pressed", String(chip.dataset.tier === state.tier));
+  });
+}
+
+function setTier(tier) {
+  state.tier = tier;
+  state.group = "all";
+  state.domain = "all";
+  state.page = 1;
+  syncTiers();
+  syncChips();
+  renderCatalog();
+}
+
 function syncChips() {
-  $$(".chip").forEach((chip) => {
+  $$("#domain-chips .chip").forEach((chip) => {
     const active = chip.dataset.group === state.group && state.domain === "all";
     chip.setAttribute("aria-pressed", String(active));
   });
@@ -313,6 +348,12 @@ function entryHTML(entry, query) {
         `<li>${highlight(n, query)}</li>`).join("")}</ul>
     </div>`).join("");
 
+  const countCell = entry.proved
+    ? `<span class="entry-count"><b>${fmt(entry.theorems)}</b>${esc(plural)}</span>`
+    : `<span class="entry-count is-claimable">${esc(t(`state.${entry.board}`))}</span>`;
+  const claim = entry.proved ? "" : `
+        <p class="entry-links"><a class="claim-inline" href="${claimURL(entry)}" target="_blank" rel="noopener">${esc(t(`claim.${entry.board}`))} ↗</a></p>`;
+
   return `
     <article class="entry" data-open="false">
       <button class="entry-head" type="button" aria-expanded="false">
@@ -322,19 +363,39 @@ function entryHTML(entry, query) {
             <span>${esc(entry.id)}</span><span class="sep">/</span>
             <span>${esc(domainLabel(entry.domain))}</span><span class="sep">/</span>
             <span>${esc(t(`kind.${entry.kind}`))}</span><span class="sep">/</span>
-            <span>${esc(entry.status)} · ${esc(entry.axioms)}</span>
+            <span>${esc(entry.status)}${entry.axioms ? ` · ${esc(entry.axioms)}` : ""}</span>
           </span>
         </span>
-        <span class="entry-count"><b>${fmt(entry.theorems)}</b>${esc(plural)}</span>
+        ${countCell}
       </button>
       <div class="entry-body">
         ${entry.notes ? `<p class="entry-notes">${esc(entry.notes)}</p>` : ""}
         <p class="entry-links">
           <a href="${esc(entry.url)}" target="_blank" rel="noopener">${esc(entry.path)} ↗</a>
         </p>
+        ${claim}
         ${blocks}
       </div>
     </article>`;
+}
+
+function claimURL(entry) {
+  const body = [
+    "## Target",
+    entry.title,
+    "",
+    `Entry: \`${entry.id}\` · kind \`${entry.kind}\` · status \`${entry.status}\``,
+    `Domain: \`${entry.domain}\``,
+    `Path: \`${entry.path}\``,
+    "",
+    "## Plan",
+    "- [ ] Read the module or challenge statement in full",
+    "- [ ] Write the Lean 4 statement with explicit `ModelAssumptions`",
+    "- [ ] Run the kernel audit until clean",
+    "- [ ] Register in `formalization.yaml` and `STATEMENTS.md`",
+    "- [ ] Open a pull request",
+  ].join("\n");
+  return `${REPO}/issues/new?title=${encodeURIComponent(`Claim: ${entry.id}`)}&body=${encodeURIComponent(body)}`;
 }
 
 function renderCatalog() {
@@ -412,7 +473,17 @@ function conjectureURL(c) {
 function renderConjectures() {
   const grid = $("#conj-grid");
   if (!grid) return;
-  const items = DATA.conjectures || [];
+  // Open problems come from two places: the curated backlog in the library's
+  // Conjectures/README.md, and statement-audited entries in formalization.yaml.
+  // Proved conjectures are ground, not problems, and stay out of this section.
+  const fromCatalog = (DATA.entries || [])
+    .filter((e) => e.board === "conjectures")
+    .map((e) => ({
+      title: e.title, body: e.notes || "", domain: e.domain, domains: [e.domain],
+      label: e.status, claim: claimURL(e), id: e.id,
+    }));
+  const backlog = (DATA.conjectures || []).map((c) => Object.assign({}, c, { claim: conjectureURL(c) }));
+  const items = fromCatalog.concat(backlog);
   grid.innerHTML = items.map((c) => `
     <article class="conj">
       <div class="conj-top">
@@ -422,7 +493,7 @@ function renderConjectures() {
       <h3>${prose(c.title)}</h3>
       <p class="clamp">${prose(c.body)}</p>
       <button class="body-more" type="button" aria-expanded="false">${esc(t("conj.read"))}</button>
-      <a class="claim" href="${conjectureURL(c)}" target="_blank" rel="noopener">${esc(t("conj.claim"))}</a>
+      <a class="claim" href="${c.claim}" target="_blank" rel="noopener">${esc(t("conj.claim"))}</a>
     </article>`).join("");
 }
 
@@ -453,6 +524,14 @@ function bindEvents() {
     const chip = event.target.closest(".chip");
     if (chip) setGroup(chip.dataset.group);
   });
+
+  const tierWrap = $("#tier-chips");
+  if (tierWrap) {
+    tierWrap.addEventListener("click", (event) => {
+      const chip = event.target.closest(".chip");
+      if (chip) setTier(chip.dataset.tier);
+    });
+  }
 
   $("#search").addEventListener("input", (event) => {
     state.query = event.target.value;
@@ -525,6 +604,7 @@ function boot() {
   renderBinds();
   renderDomains();
   renderChips();
+  renderTiers();
   renderCatalog();
   renderConjectures();
   renderActivity();
