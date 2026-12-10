@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FormalChem — chemistry, checked by the kernel</title>
+<meta name="description" content="FormalChem is an open Apache-2.0 library formalizing the mathematical foundations of chemistry in Lean 4: kernel-verified theorems across 19 scientific domains, open conjectures, and a three-minute path to contributing with a human or an AI agent.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='12.5' fill='none' stroke='%230e4f45' stroke-width='2.5'/%3E%3Ccircle cx='16' cy='16' r='3.4' fill='%230e4f45'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="masthead">
+  <div class="wrap masthead-inner">
+    <a class="wordmark" href="#top" aria-label="FormalChem home">
+      <svg class="glyph" viewBox="0 0 32 32" aria-hidden="true">
+        <circle cx="16" cy="16" r="12.5" fill="none" stroke="currentColor" stroke-width="2"/>
+        <path d="M6.5 13.5h19M6.5 18.5h19M16 3.5v25" stroke="currentColor" stroke-width="1.2" opacity=".55"/>
+        <circle cx="16" cy="16" r="3.4" fill="currentColor"/>
+      </svg>
+      <span>FormalChem</span>
+    </a>
+    <nav class="nav" aria-label="Sections">
+      <a href="#progress" data-i18n="nav.progress">Progress</a>
+      <a href="#catalog" data-i18n="nav.catalog">Theorems</a>
+      <a href="#conjectures" data-i18n="nav.conjectures">Conjectures</a>
+      <a href="#ecosystem" data-i18n="nav.ecosystem">Ecosystem</a>
+      <a href="#join" data-i18n="nav.join">Join</a>
+      <a href="#standards" data-i18n="nav.rigor">Rigor</a>
+    </nav>
+    <div class="masthead-actions">
+      <button class="btn btn-quiet lang-toggle" id="lang-toggle" type="button" aria-label="Switch language">中文</button>
+      <a class="btn btn-quiet gh" href="https://github.com/FormalChem/FormalChem" target="_blank" rel="noopener"><span data-i18n="mast.github">GitHub</span> <span aria-hidden="true">↗</span></a>
+      <button class="btn btn-solid copy-prompt" type="button" data-copy-target="agent-prompt" data-i18n="mast.copy">Copy agent prompt</button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="hero wrap" id="top">
+    <p class="kicker">
+      <span>Apache-2.0</span><span class="dot">·</span>
+      <span>Lean <span data-bind="lean">4.36.0</span></span><span class="dot">·</span>
+      <span>Mathlib v<span data-bind="lean">4.36.0</span></span><span class="dot">·</span>
+      <span data-i18n="kicker.zero">zero <code>sorry</code></span>
+    </p>
+    <h1 data-i18n="hero.title">Chemistry, checked by the kernel.</h1>
+    <p class="lede" data-i18n="hero.lede">
+      FormalChem is an open library that formalizes the mathematical foundations of chemistry in
+      Lean&nbsp;4 — from stoichiometry and reaction-network theory to thermodynamics, spectroscopy,
+      reactors and atmospheric chemistry. Every claim on this page is a theorem that the Lean kernel
+      has accepted, or a target that is openly waiting for one.
+    </p>
+    <div class="cta-row">
+      <a class="btn btn-solid" href="#join" data-i18n="cta.start">Start in three minutes</a>
+      <a class="btn btn-outline" href="#catalog" data-i18n="cta.browse">Browse the theorems</a>
+      <button class="btn btn-quiet copy-prompt" type="button" data-copy-target="agent-prompt" data-i18n="cta.copy">Copy the agent prompt</button>
+    </div>
+
+    <dl class="figures" id="figures" aria-label="Project status">
+      <div class="figure">
+        <dt data-i18n="fig.theorems">Kernel-verified theorems</dt>
+        <dd data-bind="theorems">—</dd>
+      </div>
+      <div class="figure">
+        <dt data-i18n="fig.entries">Audited entries</dt>
+        <dd data-bind="entries">—</dd>
+      </div>
+      <div class="figure">
+        <dt data-i18n="fig.domains">Scientific domains with verified modules</dt>
+        <dd><span data-bind="scientific_live">—</span><span class="of"> / <span data-bind="scientific_domains">—</span></span></dd>
+      </div>
+      <div class="figure">
+        <dt data-i18n="fig.axioms">Axioms beyond <code>propext</code>, <code>Classical.choice</code>, <code>Quot.sound</code></dt>
+        <dd data-bind="extra_axioms">—</dd>
+      </div>
+    </dl>
+    <p class="figure-note" id="figure-note"></p>
+  </section>
+
+  <section class="band" id="progress">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 data-i18n="progress.h2">Where the 19 scientific domains stand</h2>
+        <p data-i18n="progress.p">
+          FormalChem is organised as 19 scientific domains plus two infrastructure namespaces.
+          A domain is <em>live</em> once it holds at least one module whose declarations pass the
+          kernel audit. Selecting a domain filters the catalog below.
+        </p>
+      </div>
+      <div class="domain-grid" id="domain-grid" aria-label="Domains and verified theorem counts"></div>
+      <p class="legend">
+        <span class="key"><i class="sw live"></i> <span data-i18n="legend.live">live — verified module shipped</span></span>
+        <span class="key"><i class="sw open"></i> <span data-i18n="legend.open">open — statement space, no verified module yet</span></span>
+        <span class="key"><i class="sw infra"></i> <span data-i18n="legend.infra">infrastructure namespace</span></span>
+      </p>
+    </div>
+  </section>
+
+  <section class="wrap section" id="pipeline">
+    <div class="section-head">
+      <h2 data-i18n="pipe.h2">How a claim becomes a theorem</h2>
+      <p data-i18n="pipe.p">Nothing is marked <code>proved</code> because someone said so. Five gates, all of them mechanical or independent.</p>
+    </div>
+    <ol class="pipeline">
+      <li>
+        <span class="step">01</span>
+        <h3 data-i18n="pipe.1.h">Statement</h3>
+        <p data-i18n="pipe.1.p">An open problem enters <code>Conjectures/</code> as a Lean statement with explicit <code>ModelAssumptions</code>, or a roadmap target enters <code>formalization.yaml</code>. Physical approximations are typed hypotheses, never hidden premises.</p>
+      </li>
+      <li>
+        <span class="step">02</span>
+        <h3 data-i18n="pipe.2.h">Proof</h3>
+        <p data-i18n="pipe.2.p">Zero <code>sorry</code>. Core-library imports stay inside Mathlib and <code>ChemPaperLib</code>; paper folders may additionally use the vendored, audited modules. Textbook results missing from Mathlib go to a cited, audited <code>Megatheorems</code> registry — never an axiom in disguise.</p>
+      </li>
+      <li>
+        <span class="step">03</span>
+        <h3 data-i18n="pipe.3.h">Kernel audit</h3>
+        <p data-i18n="pipe.3.p"><code>verify_axioms.sh</code> runs <code>#print axioms</code> on every claimed declaration, checks module ownership, and rejects <code>sorryAx</code>, <code>Lean.ofReduceBool</code> and <code>Lean.trustCompiler</code>.</p>
+      </li>
+      <li>
+        <span class="step">04</span>
+        <h3 data-i18n="pipe.4.h">Repository CI</h3>
+        <p data-i18n="pipe.4.p"><code>lake build</code> plus catalog consistency between <code>formalization.yaml</code>, <code>STATEMENTS.md</code> and <code>PROOFS.md</code>, static hygiene scans, and a firewall against automation attributes spreading from axioms.</p>
+      </li>
+      <li>
+        <span class="step">05</span>
+        <h3 data-i18n="pipe.5.h">Review &amp; merge</h3>
+        <p data-i18n="pipe.5.p">Headline statements get an independent semantic review, cross-model or by a domain expert, against the chemistry literature. Only then does a maintainer merge to <code>main</code>.</p>
+      </li>
+    </ol>
+  </section>
+
+  <section class="band" id="catalog">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 data-i18n="cat.h2">The theorem catalog</h2>
+        <p data-i18n="cat.p">
+          Every declaration below is listed in <code>formalization.yaml</code> and audited in CI.
+          Search by name, filter by domain, or open an entry to read its declarations and source path.
+        </p>
+      </div>
+
+      <div class="catalog-controls">
+        <label class="search">
+          <span class="visually-hidden">Search declarations and entries</span>
+          <input id="search" type="search" autocomplete="off">
+        </label>
+        <div class="chips" id="domain-chips" role="group" aria-label="Filter by domain"></div>
+      </div>
+
+      <p class="result-line" id="result-line" aria-live="polite"></p>
+      <div id="catalog-list" class="catalog-list"></div>
+      <button class="btn btn-outline more" id="more" type="button" hidden data-i18n="cat.more">Show more entries</button>
+    </div>
+  </section>
+
+  <section class="wrap section" id="conjectures">
+    <div class="section-head">
+      <h2 data-i18n="conj.h2">Open conjectures and unclaimed ground</h2>
+      <p data-i18n="conj.p">
+        These are open problems in theoretical chemistry, kept as candidate targets until a Lean
+        statement survives semantic audit. Claim one by opening an issue: that timestamp is what
+        keeps two people from formalizing the same lemma.
+      </p>
+    </div>
+    <div class="conj-grid" id="conj-grid"></div>
+    <p class="conj-foot" data-i18n="conj.foot"></p>
+  </section>
+
+  <section class="wrap section" id="ecosystem">
+    <div class="section-head">
+      <h2 data-i18n="eco.h2">Two repositories, one boundary</h2>
+      <p data-i18n="eco.p">
+        The proof base stays pure Lean 4. Mechanism composition and numerical simulation
+        feedback live in a companion repository, so nothing executable enters the kernel
+        library by accident.
+      </p>
+    </div>
+    <div class="eco-grid">
+      <article class="eco">
+        <div class="eco-top">
+          <span class="eco-name">FormalChem/FormalChem</span>
+          <span class="eco-state live" data-i18n="eco.base.state">active</span>
+        </div>
+        <p class="eco-role" data-i18n="eco.base.role">
+          The proof base: a pure Lean 4 library of kernel-verified chemistry, with no Python,
+          solver, or simulation engine inside it.
+        </p>
+        <p class="eco-facts">
+          <span><b data-bind="theorems">538</b> <span data-i18n="eco.fact.theorems">theorems</span></span>
+          <span>Apache-2.0</span>
+          <span>Mathlib v<span data-bind="lean">4.36.0</span></span>
+        </p>
+        <a class="eco-link" href="https://github.com/FormalChem/FormalChem" target="_blank" rel="noopener">
+          <span data-i18n="eco.open">Open the repository</span> ↗
+        </a>
+      </article>
+      <article class="eco">
+        <div class="eco-top">
+          <span class="eco-name">FormalChem/FormalChemGen</span>
+          <span class="eco-state skeleton" data-i18n="eco.gen.state">v0.0 skeleton</span>
+        </div>
+        <p class="eco-role" data-i18n="eco.gen.role">
+          The companion repository: composition of chemical mechanisms and feedback from
+          numerical simulation, built on the proof base rather than mixed into it.
+        </p>
+        <p class="eco-facts">
+          <span>Apache-2.0</span>
+          <span data-i18n="eco.gen.fact">skeleton — no verified interface yet</span>
+        </p>
+        <a class="eco-link" href="https://github.com/FormalChem/FormalChemGen" target="_blank" rel="noopener">
+          <span data-i18n="eco.open">Open the repository</span> ↗
+        </a>
+      </article>
+    </div>
+  </section>
+
+  <section class="band" id="join">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 data-i18n="join.h2">Three minutes to a first contribution</h2>
+        <p data-i18n="join.p">
+          You need <code>elan</code>, Python 3 with PyYAML, and a GitHub account. Nothing else —
+          no GPU, no cluster, no invitation.
+        </p>
+      </div>
+
+      <div class="join-grid">
+        <div class="join-col">
+          <h3 class="col-title" data-i18n="join.run">Run the repository</h3>
+          <pre class="code" id="quickstart-code"><code>git clone https://github.com/FormalChem/FormalChem
+cd FormalChem
+lake exe cache get          # precompiled Mathlib oleans
+bash scripts/build_all.sh   # library, papers, conjectures
+python3 -m pip install pyyaml
+python3 -B scripts/check_repo.py   # kernel audit must exit clean</code></pre>
+          <button class="btn btn-quiet copy" type="button" data-copy-target="quickstart-code" data-i18n="join.copyCommands">Copy commands</button>
+          <p class="fine" data-i18n="join.fine1">A clean <code>check_repo.py</code> before you touch anything is the baseline you will be judged against.</p>
+        </div>
+
+        <div class="join-col">
+          <h3 class="col-title" data-i18n="join.agent">Hand it to your agent</h3>
+          <p class="fine" data-i18n="join.agentNote">
+            The prompt asks the agent to build first, prove second, and report the kernel audit —
+            not to invent theorems. Paste it into Claude Code, Codex, Cursor, or any harness with a shell.
+          </p>
+          <pre class="code prompt" id="agent-prompt"><code></code></pre>
+          <button class="btn btn-solid copy" type="button" data-copy-target="agent-prompt" data-i18n="join.copyPrompt">Copy agent prompt</button>
+        </div>
+      </div>
+
+      <div class="join-steps">
+        <div class="join-step">
+          <h4 data-i18n="join.step1">1 · Pick one target</h4>
+          <p data-i18n="join.step1p">Take a conjecture above, or a domain tile still marked <em>open</em>. One target per pull request.</p>
+        </div>
+        <div class="join-step">
+          <h4 data-i18n="join.step2">2 · Claim it publicly</h4>
+          <p data-i18n="join.step2p">Open an issue naming the target. It costs thirty seconds and prevents duplicated weeks.</p>
+        </div>
+        <div class="join-step">
+          <h4 data-i18n="join.step3">3 · Prove, register, verify</h4>
+          <p data-i18n="join.step3p">Write the module, add it to <code>formalization.yaml</code> and <code>PROOFS.md</code>, then run <code>check_repo.py</code> until clean.</p>
+        </div>
+        <div class="join-step">
+          <h4 data-i18n="join.step4">4 · Open the pull request</h4>
+          <p data-i18n="join.step4p">Proof, catalog update, and a short mapping from each theorem to its chemical statement. CI and a reviewer do the rest.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap section" id="standards">
+    <div class="section-head">
+      <h2 data-i18n="rigor.h2">What rigor means here</h2>
+      <p data-i18n="rigor.p">Six rules. They are short because they are absolute.</p>
+    </div>
+    <div class="rules">
+      <article class="rule">
+        <h3 data-i18n="rule.1.h">Zero <code>sorry</code></h3>
+        <p data-i18n="rule.1.p">A declaration listed as proved compiles with no sorry or admit. The repository scan also rejects unsafe, native_decide and implemented_by in project and vendored sources, and the kernel audit rejects a sorry axiom anywhere in the dependency cone.</p>
+      </article>
+      <article class="rule">
+        <h3 data-i18n="rule.2.h">Standard axioms only</h3>
+        <p data-i18n="rule.2.p"><code>propext</code>, <code>Classical.choice</code> and <code>Quot.sound</code>. Anything else must be a registered, cited megatheorem awaiting discharge.</p>
+      </article>
+      <article class="rule">
+        <h3 data-i18n="rule.3.h">Assumptions are typed</h3>
+        <p data-i18n="rule.3.p">Ideal solution, quasi-steady state, mean field, Born–Oppenheimer: each becomes a named hypothesis a reader can accept, reject or weaken.</p>
+      </article>
+      <article class="rule">
+        <h3 data-i18n="rule.4.h">Statements are audited too</h3>
+        <p data-i18n="rule.4.p">Typechecking proves deduction, not fidelity. Each headline statement gets an independent semantic review against the chemistry literature.</p>
+      </article>
+      <article class="rule">
+        <h3 data-i18n="rule.5.h">Upstream is reproduced, not cited</h3>
+        <p data-i18n="rule.5.p">No external library is endorsed until its license, commit SHA, definitions and statements are checked and rebuilt inside this repository's CI.</p>
+      </article>
+      <article class="rule">
+        <h3 data-i18n="rule.6.h">AI is welcome, unverified claims are not</h3>
+        <p data-i18n="rule.6.p">Agents may write proofs. They may not loosen a statement, add an axiom, or mark unverified work as proved.</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="band" id="activity">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 data-i18n="act.h2">Recent work</h2>
+        <p data-i18n="act.p">What landed on <code>main</code> lately. Older history is in the repository.</p>
+      </div>
+      <ol class="activity" id="activity-list"></ol>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div class="wrap footer-inner">
+    <div class="footer-brand">
+      <strong>FormalChem</strong>
+      <p data-i18n="foot.tag">A community formalization of theoretical chemistry in Lean 4. Apache-2.0, reproducible from scratch.</p>
+    </div>
+    <nav class="footer-nav" aria-label="Repository links">
+      <a href="https://github.com/FormalChem/FormalChem" target="_blank" rel="noopener" data-i18n="foot.repo">Repository</a>
+      <a href="https://github.com/FormalChem/FormalChem/blob/main/CONTRIBUTING.md" target="_blank" rel="noopener" data-i18n="foot.contr">Contributing</a>
+      <a href="https://github.com/FormalChem/FormalChem/blob/main/AI-POLICY.md" target="_blank" rel="noopener" data-i18n="foot.ai">AI policy</a>
+      <a href="https://github.com/FormalChem/FormalChem/blob/main/ROADMAP.md" target="_blank" rel="noopener" data-i18n="foot.road">Roadmap</a>
+      <a href="https://github.com/FormalChem/FormalChem/blob/main/CITATION.cff" target="_blank" rel="noopener" data-i18n="foot.cite">Citation</a>
+    </nav>
+  </div>
+  <div class="wrap footer-fine">
+    <span id="foot-fine1"></span>
+    <span data-i18n="foot.fine2">Built on Mathlib. Not affiliated with Lean or Mathlib maintainers.</span>
+  </div>
+</footer>
+
+<script src="assets/i18n.js"></script>
+<script src="assets/catalog.data.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>
