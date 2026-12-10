@@ -15,6 +15,10 @@ window.FORMALCHE_I18N = {
     "group.applied": "Materials, Interfaces & Applied Chemistry",
     "group.meta": "{domains} domains · {live} live · {theorems} theorems",
 
+    "conj.audited.h": "Audited statements",
+    "conj.audited.note": "Written in Lean 4 with explicit model assumptions and passed a cross-model semantic audit. These are the targets closest to becoming theorems.",
+    "conj.candidates.h": "Literature candidates",
+    "conj.candidates.note": "Noted from the literature but not yet audited or written as Lean statements. Treat them as leads for scoping work, not as settled problem statements.",
     "road.h2": "Where this is going",
     "road.p": "Three coverage targets are committed. They are targets, not results: the measured position is printed next to each one, and only declarations that passed the kernel audit are ever counted.",
     "road.tier1.tag": "Tier 1",
@@ -193,6 +197,10 @@ window.FORMALCHE_I18N = {
     "group.applied": "材料、界面与应用化学",
     "group.meta": "{domains} 域 · {live} 已点亮 · {theorems} 条定理",
 
+    "conj.audited.h": "已审计陈述",
+    "conj.audited.note": "已写成 Lean 4 陈述、显式标注模型假设，并通过跨模型语义审计。这批目标离成为定理最近。",
+    "conj.candidates.h": "文献候选",
+    "conj.candidates.note": "从文献中摘出的线索，尚未审计，也尚未写成 Lean 陈述。用于界定工作范围，不等于已定的问题陈述。",
     "road.h2": "覆盖目标",
     "road.p": "三档覆盖目标是已作出的承诺，不是已完成的结果：每一档旁边都并排给出实测位置，且只统计通过内核审计的声明。",
     "road.tier1.tag": "第一档",

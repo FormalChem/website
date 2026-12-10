@@ -485,8 +485,14 @@ function renderConjectures() {
       label: e.status, claim: claimURL(e), id: e.id,
     }));
   const backlog = (DATA.conjectures || []).map((c) => Object.assign({}, c, { claim: conjectureURL(c) }));
-  const items = fromCatalog.concat(backlog);
-  grid.innerHTML = items.map((c) => `
+  // Two evidence levels, kept apart on purpose: a statement that has been
+  // written in Lean and passed semantic audit is not the same artefact as a
+  // candidate noted from the literature. Mixing them overstates the weaker one.
+  const isAudited = (label) => /audited|hashed|locked/i.test(label || "");
+  const audited = fromCatalog.concat(backlog.filter((c) => isAudited(c.label)));
+  const candidates = backlog.filter((c) => !isAudited(c.label));
+
+  const cards = (list) => list.map((c) => `
     <article class="conj">
       <div class="conj-top">
         <span class="domain-tag">${esc((c.domains || [c.domain]).map(domainLabel).join(" · "))}</span>
@@ -497,6 +503,17 @@ function renderConjectures() {
       <button class="body-more" type="button" aria-expanded="false">${esc(t("conj.read"))}</button>
       <a class="claim" href="${c.claim}" target="_blank" rel="noopener">${esc(t("conj.claim"))}</a>
     </article>`).join("");
+
+  const block = (id, title, note, list) => list.length === 0 ? "" : `
+    <section class="conj-block" data-block="${id}">
+      <h3 class="conj-block-h">${esc(title)}<span class="n">${list.length}</span></h3>
+      <p class="conj-block-note">${esc(note)}</p>
+      <div class="conj-grid">${cards(list)}</div>
+    </section>`;
+
+  grid.innerHTML =
+    block("audited", t("conj.audited.h"), t("conj.audited.note"), audited)
+    + block("candidates", t("conj.candidates.h"), t("conj.candidates.note"), candidates);
 }
 
 /* ---------- activity ---------- */
