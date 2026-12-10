@@ -307,6 +307,48 @@ code { background: var(--line-soft); padding: .08em .34em; border-radius: 2px; }
 .claim-inline { font: 500 .82rem/1 var(--mono); color: var(--amber); text-decoration: none; }
 .claim-inline:hover { text-decoration: underline; }
 
+/* roadmap */
+.roadmap-grid {
+  display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 1px; background: var(--line); border: 1px solid var(--line); margin-bottom: 1rem;
+}
+.tier-card { background: var(--paper); padding: 1.2rem 1.15rem; }
+.tier-idx {
+  font: 500 .68rem/1 var(--mono); letter-spacing: .1em; text-transform: uppercase;
+  color: var(--faint); display: block; margin-bottom: .5rem;
+}
+.tier-card h3 { font: 500 1.05rem/1.25 var(--serif); margin: 0 0 .45rem; }
+.tier-desc { font-size: .86rem; color: var(--muted); margin: 0 0 .8rem; }
+.tier-facts { display: flex; flex-direction: column; gap: .22rem; margin: 0 0 .8rem; }
+.tier-facts span { font: 400 .8rem/1.4 var(--sans); color: var(--muted); }
+.tier-facts b { font: 500 .95rem/1 var(--serif); color: var(--ink); }
+.bar { height: 3px; background: var(--line); overflow: hidden; margin-bottom: .55rem; }
+.bar i { display: block; height: 100%; background: var(--amber); }
+.tier-now { font: 400 .76rem/1.4 var(--sans); color: var(--faint); margin: 0; }
+.road-note { font: 400 .76rem/1.5 var(--sans); color: var(--faint); margin: 0; }
+
+/* full-chemistry target catalog */
+.full-list { display: flex; flex-direction: column; gap: 1.4rem; }
+.full-domain h3 {
+  font: 500 .9rem/1.2 var(--serif); margin: 0 0 .5rem;
+  display: flex; align-items: baseline; gap: .45rem;
+}
+.full-domain h3 .n { font: 400 .72rem/1 var(--mono); color: var(--faint); }
+.full-domain ul { list-style: none; margin: 0; padding: 0; }
+.full-domain li {
+  display: grid; grid-template-columns: 1fr auto auto; gap: .8rem; align-items: baseline;
+  padding: .5rem 0; border-top: 1px solid var(--line);
+}
+.full-title { font: 400 .86rem/1.4 var(--sans); color: var(--ink); }
+.full-meta { display: flex; gap: .5rem; font: 400 .74rem/1.3 var(--mono); color: var(--faint); }
+.diff { text-transform: uppercase; letter-spacing: .05em; }
+.diff.starter { color: var(--ink); }
+.diff.intermediate { color: var(--amber); }
+.diff.hard { color: var(--muted); }
+@media (max-width: 640px) {
+  .full-domain li { grid-template-columns: 1fr; gap: .3rem; }
+}
+
 .result-line { font-size: .82rem; color: var(--muted); margin: .2rem 0 1.2rem; }
 
 .catalog-list { border-top: 1px solid var(--ink); }

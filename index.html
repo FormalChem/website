@@ -102,7 +102,20 @@
     </div>
   </section>
 
-  <section class="wrap section" id="pipeline">
+  <section class="wrap section" id="roadmap">
+    <div class="section-head">
+      <h2 data-i18n="road.h2">Where this is going</h2>
+      <p data-i18n="road.p">
+        Three coverage targets are committed. They are targets, not results: the measured
+        position is printed next to each one, and only declarations that passed the kernel
+        audit are ever counted.
+      </p>
+    </div>
+    <div class="roadmap-grid" id="roadmap-grid"></div>
+    <p class="road-note" id="road-note"></p>
+  </section>
+
+  <section class="band" id="pipeline">
     <div class="section-head">
       <h2 data-i18n="pipe.h2">How a claim becomes a theorem</h2>
       <p data-i18n="pipe.p">Nothing is marked <code>proved</code> because someone said so. Five gates, all of them mechanical or independent.</p>
@@ -173,6 +186,22 @@
     </div>
     <div class="conj-grid" id="conj-grid"></div>
     <p class="conj-foot" data-i18n="conj.foot"></p>
+  </section>
+
+  <section class="band" id="full-catalog" hidden>
+    <div class="wrap">
+      <div class="section-head">
+        <h2 data-i18n="full.h2">The full-chemistry target</h2>
+        <p data-i18n="full.p">
+          Modules that are specified but not yet claimed, one file per domain. Nothing here is
+          proved: each row is a target a contributor can take, with its difficulty, its
+          prerequisites and the reference it should be formalized against.
+        </p>
+      </div>
+      <div class="tiers" id="full-layers" role="group" aria-label="Filter by layer" hidden></div>
+      <p class="result-line" id="full-result" aria-live="polite"></p>
+      <div class="full-list" id="full-list"></div>
+    </div>
   </section>
 
   <section class="wrap section" id="ecosystem">

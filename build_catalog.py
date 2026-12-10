@@ -29,6 +29,34 @@ REPO_URL = "https://github.com/FormalChem/FormalChem"
 
 INFRASTRUCTURE = {"Megatheorems", "Meta"}
 
+# Long-range coverage targets. These are commitments, not measurements: the
+# site renders them as targets and always shows the measured position next to
+# them, so a reader can tell what exists from what is planned.
+ROADMAP = [
+    {
+        "id": "tier1",
+        "modules": [600, 800],
+        "theorems": [8000, 12000],
+        "per_domain": [30, 40],
+        "sources": "Atkins, McQuarrie, Szabo–Ostlund, Chandler, Feinberg, Bard–Faulkner, Cotton, Rubinstein–Colby, Fogler",
+    },
+    {
+        "id": "tier2",
+        "modules": [1500, 2500],
+        "theorems": [20000, 40000],
+        "per_domain": [80, 150],
+        "sources": "",
+    },
+    {
+        "id": "tier3",
+        "modules": None,
+        "theorems": None,
+        "conjectures": [50, 150],
+        "per_domain": None,
+        "sources": "",
+    },
+]
+
 # Presentation grouping of the 21 namespaces into four layers. The Lean
 # namespaces and the catalog enumeration stay untouched; this only orders the
 # portal's domain overview.
@@ -144,6 +172,79 @@ def git(*args: str) -> str:
         ).stdout.strip()
     except (subprocess.CalledProcessError, FileNotFoundError):
         return ""
+
+
+def load_domain_catalog() -> dict:
+    """Read catalog/domains/<Domain>.yaml when the library ships them.
+
+    These files describe the full-chemistry target: modules that are specified
+    but not yet claimed. They are a separate data source from formalization.yaml
+    on purpose, so an unclaimed module can never be mistaken for a proved one.
+    """
+    base = SRC / "catalog" / "domains"
+    empty = {"available": False, "entries": [], "domains": [], "layers": []}
+    if not base.is_dir():
+        return empty
+
+    rows = []
+    for path in sorted(base.glob("*.yaml")):
+        try:
+            doc = yaml.safe_load(path.read_text(encoding="utf-8")) or {}
+        except yaml.YAMLError:
+            continue
+        if not isinstance(doc, dict):
+            continue
+        domain = doc.get("domain") or path.stem
+        layer = doc.get("layer")
+        layer_name = doc.get("layer_name", "")
+        for item in doc.get("entries") or []:
+            if not isinstance(item, dict):
+                continue
+            rows.append(
+                {
+                    "id": item.get("id", ""),
+                    "title": item.get("title", ""),
+                    "domain": domain,
+                    "layer": layer,
+                    "layer_name": layer_name,
+                    "difficulty": item.get("difficulty", ""),
+                    "target_path": item.get("target_path", ""),
+                    "prerequisites": item.get("prerequisites") or [],
+                    "reference": item.get("primary_reference", ""),
+                    "key_theorems": item.get("key_theorems") or [],
+                    "notes": item.get("scope_notes", ""),
+                    "url": f"{REPO_URL}/blob/main/catalog/domains/{path.name}",
+                }
+            )
+
+    domains = []
+    for name in sorted({r["domain"] for r in rows}):
+        group = [r for r in rows if r["domain"] == name]
+        domains.append(
+            {
+                "name": name,
+                "layer": group[0]["layer"],
+                "layer_name": group[0]["layer_name"],
+                "entries": len(group),
+            }
+        )
+    layers = []
+    for key in sorted({r["layer"] for r in rows if r["layer"] is not None}):
+        group = [r for r in rows if r["layer"] == key]
+        layers.append(
+            {
+                "layer": key,
+                "name": group[0]["layer_name"],
+                "entries": len(group),
+                "domains": len({r["domain"] for r in group}),
+            }
+        )
+    return {
+        "available": bool(rows),
+        "entries": rows,
+        "domains": domains,
+        "layers": layers,
+    }
 
 
 def load_catalog() -> dict:
@@ -273,6 +374,8 @@ def load_catalog() -> dict:
         "domains": domain_rows,
         "groups": groups,
         "boards": boards,
+        "roadmap": ROADMAP,
+        "catalog": load_domain_catalog(),
         "declarations": declarations,
         "stats": {
             "theorems": sum(e["theorems"] for e in entries),

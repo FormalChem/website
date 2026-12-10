@@ -167,6 +167,8 @@ function setLang(lang) {
   renderCatalog();
   renderConjectures();
   renderActivity();
+  renderRoadmap();
+  renderFullCatalog();
 }
 
 /* ---------- binds ---------- */
@@ -510,36 +512,154 @@ function renderActivity() {
     </li>`).join("");
 }
 
+/* ---------- roadmap ---------- */
+
+function rangeText(pair) {
+  if (!pair) return "—";
+  return `${fmt(pair[0])}–${fmt(pair[1])}`;
+}
+
+function renderRoadmap() {
+  const grid = $("#roadmap-grid");
+  if (!grid) return;
+  const tiers = DATA.roadmap || [];
+  const s = DATA.stats;
+  const openProblems = (DATA.conjectures || []).length
+    + (DATA.entries || []).filter((e) => e.board === "conjectures").length;
+
+  const measured = {
+    tier1: { theorems: s.theorems, modules: s.entries },
+    tier2: { theorems: s.theorems, modules: s.entries },
+    tier3: { conjectures: openProblems },
+  };
+
+  grid.innerHTML = tiers.map((tier) => {
+    const facts = [];
+    if (tier.modules) facts.push(`<span><b>${rangeText(tier.modules)}</b> ${esc(t("road.modules"))}</span>`);
+    if (tier.theorems) facts.push(`<span><b>${rangeText(tier.theorems)}</b> ${esc(t("road.theorems"))}</span>`);
+    if (tier.conjectures) facts.push(`<span><b>${rangeText(tier.conjectures)}</b> ${esc(t("road.conjectures"))}</span>`);
+    if (tier.per_domain) facts.push(`<span><b>${rangeText(tier.per_domain)}</b> ${esc(t("road.perDomain"))}</span>`);
+
+    const now = measured[tier.id] || {};
+    const currentLine = tier.conjectures
+      ? t("road.nowConjectures", { n: fmt(now.conjectures || 0) })
+      : t("road.nowTheorems", { theorems: fmt(now.theorems || 0), modules: fmt(now.modules || 0) });
+
+    const pct = (tier.theorems && now.theorems)
+      ? Math.min(100, (now.theorems / tier.theorems[0]) * 100)
+      : null;
+    const bar = pct === null ? "" : `
+        <div class="bar" role="img" aria-label="${esc(t("road.bar", { pct: pct.toFixed(1) }))}">
+          <i style="width:${pct.toFixed(1)}%"></i>
+        </div>`;
+
+    return `
+      <article class="tier-card">
+        <span class="tier-idx">${esc(t(`road.${tier.id}.tag`))}</span>
+        <h3>${esc(t(`road.${tier.id}.h`))}</h3>
+        <p class="tier-desc">${esc(t(`road.${tier.id}.p`))}</p>
+        <p class="tier-facts">${facts.join("")}</p>
+        ${bar}
+        <p class="tier-now">${currentLine}</p>
+      </article>`;
+  }).join("");
+
+  const note = $("#road-note");
+  if (note) note.textContent = t("road.note", { commit: DATA.source_commit });
+}
+
+/* ---------- full-chemistry catalog ---------- */
+
+const fullState = { layer: "all" };
+
+function renderFullCatalog() {
+  const section = $("#full-catalog");
+  const list = $("#full-list");
+  if (!section || !list) return;
+  const cat = DATA.catalog || {};
+  if (!cat.available) {
+    section.hidden = true;
+    return;
+  }
+  section.hidden = false;
+
+  const layers = $("#full-layers");
+  if (layers) {
+    const chips = [`<button class="chip" type="button" data-layer="all" aria-pressed="${fullState.layer === "all"}">${esc(t("full.all"))}<span class="n">${(cat.entries || []).length}</span></button>`];
+    for (const l of cat.layers || []) {
+      chips.push(`<button class="chip" type="button" data-layer="${esc(String(l.layer))}" aria-pressed="${fullState.layer === String(l.layer)}">${esc(t(`group.${LAYER_GROUP[l.layer] || "foundations"}`))}<span class="n">${l.entries}</span></button>`);
+    }
+    layers.innerHTML = chips.join("");
+    layers.hidden = (cat.layers || []).length < 2;
+  }
+
+  const rows = (cat.entries || []).filter((e) =>
+    fullState.layer === "all" || String(e.layer) === fullState.layer);
+  const byDomain = {};
+  for (const r of rows) (byDomain[r.domain] = byDomain[r.domain] || []).push(r);
+
+  list.innerHTML = Object.keys(byDomain).map((domain) => `
+    <div class="full-domain">
+      <h3>${esc(domainLabel(domain))}<span class="n">${byDomain[domain].length}</span></h3>
+      <ul>${byDomain[domain].map((r) => `
+        <li>
+          <span class="full-title">${esc(r.title)}</span>
+          <span class="full-meta">
+            <span class="diff ${esc(r.difficulty.toLowerCase())}">${esc(r.difficulty)}</span>
+            ${r.reference ? `<span>${esc(r.reference)}</span>` : ""}
+          </span>
+          <a class="claim-inline" href="${claimURL({ id: r.id, title: r.title, kind: "core_library", status: "planned", domain: r.domain, path: r.target_path })}" target="_blank" rel="noopener">${esc(t("full.claim"))} ↗</a>
+        </li>`).join("")}</ul>
+    </div>`).join("");
+
+  const line = $("#full-result");
+  if (line) line.textContent = t("full.result", { n: fmt(rows.length), domains: Object.keys(byDomain).length });
+}
+
+const LAYER_GROUP = { 1: "foundations", 2: "physical", 3: "subdisciplines", 4: "applied" };
+
 /* ---------- listeners, bound once ---------- */
 
 function bindEvents() {
-  $("#domain-grid").addEventListener("click", (event) => {
+  /* Every binding tolerates a missing node: a section can be dropped or hidden
+     without taking the rest of the page's behaviour down with it. */
+  const on = (selector, type, handler) => {
+    const node = $(selector);
+    if (node) node.addEventListener(type, handler);
+  };
+
+  on("#domain-grid", "click", (event) => {
     const tile = event.target.closest(".tile");
     if (!tile) return;
     setDomain(tile.dataset.domain);
-    $("#catalog").scrollIntoView({ block: "start" });
+    const catalog = $("#catalog");
+    if (catalog) catalog.scrollIntoView({ block: "start" });
   });
 
-  $("#domain-chips").addEventListener("click", (event) => {
+  on("#domain-chips", "click", (event) => {
     const chip = event.target.closest(".chip");
     if (chip) setGroup(chip.dataset.group);
   });
 
-  const tierWrap = $("#tier-chips");
-  if (tierWrap) {
-    tierWrap.addEventListener("click", (event) => {
-      const chip = event.target.closest(".chip");
-      if (chip) setTier(chip.dataset.tier);
-    });
-  }
+  on("#tier-chips", "click", (event) => {
+    const chip = event.target.closest(".chip");
+    if (chip) setTier(chip.dataset.tier);
+  });
 
-  $("#search").addEventListener("input", (event) => {
+  on("#full-layers", "click", (event) => {
+    const chip = event.target.closest(".chip");
+    if (!chip) return;
+    fullState.layer = chip.dataset.layer;
+    renderFullCatalog();
+  });
+
+  on("#search", "input", (event) => {
     state.query = event.target.value;
     state.page = 1;
     renderCatalog();
   });
 
-  $("#catalog-list").addEventListener("click", (event) => {
+  on("#catalog-list", "click", (event) => {
     const head = event.target.closest(".entry-head");
     if (!head) return;
     const entry = head.closest(".entry");
@@ -548,12 +668,12 @@ function bindEvents() {
     head.setAttribute("aria-expanded", String(!open));
   });
 
-  $("#more").addEventListener("click", () => {
+  on("#more", "click", () => {
     state.page += 1;
     renderCatalog();
   });
 
-  $("#conj-grid").addEventListener("click", (event) => {
+  on("#conj-grid", "click", (event) => {
     const btn = event.target.closest(".body-more");
     if (!btn || btn.id === "reset") return;
     const p = btn.previousElementSibling;
@@ -562,7 +682,7 @@ function bindEvents() {
     btn.setAttribute("aria-expanded", String(!clamped));
   });
 
-  $("#lang-toggle").addEventListener("click", () => {
+  on("#lang-toggle", "click", () => {
     setLang(state.lang === "en" ? "zh" : "en");
   });
 
@@ -608,6 +728,8 @@ function boot() {
   renderCatalog();
   renderConjectures();
   renderActivity();
+  renderRoadmap();
+  renderFullCatalog();
   initPrompt();
   bindEvents();
 }
