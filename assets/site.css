@@ -329,6 +329,19 @@ code { background: var(--line-soft); padding: .08em .34em; border-radius: 2px; }
 
 /* full-chemistry target catalog */
 .full-list { display: flex; flex-direction: column; gap: 1.4rem; }
+.full-layer { border-top: 1px solid var(--line); }
+.full-layer > summary {
+  display: flex; align-items: baseline; justify-content: space-between; gap: 1rem;
+  padding: .8rem 0; cursor: pointer; list-style: none;
+}
+.full-layer > summary::-webkit-details-marker { display: none; }
+.full-layer > summary:before {
+  content: "+"; font: 400 .9rem/1 var(--mono); color: var(--faint); margin-right: .55rem;
+}
+.full-layer[open] > summary:before { content: "−"; }
+.layer-name { font: 500 1rem/1.2 var(--serif); color: var(--ink); flex: 1; }
+.layer-counts { font: 400 .74rem/1 var(--mono); color: var(--faint); white-space: nowrap; }
+.full-domain-list { padding: 0 0 1.2rem .9rem; display: flex; flex-direction: column; gap: 1.1rem; }
 .full-domain h3 {
   font: 500 .9rem/1.2 var(--serif); margin: 0 0 .5rem;
   display: flex; align-items: baseline; gap: .45rem;

@@ -612,25 +612,49 @@ function renderFullCatalog() {
 
   const rows = (cat.entries || []).filter((e) =>
     fullState.layer === "all" || String(e.layer) === fullState.layer);
-  const byDomain = {};
-  for (const r of rows) (byDomain[r.domain] = byDomain[r.domain] || []).push(r);
 
-  list.innerHTML = Object.keys(byDomain).map((domain) => `
-    <div class="full-domain">
-      <h3>${esc(domainLabel(domain))}<span class="n">${byDomain[domain].length}</span></h3>
-      <ul>${byDomain[domain].map((r) => `
-        <li>
-          <span class="full-title">${esc(r.title)}</span>
-          <span class="full-meta">
-            <span class="diff ${esc(r.difficulty.toLowerCase())}">${esc(r.difficulty)}</span>
-            ${r.reference ? `<span>${esc(r.reference)}</span>` : ""}
-          </span>
-          <a class="claim-inline" href="${claimURL({ id: r.id, title: r.title, kind: "core_library", status: "planned", domain: r.domain, path: r.target_path })}" target="_blank" rel="noopener">${esc(t("full.claim"))} ↗</a>
-        </li>`).join("")}</ul>
-    </div>`).join("");
+  // A few hundred rows is too much to open at once, so each layer is a
+  // collapsible section. Nothing here is paginated: a reader scanning for a
+  // domain opens one layer instead of paging through a flat list.
+  const byLayer = {};
+  for (const r of rows) (byLayer[r.layer] = byLayer[r.layer] || []).push(r);
+
+  list.innerHTML = Object.keys(byLayer).sort((a, b) => Number(a) - Number(b)).map((layerKey) => {
+    const group = byLayer[layerKey];
+    const byDomain = {};
+    for (const r of group) (byDomain[r.domain] = byDomain[r.domain] || []).push(r);
+    const open = fullState.layer !== "all" || Object.keys(byLayer).length === 1;
+    return `
+      <details class="full-layer"${open ? " open" : ""}>
+        <summary>
+          <span class="layer-name">${esc(t(`group.${LAYER_GROUP[layerKey] || "foundations"}`))}</span>
+          <span class="layer-counts">${group.length} ${esc(t("full.modules"))} · ${Object.keys(byDomain).length} ${esc(t("full.domains"))}</span>
+        </summary>
+        <div class="full-domain-list">
+          ${Object.keys(byDomain).map((domain) => `
+            <div class="full-domain">
+              <h3>${esc(domainLabel(domain))}<span class="n">${byDomain[domain].length}</span></h3>
+              <ul>${byDomain[domain].map((r) => `
+                <li>
+                  <span class="full-title">${esc(r.title)}</span>
+                  <span class="full-meta">
+                    <span class="diff ${esc(r.difficulty.toLowerCase())}">${esc(r.difficulty)}</span>
+                    ${r.reference ? `<span>${esc(r.reference)}</span>` : ""}
+                  </span>
+                  <a class="claim-inline" href="${claimURL({ id: r.id, title: r.title, kind: "core_library", status: "planned", domain: r.domain, path: r.target_path })}" target="_blank" rel="noopener">${esc(t("full.claim"))} ↗</a>
+                </li>`).join("")}</ul>
+            </div>`).join("")}
+        </div>
+      </details>`;
+  }).join("");
 
   const line = $("#full-result");
-  if (line) line.textContent = t("full.result", { n: fmt(rows.length), domains: Object.keys(byDomain).length });
+  if (line) {
+    line.textContent = t("full.result", {
+      n: fmt(rows.length),
+      domains: new Set(rows.map((r) => r.domain)).size,
+    });
+  }
 }
 
 const LAYER_GROUP = { 1: "foundations", 2: "physical", 3: "subdisciplines", 4: "applied" };
