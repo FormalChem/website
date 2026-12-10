@@ -126,6 +126,7 @@ LABEL_ZH = {
     "PolymerAndSoftMatter": "高分子与软物质", "ChemicalEngineering": "化学工程",
     "SpectroscopyAndPhotochemistry": "光谱与光化学", "NuclearAndRadiochemistry": "核与放射化学",
     "ComputationalChemistry": "计算化学", "EnvironmentalAndGeochemistry": "环境与地球化学",
+    "Composition": "机制组合",
     "Megatheorems": "Megatheorems", "Meta": "元数据",
 }
 
@@ -187,6 +188,8 @@ def load_domain_catalog() -> dict:
         return empty
 
     rows = []
+    sources = {}
+    layer_names = {}
     for path in sorted(base.glob("*.yaml")):
         try:
             doc = yaml.safe_load(path.read_text(encoding="utf-8")) or {}
@@ -195,25 +198,27 @@ def load_domain_catalog() -> dict:
         if not isinstance(doc, dict):
             continue
         domain = doc.get("domain") or path.stem
+        sources[domain] = f"{REPO_URL}/blob/main/catalog/domains/{path.name}"
         layer = doc.get("layer")
         layer_name = doc.get("layer_name", "")
+        layer_names[domain] = layer_name
         for item in doc.get("entries") or []:
             if not isinstance(item, dict):
                 continue
+            # Only what the board renders. The catalog files carry the full
+            # statement of each target, but shipping all of it would triple the
+            # page for text no reader sees here; the file link on the domain
+            # heading is where a claimer goes for the detail.
             rows.append(
                 {
                     "id": item.get("id", ""),
                     "title": item.get("title", ""),
                     "domain": domain,
                     "layer": layer,
-                    "layer_name": layer_name,
                     "difficulty": item.get("difficulty", ""),
                     "target_path": item.get("target_path", ""),
-                    "prerequisites": item.get("prerequisites") or [],
                     "reference": item.get("primary_reference", ""),
-                    "key_theorems": item.get("key_theorems") or [],
-                    "notes": item.get("scope_notes", ""),
-                    "url": f"{REPO_URL}/blob/main/catalog/domains/{path.name}",
+                    "key_theorems_count": len(item.get("key_theorems") or []),
                 }
             )
 
@@ -223,9 +228,12 @@ def load_domain_catalog() -> dict:
         domains.append(
             {
                 "name": name,
+                "label": DISPLAY.get(name, name),
+                "label_zh": LABEL_ZH.get(name, name),
                 "layer": group[0]["layer"],
-                "layer_name": group[0]["layer_name"],
+                "layer_name": layer_names.get(name, ""),
                 "entries": len(group),
+                "url": sources.get(name, ""),
             }
         )
     layers = []
@@ -234,7 +242,7 @@ def load_domain_catalog() -> dict:
         layers.append(
             {
                 "layer": key,
-                "name": group[0]["layer_name"],
+                "name": layer_names.get(group[0]["domain"], ""),
                 "entries": len(group),
                 "domains": len({r["domain"] for r in group}),
             }

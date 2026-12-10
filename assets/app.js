@@ -200,8 +200,9 @@ function domScope(d) {
 }
 
 function domainLabel(name) {
-  const d = DATA.domains.find((x) => x.name === name);
-  return d ? domLabel(d) : name;
+  const d = DATA.domains.find((x) => x.name === name)
+    || ((DATA.catalog && DATA.catalog.domains) || []).find((x) => x.name === name);
+  return d ? (state.lang === "zh" && d.label_zh ? d.label_zh : d.label) : name;
 }
 
 function tileHTML(d) {
@@ -631,19 +632,23 @@ function renderFullCatalog() {
           <span class="layer-counts">${group.length} ${esc(t("full.modules"))} · ${Object.keys(byDomain).length} ${esc(t("full.domains"))}</span>
         </summary>
         <div class="full-domain-list">
-          ${Object.keys(byDomain).map((domain) => `
+          ${Object.keys(byDomain).map((domain) => {
+            const src = ((cat.domains || []).find((x) => x.name === domain) || {}).url;
+            return `
             <div class="full-domain">
-              <h3>${esc(domainLabel(domain))}<span class="n">${byDomain[domain].length}</span></h3>
+              <h3>${esc(domainLabel(domain))}<span class="n">${byDomain[domain].length}</span>${src ? `<a class="full-src" href="${esc(src)}" target="_blank" rel="noopener">${esc(t("full.source"))} ↗</a>` : ""}</h3>
               <ul>${byDomain[domain].map((r) => `
                 <li>
                   <span class="full-title">${esc(r.title)}</span>
                   <span class="full-meta">
                     <span class="diff ${esc(r.difficulty.toLowerCase())}">${esc(r.difficulty)}</span>
+                    ${r.key_theorems_count ? `<span>${fmt(r.key_theorems_count)} ${esc(t("full.theorems"))}</span>` : ""}
                     ${r.reference ? `<span>${esc(r.reference)}</span>` : ""}
                   </span>
                   <a class="claim-inline" href="${claimURL({ id: r.id, title: r.title, kind: "core_library", status: "planned", domain: r.domain, path: r.target_path })}" target="_blank" rel="noopener">${esc(t("full.claim"))} ↗</a>
                 </li>`).join("")}</ul>
-            </div>`).join("")}
+            </div>`;
+          }).join("")}
         </div>
       </details>`;
   }).join("");
