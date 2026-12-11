@@ -40,9 +40,9 @@ function Portal() {
         <Roadmap />
         <Pipeline />
         <Catalog filters={filters} setFilters={setFilters} />
-        <Papers />
         <Conjectures />
         <FullCatalog />
+        <Papers />
         <Ecosystem />
         <Join />
         <Rigor />

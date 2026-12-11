@@ -7,8 +7,8 @@ import { DATA } from "../lib/data"
 const NAV = [
   { href: "#progress", key: "nav.progress" },
   { href: "#catalog", key: "nav.catalog" },
-  { href: "#papers", key: "nav.papers" },
   { href: "#conjectures", key: "nav.conjectures" },
+  { href: "#papers", key: "nav.papers" },
   { href: "#ecosystem", key: "nav.ecosystem" },
   { href: "#join", key: "nav.join" },
   { href: "#standards", key: "nav.rigor" },
