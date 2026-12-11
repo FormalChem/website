@@ -1,0 +1,102 @@
+{
+  "ChemPaperLib.Electrochemistry.TafelIdentifiability.VHModel.apparentAlpha_vhIrrev2Current": {
+    "en": "For the irreversible two-step Volmer-Heyrovsky current (reverse Heyrovsky step dropped), the apparent transfer coefficient is the weighted average of the two transfer coefficients: the forward Volmer rate is weighted by beta_2, the reverse Volmer rate by 1 + beta_2, and the forward Heyrovsky rate by its own beta_1.",
+    "zh": "在不可逆的两步 Volmer-Heyrovsky 电流下（忽略 Heyrovsky 逆反应），表观传递系数是两个传递系数的加权平均：正向 Volmer 速率按 Heyrovsky 的 beta_2 计权，逆向 Volmer 速率按 1 + beta_2 计权，正向 Heyrovsky 速率按自身的 beta_1 计权。"
+  },
+  "ChemPaperLib.Electrochemistry.TafelIdentifiability.VHModel.apparentAlpha_vhIrrev2Current_tendsto_atTop": {
+    "en": "As the overpotential grows without bound, the apparent transfer coefficient of the irreversible two-step current settles at the smaller of beta_1 and beta_2.",
+    "zh": "过电位无限增大时，不可逆两步电流的表观传递系数趋于 beta_1 与 beta_2 中较小的那一个。"
+  },
+  "ChemPaperLib.Electrochemistry.TafelIdentifiability.VHModel.apparentAlpha_vhSteadyCurrent_of_consistent": {
+    "en": "When the rate constants are thermodynamically consistent and the overpotential is positive, the apparent transfer coefficient of the full steady-state current equals the same rate-weighted average of the two transfer coefficients plus the reverse-reaction term 2*exp(-2*f*eta)/(1 - exp(-2*f*eta)).",
+    "zh": "当速率常数满足热力学自洽且过电位为正时，完整稳态电流的表观传递系数等于同样的速率加权平均，再加上逆反应修正项 2*exp(-2*f*eta)/(1 - exp(-2*f*eta))。"
+  },
+  "ChemPaperLib.Electrochemistry.TafelIdentifiability.VHModel.apparentAlpha_vhSteadyCurrent_tendsto_atTop": {
+    "en": "For thermodynamically consistent rate constants the apparent transfer coefficient of the full steady-state current also approaches the smaller of beta_1 and beta_2 at large overpotential, because the reverse-reaction correction dies away.",
+    "zh": "在速率常数热力学自洽的前提下，大过电位下完整稳态电流的表观传递系数同样趋于 beta_1 与 beta_2 中较小者，因为逆反应修正项自行消失。"
+  },
+  "ChemPaperLib.Electrochemistry.TafelIdentifiability.VHModel.hasDerivAt_vhIrrev2Current_c": {
+    "en": "The derivative of the irreversible two-step current with respect to proton concentration is the current divided by c and multiplied by 1 + k_1m/(c*k_1p + k_1m + c*k_2p), that is, the current divided by c times the reaction order.",
+    "zh": "不可逆两步电流对质子浓度的导数等于该电流除以 c 后乘以 1 + k_1m/(c*k_1p + k_1m + c*k_2p)，也就是电流除以 c 再乘上反应级数。"
+  },
+  "ChemPaperLib.Electrochemistry.TafelIdentifiability.VHModel.hasDerivAt_vhIrrev2Current_eta": {
+    "en": "The derivative of the irreversible two-step current with respect to overpotential is f times the apparent transfer coefficient times the current itself, which is just the definition of the apparent transfer coefficient read backwards.",
+    "zh": "不可逆两步电流对过电位的导数等于 f 乘以表观传递系数再乘以电流本身，这正是表观传递系数定义的等价写法。"
+  },
+  "ChemPaperLib.Electrochemistry.TafelIdentifiability.VHModel.hasDerivAt_vhK1m": {
+    "en": "The reverse Volmer rate constant decreases with overpotential, with derivative -(1 - beta_1)*f times its own value at that overpotential.",
+    "zh": "逆向 Volmer 速率常数随过电位下降，其导数为 -(1 - beta_1)*f 乘以该过电位下的速率常数自身。"
+  },
+  "ChemPaperLib.Electrochemistry.TafelIdentifiability.VHModel.hasDerivAt_vhK1p": {
+    "en": "The forward Volmer rate constant increases with overpotential, with derivative beta_1*f times its own value at that overpotential.",
+    "zh": "正向 Volmer 速率常数随过电位上升，其导数为 beta_1*f 乘以该过电位下的速率常数自身。"
+  },
+  "ChemPaperLib.Electrochemistry.TafelIdentifiability.VHModel.hasDerivAt_vhK2m": {
+    "en": "The reverse Heyrovsky rate constant decreases with overpotential, with derivative -(1 - beta_2)*f times its own value at that overpotential.",
+    "zh": "逆向 Heyrovsky 速率常数随过电位下降，其导数为 -(1 - beta_2)*f 乘以该过电位下的速率常数自身。"
+  },
+  "ChemPaperLib.Electrochemistry.TafelIdentifiability.VHModel.hasDerivAt_vhK2p": {
+    "en": "The forward Heyrovsky rate constant increases with overpotential, with derivative beta_2*f times its own value at that overpotential.",
+    "zh": "正向 Heyrovsky 速率常数随过电位上升，其导数为 beta_2*f 乘以该过电位下的速率常数自身。"
+  },
+  "ChemPaperLib.Electrochemistry.TafelIdentifiability.VHModel.reactionOrder_vhIrrev2Current": {
+    "en": "The reaction order of the irreversible two-step current in proton concentration is 1 + k_1m/(c*k_1p + k_1m + c*k_2p); it lies between 1 and 2 and moves toward 2 as the reverse Volmer step carries more weight.",
+    "zh": "不可逆两步电流对质子浓度的反应级数为 1 + k_1m/(c*k_1p + k_1m + c*k_2p)，介于 1 与 2 之间，逆向 Volmer 步骤占的比例越大就越接近 2。"
+  },
+  "ChemPaperLib.Electrochemistry.TafelIdentifiability.VHModel.vhIrrev2Current_pos": {
+    "en": "When the proton concentration is positive, the irreversible two-step current is strictly positive at every overpotential.",
+    "zh": "只要质子浓度为正，不可逆两步电流在任何过电位下都严格为正。"
+  },
+  "ChemPaperLib.Electrochemistry.TafelIdentifiability.VHModel.vhIrrev2Current_tendsto_atTop": {
+    "en": "The irreversible two-step current grows without bound, tending to +infinity, as the overpotential tends to +infinity.",
+    "zh": "过电位趋于正无穷时，不可逆两步电流无界增大，趋于正无穷。"
+  },
+  "ChemPaperLib.Electrochemistry.TafelIdentifiability.VHModel.vhK1m_pos": {
+    "en": "The reverse Volmer rate constant is strictly positive at every overpotential.",
+    "zh": "逆向 Volmer 速率常数在任何过电位下都严格为正。"
+  },
+  "ChemPaperLib.Electrochemistry.TafelIdentifiability.VHModel.vhK1p_pos": {
+    "en": "The forward Volmer rate constant is strictly positive at every overpotential.",
+    "zh": "正向 Volmer 速率常数在任何过电位下都严格为正。"
+  },
+  "ChemPaperLib.Electrochemistry.TafelIdentifiability.VHModel.vhK2m_pos": {
+    "en": "The reverse Heyrovsky rate constant is strictly positive at every overpotential.",
+    "zh": "逆向 Heyrovsky 速率常数在任何过电位下都严格为正。"
+  },
+  "ChemPaperLib.Electrochemistry.TafelIdentifiability.VHModel.vhK2p_pos": {
+    "en": "The forward Heyrovsky rate constant is strictly positive at every overpotential.",
+    "zh": "正向 Heyrovsky 速率常数在任何过电位下都严格为正。"
+  },
+  "ChemPaperLib.Electrochemistry.TafelIdentifiability.VHModel.vhSteadyCurrent_eq_closed_form": {
+    "en": "At steady state the current has the closed form 2*(c^2*k_1p*k_2p - k_1m*k_2m)/(c*k_1p + k_1m + c*k_2p + k_2m): twice the product of the two forward rates minus the product of the two reverse rates, over the sum of all four rate contributions.",
+    "zh": "稳态电流有闭式表达 2*(c^2*k_1p*k_2p - k_1m*k_2m)/(c*k_1p + k_1m + c*k_2p + k_2m)，即两步正向速率之积减去两步逆向速率之积的两倍，再除以四项速率贡献之和。"
+  },
+  "ChemPaperLib.Electrochemistry.TafelIdentifiability.VHModel.vhSteadyCurrent_eq_zero_at_eq": {
+    "en": "If the rate constants are thermodynamically consistent, meaning the zero-overpotential values satisfy c_eq^2*k_1p0*k_2p0 = k_1m0*k_2m0 for some positive c_eq, then the steady-state current vanishes exactly at zero overpotential.",
+    "zh": "若速率常数热力学自洽，即零过电位下的速率常数与某个正浓度 c_eq 满足 c_eq^2*k_1p0*k_2p0 = k_1m0*k_2m0，则稳态电流在零过电位处恰为零。"
+  },
+  "ChemPaperLib.Electrochemistry.TafelIdentifiability.VHModel.vhSteadyCurrent_factor_backReaction": {
+    "en": "Under the same thermodynamic consistency condition the steady-state current factors as the forward-only current 2*c^2*k_1p*k_2p/(c*k_1p + k_1m + c*k_2p + k_2m) multiplied by the back-reaction factor 1 - exp(-2*f*eta).",
+    "zh": "在同样的热力学自洽条件下，稳态电流可分解为纯正向电流 2*c^2*k_1p*k_2p/(c*k_1p + k_1m + c*k_2p + k_2m) 与逆反应因子 1 - exp(-2*f*eta) 的乘积。"
+  },
+  "ChemPaperLib.Electrochemistry.TafelIdentifiability.VHModel.vhSteadyCurrent_pos_of_eta_pos": {
+    "en": "Under thermodynamic consistency, a strictly positive overpotential gives a strictly positive steady-state current.",
+    "zh": "在热力学自洽条件下，过电位严格为正时稳态电流也严格为正。"
+  },
+  "ChemPaperLib.Electrochemistry.TafelIdentifiability.VHModel.vhSteadyTheta_mem_Ioo": {
+    "en": "For any positive proton concentration, the steady-state coverage of adsorbed hydrogen lies strictly between 0 and 1.",
+    "zh": "对任意正的质子浓度，吸附氢的稳态覆盖度严格介于 0 与 1 之间。"
+  },
+  "ChemPaperLib.Electrochemistry.TafelIdentifiability.VHModel.vhSteadyTheta_openSimplex": {
+    "en": "The steady-state coverage together with the matching vacant-site fraction is an interior point of the coverage simplex: both the covered and the vacant fractions are positive and the two add up to one.",
+    "zh": "稳态覆盖度连同相应的空位分数构成覆盖度单纯形的内点：被占据的分数与空位的分数都为正，且两者相加为一。"
+  },
+  "ChemPaperLib.Electrochemistry.TafelIdentifiability.VHModel.vhSteadyTheta_rate_balance": {
+    "en": "At the steady-state coverage the net Volmer rate and the net Heyrovsky rate are exactly equal, which is precisely what stationarity of the adsorbed layer requires.",
+    "zh": "在稳态覆盖度处，Volmer 步骤与 Heyrovsky 步骤的净速率恰好相等，这正是吸附层处于稳态所要求的条件。"
+  },
+  "ChemPaperLib.Electrochemistry.TafelIdentifiability.VHModel.vhSteadyTheta_unique": {
+    "en": "For positive proton concentration the steady-state coverage is the only coverage at which the Volmer and Heyrovsky net rates balance.",
+    "zh": "质子浓度为正时，使 Volmer 与 Heyrovsky 两步净速率相等的覆盖度只有一个，就是该稳态覆盖度。"
+  }
+}

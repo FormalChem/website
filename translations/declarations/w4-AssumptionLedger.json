@@ -1,0 +1,86 @@
+{
+  "ChemPaperLib.Electrochemistry.TafelIdentifiability.AssumptionLedger.backReaction_error_le_of_negligible": {
+    "en": "When the back reaction scales the forward current by (1 - exp(-n f eta)) and exp(-n f eta) is at most eps/(n + eps), allowing for it raises the apparent transfer coefficient above the forward-branch value by no more than eps.",
+    "zh": "当逆反应把正向电流按 (1 - exp(-n f eta)) 折减、且 exp(-n f eta) 不超过 eps/(n + eps) 时，计入逆反应所引起表观传递系数的升高相对正向分支不超过 eps。"
+  },
+  "ChemPaperLib.Electrochemistry.TafelIdentifiability.AssumptionLedger.consistent_window_ec_60": {
+    "en": "For an electrochemical-chemical mechanism, any potential window whose starting point satisfies exp(-f eta)/(1 - exp(-f eta)) < eps_r admits a thermodynamically consistent set of rate constants whose steady coverage stays below eps_k and whose apparent transfer coefficient stays within eps_r + eps_k of 1, the value behind 60 mV/dec, across the whole window.",
+    "zh": "对电化学-化学机理而言，只要某个电位窗口的起点满足 exp(-f eta)/(1 - exp(-f eta)) < eps_r，就存在一组热力学一致的速率常数，使其稳态覆盖度在整段窗口内低于 eps_k，表观传递系数与 1（即 60 mV/dec 对应的取值）之差始终不超过 eps_r + eps_k。"
+  },
+  "ChemPaperLib.Electrochemistry.TafelIdentifiability.AssumptionLedger.consistent_window_vh_40": {
+    "en": "For a Volmer-Heyrovsky mechanism with a symmetric Heyrovsky barrier, any potential window whose starting point satisfies 2 exp(-2 f eta)/(1 - exp(-2 f eta)) < eps_r admits a thermodynamically consistent set of rate constants whose steady coverage stays below eps_k and whose apparent transfer coefficient stays within eps_r + eps_k of 3/2, the value behind 40 mV/dec, across the whole window.",
+    "zh": "对 Heyrovsky 势垒对称的 Volmer-Heyrovsky 机理而言，只要某个电位窗口的起点满足 2 exp(-2 f eta)/(1 - exp(-2 f eta)) < eps_r，就存在一组热力学一致的速率常数，使其稳态覆盖度在整段窗口内低于 eps_k，表观传递系数与 3/2（即 40 mV/dec 对应的取值）之差始终不超过 eps_r + eps_k。"
+  },
+  "ChemPaperLib.Electrochemistry.TafelIdentifiability.AssumptionLedger.drop_idealLangmuir_matched_coverage_vt": {
+    "en": "On a surface with repulsive lateral interactions (g > 0), the Volmer-Tafel apparent transfer coefficient at a given coverage theta falls below the ideal-Langmuir value 2(1 - theta) exactly when theta < 1 - gamma, exceeds it exactly when theta > 1 - gamma, and matches it only at theta = 1 - gamma.",
+    "zh": "在具有排斥性侧向相互作用的表面（g > 0）上，Volmer-Tafel 表观传递系数在覆盖度 theta 处低于同覆盖度的理想 Langmuir 值 2(1 - theta)，当且仅当 theta < 1 - gamma；高于该值当且仅当 theta > 1 - gamma；仅在 theta = 1 - gamma 时两者相等。"
+  },
+  "ChemPaperLib.Electrochemistry.TafelIdentifiability.AssumptionLedger.drop_irreversibleRDS_inflates_alpha": {
+    "en": "If the measured current is the net current j = jPlus (1 - exp(-n f eta)) built on a positive forward branch, its apparent transfer coefficient exceeds the forward branch's own value by exactly n exp(-n f eta)/(1 - exp(-n f eta)), so ignoring the back reaction understates the apparent transfer coefficient by that same amount.",
+    "zh": "若测得电流是建立在正向分支之上的净电流 j = jPlus (1 - exp(-n f eta))，则其表观传递系数恰好比正向分支自身的值大 n exp(-n f eta)/(1 - exp(-n f eta))；忽略逆反应就会把表观传递系数低估同样的量。"
+  },
+  "ChemPaperLib.Electrochemistry.TafelIdentifiability.AssumptionLedger.drop_lowCoverage_bends_vt_qe": {
+    "en": "In quasi-equilibrium Volmer-Tafel kinetics with Langmuir coverage, the apparent transfer coefficient equals 2(1 - theta) and therefore stays below the low-coverage limit of 2 by exactly 2 theta, so the 30 mV/dec value is approached only as the coverage vanishes.",
+    "zh": "在采用 Langmuir 覆盖度的准平衡 Volmer-Tafel 动力学中，表观传递系数等于 2(1 - theta)，因而总是比低覆盖极限 2 小，差值恰为 2 theta；只有覆盖度趋于零时才逼近 30 mV/dec 的取值。"
+  },
+  "ChemPaperLib.Electrochemistry.TafelIdentifiability.AssumptionLedger.drop_noMassTransport_deflates_alpha": {
+    "en": "Once mass transport limits the current through the Koutecky-Levich combination, the apparent transfer coefficient drops strictly below the purely kinetic value, becoming 1 - j/jL times that value, where j is the transport-limited current and jL the limiting current.",
+    "zh": "一旦传质通过 Koutecky-Levich 复合关系限制电流，表观传递系数就严格低于纯动力学值，并缩小为后者的 1 - j/jL 倍，其中 j 为含传质限制的电流、jL 为极限电流。"
+  },
+  "ChemPaperLib.Electrochemistry.TafelIdentifiability.AssumptionLedger.drop_quasiEquilibrium_vh_gap": {
+    "en": "For a Volmer-Heyrovsky path with both branches treated as irreversible, the apparent transfer coefficient is strictly less than 1 + beta2 at every potential, and the shortfall equals the two forward rate terms, weighted by 1 and by 1 + beta2 - beta1, divided by the sum of all three rate terms.",
+    "zh": "对两支均按不可逆处理的 Volmer-Heyrovsky 路径，表观传递系数在任何电位下都严格小于 1 + beta2，其差值等于两项正向速率（权重分别为 1 与 1 + beta2 - beta1）之和除以三项速率之和。"
+  },
+  "ChemPaperLib.Electrochemistry.TafelIdentifiability.AssumptionLedger.drop_symmetricBarrier_shifts_singleStep_and_vh_limit": {
+    "en": "A Butler-Volmer single step whose barrier symmetry factor differs from 1/2 has apparent transfer coefficient beta and so misses 1/2, and for a Volmer-Heyrovsky pair sharing that symmetry factor the high-overpotential limit is beta (not 1/2) while the very negative overpotential limit is 1 + beta (not 3/2).",
+    "zh": "当 Butler-Volmer 单步的势垒对称因子不等于 1/2 时，其表观传递系数就是 beta，因而偏离 1/2；对共享该对称因子的 Volmer-Heyrovsky 两步路径，高过电位极限是 beta（不是 1/2），很强负过电位极限是 1 + beta（不是 3/2）。"
+  },
+  "ChemPaperLib.Electrochemistry.TafelIdentifiability.AssumptionLedger.idealLangmuir_reduces_frumkin_to_langmuir": {
+    "en": "Setting the lateral-interaction parameter g to zero makes the Frumkin coverage coincide with the Langmuir coverage at the same concentration and potential.",
+    "zh": "把侧向相互作用参数 g 取为零，Frumkin 覆盖度就与同浓度、同电位下的 Langmuir 覆盖度完全重合。"
+  },
+  "ChemPaperLib.Electrochemistry.TafelIdentifiability.AssumptionLedger.kouteckyLevich_relative_drop_of_smallMassTransport": {
+    "en": "If the kinetic current is at most a fraction eps of the kinetic-plus-limiting current, mass transport lowers the apparent transfer coefficient by a relative amount no larger than eps.",
+    "zh": "若动力学电流不超过动力学电流与极限电流之和的 eps 倍，则传质使表观传递系数下降的相对幅度不超过 eps。"
+  },
+  "ChemPaperLib.Electrochemistry.TafelIdentifiability.AssumptionLedger.nonideal_repulsive_vt_matches_ideal_iff": {
+    "en": "Whenever the lateral interaction is present and repulsive, the Volmer-Tafel apparent transfer coefficient agrees with the ideal-Langmuir value 2(1 - theta) at one coverage only, namely theta = 1 - gamma.",
+    "zh": "只要侧向相互作用存在且为排斥性，Volmer-Tafel 表观传递系数就只在单一的覆盖度 theta = 1 - gamma 处与理想 Langmuir 值 2(1 - theta) 相符。"
+  },
+  "ChemPaperLib.Electrochemistry.TafelIdentifiability.AssumptionLedger.tafel_120_from_heyrovsky_sat_assumptions": {
+    "en": "If the reverse Volmer and forward Heyrovsky rates together make up at most a fraction eps of the total rate, and the Heyrovsky symmetry factor is 1/2, the apparent transfer coefficient lies within eps of 1/2.",
+    "zh": "若 Volmer 逆向速率与 Heyrovsky 正向速率合计不超过总速率的 eps 倍，且 Heyrovsky 对称因子为 1/2，则表观传递系数与 1/2 之差不超过 eps。"
+  },
+  "ChemPaperLib.Electrochemistry.TafelIdentifiability.AssumptionLedger.tafel_120_from_highCoverage_vh": {
+    "en": "If the steady Volmer-Heyrovsky coverage is close to saturation, with 1 - theta at most eps, and the Heyrovsky symmetry factor is 1/2, the apparent transfer coefficient lies within eps of 1/2.",
+    "zh": "若 Volmer-Heyrovsky 稳态覆盖度接近饱和、即 1 - theta 不超过 eps，且 Heyrovsky 对称因子为 1/2，则表观传递系数与 1/2 之差不超过 eps。"
+  },
+  "ChemPaperLib.Electrochemistry.TafelIdentifiability.AssumptionLedger.tafel_120_from_volmer_assumptions": {
+    "en": "If the forward and reverse Volmer rates together make up at most a fraction eps of the total rate, so that the forward Heyrovsky step carries the current, and the Volmer symmetry factor is 1/2, the apparent transfer coefficient lies within (3/2) eps of 1/2.",
+    "zh": "若 Volmer 步骤的正、逆向速率合计不超过总速率的 eps 倍、电流因此由正向 Heyrovsky 步骤承担，且 Volmer 对称因子为 1/2，则表观传递系数与 1/2 之差不超过 (3/2) eps。"
+  },
+  "ChemPaperLib.Electrochemistry.TafelIdentifiability.AssumptionLedger.tafel_30_from_vt_assumptions": {
+    "en": "If the quasi-equilibrium Volmer-Tafel coverage is low enough that theta is at most eps, the apparent transfer coefficient lies within 2 eps of 2.",
+    "zh": "若准平衡 Volmer-Tafel 覆盖度足够低、即 theta 不超过 eps，则表观传递系数与 2 之差不超过 2 eps。"
+  },
+  "ChemPaperLib.Electrochemistry.TafelIdentifiability.AssumptionLedger.tafel_30_from_vt_coupled_assumptions": {
+    "en": "In the fully coupled steady Volmer-Tafel kinetics, a low quasi-equilibrium coverage (theta at most eps) together with slow Tafel recombination — four times the Tafel rate constant divided by the sum of the adsorption and desorption rates being at most tau — bounds the apparent transfer coefficient within 2(eps + tau) of 2.",
+    "zh": "在完全耦合的稳态 Volmer-Tafel 动力学中，准平衡覆盖度很低（theta 不超过 eps）且 Tafel 复合足够慢（Tafel 速率常数的四倍除以吸附与脱附速率之和不超过 tau）时，表观传递系数与 2 之差不超过 2(eps + tau)。"
+  },
+  "ChemPaperLib.Electrochemistry.TafelIdentifiability.AssumptionLedger.tafel_40_from_vh_assumptions": {
+    "en": "If the forward Volmer rate is at most a fraction eps_1 of the total rate and the forward Heyrovsky rate at most a fraction eps_2, and the Heyrovsky symmetry factor is 1/2, the apparent transfer coefficient lies within eps_1 + (3/2) eps_2 of 3/2.",
+    "zh": "若正向 Volmer 速率不超过总速率的 eps_1 倍、正向 Heyrovsky 速率不超过 eps_2 倍，且 Heyrovsky 对称因子为 1/2，则表观传递系数与 3/2 之差不超过 eps_1 + (3/2) eps_2。"
+  },
+  "ChemPaperLib.Electrochemistry.TafelIdentifiability.AssumptionLedger.tafel_60_from_ec_assumptions": {
+    "en": "If the chemical step and the forward electron transfer together make up at most a fraction eps of the total electrochemical-chemical rate, so that the reverse electron transfer dominates, the apparent transfer coefficient lies within eps of 1.",
+    "zh": "若化学步骤与正向电子转移合计不超过电化学-化学总速率的 eps 倍、即逆向电子转移占主导，则表观传递系数与 1 之差不超过 eps。"
+  },
+  "ChemPaperLib.Electrochemistry.TafelIdentifiability.AssumptionLedger.tafel_60_from_temkin_vh_assumptions": {
+    "en": "On a Frumkin surface with repulsive interactions, if the transfer coefficient gamma is 1/2 and the Heyrovsky barrier is symmetric, the apparent transfer coefficient stays within 1/(1 + g delta (1 - delta)) of 1 as long as the coverage remains inside the Temkin window delta <= theta <= 1 - delta.",
+    "zh": "在具有排斥性相互作用的 Frumkin 表面上，若传递系数 gamma 取 1/2 且 Heyrovsky 势垒对称，则只要覆盖度处在 Temkin 窗口 delta <= theta <= 1 - delta 之内，表观传递系数与 1 之差就不超过 1/(1 + g delta (1 - delta))。"
+  },
+  "ChemPaperLib.Electrochemistry.TafelIdentifiability.AssumptionLedger.tafel_60_from_temkin_vt_assumptions": {
+    "en": "On a Frumkin surface with repulsive interactions and transfer coefficient gamma equal to 1/2, the two-electron Volmer-Tafel path stays within 2/(1 + g delta (1 - delta)) of 1 while the coverage remains inside the Temkin window delta <= theta <= 1 - delta, and it needs no symmetric barrier to do so.",
+    "zh": "在具有排斥性相互作用、传递系数 gamma 取 1/2 的 Frumkin 表面上，双电子的 Volmer-Tafel 路径只要覆盖度处在 Temkin 窗口 delta <= theta <= 1 - delta 之内，表观传递系数与 1 之差就不超过 2/(1 + g delta (1 - delta))，且无需势垒对称这一前提。"
+  }
+}

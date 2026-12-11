@@ -1,0 +1,74 @@
+{
+  "ChemPaperLib.Electrochemistry.TafelIdentifiability.MultistepModel.apparentAlpha_threeStateMultistep": {
+    "en": "For a mechanism with two successive pre-equilibria ahead of the rate-determining step, the apparent transfer coefficient at positive concentration equals nr*β plus q*(2 + a)/(1 + a + a*b), where a and b are the weights of the first and second pre-equilibrium steps.",
+    "zh": "在决速步之前存在两级串联前置平衡的机理中，浓度为正值时，表观传递系数等于 nr*β 加上 q*(2 + a)/(1 + a + a*b)，其中 a、b 分别为第一、第二级前置平衡的权重。"
+  },
+  "ChemPaperLib.Electrochemistry.TafelIdentifiability.MultistepModel.apparentAlpha_twoStateMultistep": {
+    "en": "For a mechanism with a single pre-equilibrium ahead of the rate-determining step, the apparent transfer coefficient at positive concentration equals nr*β plus q*np times the fraction of still-vacant sites, 1 - theta.",
+    "zh": "在决速步之前只有一级前置平衡的机理中，浓度为正值时，表观传递系数等于 nr*β 加上 q*np 乘以尚未占据的位点分数 1 - theta。"
+  },
+  "ChemPaperLib.Electrochemistry.TafelIdentifiability.MultistepModel.apparentAlpha_twoStateMultistep_lt_stoich": {
+    "en": "Because the symmetry factor β is strictly below 1, the apparent transfer coefficient of the single-pre-equilibrium mechanism is strictly smaller than the total stoichiometric count q*np + nr.",
+    "zh": "由于对称因子 β 严格小于 1，单级前置平衡机理的表观传递系数严格小于总化学计量数 q*np + nr。"
+  },
+  "ChemPaperLib.Electrochemistry.TafelIdentifiability.MultistepModel.apparentAlpha_twoStateMultistep_tendsto_atTop": {
+    "en": "At positive concentration, and provided np is at least 1, the apparent transfer coefficient of the single-pre-equilibrium mechanism tends to nr*β as the overpotential grows without bound.",
+    "zh": "浓度为正值且 np 不小于 1 时，随着过电位无限增大，单级前置平衡机理的表观传递系数趋于 nr*β。"
+  },
+  "ChemPaperLib.Electrochemistry.TafelIdentifiability.MultistepModel.hasDerivAt_twoStatePreTheta_c": {
+    "en": "At positive concentration, the coverage of the pre-equilibrium intermediate changes with concentration at the rate theta*(mp/c)*(1 - theta), where theta is the coverage itself.",
+    "zh": "浓度为正值时，前置平衡中间体的覆盖度对浓度的导数为 theta*(mp/c)*(1 - theta)，其中 theta 即该覆盖度本身。"
+  },
+  "ChemPaperLib.Electrochemistry.TafelIdentifiability.MultistepModel.hasDerivAt_twoStatePreTheta_eta": {
+    "en": "At positive concentration, the coverage of that intermediate changes with overpotential at the rate theta*np*f*(1 - theta), where theta is the coverage itself.",
+    "zh": "浓度为正值时，该中间体覆盖度对过电位的导数为 theta*np*f*(1 - theta)，其中 theta 即该覆盖度本身。"
+  },
+  "ChemPaperLib.Electrochemistry.TafelIdentifiability.MultistepModel.reactionOrder_twoStateMultistep": {
+    "en": "At positive concentration the apparent reaction order in concentration equals mr plus q*mp times the fraction of vacant sites, 1 - theta.",
+    "zh": "浓度为正值时，表观反应级数等于 mr 加上 q*mp 乘以空位分数 1 - theta。"
+  },
+  "ChemPaperLib.Electrochemistry.TafelIdentifiability.MultistepModel.threeStateTheta2_eq": {
+    "en": "In the two-step pre-equilibrium mechanism the second intermediate covers a fraction a*b/(1 + a + a*b) of the sites, with a and b the weights of the first and second steps.",
+    "zh": "在两级前置平衡机理中，第二个中间体的覆盖度为 a*b/(1 + a + a*b)，其中 a、b 分别为第一、第二级步骤的权重。"
+  },
+  "ChemPaperLib.Electrochemistry.TafelIdentifiability.MultistepModel.threeStateTheta2_eq_of_site_balance": {
+    "en": "Any distribution of the three site populations that satisfies overall site balance together with both pre-equilibrium relations assigns exactly a*b/(1 + a + a*b) to the second intermediate.",
+    "zh": "任何满足总位点守恒并同时满足两级前置平衡关系的位点分布，都会使第二个中间体的覆盖度恰好等于 a*b/(1 + a + a*b)。"
+  },
+  "ChemPaperLib.Electrochemistry.TafelIdentifiability.MultistepModel.threeState_vs_twoState_alpha_diff": {
+    "en": "The gap between the three-state apparent transfer coefficient and nr*β + q*2/(1 + a*b) has exactly the size q*(a*|a*b - 1|)/((1 + a*b)*(1 + a + a*b)).",
+    "zh": "三态机理的表观传递系数与 nr*β + q*2/(1 + a*b) 之间的偏差，其大小恰为 q*(a*|a*b - 1|)/((1 + a*b)*(1 + a + a*b))。"
+  },
+  "ChemPaperLib.Electrochemistry.TafelIdentifiability.MultistepModel.threeState_vs_twoState_alpha_le": {
+    "en": "That same gap never exceeds q*(a/(1 + a + a*b)).",
+    "zh": "同一偏差始终不超过 q*(a/(1 + a + a*b))。"
+  },
+  "ChemPaperLib.Electrochemistry.TafelIdentifiability.MultistepModel.threeState_zero_slope_error_with_large_theta1": {
+    "en": "When the product of the two step weights a*b equals 1, the three-state and the collapsed two-state apparent transfer coefficients agree exactly, and the first intermediate holds at least half of the sites exactly when its own weight a is at least 2.",
+    "zh": "当两级步骤权重之积 a*b 等于 1 时，三态机理与折叠后的两态机理表观传递系数完全重合；并且第一中间体占据至少一半位点，当且仅当其自身权重 a 不小于 2。"
+  },
+  "ChemPaperLib.Electrochemistry.TafelIdentifiability.MultistepModel.threeState_zero_slope_error_example": {
+    "en": "There is a concrete parameter set with a = 4 and b = 1/4 at c = 1 and zero overpotential, leaving 2/3, 1/6 and 1/6 of the sites to the first intermediate, the second intermediate and the empty sites, for which the two apparent transfer coefficients coincide exactly.",
+    "zh": "取 a = 4、b = 1/4，在 c = 1、过电位为零时，第一中间体、第二中间体与空位分别占据 2/3、1/6、1/6 的位点，此时两种表观传递系数完全相等。"
+  },
+  "ChemPaperLib.Electrochemistry.TafelIdentifiability.MultistepModel.twoStateMultistepCurrent_pos": {
+    "en": "At positive concentration the current of the single-pre-equilibrium mechanism is strictly positive.",
+    "zh": "浓度为正值时，单级前置平衡机理的电流严格为正。"
+  },
+  "ChemPaperLib.Electrochemistry.TafelIdentifiability.MultistepModel.twoStatePreTheta_eq_of_site_balance": {
+    "en": "Any split between the intermediate and the empty sites that satisfies the site balance and the terminal equilibrium condition forces the intermediate coverage to equal the Langmuir value set by Kpre0*exp(np*f*η) and c^mp.",
+    "zh": "任何满足位点守恒与末端平衡条件的中间体与空位分配，都使中间体覆盖度等于由 Kpre0*exp(np*f*η) 与 c^mp 决定的 Langmuir 值。"
+  },
+  "ChemPaperLib.Electrochemistry.TafelIdentifiability.MultistepModel.twoStatePreTheta_mem_Ioo": {
+    "en": "At positive concentration the pre-equilibrium coverage lies strictly between 0 and 1.",
+    "zh": "浓度为正值时，该前置平衡覆盖度严格介于 0 与 1 之间。"
+  },
+  "ChemPaperLib.Electrochemistry.TafelIdentifiability.MultistepModel.twoStatePreTheta_openSimplex": {
+    "en": "At positive concentration the intermediate coverage, taken together with the remaining vacancy fraction, is a composition in which every entry is strictly positive and the total is 1.",
+    "zh": "浓度为正值时，中间体覆盖度与余下的空位分数合在一起，构成各项严格为正、总和为 1 的位点组成。"
+  },
+  "ChemPaperLib.Electrochemistry.TafelIdentifiability.MultistepModel.twoStatePreTheta_tendsto_one_atTop": {
+    "en": "At positive concentration, and provided np is at least 1, the intermediate coverage tends to a full monolayer as the overpotential grows without bound.",
+    "zh": "浓度为正值且 np 不小于 1 时，随着过电位无限增大，该中间体覆盖度趋于满覆盖。"
+  }
+}

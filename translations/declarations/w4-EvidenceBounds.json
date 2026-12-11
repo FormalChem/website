@@ -1,0 +1,98 @@
+{
+ "ChemPaperLib.Electrochemistry.TafelIdentifiability.EvidenceBounds.coverage_separates_complementary_regimes": {
+  "en": "If two site coverages add up to exactly 1 and the first one is below 1/2, then the second must lie above 1/2, so the two coverages can never be equal.",
+  "zh": "若两个位点覆盖度之和恰为 1，且第一个低于 1/2，则第二个必然高于 1/2，两者不可能相等。"
+ },
+ "ChemPaperLib.Electrochemistry.TafelIdentifiability.EvidenceBounds.ecIrrev2_alpha_strict_bounds": {
+  "en": "For an EC mechanism whose second step is irreversible, the apparent transfer coefficient at any overpotential and any positive concentration lies strictly between 0 and 1.",
+  "zh": "对第二步不可逆的 EC 机理，在任何过电位与任意正浓度下，表观传递系数都严格介于 0 与 1 之间。"
+ },
+ "ChemPaperLib.Electrochemistry.TafelIdentifiability.EvidenceBounds.ecSteady_alpha_lt_backReaction_budget": {
+  "en": "For a steady-state EC current at a thermodynamically consistent equilibrium concentration and a positive overpotential, if the back-reaction factor exp(-f*eta) is at most delta with delta < 1, the apparent transfer coefficient stays below 1 + delta/(1 - delta).",
+  "zh": "在热力学一致的平衡浓度与正过电位下，若逆反应因子 exp(-f*eta) 不超过 delta（delta < 1），稳态 EC 电流的表观传递系数就低于 1 + delta/(1 - delta)。"
+ },
+ "ChemPaperLib.Electrochemistry.TafelIdentifiability.EvidenceBounds.equal_2d_currents_indistinguishable_by_alpha_and_order": {
+  "en": "If two candidate mechanisms give identical currents at every concentration and potential, their apparent transfer coefficients and reaction orders coincide as well, so neither measurement can tell them apart.",
+  "zh": "若两种候选机理在任何浓度与电位下的电流完全相同，则它们的表观传递系数与反应级数也相同，靠这两项测量都无法把它们区分开。"
+ },
+ "ChemPaperLib.Electrochemistry.TafelIdentifiability.EvidenceBounds.equilibrium_peak_separates_langmuir_from_repulsive_frumkin": {
+  "en": "The peak of the equilibrium coverage derivative with respect to potential, normalized by f, is 1/4 on an ideal Langmuir layer but only 1/(4 + g) on a Frumkin layer with repulsive lateral interaction g > 0, which is strictly the smaller of the two.",
+  "zh": "平衡覆盖度对电位求导并按 f 归一化后，其峰值在理想 Langmuir 层上为 1/4，而在有侧向排斥作用 g > 0 的 Frumkin 层上仅为 1/(4 + g)，后者严格更小。"
+ },
+ "ChemPaperLib.Electrochemistry.TafelIdentifiability.EvidenceBounds.falsify_ecIrrev2_of_alpha_ge_one": {
+  "en": "A measured apparent transfer coefficient of 1 or more rules out the EC mechanism with an irreversible second step at any positive concentration and overpotential, since that mechanism never reaches 1.",
+  "zh": "实测表观传递系数达到 1 或更高，就可在任意正浓度与过电位下排除第二步不可逆的 EC 机理，因为该机理的取值永远到不了 1。"
+ },
+ "ChemPaperLib.Electrochemistry.TafelIdentifiability.EvidenceBounds.falsify_reversible_of_alpha_ge_adjusted_bound": {
+  "en": "For a reversible current written as a forward current times (1 - exp(-n*f*eta)), with the forward branch's coefficient below U and exp(-n*f*eta) at most delta < 1, a measured coefficient of U + n*delta/(1 - delta) or more is enough to exclude this reversible mechanism.",
+  "zh": "若可逆电流可写为正向电流乘以 (1 - exp(-n*f*eta))，正向分支的表观系数低于 U，且 exp(-n*f*eta) 不超过 delta（delta < 1），则实测系数达到 U + n*delta/(1 - delta) 及以上，即可排除该可逆机理。"
+ },
+ "ChemPaperLib.Electrochemistry.TafelIdentifiability.EvidenceBounds.falsify_singleStepBVForward_of_alpha_ge_one": {
+  "en": "A measured apparent transfer coefficient of 1 or more excludes a single-step Butler-Volmer forward branch with any positive rate constant and any transfer coefficient between 0 and 1.",
+  "zh": "实测表观传递系数达到 1 或更高时，可排除任何正速率常数、传递系数介于 0 与 1 之间的单步 Butler-Volmer 正反应分支。"
+ },
+ "ChemPaperLib.Electrochemistry.TafelIdentifiability.EvidenceBounds.falsify_singleStepBVForward_of_slope_le_decadeVoltage": {
+  "en": "If, at a positive apparent transfer coefficient, the local Tafel slope is at most one decade voltage (log 10/f, about 59 mV per decade at room temperature), the same single-step forward branch is excluded.",
+  "zh": "若在表观传递系数为正时局部 Tafel 斜率不超过一个十倍程电位（log 10/f，室温下约 59 mV/dec），同样可排除该单步正反应分支。"
+ },
+ "ChemPaperLib.Electrochemistry.TafelIdentifiability.EvidenceBounds.falsify_vhIrrev2_of_alpha_ge_two": {
+  "en": "A measured apparent transfer coefficient of 2 or more rules out the two-step VH mechanism with an irreversible second step, whose coefficient never reaches 2.",
+  "zh": "实测表观传递系数达到 2 或更高时，可排除第二步不可逆的两步 VH 机理，因为其表观系数始终小于 2。"
+ },
+ "ChemPaperLib.Electrochemistry.TafelIdentifiability.EvidenceBounds.falsify_vhIrrev2_of_prior_beta_bound": {
+  "en": "If the second step of a two-step VH mechanism is known in advance to have transfer coefficient at most beta_max, then a measured apparent coefficient of 1 + beta_max or more already rules that mechanism out.",
+  "zh": "若事先已知两步 VH 机理第二步的传递系数不超过 beta_max，则实测表观系数达到 1 + beta_max 及以上即可排除该机理。"
+ },
+ "ChemPaperLib.Electrochemistry.TafelIdentifiability.EvidenceBounds.falsify_vtQE_of_alpha_ge_two": {
+  "en": "When the VT mechanism runs under quasi-equilibrium adsorption, so that the current is proportional to the square of the coverage, a measured apparent transfer coefficient of 2 or more is impossible.",
+  "zh": "当 VT 机理处于准平衡吸附、电流正比于覆盖度平方时，实测表观传递系数不可能达到 2。"
+ },
+ "ChemPaperLib.Electrochemistry.TafelIdentifiability.EvidenceBounds.falsify_vtSteady_of_alpha_ge_two": {
+  "en": "Even without the quasi-equilibrium assumption, the steady-state VT current keeps the apparent transfer coefficient strictly below 2, so a measured value of 2 or more excludes it.",
+  "zh": "即使不作准平衡假设，稳态 VT 电流的表观传递系数仍严格小于 2，实测值达到 2 即可排除该机理。"
+ },
+ "ChemPaperLib.Electrochemistry.TafelIdentifiability.EvidenceBounds.frumkinVT_nonneg_g_alpha_bounds": {
+  "en": "For a Frumkin layer whose lateral interaction g is non-negative, the VT current has an apparent transfer coefficient strictly between 0 and 2, and always between the two values 2*(1 - theta) and 2*gamma, where theta is the coverage.",
+  "zh": "对侧向相互作用 g ≥ 0 的 Frumkin 层，VT 电流的表观传递系数严格介于 0 与 2 之间，并总落在 2*(1 - theta) 与 2*gamma 之间，其中 theta 为覆盖度。"
+ },
+ "ChemPaperLib.Electrochemistry.TafelIdentifiability.EvidenceBounds.highEta_eventually_separates_kinetic_currents": {
+  "en": "If one current levels off at a positive plateau while its apparent transfer coefficient falls to 0, and another current grows without bound while its coefficient tends to a positive limit L, then at high enough overpotential the first current and its coefficient are both strictly smaller than the second.",
+  "zh": "若一种电流趋于正的平台值、其表观传递系数趋于 0，另一种电流无限增长、其系数趋于正极限 L，则在足够高的过电位下，前者的电流与系数都严格小于后者。"
+ },
+ "ChemPaperLib.Electrochemistry.TafelIdentifiability.EvidenceBounds.highEta_separates_chemical_from_electrochemical_rds": {
+  "en": "For kinetic currents free of mass-transport distortion, the EC scheme, the steady-state VT scheme and the Frumkin EC and VT variants all approach a finite plateau with the apparent transfer coefficient dropping to 0, whereas the two-step VH scheme and the Frumkin VH variant grow without limit with a positive coefficient, so the high-overpotential trend separates a chemical rate-determining step from an electrochemical one.",
+  "zh": "对未受传质限制的动力学电流，EC 方案、稳态 VT 方案以及 Frumkin 的 EC 与 VT 两种变体都趋于有限平台、表观传递系数降到 0；而两步 VH 方案与 Frumkin VH 变体则带正系数无限增大。高过电位下的走势因此可以区分化学控制步与电化学控制步。"
+ },
+ "ChemPaperLib.Electrochemistry.TafelIdentifiability.EvidenceBounds.reactionOrder_separates_temkinEC_from_vh_irrev2": {
+  "en": "At half coverage on a Frumkin surface with gamma = 1/2, an EC current has reaction order exactly 1/2, whereas every irreversible two-step VH current has order above 1 at all positive concentrations and potentials.",
+  "zh": "在 gamma = 1/2 的 Frumkin 表面上，半覆盖度时 EC 电流的反应级数恰为 1/2，而任何第二步不可逆的两步 VH 电流在任意正浓度与电位下级数都大于 1。"
+ },
+ "ChemPaperLib.Electrochemistry.TafelIdentifiability.EvidenceBounds.reactionOrder_separates_temkinVH_from_ec_and_temkinVT": {
+  "en": "At half coverage with gamma = 1/2, the Frumkin VH current has reaction order 3/2 and the Frumkin VT current has order 1, while every irreversible EC current has order below 1, so the three mechanisms separate by concentration dependence.",
+  "zh": "在 gamma = 1/2 的半覆盖度下，Frumkin VH 电流的反应级数为 3/2，Frumkin VT 电流为 1，而任何第二步不可逆的 EC 电流级数都小于 1，三种机理因此可凭浓度依赖区分。"
+ },
+ "ChemPaperLib.Electrochemistry.TafelIdentifiability.EvidenceBounds.reversible_falsification_with_backReaction_budget": {
+  "en": "For a reversible current written as a forward current times (1 - exp(-n*f*eta)), with the forward coefficient below U and exp(-n*f*eta) at most delta < 1, the net current's apparent coefficient cannot exceed U + n*delta/(1 - delta).",
+  "zh": "对写为正向电流乘以 (1 - exp(-n*f*eta)) 的可逆电流，若正向系数低于 U、exp(-n*f*eta) 不超过 delta（delta < 1），则净电流的表观系数不可能超过 U + n*delta/(1 - delta)。"
+ },
+ "ChemPaperLib.Electrochemistry.TafelIdentifiability.EvidenceBounds.singleStepBVForward_alpha_bounds": {
+  "en": "For a single-step Butler-Volmer forward branch whose transfer coefficient beta lies between beta_min and beta_max with beta_max < 1, the apparent transfer coefficient also falls inside that interval and is strictly below 1.",
+  "zh": "对单步 Butler-Volmer 正反应分支，只要传递系数 beta 介于 beta_min 与 beta_max（beta_max < 1）之间，表观传递系数就落在同一区间内并严格小于 1。"
+ },
+ "ChemPaperLib.Electrochemistry.TafelIdentifiability.EvidenceBounds.twoStateMultistep_stoich_lower_bound": {
+  "en": "For a two-state multistep mechanism with a quasi-equilibrium pre-step, the apparent transfer coefficient is strictly less than the total stoichiometric count q*np + nr of the pathway.",
+  "zh": "对带准平衡前置平衡态的两态多步机理，表观传递系数严格小于该路径的总化学计量数 q*np + nr。"
+ },
+ "ChemPaperLib.Electrochemistry.TafelIdentifiability.EvidenceBounds.vhIrrev2_alpha_strict_bounds": {
+  "en": "For a two-step VH mechanism with an irreversible second step, the apparent transfer coefficient is always above the smaller of beta_1 and beta_2, below 1 + beta_2, and hence below 2.",
+  "zh": "对第二步不可逆的两步 VH 机理，表观传递系数始终高于 beta_1 与 beta_2 中较小者，低于 1 + beta_2，因而也低于 2。"
+ },
+ "ChemPaperLib.Electrochemistry.TafelIdentifiability.EvidenceBounds.vhSteady_alpha_lt_backReaction_budget": {
+  "en": "For a steady-state two-step VH current at a thermodynamically consistent equilibrium concentration and a positive overpotential, if exp(-2*f*eta) is at most delta < 1, the apparent transfer coefficient stays below 2 + 2*delta/(1 - delta).",
+  "zh": "在热力学一致的平衡浓度与正过电位下，若 exp(-2*f*eta) 不超过 delta（delta < 1），稳态两步 VH 电流的表观传递系数低于 2 + 2*delta/(1 - delta)。"
+ },
+ "ChemPaperLib.Electrochemistry.TafelIdentifiability.EvidenceBounds.vtSteady_alpha_strict_bounds": {
+  "en": "For the steady-state VT mechanism at any positive concentration and overpotential, the apparent transfer coefficient lies strictly between 0 and 2.",
+  "zh": "稳态 VT 机理在任意正浓度与过电位下，表观传递系数严格介于 0 与 2 之间。"
+ }
+}

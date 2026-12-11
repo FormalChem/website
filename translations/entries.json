@@ -254,5 +254,8 @@
  },
  "M4-W2-SedimentationEquilibrium": {
   "title": "胶体悬浮液的沉降平衡"
+ },
+ "Electrochemistry-TafelIdentifiability": {
+  "title": "Tafel 斜率的机理非唯一性、显式假设清单与破坏可辨识性的可观测量"
  }
 }

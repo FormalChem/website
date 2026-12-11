@@ -1,0 +1,78 @@
+{
+  "ChemPaperLib.Electrochemistry.TafelIdentifiability.VTModel.apparentAlpha_vtQECurrent": {
+    "en": "When the recombination step is dropped, the apparent transfer coefficient read from the current equals 2*(1 - theta), twice the fraction of sites left vacant at that coverage.",
+    "zh": "忽略复合步骤时，由电流读出的表观传递系数为 2*(1 - theta)，即空位分数的两倍。"
+  },
+  "ChemPaperLib.Electrochemistry.TafelIdentifiability.VTModel.apparentAlpha_vtSteadyCurrent": {
+    "en": "With recombination retained, the apparent transfer coefficient of the steady-state current is 2*(beta_1*c*k_1p*(1 - theta) + (1 - beta_1)*k_1m*theta) divided by theta*(4*k_T*theta + c*k_1p + k_1m), where theta is the coverage that solves the full site balance.",
+    "zh": "保留复合步骤时，稳态电流的表观传递系数为 2*(beta_1*c*k_1p*(1 - theta) + (1 - beta_1)*k_1m*theta) 除以 theta*(4*k_T*theta + c*k_1p + k_1m)，其中 theta 为满足完整位点衡算的覆盖率。"
+  },
+  "ChemPaperLib.Electrochemistry.TafelIdentifiability.VTModel.apparentAlpha_vtSteadyCurrent_tendsto_zero": {
+    "en": "At very large anodic overpotential the apparent transfer coefficient of the steady-state current falls to zero.",
+    "zh": "在很大的阳极过电位下，稳态电流的表观传递系数趋于零。"
+  },
+  "ChemPaperLib.Electrochemistry.TafelIdentifiability.VTModel.hasDerivAt_vtSteadyTheta": {
+    "en": "The steady-state coverage varies smoothly with overpotential, and its slope there is f*(beta_1*c*k_1p*(1 - theta) + (1 - beta_1)*k_1m*theta) divided by 4*k_T*theta + c*k_1p + k_1m.",
+    "zh": "稳态覆盖率随过电位光滑变化，其斜率为 f*(beta_1*c*k_1p*(1 - theta) + (1 - beta_1)*k_1m*theta) 除以 4*k_T*theta + c*k_1p + k_1m。"
+  },
+  "ChemPaperLib.Electrochemistry.TafelIdentifiability.VTModel.reactionOrder_vtQECurrent": {
+    "en": "When the recombination step is dropped, the reaction order of the current in proton concentration is 2*(1 - theta), the same expression as the apparent transfer coefficient.",
+    "zh": "忽略复合步骤时，电流对质子浓度的反应级数为 2*(1 - theta)，与表观传递系数的表达式相同。"
+  },
+  "ChemPaperLib.Electrochemistry.TafelIdentifiability.VTModel.vtQETheta_eq_half_at": {
+    "en": "At the overpotential eta = -log(c*K0)/f the quasi-equilibrium coverage is exactly one half, and the apparent transfer coefficient of the current there equals 1.",
+    "zh": "在过电位 eta = -log(c*K0)/f 处，准平衡覆盖率恰为二分之一，该处电流的表观传递系数等于 1。"
+  },
+  "ChemPaperLib.Electrochemistry.TafelIdentifiability.VTModel.vtQETheta_eq_of_site_balance": {
+    "en": "Any coverage satisfying the purely chemical site balance c*k_1p*(1 - theta) = k_1m*theta coincides with the Langmuir coverage built from the ratio of the two rate constants.",
+    "zh": "凡满足纯化学位点衡算 c*k_1p*(1 - theta) = k_1m*theta 的覆盖率，都等于由两个速率常数之比构成的 Langmuir 覆盖率。"
+  },
+  "ChemPaperLib.Electrochemistry.TafelIdentifiability.VTModel.vtQETheta_eq_quarter_at": {
+    "en": "At the overpotential eta = (log(1/3) - log(c*K0))/f the quasi-equilibrium coverage is one quarter, and the apparent transfer coefficient of the current there equals 3/2.",
+    "zh": "在过电位 eta = (log(1/3) - log(c*K0))/f 处，准平衡覆盖率为四分之一，该处电流的表观传递系数等于 3/2。"
+  },
+  "ChemPaperLib.Electrochemistry.TafelIdentifiability.VTModel.vtSteadyAlpha_qe_tendsto": {
+    "en": "As the recombination rate constant is driven to zero with all other parameters held fixed, the apparent transfer coefficient of the steady-state current tends to 2*(1 - theta), its quasi-equilibrium value.",
+    "zh": "在其余参数不变、令复合速率常数趋于零时，稳态电流的表观传递系数趋于 2*(1 - theta)，即其准平衡值。"
+  },
+  "ChemPaperLib.Electrochemistry.TafelIdentifiability.VTModel.vtSteadyCurrent_pos": {
+    "en": "The steady-state current is positive at every overpotential.",
+    "zh": "在任何过电位下，稳态电流都为正。"
+  },
+  "ChemPaperLib.Electrochemistry.TafelIdentifiability.VTModel.vtSteadyCurrent_tendsto_plateau": {
+    "en": "At very large anodic overpotential the steady-state current approaches the constant plateau 2*k_T, so the current saturates instead of growing without bound.",
+    "zh": "在很大的阳极过电位下，稳态电流趋于恒定平台 2*k_T，即电流饱和而不再无限增大。"
+  },
+  "ChemPaperLib.Electrochemistry.TafelIdentifiability.VTModel.vtSteadyTheta_lt_qe": {
+    "en": "The true steady-state coverage is strictly less than the quasi-equilibrium coverage computed from the Volmer balance alone.",
+    "zh": "真实稳态覆盖率严格小于仅由 Volmer 衡算得到的准平衡覆盖率。"
+  },
+  "ChemPaperLib.Electrochemistry.TafelIdentifiability.VTModel.vtSteadyTheta_mem_Ioo": {
+    "en": "The steady-state coverage lies strictly between zero and one, so the surface is neither bare nor fully covered.",
+    "zh": "稳态覆盖率严格介于零与一之间，即表面既非全空也非完全覆盖。"
+  },
+  "ChemPaperLib.Electrochemistry.TafelIdentifiability.VTModel.vtSteadyTheta_openSimplex": {
+    "en": "The steady-state coverage together with the vacant-site fraction forms a legitimate surface composition: every site fraction is strictly positive and the fractions sum to one.",
+    "zh": "稳态覆盖率与空位分数合在一起构成合法的表面组成：各占位分数均严格为正，且总和为一。"
+  },
+  "ChemPaperLib.Electrochemistry.TafelIdentifiability.VTModel.vtSteadyTheta_qe_error_bound": {
+    "en": "The amount by which the quasi-equilibrium coverage exceeds the true one is at most 2*k_T/(c*k_1p + k_1m), so the two stay close whenever the Volmer rates are fast compared with recombination.",
+    "zh": "准平衡覆盖率高出真实稳态覆盖率的幅度不超过 2*k_T/(c*k_1p + k_1m)，故当 Volmer 速率远快于复合速率时两者相差很小。"
+  },
+  "ChemPaperLib.Electrochemistry.TafelIdentifiability.VTModel.vtSteadyTheta_qe_tendsto": {
+    "en": "As the recombination rate constant is driven to zero, the steady-state coverage tends to the quasi-equilibrium coverage at the same concentration and overpotential.",
+    "zh": "当复合速率常数趋于零时，同一浓度与过电位下的稳态覆盖率趋于准平衡覆盖率。"
+  },
+  "ChemPaperLib.Electrochemistry.TafelIdentifiability.VTModel.vtSteadyTheta_solves_balance": {
+    "en": "The steady-state coverage exactly satisfies the site balance c*k_1p*(1 - theta) - k_1m*theta - 2*k_T*theta^2 = 0.",
+    "zh": "稳态覆盖率恰好满足位点衡算 c*k_1p*(1 - theta) - k_1m*theta - 2*k_T*theta^2 = 0。"
+  },
+  "ChemPaperLib.Electrochemistry.TafelIdentifiability.VTModel.vtSteadyTheta_tendsto_one_atTop": {
+    "en": "At very large anodic overpotential the steady-state coverage tends to one, so the surface saturates with adsorbed hydrogen.",
+    "zh": "在很大的阳极过电位下，稳态覆盖率趋于一，即表面被吸附氢饱和。"
+  },
+  "ChemPaperLib.Electrochemistry.TafelIdentifiability.VTModel.vtSteadyTheta_unique": {
+    "en": "Any nonnegative coverage that satisfies the site balance must equal the steady-state coverage, so the steady state is unique.",
+    "zh": "任何满足位点衡算的非负覆盖率都必然等于稳态覆盖率，故稳态唯一。"
+  }
+}

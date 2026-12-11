@@ -1,0 +1,186 @@
+{
+  "ChemPaperLib.Electrochemistry.TafelIdentifiability.FrumkinModel.apparentAlpha_frumkinECCurrent": {
+    "en": "For a first-order electron-transfer current with a positive rate constant, the apparent transfer coefficient equals the Frumkin response factor ((1 - theta) + gamma*g*theta*(1 - theta)) / (1 + g*theta*(1 - theta)) at the equilibrium coverage theta.",
+    "zh": "对速率常数为正的一级电子转移电流，表观传递系数等于在平衡覆盖度 theta 处取值的 Frumkin 响应因子 ((1 - theta) + gamma*g*theta*(1 - theta)) / (1 + g*theta*(1 - theta))。"
+  },
+  "ChemPaperLib.Electrochemistry.TafelIdentifiability.FrumkinModel.apparentAlpha_frumkinECCurrent_tendsto_zero": {
+    "en": "As the overpotential grows without bound, the apparent transfer coefficient of that electron-transfer current falls to zero.",
+    "zh": "当过电位趋于无穷大时，该电子转移电流的表观传递系数趋于零。"
+  },
+  "ChemPaperLib.Electrochemistry.TafelIdentifiability.FrumkinModel.apparentAlpha_frumkinVHCurrent": {
+    "en": "With a positive rate constant and positive bulk concentration, the apparent transfer coefficient of the Volmer-Heyrovsky current equals beta2 plus the Frumkin response factor at the equilibrium coverage.",
+    "zh": "当速率常数与体相浓度均为正时，Volmer-Heyrovsky 电流的表观传递系数等于 beta2 加上平衡覆盖度处的 Frumkin 响应因子。"
+  },
+  "ChemPaperLib.Electrochemistry.TafelIdentifiability.FrumkinModel.apparentAlpha_frumkinVHCurrent_tendsto_beta": {
+    "en": "As the overpotential grows without bound, the apparent transfer coefficient of the Volmer-Heyrovsky current tends to beta2 alone.",
+    "zh": "当过电位趋于无穷大时，Volmer-Heyrovsky 电流的表观传递系数趋于 beta2。"
+  },
+  "ChemPaperLib.Electrochemistry.TafelIdentifiability.FrumkinModel.apparentAlpha_frumkinVTCurrent": {
+    "en": "With a positive rate constant, the apparent transfer coefficient of the Volmer-Tafel current equals twice the Frumkin response factor, that is (2*(1 - theta) + 2*gamma*g*theta*(1 - theta)) / (1 + g*theta*(1 - theta)).",
+    "zh": "当速率常数为正时，Volmer-Tafel 电流的表观传递系数等于 Frumkin 响应因子的两倍，即 (2*(1 - theta) + 2*gamma*g*theta*(1 - theta)) / (1 + g*theta*(1 - theta))。"
+  },
+  "ChemPaperLib.Electrochemistry.TafelIdentifiability.FrumkinModel.apparentAlpha_frumkinVTCurrent_tendsto_zero": {
+    "en": "As the overpotential grows without bound, the apparent transfer coefficient of the Volmer-Tafel current falls to zero.",
+    "zh": "当过电位趋于无穷大时，Volmer-Tafel 电流的表观传递系数趋于零。"
+  },
+  "ChemPaperLib.Electrochemistry.TafelIdentifiability.FrumkinModel.continuousOn_frumkinTheta_c": {
+    "en": "The equilibrium coverage varies continuously with the bulk concentration wherever that concentration is positive.",
+    "zh": "只要体相浓度为正，平衡覆盖度就随体相浓度连续变化。"
+  },
+  "ChemPaperLib.Electrochemistry.TafelIdentifiability.FrumkinModel.continuous_frumkinPhiInv": {
+    "en": "Whenever g exceeds -4, the coverage recovered from a given adsorption drive depends continuously on that drive.",
+    "zh": "只要 g 大于 -4，由给定吸附推动力反解出的覆盖度就随该推动力连续变化。"
+  },
+  "ChemPaperLib.Electrochemistry.TafelIdentifiability.FrumkinModel.continuous_frumkinTheta_eta": {
+    "en": "The equilibrium coverage varies continuously with the electrode overpotential.",
+    "zh": "平衡覆盖度随电极过电位连续变化。"
+  },
+  "ChemPaperLib.Electrochemistry.TafelIdentifiability.FrumkinModel.frumkinActivity_eq_of_assumptions": {
+    "en": "If a coverage satisfies the quasi-equilibrium adsorption condition and a single adsorbate's rate factor obeys the Bronsted-Evans-Polanyi lateral modulation exp(gamma*g*theta), then that coverage times the factor equals the model's coverage-weighted activity.",
+    "zh": "若某覆盖度满足准平衡吸附条件，且单个吸附物的速率因子服从 Bronsted-Evans-Polanyi 型侧向调制 exp(gamma*g*theta)，则该覆盖度与该因子之积等于模型中按覆盖度加权的活度。"
+  },
+  "ChemPaperLib.Electrochemistry.TafelIdentifiability.FrumkinModel.frumkinCoupledECTheta_spec": {
+    "en": "For the coupled electron-transfer and chemical scheme, with nonnegative lateral coefficient, both transfer coefficients between 0 and 1, positive rate constants, and positive concentration and equilibrium constant, the solved coverage lies strictly between 0 and 1 and makes the coupled adsorption terms sum to c*K1.",
+    "zh": "对耦合的电子转移与化学反应情形，当侧向系数非负、两个传递系数均介于 0 与 1、速率常数与浓度及平衡常数均为正时，解出的覆盖度严格介于 0 与 1 之间，并使耦合吸附项之和等于 c*K1。"
+  },
+  "ChemPaperLib.Electrochemistry.TafelIdentifiability.FrumkinModel.frumkinECCurrent_tendsto_plateau": {
+    "en": "As the overpotential grows without bound, the electron-transfer current levels off at kc*exp(gamma*g).",
+    "zh": "当过电位趋于无穷大时，电子转移电流趋于平台 kc*exp(gamma*g)。"
+  },
+  "ChemPaperLib.Electrochemistry.TafelIdentifiability.FrumkinModel.frumkinPhiInv_lipschitz": {
+    "en": "For g above -4, shifting the adsorption drive by |y2 - y1| shifts the recovered coverage by at most (1/(4 + g))*|y2 - y1|.",
+    "zh": "当 g 大于 -4 时，吸附推动力改变 |y2 - y1|，反解出的覆盖度变化不超过 (1/(4 + g))*|y2 - y1|。"
+  },
+  "ChemPaperLib.Electrochemistry.TafelIdentifiability.FrumkinModel.frumkinPhiInv_spec": {
+    "en": "Provided g > -4, the coverage recovered from a value y lies strictly between 0 and 1, and the Frumkin isotherm function maps it back to y.",
+    "zh": "只要 g > -4，由值 y 反解出的覆盖度严格介于 0 与 1 之间，且 Frumkin 等温线函数将其映回 y。"
+  },
+  "ChemPaperLib.Electrochemistry.TafelIdentifiability.FrumkinModel.frumkinPhi_deriv_eq": {
+    "en": "For coverage between 0 and 1, 1/(theta*(1 - theta)) + g may be rewritten as (1 + g*theta*(1 - theta))/(theta*(1 - theta)).",
+    "zh": "当覆盖度介于 0 与 1 之间时，1/(theta*(1 - theta)) + g 可改写为 (1 + g*theta*(1 - theta))/(theta*(1 - theta))。"
+  },
+  "ChemPaperLib.Electrochemistry.TafelIdentifiability.FrumkinModel.frumkinPhi_deriv_ge": {
+    "en": "For coverage between 0 and 1, the slope 1/(theta*(1 - theta)) + g is at least 4 + g.",
+    "zh": "当覆盖度介于 0 与 1 之间时，斜率 1/(theta*(1 - theta)) + g 不小于 4 + g。"
+  },
+  "ChemPaperLib.Electrochemistry.TafelIdentifiability.FrumkinModel.frumkinPhi_existsUnique": {
+    "en": "When g > -4, every real target value is taken by the Frumkin isotherm function at exactly one coverage in the open interval (0, 1).",
+    "zh": "当 g > -4 时，任一实数值都会被 Frumkin 等温线函数在开区间 (0, 1) 内恰在一个覆盖度处取到。"
+  },
+  "ChemPaperLib.Electrochemistry.TafelIdentifiability.FrumkinModel.frumkinPhi_lower_lipschitz": {
+    "en": "For 0 < x <= y < 1, the isotherm function increases by at least (4 + g)*(y - x) between x and y.",
+    "zh": "对 0 < x <= y < 1，等温线函数在 x 与 y 之间的增量至少为 (4 + g)*(y - x)。"
+  },
+  "ChemPaperLib.Electrochemistry.TafelIdentifiability.FrumkinModel.frumkinPhi_strictMonoOn": {
+    "en": "When g > -4, the Frumkin isotherm function is strictly increasing on (0, 1).",
+    "zh": "当 g > -4 时，Frumkin 等温线函数在 (0, 1) 上严格递增。"
+  },
+  "ChemPaperLib.Electrochemistry.TafelIdentifiability.FrumkinModel.frumkinPhi_tendsto_atBot_zero": {
+    "en": "As the coverage approaches 0 from above, the isotherm function drops towards minus infinity.",
+    "zh": "当覆盖度从上方趋近 0 时，等温线函数趋于负无穷。"
+  },
+  "ChemPaperLib.Electrochemistry.TafelIdentifiability.FrumkinModel.frumkinPhi_tendsto_atTop_one": {
+    "en": "As the coverage approaches 1 from below, the isotherm function rises towards plus infinity.",
+    "zh": "当覆盖度从下方趋近 1 时，等温线函数趋于正无穷。"
+  },
+  "ChemPaperLib.Electrochemistry.TafelIdentifiability.FrumkinModel.frumkinTheta_eq_half_at": {
+    "en": "At the overpotential (g/2 - log(c*K0))/f the equilibrium coverage is exactly one half.",
+    "zh": "在过电位 (g/2 - log(c*K0))/f 处，平衡覆盖度恰为二分之一。"
+  },
+  "ChemPaperLib.Electrochemistry.TafelIdentifiability.FrumkinModel.frumkinTheta_eq_half_iff": {
+    "en": "The equilibrium coverage equals one half if and only if the overpotential is (g/2 - log(c*K0))/f.",
+    "zh": "平衡覆盖度等于二分之一，当且仅当过电位为 (g/2 - log(c*K0))/f。"
+  },
+  "ChemPaperLib.Electrochemistry.TafelIdentifiability.FrumkinModel.frumkinTheta_eq_langmuir_of_g_zero": {
+    "en": "With positive bulk concentration and vanishing lateral interaction, the Frumkin coverage coincides with the Langmuir coverage for the effective binding constant K0*exp(f*eta).",
+    "zh": "当体相浓度为正且侧向相互作用为零时，Frumkin 覆盖度与以 K0*exp(f*eta) 为有效结合常数的 Langmuir 覆盖度一致。"
+  },
+  "ChemPaperLib.Electrochemistry.TafelIdentifiability.FrumkinModel.frumkinTheta_existsUnique": {
+    "en": "For every activity and overpotential there is exactly one quasi-equilibrium coverage, and it lies in (0, 1).",
+    "zh": "对任意活度与过电位，准平衡覆盖度存在且唯一，并落在 (0, 1) 内。"
+  },
+  "ChemPaperLib.Electrochemistry.TafelIdentifiability.FrumkinModel.frumkinTheta_lipschitz_eta": {
+    "en": "Changing the overpotential by |eta2 - eta1| changes the equilibrium coverage by at most (f/(4 + g))*|eta2 - eta1|.",
+    "zh": "过电位改变 |eta2 - eta1| 时，平衡覆盖度的变化不超过 (f/(4 + g))*|eta2 - eta1|。"
+  },
+  "ChemPaperLib.Electrochemistry.TafelIdentifiability.FrumkinModel.frumkinTheta_spec": {
+    "en": "The model's equilibrium coverage lies strictly between 0 and 1 and satisfies the Frumkin quasi-equilibrium condition, its isotherm function taking the value log(c*K0) + f*eta.",
+    "zh": "模型的平衡覆盖度严格介于 0 与 1 之间，并满足 Frumkin 准平衡条件：等温线函数的取值等于 log(c*K0) + f*eta。"
+  },
+  "ChemPaperLib.Electrochemistry.TafelIdentifiability.FrumkinModel.frumkinTheta_tendsto_one_atTop": {
+    "en": "As the overpotential grows without bound, the equilibrium coverage approaches a complete monolayer.",
+    "zh": "当过电位趋于无穷大时，平衡覆盖度趋近于满单层。"
+  },
+  "ChemPaperLib.Electrochemistry.TafelIdentifiability.FrumkinModel.frumkinVHCurrent_tendsto_atTop": {
+    "en": "When the rate constant, the transfer coefficient beta2 and the bulk concentration are all positive, the Volmer-Heyrovsky current grows without bound with increasing overpotential.",
+    "zh": "当速率常数、传递系数 beta2 与体相浓度均为正时，Volmer-Heyrovsky 电流随过电位增大而无限增长。"
+  },
+  "ChemPaperLib.Electrochemistry.TafelIdentifiability.FrumkinModel.frumkinVTCurrent_eq": {
+    "en": "At the equilibrium coverage theta the Volmer-Tafel current equals 2*kT*theta^2*exp(2*gamma*g*theta).",
+    "zh": "在平衡覆盖度 theta 处，Volmer-Tafel 电流等于 2*kT*theta^2*exp(2*gamma*g*theta)。"
+  },
+  "ChemPaperLib.Electrochemistry.TafelIdentifiability.FrumkinModel.frumkinVTCurrent_tendsto_plateau": {
+    "en": "As the overpotential grows without bound, the Volmer-Tafel current levels off at 2*kT*exp(2*gamma*g).",
+    "zh": "当过电位趋于无穷大时，Volmer-Tafel 电流趋于平台 2*kT*exp(2*gamma*g)。"
+  },
+  "ChemPaperLib.Electrochemistry.TafelIdentifiability.FrumkinModel.frumkin_alpha_half_coverage": {
+    "en": "At half-monolayer coverage, with all rate constants and the bulk concentration positive, the apparent transfer coefficients are (2 + gamma*g)/(4 + g) for the electron-transfer current, (4 + 2*gamma*g)/(4 + g) for the Volmer-Tafel current and beta2 + (2 + gamma*g)/(4 + g) for the Volmer-Heyrovsky current.",
+    "zh": "在覆盖度为半单层、各速率常数与体相浓度均为正时，电子转移电流的表观传递系数为 (2 + gamma*g)/(4 + g)，Volmer-Tafel 电流的为 (4 + 2*gamma*g)/(4 + g)，Volmer-Heyrovsky 电流的为 beta2 + (2 + gamma*g)/(4 + g)。"
+  },
+  "ChemPaperLib.Electrochemistry.TafelIdentifiability.FrumkinModel.frumkin_alpha_half_coverage_symmetric": {
+    "en": "At half-monolayer coverage with the lateral modulation coefficient gamma set to 1/2, those same three transfer coefficients reduce to 1/2 for electron transfer, 1 for Volmer-Tafel and beta2 + 1/2 for Volmer-Heyrovsky.",
+    "zh": "在覆盖度为半单层、侧向调制系数 gamma 取 1/2 时，上述三种电流的表观传递系数分别化为 1/2（电子转移）、1（Volmer-Tafel）与 beta2 + 1/2（Volmer-Heyrovsky）。"
+  },
+  "ChemPaperLib.Electrochemistry.TafelIdentifiability.FrumkinModel.frumkin_coupled_ec_existsUnique": {
+    "en": "For the coupled electron-transfer and chemical scheme, with nonnegative lateral coefficient, both transfer coefficients in [0, 1], positive rate constants, and positive concentration and equilibrium constant, exactly one coverage in (0, 1) balances the coupled adsorption terms against c*K1.",
+    "zh": "对耦合的电子转移与化学反应情形，当侧向系数非负、两个传递系数均落在 [0, 1]、速率常数与浓度及平衡常数均为正时，在 (0, 1) 内恰有一个覆盖度使耦合吸附项之和与 c*K1 相平衡。"
+  },
+  "ChemPaperLib.Electrochemistry.TafelIdentifiability.FrumkinModel.frumkin_coupled_ec_tendsto_qe": {
+    "en": "At fixed overpotential, letting the chemical turnover rate fall towards zero makes the coupled coverage converge to the quasi-equilibrium coverage of the activity c*K1.",
+    "zh": "在过电位固定时，令化学转化速率降向零，耦合覆盖度将收敛到相应于活度 c*K1 的准平衡覆盖度。"
+  },
+  "ChemPaperLib.Electrochemistry.TafelIdentifiability.FrumkinModel.frumkin_equilibrium_deriv_peak": {
+    "en": "The differential coverage capacity (1/f)*dtheta/deta never exceeds 1/(4 + g), and it reaches that maximum exactly at half coverage.",
+    "zh": "微分覆盖容量 (1/f)*dtheta/deta 不超过 1/(4 + g)，且仅在覆盖度为二分之一时取到该最大值。"
+  },
+  "ChemPaperLib.Electrochemistry.TafelIdentifiability.FrumkinModel.frumkin_equilibrium_deriv_peak_eq_iff_eta": {
+    "en": "That maximum capacity 1/(4 + g) is attained exactly at the overpotential (g/2 - log(c*K0))/f.",
+    "zh": "该最大容量 1/(4 + g) 恰在过电位 (g/2 - log(c*K0))/f 处取到。"
+  },
+  "ChemPaperLib.Electrochemistry.TafelIdentifiability.FrumkinModel.frumkin_matched_coverage_anchor": {
+    "en": "Whenever 1 + g*t*(1 - t) is nonzero, the response factor minus (1 - t) equals g*t*(1 - t)*(gamma - (1 - t))/(1 + g*t*(1 - t)).",
+    "zh": "只要 1 + g*t*(1 - t) 不为零，响应因子减去 (1 - t) 就等于 g*t*(1 - t)*(gamma - (1 - t))/(1 + g*t*(1 - t))。"
+  },
+  "ChemPaperLib.Electrochemistry.TafelIdentifiability.FrumkinModel.frumkin_temkin_window": {
+    "en": "With positive lateral interaction and positive rate constants, whenever the coverage stays inside [delta, 1 - delta] for some delta > 0, the three apparent transfer coefficients stay within 1/(1 + g*delta*(1 - delta)) of gamma, within 2/(1 + g*delta*(1 - delta)) of 2*gamma, and within 1/(1 + g*delta*(1 - delta)) of beta2 + gamma.",
+    "zh": "当侧向相互作用与各速率常数均为正时，只要覆盖度落在 [delta, 1 - delta] 内（delta > 0），三种电流的表观传递系数就分别与 gamma、2*gamma、beta2 + gamma 的偏差不超过 1/(1 + g*delta*(1 - delta))、2/(1 + g*delta*(1 - delta)) 与 1/(1 + g*delta*(1 - delta))。"
+  },
+  "ChemPaperLib.Electrochemistry.TafelIdentifiability.FrumkinModel.hasDerivAt_frumkinPhi": {
+    "en": "For coverage between 0 and 1, the slope of the Frumkin isotherm function is 1/(theta*(1 - theta)) + g.",
+    "zh": "当覆盖度介于 0 与 1 之间时，Frumkin 等温线函数的斜率为 1/(theta*(1 - theta)) + g。"
+  },
+  "ChemPaperLib.Electrochemistry.TafelIdentifiability.FrumkinModel.hasDerivAt_frumkinPhiInv": {
+    "en": "When g > -4, the derivative of the recovered-coverage function at y is theta*(1 - theta)/(1 + g*theta*(1 - theta)), with theta the coverage recovered at y.",
+    "zh": "当 g > -4 时，反解覆盖度函数在 y 处的导数为 theta*(1 - theta)/(1 + g*theta*(1 - theta))，其中 theta 是由 y 反解出的覆盖度。"
+  },
+  "ChemPaperLib.Electrochemistry.TafelIdentifiability.FrumkinModel.hasDerivAt_frumkinTheta_c": {
+    "en": "At positive bulk concentration, the derivative of the equilibrium coverage with respect to concentration is (1/c)*theta*(1 - theta)/(1 + g*theta*(1 - theta)).",
+    "zh": "在体相浓度为正时，平衡覆盖度对浓度的导数为 (1/c)*theta*(1 - theta)/(1 + g*theta*(1 - theta))。"
+  },
+  "ChemPaperLib.Electrochemistry.TafelIdentifiability.FrumkinModel.hasDerivAt_frumkinTheta_eta": {
+    "en": "The derivative of the equilibrium coverage with respect to overpotential is f*theta*(1 - theta)/(1 + g*theta*(1 - theta)).",
+    "zh": "平衡覆盖度对过电位的导数为 f*theta*(1 - theta)/(1 + g*theta*(1 - theta))。"
+  },
+  "ChemPaperLib.Electrochemistry.TafelIdentifiability.FrumkinModel.reactionOrder_frumkinECCurrent": {
+    "en": "For the electron-transfer current at positive rate constant and positive bulk concentration, the reaction order in bulk concentration equals the Frumkin response factor at the equilibrium coverage.",
+    "zh": "对速率常数与体相浓度均为正的电子转移电流，其关于体相浓度的反应级数等于平衡覆盖度处的 Frumkin 响应因子。"
+  },
+  "ChemPaperLib.Electrochemistry.TafelIdentifiability.FrumkinModel.reactionOrder_frumkinVHCurrent": {
+    "en": "For the Volmer-Heyrovsky current at positive rate constant and positive bulk concentration, the reaction order in bulk concentration is 1 plus the Frumkin response factor.",
+    "zh": "对速率常数与体相浓度均为正的 Volmer-Heyrovsky 电流，其关于体相浓度的反应级数为 1 加上 Frumkin 响应因子。"
+  },
+  "ChemPaperLib.Electrochemistry.TafelIdentifiability.FrumkinModel.reactionOrder_frumkinVTCurrent": {
+    "en": "For the Volmer-Tafel current at positive rate constant and positive bulk concentration, the reaction order in bulk concentration is twice the Frumkin response factor.",
+    "zh": "对速率常数与体相浓度均为正的 Volmer-Tafel 电流，其关于体相浓度的反应级数为 Frumkin 响应因子的两倍。"
+  }
+}
