@@ -2,6 +2,7 @@ import * as React from "react"
 import { LangProvider, useLang } from "./components/LangContext"
 import { Masthead } from "./sections/Masthead"
 import { Hero } from "./sections/Hero"
+import { Papers } from "./sections/Papers"
 import { Progress } from "./sections/Progress"
 import { Roadmap } from "./sections/Roadmap"
 import { Pipeline } from "./sections/Pipeline"
@@ -35,6 +36,7 @@ function Portal() {
 
       <main id="main">
         <Hero />
+        <Papers />
         <Progress onPickDomain={pickDomain} />
         <Roadmap />
         <Pipeline />

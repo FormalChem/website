@@ -5,6 +5,7 @@ import { AGENT_PROMPT } from "../lib/agentPrompt"
 import { DATA } from "../lib/data"
 
 const NAV = [
+  { href: "#papers", key: "nav.papers" },
   { href: "#progress", key: "nav.progress" },
   { href: "#catalog", key: "nav.catalog" },
   { href: "#conjectures", key: "nav.conjectures" },

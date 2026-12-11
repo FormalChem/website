@@ -33,6 +33,11 @@ export function Hero() {
         <ButtonLink variant="solid" href="#join">
           {t("cta.start")}
         </ButtonLink>
+        {(s.companion_pdfs ?? 0) > 0 && (
+          <ButtonLink variant="outline" href="#papers">
+            {t("cta.papers", { n: s.companion_pdfs ?? 0 })}
+          </ButtonLink>
+        )}
         <ButtonLink variant="outline" href="#catalog">
           {t("cta.browse")}
         </ButtonLink>
