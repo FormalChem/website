@@ -1,0 +1,142 @@
+{
+  "CatalysisHopfERK.FeliuKaihnsa.Statement.eigen_charpoly": {
+    "en": "Any eigenvalue carried by an eigenvector lying in the stoichiometric subspace of the mass-action Jacobian is a root of that Jacobian's characteristic polynomial.",
+    "zh": "质量作用雅可比矩阵在化学计量子空间内的特征向量所对应的任何特征值，都是该雅可比矩阵特征多项式的根。"
+  },
+  "CatalysisHopfERK.FeliuKaihnsa.Statement.jac_flux": {
+    "en": "At a positive concentration state, each entry of the mass-action Jacobian equals the sum over reactions of that reaction's net stoichiometric coefficient for the row species times its flux times the row species' source molecularity in the column species, divided by the column species' concentration.",
+    "zh": "在正浓度态下，质量作用雅可比矩阵的每个元素等于对所有反应求和：该反应中行物种的净化学计量系数乘以反应通量、再乘以源复合物中列物种的分子数，最后除以列物种的浓度。"
+  },
+  "CatalysisHopfERK.FeliuKaihnsa.Statement.lvUnit_equilibrium": {
+    "en": "With all rate constants set to one, the deleted bimolecular network admits the designated positive concentration state as a positive equilibrium.",
+    "zh": "当所有速率常数取为 1 时，删去一条反应后的双分子网络以指定正浓度态作为正平衡态。"
+  },
+  "CatalysisHopfERK.FeliuKaihnsa.Statement.lvUnit_pair": {
+    "en": "At unit rate constants and its equilibrium, the deleted bimolecular network has a purely imaginary eigenvalue pair in the stoichiometric subspace.",
+    "zh": "在单位速率常数及其平衡态下，删去一条反应后的双分子网络在化学计量子空间内拥有一对纯虚特征值。"
+  },
+  "CatalysisHopfERK.FeliuKaihnsa.Statement.lvUnit_positive": {
+    "en": "The all-ones rate vector used for the deleted bimolecular network has every rate constant strictly positive.",
+    "zh": "用于删减双分子网络的全 1 速率向量，其每个速率常数都严格为正。"
+  },
+  "CatalysisHopfERK.FeliuKaihnsa.Statement.massActionJac_apply": {
+    "en": "Each entry of the mass-action Jacobian is given in closed form as a sum over reactions of the net stoichiometric coefficient times the rate constant times the partial derivative of the source complex monomial in the column species.",
+    "zh": "质量作用雅可比矩阵的每个元素都有闭式表达：对所有反应求和，净化学计量系数乘以速率常数，再乘以源复合物单项式对列物种的偏导数。"
+  },
+  "CatalysisHopfERK.FeliuKaihnsa.Statement.net4Deleted_charpoly": {
+    "en": "At any positive equilibrium of the four-reaction network with its final reaction deleted, the Jacobian's characteristic polynomial factors as X times the quadratic X^2 + (Y-A-B)X + (A*B-A*Y-3*B*Y) in the positive flux-over-concentration ratios A, B, Y.",
+    "zh": "对删去末条反应的四反应网络的任意正平衡态，其雅可比矩阵的特征多项式分解为 X 乘以二次式 X^2 + (Y-A-B)X + (A*B-A*Y-3*B*Y)，其中 A、B、Y 为正的通量比浓度之比。"
+  },
+  "CatalysisHopfERK.FeliuKaihnsa.Statement.net4Deleted_distinct": {
+    "en": "For the four-reaction network with its final reaction deleted, at any positive equilibrium with positive rates the Jacobian's characteristic polynomial can never equal X*(X^2+1), ruling out an eigenvalue pair at plus-or-minus i.",
+    "zh": "对删去末条反应的四反应网络，在任何正速率下的正平衡态，其雅可比矩阵的特征多项式都不可能等于 X*(X^2+1)，从而排除 ±i 处的特征值对。"
+  },
+  "CatalysisHopfERK.FeliuKaihnsa.Statement.net4Deleted_flux": {
+    "en": "At any positive equilibrium of the four-reaction network with its final reaction deleted, all three surviving reaction fluxes are equal to a single common value.",
+    "zh": "对删去末条反应的四反应网络的任意正平衡态，其余三条反应的通量全部相等，取同一公共值。"
+  },
+  "CatalysisHopfERK.FeliuKaihnsa.Statement.net4Deleted_jac": {
+    "en": "At any positive equilibrium of the four-reaction network with its final reaction deleted, the Jacobian equals the explicit matrix with rows (A, 3B, 0), (0, B, Y), (A, 2B, -Y) in the positive ratios A, B, Y.",
+    "zh": "对删去末条反应的四反应网络的任意正平衡态，其雅可比矩阵等于以正比值 A、B、Y 写出的显式矩阵，三行分别为 (A, 3B, 0)、(0, B, Y)、(A, 2B, -Y)。"
+  },
+  "CatalysisHopfERK.FeliuKaihnsa.Statement.net4Deleted_no_crossing": {
+    "en": "The four-reaction network with its final reaction deleted admits no simple Hopf crossing.",
+    "zh": "删去末条反应的四反应网络不存在简单 Hopf 穿越。"
+  },
+  "CatalysisHopfERK.FeliuKaihnsa.Statement.net4Deleted_no_pair": {
+    "en": "For the four-reaction network with its final reaction deleted, no positive equilibrium with positive rates has a purely imaginary eigenvalue in the stoichiometric subspace.",
+    "zh": "对删去末条反应的四反应网络，任何正速率下的正平衡态都不存在落在化学计量子空间内的纯虚特征值。"
+  },
+  "CatalysisHopfERK.FeliuKaihnsa.Statement.net4Deleted_reduced": {
+    "en": "At any positive equilibrium of the four-reaction network with its final reaction deleted, the two-by-two Jacobian restricted to a stoichiometric leaf has characteristic polynomial X^2 + (Y-A-B)X + (A*B-A*Y-3*B*Y).",
+    "zh": "对删去末条反应的四反应网络的任意正平衡态，限制到化学计量叶片上的 2x2 雅可比矩阵的特征多项式为 X^2 + (Y-A-B)X + (A*B-A*Y-3*B*Y)。"
+  },
+  "CatalysisHopfERK.FeliuKaihnsa.Statement.net4Deleted_reduced_distinct": {
+    "en": "For the four-reaction network with its final reaction deleted, the leaf-restricted two-by-two Jacobian's characteristic polynomial can never equal X^2+1, so no imaginary pair arises on the leaf.",
+    "zh": "对删去末条反应的四反应网络，限制到叶片上的 2x2 雅可比矩阵的特征多项式永不等于 X^2+1，因此叶片上不会出现虚特征值对。"
+  },
+  "CatalysisHopfERK.FeliuKaihnsa.Statement.net4_branch": {
+    "en": "For each positive branch parameter the four-reaction network admits positive rates and a positive equilibrium in the original compatibility class, with Jacobian characteristic polynomial X times the quadratic X^2 - 2*leafReal*X + leafProduct whose real-part and product coefficients vary along the branch.",
+    "zh": "对每个正的分支参数，四反应网络在原相容类内都有正速率与正平衡态，其雅可比特征多项式为 X 乘以二次式 X^2 - 2*leafReal*X + leafProduct，其实部系数与乘积系数沿分支变化。"
+  },
+  "CatalysisHopfERK.FeliuKaihnsa.Statement.net4_channels": {
+    "en": "In the four-reaction network only the three motif reactions interact with the motif's isolated intermediate complex.",
+    "zh": "在四反应网络中，只有三条母题反应与该母题的孤立中间复合物发生作用。"
+  },
+  "CatalysisHopfERK.FeliuKaihnsa.Statement.net4_charpoly": {
+    "en": "At its designated rates and state the four-reaction network's Jacobian has characteristic polynomial X*(X^2+1), giving eigenvalues 0 and plus-or-minus i.",
+    "zh": "在其指定速率与态下，四反应网络的雅可比矩阵特征多项式为 X*(X^2+1)，对应特征值 0 与 ±i。"
+  },
+  "CatalysisHopfERK.FeliuKaihnsa.Statement.net4_conservation": {
+    "en": "For the four-reaction network the combination first-species minus second-species minus third-species of the mass-action vector field vanishes identically, giving a conserved quantity.",
+    "zh": "对四反应网络，质量作用向量场中“第一物种减第二物种减第三物种”的组合恒为零，给出一条守恒量。"
+  },
+  "CatalysisHopfERK.FeliuKaihnsa.Statement.net4_crossing": {
+    "en": "The four-reaction network admits a simple Hopf crossing.",
+    "zh": "四反应网络存在一个简单 Hopf 穿越。"
+  },
+  "CatalysisHopfERK.FeliuKaihnsa.Statement.net4_eigenvalue_data": {
+    "en": "There is a smooth reparametrization of the four-reaction branch that takes value 1 and slope -9/7 at the base point, matches the rate map near it, and along which the quadratic's real-part coefficient moves with nonzero speed -355/294, witnessing transversal crossing.",
+    "zh": "存在四反应分支的一个光滑重参数化，在基点处取值 1、斜率 -9/7，且在附近与速率映射相符；沿此参数化，二次式的实部系数以非零速度 -355/294 变动，从而见证横截穿越。"
+  },
+  "CatalysisHopfERK.FeliuKaihnsa.Statement.net4_equilibrium": {
+    "en": "The designated rate vector and concentration state form a positive equilibrium of the four-reaction network.",
+    "zh": "指定的速率向量与浓度态构成四反应网络的一个正平衡态。"
+  },
+  "CatalysisHopfERK.FeliuKaihnsa.Statement.net4_jacobian": {
+    "en": "At its designated rates and state the four-reaction network's mass-action Jacobian equals the explicit three-by-three rational matrix with rows (13/21, 47/21, 16/609), (-16/21, -11/21, 74/609), (29/21, 58/21, -2/21).",
+    "zh": "在其指定速率与态下，四反应网络的质量作用雅可比矩阵等于显式 3x3 有理矩阵，三行分别为 (13/21, 47/21, 16/609)、(-16/21, -11/21, 74/609)、(29/21, 58/21, -2/21)。"
+  },
+  "CatalysisHopfERK.FeliuKaihnsa.Statement.net4_motif": {
+    "en": "The four-reaction network contains an isolated intermediate motif at the specified intermediate species with the specified forward, return and output reactions.",
+    "zh": "四反应网络在指定中间物种处含有一个孤立中间母题，其正向、回流与输出反应均为指定的那几条。"
+  },
+  "CatalysisHopfERK.FeliuKaihnsa.Statement.net4_pair": {
+    "en": "At its designated rates and state the four-reaction network has a purely imaginary eigenvalue pair in the stoichiometric subspace.",
+    "zh": "在其指定速率与态下，四反应网络在化学计量子空间内拥有一对纯虚特征值。"
+  },
+  "CatalysisHopfERK.FeliuKaihnsa.Statement.net4_positive": {
+    "en": "The designated rate constants of the four-reaction network are all strictly positive.",
+    "zh": "四反应网络指定的各速率常数全部严格为正。"
+  },
+  "CatalysisHopfERK.FeliuKaihnsa.Statement.net4_reduced_jacobian": {
+    "en": "At its designated rates and state the four-reaction network's leaf-reduced two-by-two Jacobian equals the matrix with rows (131/203, 449/203) and (-130/203, -131/203).",
+    "zh": "在其指定速率与态下，四反应网络经叶片约化的 2x2 雅可比矩阵等于两行分别为 (131/203, 449/203) 与 (-130/203, -131/203) 的矩阵。"
+  },
+  "CatalysisHopfERK.FeliuKaihnsa.Statement.net4_witness_rate": {
+    "en": "The four-reaction rate family evaluated at parameter 1 reproduces exactly the designated rate vector.",
+    "zh": "四反应速率族在参数 1 处的取值恰好重现指定的速率向量。"
+  },
+  "CatalysisHopfERK.FeliuKaihnsa.Statement.net4_zero_not_stoich": {
+    "en": "At its designated rates and state the four-reaction network has no zero eigenvalue associated with the stoichiometric subspace.",
+    "zh": "在其指定速率与态下，四反应网络没有与化学计量子空间相关联的零特征值。"
+  },
+  "CatalysisHopfERK.FeliuKaihnsa.Statement.net5Deleted_charpoly": {
+    "en": "At any positive equilibrium of the five-reaction network with its final reaction deleted, the Jacobian's characteristic polynomial equals X^3 + (B+Y)X^2 + 3*A*B*X + 2*A*B*Y in the positive flux-over-concentration ratios A, B, Y.",
+    "zh": "对删去末条反应的五反应网络的任意正平衡态，其雅可比矩阵的特征多项式等于 X^3 + (B+Y)X^2 + 3*A*B*X + 2*A*B*Y，其中 A、B、Y 为正的通量比浓度之比。"
+  },
+  "CatalysisHopfERK.FeliuKaihnsa.Statement.net5Deleted_distinct": {
+    "en": "For the five-reaction network with its final reaction deleted, at any positive equilibrium with positive rates the Jacobian's characteristic polynomial can never equal (X+10)*(X^2+1), ruling out that imaginary pair.",
+    "zh": "对删去末条反应的五反应网络，在任何正速率下的正平衡态，其雅可比矩阵的特征多项式都不可能等于 (X+10)*(X^2+1)，从而排除该虚特征值对。"
+  },
+  "CatalysisHopfERK.FeliuKaihnsa.Statement.net5Deleted_flux": {
+    "en": "At any positive equilibrium of the five-reaction network with its final reaction deleted, the four surviving reaction fluxes stand in the ratio 2:1:1:1 relative to a common value.",
+    "zh": "对删去末条反应的五反应网络的任意正平衡态，其余四条反应的通量相对于一个公共值成 2:1:1:1 之比。"
+  },
+  "CatalysisHopfERK.FeliuKaihnsa.Statement.net5Deleted_jac": {
+    "en": "At any positive equilibrium of the five-reaction network with its final reaction deleted, the Jacobian equals the explicit matrix with rows (0, B, 0), (-3A, -B, Y), (A, B, -Y) in the positive ratios A, B, Y.",
+    "zh": "对删去末条反应的五反应网络的任意正平衡态，其雅可比矩阵等于以正比值 A、B、Y 写出的显式矩阵，三行分别为 (0, B, 0)、(-3A, -B, Y)、(A, B, -Y)。"
+  },
+  "CatalysisHopfERK.FeliuKaihnsa.Statement.net5Deleted_no_crossing": {
+    "en": "The five-reaction network with its final reaction deleted admits no simple Hopf crossing.",
+    "zh": "删去末条反应的五反应网络不存在简单 Hopf 穿越。"
+  },
+  "CatalysisHopfERK.FeliuKaihnsa.Statement.net5Deleted_no_pair": {
+    "en": "For the five-reaction network with its final reaction deleted, no positive equilibrium with positive rates has a purely imaginary eigenvalue in the stoichiometric subspace.",
+    "zh": "对删去末条反应的五反应网络，任何正速率下的正平衡态都不存在落在化学计量子空间内的纯虚特征值。"
+  },
+  "CatalysisHopfERK.FeliuKaihnsa.Statement.net5_branch_charpoly": {
+    "en": "Along the rate-and-state family parametrized by a positive m, the five-reaction network's Jacobian has characteristic polynomial X^3 + (5*(m+1)/m)X^2 + (1/m^2)X + (10/m^2).",
+    "zh": "沿由正参数 m 刻画的速率与态族，五反应网络的雅可比矩阵特征多项式为 X^3 + (5*(m+1)/m)X^2 + (1/m^2)X + (10/m^2)。"
+  }
+}

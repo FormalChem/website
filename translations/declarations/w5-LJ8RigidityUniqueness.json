@@ -1,0 +1,114 @@
+{
+  "LJ8RigidityUniqueness.certificate_gram_error_margin": {
+    "en": "The numerical certificate verifies that the square root of the Gram-matrix error bound plus the square root of half the reference-error bound stays below the Procrustes threshold epsilonMax, so the centered Gram matrices lie close enough for the rigidity argument.",
+    "zh": "该数值证书验证：Gram 矩阵误差上界的平方根，加上参考误差上界一半的平方根，不超过 Procrustes 阈值 epsilonMax，从而保证居中后的 Gram 矩阵足够接近，可支撑刚性论证。"
+  },
+  "LJ8RigidityUniqueness.certificate_procrustes_constants": {
+    "en": "The chosen numerical constants satisfy the inequalities the Procrustes argument needs: epsilonMax is positive and strictly below lambdaZero, the search radius radiusMax is positive, and epsilonMax squared fits within twice radiusMax squared times the spectral gap lambdaZero minus epsilonMax.",
+    "zh": "所选数值常数满足 Procrustes 论证所需的不等式：epsilonMax 为正且严格小于 lambdaZero，搜索半径 radiusMax 为正，且 epsilonMax 平方不超过两倍 radiusMax 平方乘以谱间隙 lambdaZero 减 epsilonMax。"
+  },
+  "LJ8RigidityUniqueness.certificate_reference_error_margin": {
+    "en": "The numerical certificate verifies that the square root of the distance-error bound plus the square root of the reference-error bound stays below epsilonMax times sqrt 2, converting the measured squared-distance discrepancies into a Gram-norm bound.",
+    "zh": "该数值证书验证：距离误差上界的平方根，加上参考误差上界的平方根，不超过 epsilonMax 乘以 sqrt 2，从而把测得的平方距离偏差转换为 Gram 范数界。"
+  },
+  "LJ8RigidityUniqueness.certificate_thirty_two_slice_weights": {
+    "en": "With 32 slices the quadrature weights used in the Taylor-remainder integral sum to exactly 1/2, confirming that the slicing reproduces the correct integral of the second-order term.",
+    "zh": "在 32 个切片下，用于泰勒余项积分的求积权重精确求和为 1/2，确认该切分方式正确再现了二阶项的积分。"
+  },
+  "LJ8RigidityUniqueness.distance_error_triangle": {
+    "en": "The square root of the pairwise squared-distance error between two configurations is at most the sum of each configuration's root error against a common reference set of squared distances, a triangle inequality in the Euclidean space of edge distances.",
+    "zh": "两个构型之间成对平方距离误差的平方根，不超过各自相对于同一参考平方距离集合的均方根误差之和——这是边距离欧氏空间中的三角不等式。"
+  },
+  "LJ8RigidityUniqueness.exists_orthogonal_procrustes": {
+    "en": "When the reference Gram matrix is bounded below and the two centered Gram matrices lie within ε of each other (with ε below that bound), there is an orthogonal rotation Q that aligns one configuration to the other so the cross-Gram matrix of the rotated configuration against the reference is positive semidefinite, the orthogonal Procrustes alignment.",
+    "zh": "当参考 Gram 矩阵有正下界、且两个居中 Gram 矩阵之差在小于该下界的 ε 之内时，存在一个正交旋转 Q 将一个构型对齐到另一个，使旋转后构型与参考的交叉 Gram 矩阵半正定——即正交 Procrustes 对齐。"
+  },
+  "LJ8RigidityUniqueness.frobNorm_of_gram_bounds": {
+    "en": "If a configuration's centered Gram matrix is within gramMax of the reference Gram matrix in Frobenius-squared norm and the reference configuration's own distance error is within referenceErrorSq, then the Frobenius distance between the two configurations' Gram matrices is at most epsilonMax.",
+    "zh": "若某构型居中后的 Gram 矩阵在 Frobenius 平方范数下与参考 Gram 矩阵相差不超过 gramMax，且参考构型自身的距离误差不超过 referenceErrorSq，则两构型 Gram 矩阵间的 Frobenius 距离不超过 epsilonMax。"
+  },
+  "LJ8RigidityUniqueness.frobNorm_triangle": {
+    "en": "The Frobenius norm satisfies the triangle inequality: the norm of the sum of two matrices is at most the sum of their norms.",
+    "zh": "Frobenius 范数满足三角不等式：两个矩阵之和的范数不超过各自范数之和。"
+  },
+  "LJ8RigidityUniqueness.gershgorin_posDef": {
+    "en": "A symmetric matrix that is strictly diagonally dominant, meaning each diagonal entry exceeds the sum of the absolute values of the other entries in its row, is positive definite, the Gershgorin disc criterion.",
+    "zh": "严格对角占优的对称矩阵——每个对角元都大于同行其余元素绝对值之和——是正定的，即 Gershgorin 圆盘判据。"
+  },
+  "LJ8RigidityUniqueness.gramReferenceError_eq_double_centering": {
+    "en": "The centered Gram error against a reference equals the Frobenius-squared norm of minus one half the double-centered difference between the configuration's squared-distance matrix and the reference squared-distance matrix.",
+    "zh": "相对于参考的居中 Gram 误差，等于构型平方距离矩阵与参考平方距离矩阵之差经双重居中、再乘以负二分之一所得矩阵的 Frobenius 平方范数。"
+  },
+  "LJ8RigidityUniqueness.gram_diff_eq_sym_product": {
+    "en": "The difference of two configurations' Gram matrices factors as a symmetric product: the midpoint configuration times the transpose of the displacement between them, plus the displacement times the transpose of the midpoint.",
+    "zh": "两构型 Gram 矩阵之差可分解为一个对称乘积：中点构型乘以两者位移的转置，再加上该位移乘以中点构型的转置。"
+  },
+  "LJ8RigidityUniqueness.gram_frob_le_half_dist_sq": {
+    "en": "For two centered configurations the Frobenius-squared distance between their Gram matrices is at most one quarter of the Frobenius-squared distance between their squared-distance matrices, and that quarter equals one half of the pairwise squared-distance error.",
+    "zh": "对两个居中构型，其 Gram 矩阵间的 Frobenius 平方距离至多为平方距离矩阵间 Frobenius 平方距离的四分之一，而该四分之一恰等于成对平方距离误差的二分之一。"
+  },
+  "LJ8RigidityUniqueness.gram_from_squared_distances": {
+    "en": "For a centered configuration the Gram matrix is recovered from the squared-distance matrix by double centering and multiplying by minus one half, the classical conversion from distances to inner products.",
+    "zh": "对居中构型，Gram 矩阵可由平方距离矩阵经双重居中并乘以负二分之一恢复——即由距离到内积的经典转换。"
+  },
+  "LJ8RigidityUniqueness.gram_ref_frob_le": {
+    "en": "For a centered configuration, the Frobenius-squared distance between its Gram matrix and the reference Gram matrix is at most one half of its reference distance error.",
+    "zh": "对居中构型，其 Gram 矩阵与参考 Gram 矩阵之间的 Frobenius 平方距离至多为其参考距离误差的二分之一。"
+  },
+  "LJ8RigidityUniqueness.lj8_at_most_ten_weak_edges": {
+    "en": "Any eight-particle configuration whose Lennard-Jones energy is at most the certified upper bound has at most ten weak edges, the pairs whose pair energy exceeds the weak threshold.",
+    "zh": "任何 Lennard-Jones 能量不超过给定上界的八粒子构型，其弱边——成对能量超过弱阈值的粒子对——至多有十条。"
+  },
+  "LJ8RigidityUniqueness.lj8_energy_ge_weak_edge_count": {
+    "en": "The Lennard-Jones energy of an eight-particle configuration is at least minus 28 plus three quarters times the number of its weak edges, a lower bound obtained by bounding each pair energy from below.",
+    "zh": "八粒子构型的 Lennard-Jones 能量至少为 负 28 加上四分之三乘以其弱边数目——该下界通过对每对能量取下界得到。"
+  },
+  "LJ8RigidityUniqueness.lj8_global_uniqueness_assembly": {
+    "en": "Assembling the weak-graph census, the Procrustes alignment, and the sliced-Hessian strict-minimum certificate, any global minimizer of the eight-particle Lennard-Jones energy has the same energy as the reference critical point and is congruent to it up to relabeling, translation, and rotation.",
+    "zh": "综合弱图计数、Procrustes 对齐与切片 Hessian 严格极小证书，八粒子 Lennard-Jones 能量的任意全局极小构型都与参考临界点能量相同，并在重新编号、平移与旋转意义下与其全等。"
+  },
+  "LJ8RigidityUniqueness.procrustes_configuration_gram_lower": {
+    "en": "If the reference configuration's Gram matrix has lower eigenvalue bound lam and the two configurations' Gram matrices lie within ε in Frobenius norm (with ε strictly below lam), then the other configuration's Gram matrix has lower bound lam minus ε, so the rigidity gap survives a small Gram perturbation.",
+    "zh": "若参考构型的 Gram 矩阵有最小特征值下界 lam，且两构型 Gram 矩阵在 Frobenius 范数下相差 ε（严格小于 lam），则另一构型的 Gram 矩阵有下界 lam 减 ε——即小的 Gram 扰动下刚性间隙得以保持。"
+  },
+  "LJ8RigidityUniqueness.procrustes_cross_gram_lower": {
+    "en": "Under the same bounds, if the cross-Gram matrix of the two configurations is positive semidefinite, it has lower eigenvalue bound equal to the square root of lam times lam minus ε.",
+    "zh": "在同样的界之下，若两构型的交叉 Gram 矩阵半正定，则其最小特征值下界等于 lam 乘以 lam 减 ε 的平方根。"
+  },
+  "LJ8RigidityUniqueness.procrustes_cross_gram_square_lower": {
+    "en": "Under those bounds the square of the cross-Gram matrix equals one configuration's Gram matrix sandwiched between the transpose of the reference configuration and the reference configuration, and this square has lower eigenvalue bound lam times lam minus ε.",
+    "zh": "在这些界之下，交叉 Gram 矩阵的平方等于把一个构型的 Gram 矩阵夹在参考构型的转置与参考构型之间所得的矩阵，且该平方的最小特征值下界为 lam 乘以 lam 减 ε。"
+  },
+  "LJ8RigidityUniqueness.procrustes_displacement_bound": {
+    "en": "Under the Procrustes bounds, twice lam minus ε times the squared displacement between the two configurations is at most the Frobenius-squared Gram difference, which is in turn at most ε squared; consequently, whenever ε squared fits within twice R squared times lam minus ε, the displacement's Frobenius norm is at most R.",
+    "zh": "在 Procrustes 界之下，两倍的 lam 减 ε 乘以两构型间位移的平方，不超过 Gram 差的 Frobenius 平方，而后者又不超过 ε 平方；因此只要 ε 平方不超过两倍 R 平方乘以 lam 减 ε，位移的 Frobenius 范数就不超过 R。"
+  },
+  "LJ8RigidityUniqueness.procrustes_midpoint_gram_lower": {
+    "en": "Under those bounds, with the cross-Gram matrix positive semidefinite, the Gram matrix of the midpoint configuration has lower eigenvalue bound lam minus ε, supplying the coercivity needed along the straight path between the two configurations.",
+    "zh": "在这些界之下，当交叉 Gram 矩阵半正定时，中点构型的 Gram 矩阵有最小特征值下界 lam 减 ε，从而提供两构型之间直线路径上所需的强制性。"
+  },
+  "LJ8RigidityUniqueness.procrustes_orthogonal_to_rigid_motions": {
+    "en": "When two centered configurations have a symmetric cross-Gram matrix, their displacement is a rigid slice: it is centered and its moment against the reference vanishes, so it is orthogonal to infinitesimal rotations and translations.",
+    "zh": "当两个居中构型的交叉 Gram 矩阵对称时，其位移是一个刚性切片：它居中，且相对参考的力矩为零，因而与无穷小旋转和平移正交。"
+  },
+  "LJ8RigidityUniqueness.projector_frobenius_contraction": {
+    "en": "Conjugating a matrix by a symmetric idempotent projector does not increase its Frobenius-squared norm: the Frobenius-squared norm of the projected matrix is at most that of the original.",
+    "zh": "用对称幂等投影算子对矩阵做共轭，不会增大其 Frobenius 平方范数：投影后矩阵的 Frobenius 平方范数不超过原矩阵的。"
+  },
+  "LJ8RigidityUniqueness.sliced_hessian_strict_minimum": {
+    "en": "Given a certificate that the integrated Hessian, projected onto rigid displacements and sliced along the path, is strictly diagonally dominant, the reference configuration is a strict local minimizer of the energy: any nonzero rigid displacement within the search radius strictly raises the energy.",
+    "zh": "给定一份证书，证明沿路径切分并投影到刚性位移子空间的积分 Hessian 严格对角占优，则参考构型是能量的严格局部极小点：搜索半径内任何非零刚性位移都严格增大能量。"
+  },
+  "LJ8RigidityUniqueness.sym_product_frobenius_lower": {
+    "en": "For a matrix pair whose cross product MᵀD is symmetric, the Frobenius-squared norm of the symmetric product M Dᵀ plus D Mᵀ equals twice the trace of the product of the two Gram matrices plus twice the trace of (MᵀD) squared, and it is at least twice μ times the Frobenius-squared norm of D whenever MᵀM has lower eigenvalue bound μ.",
+    "zh": "对交叉积 MᵀD 对称的矩阵对，对称乘积 M Dᵀ 加 D Mᵀ 的 Frobenius 平方范数，等于两个 Gram 矩阵乘积的迹的两倍加上 (MᵀD) 平方的迹的两倍；并且只要 MᵀM 有最小特征值下界 μ，该范数就不小于两倍 μ 乘以 D 的 Frobenius 平方范数。"
+  },
+  "LJ8RigidityUniqueness.taylor_second_order_integral_coercivity": {
+    "en": "If a function on the unit interval has first derivative zero at the start and its second derivative is bounded below on each slice by a constant, then the slice-weighted sum of those lower bounds is at most the increment of the function over the interval, a lower bound on the energy change along a path from its sliced curvature bounds.",
+    "zh": "若单位区间上某函数在起点处一阶导为零、且其二阶导在每个切片上都被一常数从下界约束，则这些下界的切片加权和不超过该函数在区间上的增量——即由分段曲率下界给出的沿路径能量变化的下界。"
+  },
+  "LJ8RigidityUniqueness.taylor_second_order_integral_remainder": {
+    "en": "The integral over the unit interval of one minus t times the second derivative of a function equals the function's value at the end minus its value at the start minus its first derivative at the start, the integral form of the second-order Taylor remainder.",
+    "zh": "单位区间上 1 减 t 乘以函数二阶导的积分，等于函数在终点的值减去在起点的值、再减去在起点的一阶导——即二阶泰勒余项的积分形式。"
+  }
+}

@@ -1,0 +1,170 @@
+{
+  "LJ2DSeparationAndWitness.lj2d_3_equilateral_witness": {
+    "en": "The explicit three-particle configuration placed at the vertices of a unit equilateral triangle is collision-free and reaches the planar Lennard-Jones energy -3, the global minimum for three particles.",
+    "zh": "将三个粒子放在单位等边三角形顶点上的显式构型无碰撞，且达到平面 Lennard-Jones 能量 -3，即三粒子的全局极小值。"
+  },
+  "LJ2DSeparationAndWitness.lj2d_3_global_min_and_unique": {
+    "en": "Any collision-free configuration of three particles has planar Lennard-Jones energy at least -3, with equality exactly when all three pairwise squared distances equal 1, a unit equilateral triangle.",
+    "zh": "任意三粒子的无碰撞构型其平面 Lennard-Jones 能量不低于 -3，且取等当且仅当三对粒子的平方距离都等于 1，即构成单位等边三角形。"
+  },
+  "LJ2DSeparationAndWitness.lj2d_4_witness_upper_bound": {
+    "en": "An explicit rational four-particle configuration is collision-free and has planar Lennard-Jones energy below -5.0734208, giving an upper bound on the four-particle global minimum.",
+    "zh": "一个显式有理坐标的四粒子构型无碰撞，其平面 Lennard-Jones 能量低于 -5.0734208，给出四粒子全局极小值的上界。"
+  },
+  "LJ2DSeparationAndWitness.lj2d_5_witness_upper_bound": {
+    "en": "An explicit rational five-particle configuration is collision-free and has planar Lennard-Jones energy below -7.1780237, bounding the five-particle global minimum from above.",
+    "zh": "一个显式有理坐标的五粒子构型无碰撞，其平面 Lennard-Jones 能量低于 -7.1780237，从上方界定五粒子全局极小值。"
+  },
+  "LJ2DSeparationAndWitness.lj2d_6_witness_upper_bound": {
+    "en": "An explicit rational six-particle configuration is collision-free and has planar Lennard-Jones energy below -9.3582743, bounding the six-particle global minimum from above.",
+    "zh": "一个显式有理坐标的六粒子构型无碰撞，其平面 Lennard-Jones 能量低于 -9.3582743，从上方界定六粒子全局极小值。"
+  },
+  "LJ2DSeparationAndWitness.lj2d_7_centered_hexagon_upper_bound": {
+    "en": "The seven-particle configuration formed by a regular hexagon of radius 0.996435 together with its center is collision-free and has planar Lennard-Jones energy below -12.5348665.",
+    "zh": "由半径 0.996435 的正六边形连同其中心构成的七粒子构型无碰撞，其平面 Lennard-Jones 能量低于 -12.5348665。"
+  },
+  "LJ2DSeparationAndWitness.lj2d_7_witness_upper_bound": {
+    "en": "An explicit rational seven-particle configuration is collision-free and has planar Lennard-Jones energy below -12.5348665, bounding the seven-particle global minimum from above.",
+    "zh": "一个显式有理坐标的七粒子构型无碰撞，其平面 Lennard-Jones 能量低于 -12.5348665，从上方界定七粒子全局极小值。"
+  },
+  "LJ2DSeparationAndWitness.lj2d_8_witness_upper_bound": {
+    "en": "An explicit rational eight-particle configuration is collision-free and has planar Lennard-Jones energy below -14.6839901, bounding the eight-particle global minimum from above.",
+    "zh": "一个显式有理坐标的八粒子构型无碰撞，其平面 Lennard-Jones 能量低于 -14.6839901，从上方界定八粒子全局极小值。"
+  },
+  "LJ2DSeparationAndWitness.lj2d_stationary_axial_force_balance": {
+    "en": "At any collision-free stationary configuration, for each pair of particles the pairwise Lennard-Jones force resolved along the line joining them equals the combined projection onto that line of the forces from all remaining particles.",
+    "zh": "在任意无碰撞的驻定构型处，对每一对粒子，沿两者连线分解的 Lennard-Jones 对力等于其余所有粒子的作用力在这条连线上的投影之和。"
+  },
+  "LJ2DSeparationAndWitness.lj2d_stationary_virial_zero": {
+    "en": "At any collision-free stationary configuration the Lennard-Jones virial, the sum over all pairs of q^-6 - q^-3 in the squared distance q, vanishes.",
+    "zh": "在任意无碰撞的驻定构型处，Lennard-Jones 位力和为零，即对所有粒子对求和的 q^-6 - q^-3（q 为平方距离）之和等于零。"
+  },
+  "LJ2DSeparationAndWitness.lj2d_sublevel_star_budget_rmin": {
+    "en": "If a planar configuration of N particles has energy at most U and every subcluster of N-1 particles has energy at least L_prev, then each individual pair potential is at most (N-1) + U - L_prev - 1.",
+    "zh": "若 N 个粒子的平面构型能量不超过 U，且每个 N-1 粒子子团的能量不低于 L_prev，则任一对粒子的势能不超过 (N-1) + U - L_prev - 1。"
+  },
+  "LJ2DSeparationAndWitness.ljEnergy_hasDerivAt_translateParticle_zero": {
+    "en": "Translating one particle of a collision-free configuration along a direction u gives the Lennard-Jones energy a derivative at zero displacement equal to the sum over the other particles of their pairwise force projected onto u.",
+    "zh": "在无碰撞构型中沿方向 u 平移单个粒子，Lennard-Jones 能量在零位移处的导数等于其余各粒子的对力在 u 上投影之和。"
+  },
+  "LJ2DSeparationAndWitness.ljPair_eliminates_short_weak": {
+    "en": "For a tolerance tau at most 1, if the squared distance exceeds the short-branch endpoint and the pair potential is at least -tau, then the pair must lie on the long branch, with q^-3 at most 1 - sqrt(1 - tau).",
+    "zh": "对不超过 1 的容差 tau，若平方距离超过短支端点且对势不小于 -tau，则该对粒子必落在长支上，即 q^-3 不超过 1 - sqrt(1 - tau)。"
+  },
+  "LJ2DSeparationAndWitness.ljPair_eq_neg_one_iff": {
+    "en": "For positive squared distance q, the Lennard-Jones pair potential equals its minimum -1 exactly when q = 1.",
+    "zh": "对正的平方距离 q，Lennard-Jones 对势取到其极小值 -1 当且仅当 q = 1。"
+  },
+  "LJ2DSeparationAndWitness.ljPair_ge_neg_one": {
+    "en": "The Lennard-Jones pair potential is bounded below by -1 for every value of the squared distance.",
+    "zh": "对任意平方距离取值，Lennard-Jones 对势都以 -1 为下界。"
+  },
+  "LJ2DSeparationAndWitness.ljPair_ge_neg_tau_iff_branches": {
+    "en": "For a tolerance tau at most 1, the pair potential is at least -tau exactly when q^-3 lies on the short branch (at least 1 + sqrt(1 - tau)) or on the long branch (at most 1 - sqrt(1 - tau)).",
+    "zh": "对不超过 1 的容差 tau，对势不小于 -tau 当且仅当 q^-3 落在短支（不小于 1 + sqrt(1 - tau)）或长支（不超过 1 - sqrt(1 - tau)）上。"
+  },
+  "LJ2DSeparationAndWitness.ljPair_strictAntiOn": {
+    "en": "As a function of the squared distance, the Lennard-Jones pair potential is strictly decreasing on the interval from 0 to 1.",
+    "zh": "作为平方距离的函数，Lennard-Jones 对势在从 0 到 1 的区间上严格递减。"
+  },
+  "LJ2DSeparationAndWitness.ljPair_strictMonoOn": {
+    "en": "As a function of the squared distance, the Lennard-Jones pair potential is strictly increasing for squared distances at least 1.",
+    "zh": "作为平方距离的函数，Lennard-Jones 对势在平方距离不小于 1 时严格递增。"
+  },
+  "LJ2DSeparationAndWitness.plane_four_points_max_sqDist_ge_two_rmin_sq": {
+    "en": "Among any four points in the plane whose pairwise squared distances are all at least a positive value a, some pair is separated by squared distance at least 2a.",
+    "zh": "平面上任意四点，若它们两两的平方距离都不小于某正数 a，则必有一对点的平方距离不小于 2a。"
+  },
+  "MorseSeparationAndTransition.exists_morse8_energy_crossover": {
+    "en": "There is a value of rho strictly between 3 and 6 at which the eight-particle Morse energies of the D2d and Cs witness configurations are equal.",
+    "zh": "存在严格介于 3 与 6 之间的 rho 值，使 D2d 与 Cs 见证构型的八粒子 Morse 能量相等。"
+  },
+  "MorseSeparationAndTransition.exp_taylor_lower_bound": {
+    "en": "For a nonnegative argument, the exponential function is at least its Taylor partial sum through degree M.",
+    "zh": "对非负自变量，指数函数不小于其截至 M 次的 Taylor 部分和。"
+  },
+  "MorseSeparationAndTransition.exp_taylor_upper_bound": {
+    "en": "For an argument between 0 and 1/2, the exponential exceeds its degree-M Taylor partial sum by at most 2 y^(M+1) / (M+1) factorial.",
+    "zh": "当自变量在 0 与 1/2 之间时，指数函数超出其 M 次 Taylor 部分和的量至多为 2 y^(M+1) 除以 (M+1) 的阶乘。"
+  },
+  "MorseSeparationAndTransition.morse4_global_min_and_unique": {
+    "en": "For positive range parameter rho, every four-particle Morse cluster has energy at least -6, with equality exactly when all pairwise distances equal 1, a unit regular tetrahedron.",
+    "zh": "对正的宽度参数 rho，任意四粒子 Morse 团簇的能量不低于 -6，且取等当且仅当所有粒子对的距离都等于 1，即构成单位正四面体。"
+  },
+  "MorseSeparationAndTransition.morse4_tetrahedron_attains": {
+    "en": "For positive range parameter rho, the explicit tetrahedral configuration taken from four alternating cube vertices with unit edge is collision-free and attains the four-particle Morse minimum -6.",
+    "zh": "对正的宽度参数 rho，取自立方体四个交替顶点、棱长为 1 的显式四面体构型无碰撞，并达到四粒子 Morse 极小值 -6。"
+  },
+  "MorseSeparationAndTransition.morse8_D2d_not_equiv_Cs": {
+    "en": "The D2d witness at rho = 3 and the Cs witness at rho = 6 are not related by any rigid motion together with particle relabeling, so they are genuinely distinct structures.",
+    "zh": "rho = 3 处的 D2d 见证构型与 rho = 6 处的 Cs 见证构型无法通过任何刚体运动加粒子重标号相互对应，故为确实不同的结构。"
+  },
+  "MorseSeparationAndTransition.morse8_rho3_D2d_lt_Cs": {
+    "en": "At rho = 3 the eight-particle Morse energy of the D2d witness is strictly lower than that of the Cs witness.",
+    "zh": "在 rho = 3 处，D2d 见证构型的八粒子 Morse 能量严格低于 Cs 见证构型。"
+  },
+  "MorseSeparationAndTransition.morse8_rho3_D2d_upper_bound": {
+    "en": "At rho = 3 the eight-particle Morse energy of the D2d witness is below -22.0428.",
+    "zh": "在 rho = 3 处，D2d 见证构型的八粒子 Morse 能量低于 -22.0428。"
+  },
+  "MorseSeparationAndTransition.morse8_rho6_Cs_lt_D2d": {
+    "en": "At rho = 6 the eight-particle Morse energy of the Cs witness is strictly lower than that of the D2d witness.",
+    "zh": "在 rho = 6 处，Cs 见证构型的八粒子 Morse 能量严格低于 D2d 见证构型。"
+  },
+  "MorseSeparationAndTransition.morse8_rho6_Cs_upper_bound": {
+    "en": "At rho = 6 the eight-particle Morse energy of the Cs witness is below -19.3273.",
+    "zh": "在 rho = 6 处，Cs 见证构型的八粒子 Morse 能量低于 -19.3273。"
+  },
+  "MorseSeparationAndTransition.morse8_structural_phase_transition": {
+    "en": "Assuming a tolerance epsilon below 1/2, if every global minimizer at rho = 3 matches the D2d witness and every global minimizer at rho = 6 matches the Cs witness in all squared distances within epsilon up to relabeling, then no global minimizer at rho = 3 is related to any global minimizer at rho = 6 by a rigid motion with relabeling.",
+    "zh": "设容差 epsilon 小于 1/2，若 rho = 3 处的每个全局极小构型都在重标号意义下使所有平方距离与 D2d 见证构型相差不超过 epsilon，且 rho = 6 处的每个全局极小构型同样地与 Cs 见证构型相差不超过 epsilon，则 rho = 3 处没有任何全局极小构型能通过刚体运动加重标号对应到 rho = 6 处的全局极小构型。"
+  },
+  "MorseSeparationAndTransition.morse8_witnesses_collisionFree": {
+    "en": "Both eight-particle witness configurations, the D2d structure at rho = 3 and the Cs structure at rho = 6, are collision-free.",
+    "zh": "两个八粒子见证构型，即 rho = 3 处的 D2d 结构与 rho = 6 处的 Cs 结构，都是无碰撞的。"
+  },
+  "MorseSeparationAndTransition.morsePair_eq_neg_one_iff": {
+    "en": "For positive range parameter rho, the Morse pair potential equals its minimum -1 exactly when the distance equals 1.",
+    "zh": "对正的宽度参数 rho，Morse 对势取到其极小值 -1 当且仅当距离等于 1。"
+  },
+  "MorseSeparationAndTransition.morsePair_ge_neg_one": {
+    "en": "The Morse pair potential is bounded below by -1 at every distance.",
+    "zh": "对任意距离，Morse 对势都以 -1 为下界。"
+  },
+  "MorseSeparationAndTransition.morsePair_strictAntiOn": {
+    "en": "For positive range parameter rho, the Morse pair potential is strictly decreasing in the distance on the interval from 0 to 1.",
+    "zh": "对正的宽度参数 rho，Morse 对势作为距离的函数在从 0 到 1 的区间上严格递减。"
+  },
+  "MorseSeparationAndTransition.morsePair_strictMonoOn": {
+    "en": "For positive range parameter rho, the Morse pair potential is strictly increasing in the distance for distances at least 1.",
+    "zh": "对正的宽度参数 rho，Morse 对势作为距离的函数在距离不小于 1 时严格递增。"
+  },
+  "MorseSeparationAndTransition.morseU_sq_hasDerivAt": {
+    "en": "For positive squared distance q, the Morse exponential factor morseU viewed as a function of squared distance is differentiable, with first derivative given by the chain rule through the square root.",
+    "zh": "对正的平方距离 q，将 Morse 指数因子 morseU 视为平方距离的函数时可微，其一阶导数由经过平方根的链式法则给出。"
+  },
+  "MorseSeparationAndTransition.morseU_sq_second_deriv": {
+    "en": "For positive squared distance q, the second derivative of the Morse exponential factor morseU as a function of squared distance equals the stated explicit expression.",
+    "zh": "对正的平方距离 q，Morse 指数因子 morseU 作为平方距离函数的二阶导数等于所给的显式表达式。"
+  },
+  "MorseSeparationAndTransition.morseU_sq_second_deriv_pos": {
+    "en": "For positive range parameter rho and positive squared distance q, the second derivative of the Morse exponential factor as a function of squared distance is strictly positive.",
+    "zh": "对正的宽度参数 rho 与正的平方距离 q，Morse 指数因子作为平方距离函数的二阶导数严格为正。"
+  },
+  "MorseSeparationAndTransition.morseU_sq_strictConvexOn": {
+    "en": "For positive range parameter rho, the Morse exponential factor as a function of squared distance is strictly convex over the positive reals.",
+    "zh": "对正的宽度参数 rho，Morse 指数因子作为平方距离的函数在正实数上严格凸。"
+  },
+  "MorseSeparationAndTransition.morse_stationary_axial_force_balance": {
+    "en": "For positive range parameter rho, at any collision-free stationary configuration and for each pair of particles, the pairwise Morse force along their connecting axis is balanced by the projections onto that axis of the forces from all other particles.",
+    "zh": "对正的宽度参数 rho，在任意无碰撞的驻定构型处，对每一对粒子，沿两者连线的 Morse 对力被其余所有粒子作用力在该连线上的投影所平衡。"
+  },
+  "MorseSeparationAndTransition.morse_stationary_virial_zero": {
+    "en": "For positive range parameter rho, at any collision-free stationary configuration the Morse virial, the sum over all pairs of the distance times morseU^2 - morseU, vanishes.",
+    "zh": "对正的宽度参数 rho，在任意无碰撞的驻定构型处，Morse 位力和为零，即对所有粒子对求和的 距离乘以 morseU^2 - morseU 之和等于零。"
+  },
+  "MorseSeparationAndTransition.morse_sublevel_star_budget_rmin": {
+    "en": "If an N-particle Morse cluster has energy at most U and the energy retained after removing particle i is at least Lprev, then the pair potential between i and any other particle j is at most N - 1 + U - Lprev - 1.",
+    "zh": "若 N 粒子 Morse 团簇的能量不超过 U，且去掉粒子 i 后保留的能量不低于 Lprev，则 i 与任意另一粒子 j 之间的对势不超过 N - 1 + U - Lprev - 1。"
+  }
+}

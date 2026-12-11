@@ -1,0 +1,114 @@
+{
+  "MullerQ2ShellMechanism.centrifugal_comparison": {
+    "en": "For any nonzero principal shell and an angular momentum l large enough that l(l+1) is at least twice nmax^2, one quarter of the centrifugal energy l(l+1)/(4r^2) stays below the full effective hydrogenic radial potential (centrifugal term minus nuclear attraction plus shell energy) at every positive radius.",
+    "zh": "对任意非空主壳层，只要角动量 l 大到 l(l+1) 不小于 nmax^2 的两倍，则在所有正半径处，四分之一的离心能 l(l+1)/(4r^2) 都不超过完整的有效氢原子径向势（离心项减核吸引再加壳层能）。"
+  },
+  "MullerQ2ShellMechanism.high_l_sum_bound": {
+    "en": "The tail sum of inverse fourth powers 1/l^4 over all angular momenta strictly above L is at most 1/(3 L^3), whatever the upper cutoff, provided L is at least one.",
+    "zh": "只要 L 不小于 1，无论上界取到何处，所有严格大于 L 的角动量上的倒四次方之和 1/l^4 都不超过 1/(3 L^3)。"
+  },
+  "MullerQ2ShellMechanism.high_l_telescoping": {
+    "en": "A finite sum of inverse fourth powers 1/l^4 over angular momenta from L+1 up to N is bounded by the telescoping difference of inverse cubes 1/(3 L^3) minus 1/(3 N^3) at the two endpoints.",
+    "zh": "从 L+1 到 N 的角动量上倒四次方 1/l^4 的有限求和，被两端倒三次方的裂项差 1/(3 L^3) 减 1/(3 N^3) 所界定。"
+  },
+  "MullerQ2ShellMechanism.hydrogenic_slater_condon_table": {
+    "en": "The direct and exchange Slater-Condon radial integrals among the hydrogenic 1s, 2s and 2p orbitals at nuclear charge one take the listed exact rational values across their angularly allowed multipole channels.",
+    "zh": "在核电荷为一的氢原子 1s、2s、2p 轨道之间，各角向允许的多极通道下的直接型与交换型 Slater-Condon 径向积分取所列的精确有理数值。"
+  },
+  "MullerQ2ShellMechanism.li_fci_energy_exact": {
+    "en": "The full-CI ground-state energy of the one-valence-electron lithium model, the lower of its two levels, equals exactly 5965/5832 in the scaled hydrogenic units.",
+    "zh": "单价电子锂模型的 full CI 基态能量，即其两条能级中较低的一条，在标度氢原子单位下恰为 5965/5832。"
+  },
+  "MullerQ2ShellMechanism.li_fci_ground_energy": {
+    "en": "The lower lithium level is attained by a basis vector and is the least value of every normalized Rayleigh quotient of the active-space Hamiltonian, so it is genuinely the full-CI ground-state energy.",
+    "zh": "较低的锂能级由某个基向量达到，且是活性空间哈密顿量在所有归一化 Rayleigh 商中的最小值，故它确为 full CI 基态能量。"
+  },
+  "MullerQ2ShellMechanism.li_fci_hamiltonian_diagonal": {
+    "en": "In the one-valence-electron lithium active space the full-CI Hamiltonian is diagonal, because the frozen-core contraction conserves spin and angular orthogonality removes the off-diagonal spatial couplings, with 2s-type spin orbitals carrying the 2s level and 2p-type carrying the 2p level.",
+    "zh": "在单价电子锂活性空间中，full CI 哈密顿量为对角阵：冻芯收缩守恒自旋、角向正交性消去了非对角空间耦合，2s 型自旋轨道携带 2s 能级、2p 型携带 2p 能级。"
+  },
+  "MullerQ2ShellMechanism.li_fci_levels_exact": {
+    "en": "The two lithium full-CI levels, for the valence electron occupying 2s and occupying 2p over the filled 1s core, equal exactly 5965/5832 and 57397/52488 respectively.",
+    "zh": "价电子在填满的 1s 芯上分别占据 2s 与 2p 时，两条锂 full CI 能级恰为 5965/5832 与 57397/52488。"
+  },
+  "MullerQ2ShellMechanism.li_muller_strictly_below_fci": {
+    "en": "At the admissible rational occupations 2s = 1/3 and 2p = 1/18, which satisfy the one-electron normalization 2x + 6y = 1, the first-order Muller energy is at most 69746161/70543872 and lies strictly below the full-CI ground-state energy, exhibiting Muller falling below full CI.",
+    "zh": "在满足单电子归一约束 2x + 6y = 1 的可行有理占据 2s = 1/3、2p = 1/18 处，一阶 Muller 能量不超过 69746161/70543872，且严格低于 full CI 基态能量，由此给出 Muller 低于 full CI 的实例。"
+  },
+  "MullerQ2ShellMechanism.monopole_gap_pos_of_two_le": {
+    "en": "With at least two spatial orbitals and positive gap and coupling, the optimized monopole Muller energy lies strictly above the monopole MP2 energy.",
+    "zh": "在至少两个空间轨道、且能隙与耦合均为正时，优化后的单极 Muller 能量严格高于单极 MP2 能量。"
+  },
+  "MullerQ2ShellMechanism.monopole_gap_zero_at_K1": {
+    "en": "With a single spatial orbital the optimized monopole Muller energy and the monopole MP2 energy coincide, so the gap vanishes.",
+    "zh": "当只有一个空间轨道时，优化后的单极 Muller 能量与单极 MP2 能量相等，能隙为零。"
+  },
+  "MullerQ2ShellMechanism.monopole_mp2_ratio": {
+    "en": "For at least one spatial orbital and positive gap and coupling, the ratio of the monopole MP2 energy to the optimized monopole Muller energy equals 2K - 1, where K is the number of spatial orbitals.",
+    "zh": "在至少一个空间轨道、且能隙与耦合均为正时，单极 MP2 能量与优化后单极 Muller 能量之比等于 2K - 1，其中 K 为空间轨道数。"
+  },
+  "MullerQ2ShellMechanism.monopole_muller_minus_mp2": {
+    "en": "The optimized monopole Muller energy exceeds the monopole MP2 energy by exactly K(K-1)F0^2/Δ, for a positive gap Δ.",
+    "zh": "在能隙 Δ 为正时，优化后的单极 Muller 能量恰好比单极 MP2 能量高出 K(K-1)F0^2/Δ。"
+  },
+  "MullerQ2ShellMechanism.mp2Monopole_eq": {
+    "en": "The closed-shell MP2 doubles sum with the monopole exchange subtracted on each diagonal pair evaluates in closed form to -K(2K-1)F0^2/(2Δ).",
+    "zh": "在每个对角对上减去单极交换后的闭壳层 MP2 双激发求和，其闭式结果为 -K(2K-1)F0^2/(2Δ)。"
+  },
+  "MullerQ2ShellMechanism.mullerMonopoleOpt_eq": {
+    "en": "Evaluated at the constant stationary amplitude F0/(2Δ), the Muller monopole functional takes the value -K F0^2/(2Δ), for a positive gap Δ.",
+    "zh": "在能隙 Δ 为正时，Muller 单极泛函在恒定驻点幅度 F0/(2Δ) 处取值 -K F0^2/(2Δ)。"
+  },
+  "MullerQ2ShellMechanism.mullerMonopole_lower": {
+    "en": "For every choice of monopole amplitudes, the Muller monopole functional is at least -K F0^2/(2Δ), for a positive gap Δ.",
+    "zh": "在能隙 Δ 为正时，对任意单极幅度，Muller 单极泛函都不小于 -K F0^2/(2Δ)。"
+  },
+  "MullerQ2ShellMechanism.mullerMonopole_minimum": {
+    "en": "For a positive gap and positive coupling, the stationary amplitude F0/(2Δ) is positive, and the optimized value -K F0^2/(2Δ) is the global minimum of the Muller monopole functional over all amplitude choices.",
+    "zh": "在能隙与耦合均为正时，驻点幅度 F0/(2Δ) 为正，且优化值 -K F0^2/(2Δ) 是 Muller 单极泛函在所有幅度取值上的全局最小值。"
+  },
+  "MullerQ2ShellMechanism.mullerMonopole_square": {
+    "en": "The Muller monopole functional equals its minimum -K F0^2/(2Δ) plus a sum of nonnegative squared deviations 2Δ(t_m - F0/(2Δ))^2 of each amplitude from the stationary value, the completed-square form.",
+    "zh": "Muller 单极泛函等于其最小值 -K F0^2/(2Δ) 再加上各幅度相对驻点的非负平方偏差之和 2Δ(t_m - F0/(2Δ))^2，即配方形式。"
+  },
+  "MullerQ2ShellMechanism.mullerN2Core_eq": {
+    "en": "The first-order Muller energy of a filled 1s core with per-spin-orbital 2s occupation x and 2p occupation y evaluates to the explicit closed form 5/8 + 77/256 x^2 + 249/128 xy + 837/256 y^2 + 28579/41472 x + 93859/41472 y - 45/256 sqrt(xy) - 32/729 sqrt(x) - 224/2187 sqrt(y).",
+    "zh": "填满的 1s 芯、每自旋轨道 2s 占据为 x 且 2p 占据为 y 时的一阶 Muller 能量，其闭式结果为 5/8 + 77/256 x^2 + 249/128 xy + 837/256 y^2 + 28579/41472 x + 93859/41472 y - 45/256 sqrt(xy) - 32/729 sqrt(x) - 224/2187 sqrt(y)。"
+  },
+  "MullerQ2ShellMechanism.neon_closed_shell_agrees": {
+    "en": "The spin-summed Coulomb expectation of the filled neon 1s^2 2s^2 2p^6 determinant equals the Muller core energy evaluated at full occupations x = y = 1.",
+    "zh": "填满的氖 1s^2 2s^2 2p^6 行列式的自旋求和 Coulomb 期望值，等于 Muller 芯能量在满占据 x = y = 1 处的取值。"
+  },
+  "MullerQ2ShellMechanism.neon_first_order_energy_exact": {
+    "en": "The first-order Coulomb interaction energy of the closed-shell neon determinant equals exactly 2455271/279936.",
+    "zh": "闭壳层氖行列式的一阶 Coulomb 相互作用能恰为 2455271/279936。"
+  },
+  "MullerQ2ShellMechanism.neon_zeroth_order_energy_exact": {
+    "en": "The hydrogenic zeroth-order orbital energies of neon, two 1s electrons at -1/2 together with two 2s and six 2p electrons at -1/8, sum to exactly -2.",
+    "zh": "氖的氢原子零阶轨道能量，即两个能量为 -1/2 的 1s 电子连同两个 2s 与六个 2p 的 -1/8 电子，总和恰为 -2。"
+  },
+  "MullerQ2ShellMechanism.resolvent_identity": {
+    "en": "For a self-adjoint operator whose exact solution satisfies L T_exact = K, the exact energy equals the trial functional 2<K,T0> - <T0, L T0> plus the residual cross term <R, T_exact - T0>, and the error vector maps under the operator to the residual R = K - L T0.",
+    "zh": "对精确解满足 L T_exact = K 的自伴算子，精确能量等于试探泛函 2<K,T0> - <T0, L T0> 加上残差交叉项 <R, T_exact - T0>，且误差向量经该算子映为残差 R = K - L T0。"
+  },
+  "MullerQ2ShellMechanism.resolvent_muller_lower": {
+    "en": "Multiplying the residual energy bound by the negative shell weight -(2l+1) turns it into a lower bound: -(2l+1) times the trial-plus-residual estimate is at most -(2l+1) times the exact energy.",
+    "zh": "将残差能量上界乘以负的壳层权重 -(2l+1) 后翻转为下界：-(2l+1) 乘以试探加残差估计不超过 -(2l+1) 乘以精确能量。"
+  },
+  "MullerQ2ShellMechanism.resolvent_residual_upper": {
+    "en": "For a self-adjoint operator that is coercive with constant 2Δ, the exact energy is bounded above, for any trial vector, by the trial functional 2<K,T0> - <T0, L T0> plus the squared residual norm divided by 2Δ.",
+    "zh": "对以常数 2Δ 强制的自伴算子，对任意试探向量，精确能量都被试探泛函 2<K,T0> - <T0, L T0> 加上残差范数平方除以 2Δ 所上界。"
+  },
+  "MullerQ2ShellMechanism.sylvester_equation": {
+    "en": "With a positive diagonal of rates, the matrix whose entries are K_ab/(d_a + d_b) solves the Sylvester equation D X + X D = K, where D is the diagonal matrix of those rates.",
+    "zh": "在速率对角元全为正时，以 K_ab/(d_a + d_b) 为元素的矩阵满足 Sylvester 方程 D X + X D = K，其中 D 为该速率的对角矩阵。"
+  },
+  "MullerQ2ShellMechanism.sylvester_minimum": {
+    "en": "With positive rates, the Sylvester quadratic energy is minimized by that solution, attaining the minimum value -∑ K_ab^2/(d_a + d_b), and no matrix gives a smaller value.",
+    "zh": "在速率全为正时，Sylvester 二次能量在该解处取最小值 -∑ K_ab^2/(d_a + d_b)，没有任何矩阵能给出更小的值。"
+  },
+  "MullerQ2ShellMechanism.sylvester_posSemidef": {
+    "en": "With positive rates, if the source matrix is positive semidefinite then the Sylvester solution with entries K_ab/(d_a + d_b) is also positive semidefinite, its quadratic form being the time integral of the source quadratic form.",
+    "zh": "在速率全为正时，若源矩阵半正定，则以 K_ab/(d_a + d_b) 为元素的 Sylvester 解也半正定，其二次型为源二次型关于时间的积分。"
+  }
+}

@@ -1,0 +1,174 @@
+{
+  "MullerQ2NeonContinuum.NeonContinuumModel.exact_upper": {
+    "en": "For every nuclear charge Z above the model's fixed minimum, the exact ten-electron ground-state energy, taken as the infimum of the Z-scaled Rayleigh quotient, is at or below the common core baseline plus the Z-independent exact upper offset and a residual that shrinks like 1/Z, as witnessed by the normalized Hylleraas trial.",
+    "zh": "对任意高于模型固定下限的核电荷 Z，精确十电子基态能量（取为 Z 标度 Rayleigh 商的下确界）不超过公共核基线加上与 Z 无关的精确上偏移，再加一个随 1/Z 衰减的余项，并由归一化 Hylleraas 试探态给出见证。"
+  },
+  "MullerQ2NeonContinuum.NeonContinuumModel.muller_lower": {
+    "en": "For every nuclear charge Z above the fixed minimum, the infimum energy of the q=2 Muller functional is at least the common core baseline plus the Z-independent lower offset, minus a residual that shrinks like 1/Z.",
+    "zh": "对任意高于固定下限的核电荷 Z，q=2 Muller 泛函能量的下确界不小于公共核基线加上与 Z 无关的下偏移，再减去一个随 1/Z 衰减的余项。"
+  },
+  "MullerQ2NeonContinuum.angular_tail_constant": {
+    "en": "The analytic high-angular-channel tail bound equals the stated closed-form rational value built from the Hardy constant and the starting channel l=101.",
+    "zh": "高角动量通道的解析尾部上界等于由 Hardy 常数与起始通道 l=101 构成的给定闭式有理值。"
+  },
+  "MullerQ2NeonContinuum.angular_tail_sum": {
+    "en": "Summed over all high angular channels l = j+101, the per-channel integrated Hardy contributions converge to at most the certificate's rational tail constant, the bound coming from telescoping an x^-4 majorant starting at l = 100.",
+    "zh": "对所有高角动量通道 l = j+101 求和，各通道积分后的 Hardy 贡献收敛到至多证书中的有理尾部常数，该上界由从 l=100 起对 x^-4 优函数作裂项求和给出。"
+  },
+  "MullerQ2NeonContinuum.core_coulomb": {
+    "en": "Translated Hardy on the fixed rank-five neon core gives that the core Coulomb potential is at most 7, the exchange operator is at most its Hilbert-Schmidt norm, and that norm is at most 3.",
+    "zh": "对固定秩五氖核施加平移 Hardy 不等式，给出核 Coulomb 势至多为 7，交换算符至多等于其 Hilbert-Schmidt 范数，且该范数至多为 3。"
+  },
+  "MullerQ2NeonContinuum.exact_trial_certificate": {
+    "en": "For the recorded finite Hylleraas trial, its functional value meets the Z-independent exact upper offset, its total pair interaction is at most 189 times the squared norm plus 18 times the one-body cost, and the resulting normalized error stays within the certified exact constant.",
+    "zh": "对所记录的有限 Hylleraas 试探态，其泛函值满足与 Z 无关的精确上偏移，总成对相互作用至多为 189 倍平方范数加 18 倍单体代价，由此得到的归一化误差不超过认证的精确常数。"
+  },
+  "MullerQ2NeonContinuum.exact_trial_interaction_bound": {
+    "en": "Given the shifted kinetic-cost relation and a pair energy bounded by 45n + (9/2)T, the total kinetic energy satisfies (9/2)T <= 18d + 144n and the pair interaction is at most 189n + 18d.",
+    "zh": "在平移后的动能—代价关系以及成对能量受 45n + (9/2)T 控制的条件下，总动能满足 (9/2)T <= 18d + 144n，且成对相互作用至多为 189n + 18d。"
+  },
+  "MullerQ2NeonContinuum.exact_trial_rayleigh_upper": {
+    "en": "For charge Z above the fixed minimum, the normalized ten-electron trial energy, written as the common core baseline plus its first-order offset, is at most the baseline plus the exact upper offset and a 1/Z residual.",
+    "zh": "对高于固定下限的核电荷 Z，归一化十电子试探态能量（写成公共核基线加其一阶偏移）至多为基线加精确上偏移再加一个 1/Z 余项。"
+  },
+  "MullerQ2NeonContinuum.exchange_monotonicity": {
+    "en": "With nonnegative pairwise Coulomb weights and occupation amplitudes that are nonnegative and bounded above by their rounded values, the total Coulomb exchange sum can only increase under the rounding.",
+    "zh": "在成对 Coulomb 权重非负、占据幅度非负且不超过其取整值的前提下，总 Coulomb 交换求和在取整后只会增大。"
+  },
+  "MullerQ2NeonContinuum.finite_charge_cutoff": {
+    "en": "The integer threshold charge is exactly the ceiling at which half the certified coefficient gap first outweighs the combined Muller and exact 1/Z error constants: the gap times the threshold exceeds their sum, while the gap times one less does not.",
+    "zh": "整数阈值核电荷恰为使认证系数间隙的一半首次压过 Muller 与精确两侧 1/Z 误差常数之和的上取整：间隙乘阈值超过二者之和，而间隙乘以阈值减一则不超过。"
+  },
+  "MullerQ2NeonContinuum.localization_norms": {
+    "en": "The trace norm of the density difference is at most 4*sqrt(5e) and hence at most 36*sqrt(delta), while the localized orbital's Hilbert-Schmidt norm is at most 6*sqrt(delta) and its gradient at most 16*sqrt(delta), in terms of the kinetic excess e and the localization penalty delta.",
+    "zh": "密度差的迹范数至多为 4*sqrt(5e)，从而至多为 36*sqrt(delta)；定域化轨道的 Hilbert-Schmidt 范数至多为 6*sqrt(delta)，其梯度至多为 16*sqrt(delta)，这里 e 为动能余量、delta 为定域化惩罚。"
+  },
+  "MullerQ2NeonContinuum.localized_quadratic_loss": {
+    "en": "In the finite-charge regime where t is at most one millionth, the quadratic localization bound on the penalty delta collapses to the linear estimates delta <= 2t and delta^2 <= 2t*delta.",
+    "zh": "在 t 至多为百万分之一的有限电荷区域，关于定域化惩罚 delta 的二次上界收缩为线性估计 delta <= 2t 以及 delta^2 <= 2t*delta。"
+  },
+  "MullerQ2NeonContinuum.localized_spectral_cut": {
+    "en": "In the same finite-charge regime, the quadratic localization bound forces the kinetic excess e below 1/8 and the half-occupation operator norm below 1/2, which later fixes the angular multiplicities.",
+    "zh": "在同一有限电荷区域，二次定域化上界迫使动能余量 e 小于 1/8、半占据算符范数小于 1/2，从而随后确定角动量多重度。"
+  },
+  "MullerQ2NeonContinuum.loss_constants": {
+    "en": "Checks that the four loss-budget constants equal their stated integer combinations, that the virtual and singles losses together stay within the total loss multiplier, and that the Muller localization error constant factors as that multiplier times the localization coefficient.",
+    "zh": "核验四个损耗预算常数等于其给定的整数组合，虚态与单激发损耗之和不超过总损耗倍数，且 Muller 定域化误差常数恰等于该倍数乘以定域化系数。"
+  },
+  "MullerQ2NeonContinuum.muller_angular_tail": {
+    "en": "For the Sturmian certificate data, the high-angular tail magnitude is at most its closed-form analytic value, and the combined middle-plus-tail magnitude is at most the finite plus analytic angular upper bounds.",
+    "zh": "对 Sturmian 证书数据，高角动量尾部量至多为其闭式解析值，而中段加尾部的合计量至多为有限段角动量上界与解析角动量上界之和。"
+  },
+  "MullerQ2NeonContinuum.muller_lower_scaled": {
+    "en": "Combining the signed singles and virtual square-completion estimates with the Z-independent offset lower bound gives, in the charge-one coordinate t, the Muller energy lower bound equal to the charge-one core energy plus t^2 times the lower offset, minus a localization error of order t^3.",
+    "zh": "将带符号的单激发与虚态配方估计同与 Z 无关的下偏移结合，在电荷一坐标 t 下给出 Muller 能量下界：电荷一核能量加 t^2 乘下偏移，再减去一个 t^3 量级的定域化误差。"
+  },
+  "MullerQ2NeonContinuum.muller_q2_neon_continuum_asymptotic": {
+    "en": "There is a threshold charge beyond which, for every integer nuclear charge at or above it, the exact ten-electron ground-state energy lies strictly below the q=2 Muller energy.",
+    "zh": "存在一个阈值核电荷，超过该阈值后，对每个不小于它的整数核电荷，精确十电子基态能量都严格低于 q=2 Muller 能量。"
+  },
+  "MullerQ2NeonContinuum.muller_q2_neon_continuum_disproof": {
+    "en": "For any real nuclear charge at or above the certified threshold, the Muller energy exceeds the exact ground-state energy by at least the certified gap, and by more than 6484/1000000, so the exact energy is strictly lower and the q=2 Muller functional overestimates the neon ten-electron energy.",
+    "zh": "对任意不小于认证阈值的实核电荷，Muller 能量至少高出精确基态能量一个认证间隙，且超过 6484/1000000，故精确能量严格更低，q=2 Muller 泛函高估了氖的十电子能量。"
+  },
+  "MullerQ2NeonContinuum.muller_q2_neon_continuum_disproof_nat": {
+    "en": "The same strict separation and certified gap between the Muller and exact energies, stated for integer nuclear charges at or above the threshold.",
+    "zh": "同一关于 Muller 能量与精确能量之间的严格分离与认证间隙，针对不小于阈值的整数核电荷给出。"
+  },
+  "MullerQ2NeonContinuum.muller_sturmian_offsets": {
+    "en": "From the Sturmian interval certificate, the doubles magnitude is at least the recorded Muller doubles lower bound, and the singles minus that magnitude is at least the Z-independent Muller lower offset.",
+    "zh": "由 Sturmian 区间证书，双激发量不小于所记录的 Muller 双激发下界，而单激发减去该量不小于与 Z 无关的 Muller 下偏移。"
+  },
+  "MullerQ2NeonContinuum.neon_continuum_model_nonvacuous": {
+    "en": "For every charge above the fixed minimum there exists a concrete real-scalar realization of the continuum interface, so the model's hypotheses are not vacuously satisfiable.",
+    "zh": "对任意高于固定下限的核电荷，连续谱接口都存在一个具体的实标量实现，故模型的假设并非空洞可满足。"
+  },
+  "MullerQ2NeonContinuum.normalized_offset_upper": {
+    "en": "For t in [0,1] with nonnegative squared norm n, nonnegative one-body coefficient e1 and a nonnegative upper bound on the interaction w, the normalized first-order correction (A + t(w - e1*n))/(1 + t^2*n) is at most A + t(bound + |A|*n).",
+    "zh": "当 t 属于 [0,1]、平方范数 n 非负、单体系数 e1 非负且相互作用 w 有非负上界 bound 时，归一化的一阶修正 (A + t(w - e1*n))/(1 + t^2*n) 至多为 A + t(bound + |A|*n)。"
+  },
+  "MullerQ2NeonContinuum.offset_constants": {
+    "en": "Checks the Z-independent offset endpoints: the Muller singles-plus-doubles lower offset and the exact singles-plus-doubles upper offset, that the former exceeds the latter by the certified coefficient gap, that the gap certificate is half that gap, and that it is strictly positive.",
+    "zh": "核验与 Z 无关的偏移端点：Muller 单加双激发下偏移与精确单加双激发上偏移，前者比后者高出认证系数间隙，间隙证书为该间隙之半，且严格为正。"
+  },
+  "MullerQ2NeonContinuum.prelocalization": {
+    "en": "Expanding the energy at the filled determinant, if the trial energy does not exceed the reference then twice the localization penalty delta is bounded by t times a linear-plus-quadratic function of sqrt(delta), with the spin-two direct and exchange coefficients four and two.",
+    "zh": "在填满的行列式处展开能量，若试探能量不超过参考值，则两倍定域化惩罚 delta 受 t 乘以 sqrt(delta) 的线性加二次函数所控，其中自旋二的直接与交换系数分别为四和二。"
+  },
+  "MullerQ2NeonContinuum.prelocalization_quadratic": {
+    "en": "When t is positive and at most one millionth, the inequality from the filled-determinant expansion yields sqrt(delta) <= 1100*t and hence delta at most the localization coefficient times t^2.",
+    "zh": "当 t 为正且至多百万分之一时，填满行列式展开所得不等式给出 sqrt(delta) <= 1100*t，从而 delta 不超过定域化系数乘 t^2。"
+  },
+  "MullerQ2NeonContinuum.rounding": {
+    "en": "A Ky Fan trace bound together with the lower occupation of the rounded block gives that the occupation defect, the compressed cost, the rounded kinetic excess and the virtual-block kinetic form are at most 15, 2, 30 and 113 times the localization penalty delta.",
+    "zh": "Ky Fan 迹上界连同取整块的占据下界给出：占据亏损、压缩代价、取整动能余量以及虚态块动能形式分别至多为定域化惩罚 delta 的 15、2、30 和 113 倍。"
+  },
+  "MullerQ2NeonContinuum.rounding_angular_multiplicities": {
+    "en": "When the half-occupation operator norm is below 1/2, the forward and backward rank inequalities of the two injective sector compressions force the angular multiplicities to equal the neon core counts: two for l=0 and one for l=1.",
+    "zh": "当半占据算符范数小于 1/2 时，两个单射扇区压缩的正反秩不等式迫使角动量多重度等于氖核计数：l=0 为二、l=1 为一。"
+  },
+  "MullerQ2NeonContinuum.rounding_norms": {
+    "en": "In the finite-charge regime the rounded density difference, its gradient and the two auxiliary orbital norms are at most 8, 19, 4 and 8 times sqrt(delta), and the occupied gradient is strictly below 3.",
+    "zh": "在有限电荷区域，取整后的密度差、其梯度以及两个辅助轨道范数分别至多为 sqrt(delta) 的 8、19、4 和 8 倍，占据梯度严格小于 3。"
+  },
+  "MullerQ2NeonContinuum.shifted_kinetic_form": {
+    "en": "An algebraic shift: from kinetic/4 - trace <= energy it follows that kinetic/4 - (7/8)*trace <= energy - (-1/8)*trace, moving the hydrogenic core eigenvalue -1/8 out of the trace term.",
+    "zh": "一个代数平移：由 kinetic/4 - trace <= energy 可得 kinetic/4 - (7/8)*trace <= energy - (-1/8)*trace，即把类氢核本征值 -1/8 从迹项中移出。"
+  },
+  "MullerQ2NeonContinuum.shifted_ten_electron_form": {
+    "en": "Summing the ten one-body Hardy bounds, the relation T/4 - 10n <= h0 shifts to T/4 - 8n <= h0 + 2n after subtracting the hydrogenic -2 per electron.",
+    "zh": "对十个单体 Hardy 上界求和，关系 T/4 - 10n <= h0 在每电子减去类氢的 -2 后平移为 T/4 - 8n <= h0 + 2n。"
+  },
+  "MullerQ2NeonContinuum.singles_projection": {
+    "en": "Pairing the two positive square remainders with the positive forms on the virtual and occupied blocks, the singles excitation cost is at most the rounded cost.",
+    "zh": "将两个正的平方余项与虚态块、占据块上的正形式配对，单激发代价至多为取整代价。"
+  },
+  "MullerQ2NeonContinuum.singles_projection_identity": {
+    "en": "Both block excesses are exact squares: Q R Q minus (QRP)(PRQ) equals (QRQ) squared, and P(1-R)P minus (PRQ)(QRP) equals (P(1-R)P) squared, using idempotent projections and the complementary projection I-R on the occupied block.",
+    "zh": "两个块的超出量都是精确平方：Q R Q 减 (QRP)(PRQ) 等于 (QRQ) 的平方，P(1-R)P 减 (PRQ)(QRP) 等于 (P(1-R)P) 的平方，其中用到幂等投影以及占据块上的互补投影 I-R。"
+  },
+  "MullerQ2NeonContinuum.singles_remainder": {
+    "en": "The singles Fock-diagonal term satisfies -2*fockDiagonal <= 2040*delta and the quadratic exchange is at most 304*delta, so the total singles remainder is absorbed into the singles loss times t*delta.",
+    "zh": "单激发 Fock 对角项满足 -2*fockDiagonal <= 2040*delta，二次交换项至多为 304*delta，故单激发总余项被吸收进单激发损耗乘 t*delta。"
+  },
+  "MullerQ2NeonContinuum.singles_square_completion": {
+    "en": "For a symmetric positive-semidefinite form with quadratic value yCost, source force and response giving -2 times the response energy equal to s, the completion of squares yields t^2*s <= 2*yCost + 4t*force.",
+    "zh": "对一个对称半正定形式，其二次值为 yCost、源项为 force、响应能量满足 -2 倍响应等于 s，配方给出 t^2*s <= 2*yCost + 4t*force。"
+  },
+  "MullerQ2NeonContinuum.spectral_gap": {
+    "en": "With nonnegative kinetic excess e and core hole cost, a virtual block whose cost is at least the hydrogenic gap (-1/18 minus -1/8) times e, and delta the sum of virtual and core costs, the penalty delta is nonnegative and e is at most 15*delta.",
+    "zh": "当动能余量 e 与核空穴代价非负、虚态块代价不小于类氢间隙（-1/18 减 -1/8）乘 e、且 delta 为虚态与核代价之和时，惩罚 delta 非负且 e 至多为 15*delta。"
+  },
+  "MullerQ2NeonContinuum.ten_electron_pair_bound": {
+    "en": "With a vanishing diagonal and each pair bounded by n plus the average of the two electrons' kinetic energies, the total ten-electron pair Coulomb energy, summed over ordered pairs and halved, is at most 45n + (9/2) times the total kinetic energy, each electron having nine distinct partners.",
+    "zh": "在对角为零、每对受 n 加两电子动能平均值控制的条件下，十电子总成对 Coulomb 能量（对有序对求和后取半）至多为 45n 加 (9/2) 倍总动能，每个电子有九个不同的配偶。"
+  },
+  "MullerQ2NeonContinuum.trace_sqrt_bound": {
+    "en": "A standalone inequality: when the kinetic excess e is at most 15*delta, the square-root trace term 4*sqrt(5e) is at most 36*sqrt(delta).",
+    "zh": "一个独立不等式：当动能余量 e 至多为 15*delta 时，平方根迹项 4*sqrt(5e) 至多为 36*sqrt(delta)。"
+  },
+  "MullerQ2NeonContinuum.trial_rayleigh_identity": {
+    "en": "An exact identity rewriting the normalized trial Rayleigh quotient at charge Z, for an orthogonal increment of squared norm n, one-body cost d and Coulomb overlap, as the common core baseline plus a normalized first-order offset.",
+    "zh": "一个精确恒等式，把核电荷 Z 下归一化试探态的 Rayleigh 商（对应平方范数 n、单体代价 d 与 Coulomb 交叠的正交增量）重写为公共核基线加一个归一化的一阶偏移。"
+  },
+  "MullerQ2NeonContinuum.trial_receipt_constants": {
+    "en": "Checks that the finite-trial receipt sums combine correctly: the two norm uppers give the trial squared-norm upper, the two cost uppers give the one-body cost upper, 189 times the norm plus 18 times the cost gives the interaction-remainder upper, and adding the offset term keeps the total within the certified exact constant.",
+    "zh": "核验有限试探态各项收据之和正确组合：两个范数上界给出试探态平方范数上界，两个代价上界给出单体代价上界，189 倍范数加 18 倍代价给出相互作用余项上界，再加偏移项后总量不超过认证的精确常数。"
+  },
+  "MullerQ2NeonContinuum.virtual_projection": {
+    "en": "On the occupied block the one-body operator is at least -3/8, so the virtual-block trace excess loses at most 400*delta^2 (that is, 2*trDB - 2*trDH >= 2*trDU2 - 400*delta^2) and the virtual leakage amplitude is at most 43*delta.",
+    "zh": "在占据块上单体算符不小于 -3/8，故虚态块迹超出量至多损失 400*delta^2（即 2*trDB - 2*trDH >= 2*trDU2 - 400*delta^2），虚态渗漏幅度至多为 43*delta。"
+  },
+  "MullerQ2NeonContinuum.virtual_projection_identity": {
+    "en": "For idempotent projections P and Q that sum to the identity, the positive compression excess Q(b*b)Q minus (QbQ)(QbQ) equals the manifest square (QbP)(PbQ).",
+    "zh": "对相加为单位的幂等投影 P 与 Q，正压缩超出量 Q(b*b)Q 减 (QbQ)(QbQ) 等于显式平方 (QbP)(PbQ)。"
+  },
+  "MullerQ2NeonContinuum.virtual_remainder": {
+    "en": "The virtual-block direct, cross and exchange remainders are bounded by 840*delta, 281*delta and 64*delta, and together with the one-body loss the total virtual interaction remainder is absorbed into the virtual loss times t*delta.",
+    "zh": "虚态块的直接、交叉与交换余项分别受 840*delta、281*delta 和 64*delta 控制，连同单体损耗，虚态相互作用总余项被吸收进虚态损耗乘 t*delta。"
+  },
+  "MullerQ2NeonContinuum.virtual_square_completion": {
+    "en": "For a symmetric positive-semidefinite form with quadratic value 2*trDU2, source kU and response energy m, completing the square gives the lower bound -(t^2*m) <= 2*trDU2 - 2t*kU on the virtual response.",
+    "zh": "对一个对称半正定形式，其二次值为 2*trDU2、源项为 kU、响应能量为 m，配方给出虚态响应的下界 -(t^2*m) <= 2*trDU2 - 2t*kU。"
+  }
+}

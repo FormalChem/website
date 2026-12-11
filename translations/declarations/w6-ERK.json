@@ -1,0 +1,34 @@
+{
+  "CatalysisHopfERK.ERK.erkFull_five_posEquilibria": {
+    "en": "For the full ERK phosphorylation network there is a choice of positive rate constants and conserved totals for which five distinct positive steady states coexist in one compatibility class.",
+    "zh": "对完整的 ERK 磷酸化网络，存在一组正速率常数与守恒总量，使同一相容类中并存五个互异的正稳态。"
+  },
+  "CatalysisHopfERK.ERK.erkKonZero_three_posEquilibria": {
+    "en": "When k_on = 0, there is a choice of positive rate constants and conserved totals for which three distinct positive steady states coexist in one compatibility class.",
+    "zh": "当 k_on = 0 时，存在一组正速率常数与守恒总量，使同一相容类中并存三个互异的正稳态。"
+  },
+  "CatalysisHopfERK.ERK.erkFull_atMost_five_posEquilibria": {
+    "en": "For the full network with any positive rate constants, no compatibility class holds more than five positive steady states.",
+    "zh": "对完整网络，无论正速率常数如何取，任一相容类中的正稳态都不超过五个。"
+  },
+  "CatalysisHopfERK.ERK.erkKonZero_atMost_three_posEquilibria": {
+    "en": "When k_on = 0, with any positive rate constants, no compatibility class holds more than three positive steady states.",
+    "zh": "当 k_on = 0 时，无论正速率常数如何取，任一相容类中的正稳态都不超过三个。"
+  },
+  "CatalysisHopfERK.ERK.erkFull_atMost_three_stable_posEquilibria": {
+    "en": "For the full network with any positive rate constants, at most three of the positive steady states in a compatibility class are stable.",
+    "zh": "对完整网络，无论正速率常数如何取，一个相容类中稳定的正稳态至多三个。"
+  },
+  "CatalysisHopfERK.ERK.erkKonZero_atMost_two_stable_posEquilibria": {
+    "en": "When k_on = 0, with any positive rate constants, at most two of the positive steady states in a compatibility class are stable.",
+    "zh": "当 k_on = 0 时，无论正速率常数如何取，一个相容类中稳定的正稳态至多两个。"
+  },
+  "CatalysisHopfERK.ERK.erkFull_disproves_conjecture_5_10": {
+    "en": "For the full network an explicit choice of positive rate constants yields five positive steady states, three of which are stable, refuting the conjectured ceiling (Conjecture 5.10) on the number of stable steady states.",
+    "zh": "对完整网络，给出一组明确的正速率常数，使之拥有五个正稳态且其中三个稳定，从而推翻了关于稳定正稳态数目上限的猜想 5.10。"
+  },
+  "CatalysisHopfERK.ERK.erkKonZero_attains_three_posEquilibria_two_stable": {
+    "en": "When k_on = 0, an explicit choice of positive rate constants realizes exactly three positive steady states, of which exactly two are stable.",
+    "zh": "当 k_on = 0 时，一组明确的正速率常数恰好实现三个正稳态，其中恰有两个稳定。"
+  }
+}

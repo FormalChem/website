@@ -1,0 +1,98 @@
+{
+  "CatalysisHopfERK.FeliuKaihnsa.Statement.hasFDerivAt_massActionVF": {
+    "en": "The mass-action rate vector field of a reaction network is differentiable at every concentration state, with its derivative given by the mass-action Jacobian matrix built from the kinetics.",
+    "zh": "反应网络的质量作用速率向量场在每个浓度状态处都可微，其导数正是由动力学构造出的质量作用 Jacobian 矩阵。"
+  },
+  "CatalysisHopfERK.FeliuKaihnsa.Statement.four_channels_needed": {
+    "en": "A network built around an isolated catalytic intermediate that possesses a positive steady state and a rank-two stoichiometric subspace must contain at least four reactions.",
+    "zh": "围绕一个孤立催化中间体构建、且拥有正稳态与秩为二的化学计量子空间的反应网络，至少需要四条反应。"
+  },
+  "CatalysisHopfERK.FeliuKaihnsa.Statement.removal_preserves_stoich": {
+    "en": "Deleting the designated reaction from a network containing an isolated-intermediate motif leaves its stoichiometric subspace unchanged.",
+    "zh": "从含孤立中间体模体的反应网络中删去指定反应，其化学计量子空间保持不变。"
+  },
+  "CatalysisHopfERK.FeliuKaihnsa.Statement.five_reaction_counterexamples": {
+    "en": "A three-species, five-reaction network undergoes a simple Hopf crossing with a purely imaginary eigenvalue pair and reduced characteristic polynomial (X+10)(X^2+1) at a positive steady state, while the same network with one reaction removed exhibits none of these.",
+    "zh": "某三物种、五反应的网络在正稳态处发生简单 Hopf 穿越，伴随纯虚特征值对与约化特征多项式 (X+10)(X^2+1)，而删去一条反应后的同一网络不具备上述任何性质。"
+  },
+  "CatalysisHopfERK.FeliuKaihnsa.Statement.net5_crossing_family": {
+    "en": "Along a one-parameter branch of steady states of the five-reaction network, a complex-conjugate eigenvalue pair crosses the imaginary axis transversally with nonzero speed, satisfying the transversality condition of a Hopf bifurcation.",
+    "zh": "沿五反应网络的单参数稳态分支，一对共轭复特征值以非零速度横截穿越虚轴，满足 Hopf 分岔的横截性条件。"
+  },
+  "CatalysisHopfERK.FeliuKaihnsa.Statement.net5_lyapunov": {
+    "en": "At the Hopf point of the five-reaction network the first Lyapunov coefficient is negative, so the bifurcation is supercritical and gives rise to a stable limit cycle of sustained oscillations.",
+    "zh": "在五反应网络的 Hopf 点处第一 Lyapunov 系数为负，故该分岔为超临界型，产生持续振荡的稳定极限环。"
+  },
+  "CatalysisHopfERK.FeliuKaihnsa.Statement.net5Deleted_hurwitz": {
+    "en": "For the five-reaction network with one reaction removed, the relevant Hurwitz determinant of the Jacobian characteristic polynomial is a strictly positive expression at every positive steady state, so no purely imaginary eigenvalue pair can arise.",
+    "zh": "对删去一条反应后的五反应网络，其 Jacobian 特征多项式的相关 Hurwitz 行列式在每个正稳态处都是严格正的表达式，因而不可能出现纯虚特征值对。"
+  },
+  "CatalysisHopfERK.FeliuKaihnsa.Statement.four_reaction_counterexamples": {
+    "en": "A three-species, four-reaction network undergoes a simple Hopf crossing with a purely imaginary eigenvalue pair and reduced characteristic polynomial X^2+1 at a positive steady state, while the same network with one reaction removed exhibits none of these.",
+    "zh": "某三物种、四反应的网络在正稳态处发生简单 Hopf 穿越，伴随纯虚特征值对与约化特征多项式 X^2+1，而删去一条反应后的同一网络不具备上述任何性质。"
+  },
+  "CatalysisHopfERK.FeliuKaihnsa.Statement.net4_stoich": {
+    "en": "A concentration-change vector lies in the four-reaction network's stoichiometric subspace exactly when its first component equals the sum of its other two components.",
+    "zh": "一个浓度变化向量属于四反应网络的化学计量子空间，当且仅当其第一个分量等于另外两个分量之和。"
+  },
+  "CatalysisHopfERK.FeliuKaihnsa.Statement.net4_rank": {
+    "en": "The four-reaction network's stoichiometric subspace has dimension two.",
+    "zh": "四反应网络的化学计量子空间维数为二。"
+  },
+  "CatalysisHopfERK.FeliuKaihnsa.Statement.net4_reduced_charpoly": {
+    "en": "Restricted to a stoichiometric compatibility leaf, the Jacobian of the four-reaction network at the chosen steady state has characteristic polynomial X^2+1, that is a purely imaginary eigenvalue pair at plus and minus i.",
+    "zh": "限制到化学计量相容叶面后，四反应网络在所选稳态处的 Jacobian 特征多项式为 X^2+1，即一对位于正负 i 处的纯虚特征值。"
+  },
+  "CatalysisHopfERK.FeliuKaihnsa.Statement.net4_crossing_family": {
+    "en": "Along a one-parameter branch of steady states of the four-reaction network passing through the chosen state, a complex-conjugate eigenvalue pair crosses the imaginary axis transversally with nonzero speed.",
+    "zh": "沿四反应网络经过所选状态的单参数稳态分支，一对共轭复特征值以非零速度横截穿越虚轴。"
+  },
+  "CatalysisHopfERK.FeliuKaihnsa.Statement.net4_lyapunov": {
+    "en": "At the Hopf point of the four-reaction network the first Lyapunov coefficient is negative, so the bifurcation is supercritical and produces a stable limit cycle.",
+    "zh": "在四反应网络的 Hopf 点处第一 Lyapunov 系数为负，故该分岔为超临界型，产生稳定极限环。"
+  },
+  "CatalysisHopfERK.FeliuKaihnsa.Statement.net4Deleted_trace_zero": {
+    "en": "For the four-reaction network with one reaction removed, whenever the reduced two-dimensional Jacobian at a positive steady state has zero trace its determinant is negative, so it cannot carry a purely imaginary eigenvalue pair.",
+    "zh": "对删去一条反应后的四反应网络，只要其在正稳态处的约化二维 Jacobian 迹为零，则行列式为负，因而不可能承载纯虚特征值对。"
+  },
+  "CatalysisHopfERK.FeliuKaihnsa.Statement.bimolecular_counterexamples": {
+    "en": "A bimolecular Lotka-Volterra-type network, after one reaction is removed, admits a purely imaginary eigenvalue pair that the full network lacks, while only the full network realizes the reduced characteristic polynomial X^3+3*X^2+X+2.",
+    "zh": "某双分子 Lotka-Volterra 型网络在删去一条反应后出现完整网络所没有的纯虚特征值对，而只有完整网络才能实现约化特征多项式 X^3+3*X^2+X+2。"
+  },
+  "CatalysisHopfERK.FeliuKaihnsa.Statement.netLV_bimolecular": {
+    "en": "Every complex of the Lotka-Volterra-type network has total molecularity at most two, confirming that the network is bimolecular.",
+    "zh": "Lotka-Volterra 型网络的每个复合物总分子数至多为二，从而确认该网络是双分子的。"
+  },
+  "CatalysisHopfERK.FeliuKaihnsa.Statement.lvUnit_charpoly": {
+    "en": "At unit rate constants and the chosen steady state, the Jacobian of the reduced Lotka-Volterra network has characteristic polynomial (X+1)(X^2+1), exhibiting a purely imaginary eigenvalue pair alongside a real eigenvalue at minus one.",
+    "zh": "在单位速率常数与所选稳态下，约化 Lotka-Volterra 网络的 Jacobian 特征多项式为 (X+1)(X^2+1)，呈现一对纯虚特征值与一个位于负一处的实特征值。"
+  },
+  "CatalysisHopfERK.FeliuKaihnsa.Statement.netLVFull_hurwitz": {
+    "en": "At every positive steady state of the full Lotka-Volterra-type network, the Hurwitz determinant of the Jacobian characteristic polynomial is strictly positive, excluding any purely imaginary eigenvalue pair.",
+    "zh": "在完整 Lotka-Volterra 型网络的每个正稳态处，Jacobian 特征多项式的 Hurwitz 行列式严格为正，排除了任何纯虚特征值对。"
+  },
+  "CatalysisHopfERK.FeliuKaihnsa.Statement.netLVDeleted_hurwitz": {
+    "en": "At every positive steady state of the reduced Lotka-Volterra network, the Hurwitz determinant of the Jacobian characteristic polynomial vanishes, the borderline case where a purely imaginary eigenvalue pair becomes possible.",
+    "zh": "在约化 Lotka-Volterra 网络的每个正稳态处，Jacobian 特征多项式的 Hurwitz 行列式为零，即纯虚特征值对得以出现的临界情形。"
+  },
+  "CatalysisHopfERK.FeliuKaihnsa.Statement.two_species_full": {
+    "en": "In any two-species network with an isolated catalytic intermediate whose channels pass only through it, the Jacobian at a positive state has nonnegative discriminant, hence real eigenvalues, and never a purely imaginary pair, so no Hopf bifurcation can occur.",
+    "zh": "在任何含孤立催化中间体、且通道只经由该中间体的双物种网络中，正状态处的 Jacobian 判别式非负，故特征值为实，绝不出现纯虚对，因而不可能发生 Hopf 分岔。"
+  },
+  "CatalysisHopfERK.FeliuKaihnsa.Statement.two_species_deleted": {
+    "en": "The same two-species network with the designated reaction removed likewise has a Jacobian with nonnegative discriminant and no purely imaginary eigenvalue pair at any positive state.",
+    "zh": "删去指定反应后的同一双物种网络，在任何正状态处其 Jacobian 判别式同样非负，且无纯虚特征值对。"
+  },
+  "CatalysisHopfERK.FeliuKaihnsa.Statement.two_species_containment": {
+    "en": "For such a two-species network, the Jacobian characteristic polynomial at any positive steady state is reproduced by some positive steady state of the network with the designated reaction removed.",
+    "zh": "对这类双物种网络，任何正稳态处的 Jacobian 特征多项式，都能被删去指定反应后的网络的某个正稳态复现。"
+  },
+  "CatalysisHopfERK.FeliuKaihnsa.Statement.planar_charpoly_containment": {
+    "en": "For the planar two-by-two family of Jacobians, every characteristic polynomial achievable by the full configuration is also achievable, with positive parameters, by the reduced configuration.",
+    "zh": "对平面二乘二的 Jacobian 族，完整配置所能达到的每个特征多项式，约化配置也能在正参数下达到。"
+  },
+  "CatalysisHopfERK.FeliuKaihnsa.Statement.planar_reduced_containment": {
+    "en": "For a two-species network with an isolated intermediate whose channels pass only through it, any reduced characteristic polynomial realizable by the full network is also realizable after the designated reaction is removed.",
+    "zh": "对含孤立中间体、通道只经由该中间体的双物种网络，完整网络所能实现的任何约化特征多项式，在删去指定反应后仍可实现。"
+  }
+}

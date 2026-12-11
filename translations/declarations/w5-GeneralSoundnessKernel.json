@@ -1,0 +1,126 @@
+{
+  "GeneralSoundnessKernel.centered_gram_eq_double_centered": {
+    "en": "The Gram matrix of the mean-centered coordinates equals -1/2 times the double-centered matrix of squared distances, the classical identity that recovers inner products from a distance matrix.",
+    "zh": "均值中心化坐标的 Gram 矩阵等于平方距离矩阵经双重中心化后乘以 -1/2，即由距离矩阵还原内积的经典恒等式。"
+  },
+  "GeneralSoundnessKernel.centered_gram_psd": {
+    "en": "The centered Gram matrix is PSD: every weighted quadratic form built from its entries is nonnegative.",
+    "zh": "中心化 Gram 矩阵是 PSD 的：由其元素构造的任意加权二次型都非负。"
+  },
+  "GeneralSoundnessKernel.centered_gram_sqDist": {
+    "en": "The squared distance between two points equals the sum of their two diagonal Gram entries minus twice the off-diagonal entry that links them.",
+    "zh": "两点之间的平方距离等于它们两个 Gram 对角元之和，减去连接两者的非对角元的两倍。"
+  },
+  "GeneralSoundnessKernel.centered_gram_trace_sq_le": {
+    "en": "The square of the trace of the centered Gram matrix is at most d times the sum of its squared entries, the Frobenius bound forced by rank_d.",
+    "zh": "中心化 Gram 矩阵迹的平方至多为其元素平方和的 d 倍，即 rank_d 所迫使的 Frobenius 界。"
+  },
+  "GeneralSoundnessKernel.double_centered_distance_psd": {
+    "en": "The squared-distance matrix, double-centered and scaled by -1/2, is PSD.",
+    "zh": "平方距离矩阵经双重中心化并乘以 -1/2 后是 PSD 的。"
+  },
+  "GeneralSoundnessKernel.edge_inner_eq_sqDist": {
+    "en": "The inner product of two edge difference vectors equals a signed half-combination of the four squared distances among their endpoints, the polarization identity.",
+    "zh": "两条边差向量的内积等于其四个端点间平方距离的带符号半组合，即极化恒等式。"
+  },
+  "GeneralSoundnessKernel.energy_ge_weak_edge_count": {
+    "en": "For a collision-free configuration whose pair potential is bounded below by -1, the total energy is at least minus the pair count plus m times (1 - τ), where m counts pairs with energy at least -τ.",
+    "zh": "对无碰撞构型、且对势以 -1 为下界时，总能量至少为负的配对总数加上 m 乘以 (1 - τ)，其中 m 为能量不低于 -τ 的配对数。"
+  },
+  "GeneralSoundnessKernel.farkas_infeasibility_sound": {
+    "en": "With nonnegative linear multipliers and a strictly positive dual value, the primal system of linear inequalities, PSD cone constraints, and box bounds admits no feasible point.",
+    "zh": "当线性乘子非负且对偶值严格为正时，由线性不等式、PSD 锥约束与盒约束组成的原始系统无可行解。"
+  },
+  "GeneralSoundnessKernel.farkas_infeasibility_sound_of_zero_residual": {
+    "en": "When the linear residual cancels exactly, a strictly positive dual value certifies that the system of linear inequalities and PSD cone constraints is infeasible, with no box bounds required.",
+    "zh": "当线性残差恰好抵消时，严格为正的对偶值即可证明线性不等式与 PSD 锥约束系统不可行，无需任何盒约束。"
+  },
+  "GeneralSoundnessKernel.incident_pairs_card": {
+    "en": "The number of pairs with at least one endpoint in the deleted set S equals C(N,2) minus C(N - |S|, 2).",
+    "zh": "至少有一个端点落在删除集 S 中的配对数，等于 C(N,2) 减去 C(N - |S|, 2)。"
+  },
+  "GeneralSoundnessKernel.lifted_tensor_entry_eq": {
+    "en": "The lifted-tensor coefficient for a pair of edges, assembled from products of squared distances, equals the square of their edge-vector inner product minus the product of their two squared distances divided by d.",
+    "zh": "由平方距离乘积组装的一对边的提升张量系数，等于其边向量内积的平方，减去两者平方距离之积除以 d。"
+  },
+  "GeneralSoundnessKernel.lp_sdp_dual_certificate_sound": {
+    "en": "Outer-product dual factors together with nonnegative linear multipliers yield a valid lower bound on the primal objective, the soundness of the LP-SDP dual certificate.",
+    "zh": "外积形式的对偶因子配合非负线性乘子，给出原始目标的有效下界，即 LP-SDP 对偶证书的可靠性。"
+  },
+  "GeneralSoundnessKernel.lp_sdp_dual_certificate_sound_of_zero_residual": {
+    "en": "When the linear residual cancels exactly, the same dual construction gives a lower bound on the primal objective without any box constraints on the variables.",
+    "zh": "当线性残差恰好抵消时，同一对偶构造在变量无盒约束的情形下仍给出原始目标的下界。"
+  },
+  "GeneralSoundnessKernel.rank_d_centered_distance_moment_ineq": {
+    "en": "For any d-dimensional configuration, the sum of products of edge squared distances weighted by (d*N*o - 2*(d-1))/(d*N^2), with o the number of shared endpoints, is at most the sum of squared edge distances.",
+    "zh": "对任意 d 维构型，以 (d*N*o - 2*(d-1))/(d*N^2) 为系数（o 为两边共享端点数）加权的边平方距离乘积之和，不超过边平方距离的平方和。"
+  },
+  "GeneralSoundnessKernel.rank_d_centered_distance_moment_ineq_dim2": {
+    "en": "The planar (d = 2) case of the overlap-weighted edge moment inequality, whose coefficient becomes (N*o - 1)/N^2.",
+    "zh": "重叠加权边矩不等式的平面 (d = 2) 情形，其系数化为 (N*o - 1)/N^2。"
+  },
+  "GeneralSoundnessKernel.rank_d_centered_distance_moment_ineq_dim3": {
+    "en": "The three-dimensional (d = 3) case of the overlap-weighted edge moment inequality, whose coefficient becomes (3*N*o - 4)/(3*N^2).",
+    "zh": "重叠加权边矩不等式的三维 (d = 3) 情形，其系数化为 (3*N*o - 4)/(3*N^2)。"
+  },
+  "GeneralSoundnessKernel.rank_d_distance_moment_ineq": {
+    "en": "For any d-dimensional configuration, 2*(d+1)/(d*N^2) times the square of the total pairwise squared distance is at most the sum of the pairwise squared distances squared.",
+    "zh": "对任意 d 维构型，2*(d+1)/(d*N^2) 乘以成对平方距离总和的平方，不超过成对平方距离各自平方之和。"
+  },
+  "GeneralSoundnessKernel.rank_d_distance_moment_ineq_dim2": {
+    "en": "The planar (d = 2) case of the pairwise distance moment inequality, where the leading factor becomes 3/N^2.",
+    "zh": "成对距离矩不等式的平面 (d = 2) 情形，前置系数化为 3/N^2。"
+  },
+  "GeneralSoundnessKernel.rank_d_distance_moment_ineq_dim3": {
+    "en": "The three-dimensional (d = 3) case of the pairwise distance moment inequality, where the leading factor becomes 8/(3*N^2).",
+    "zh": "成对距离矩不等式的三维 (d = 3) 情形，前置系数化为 8/(3*N^2)。"
+  },
+  "GeneralSoundnessKernel.retained_pairs_card": {
+    "en": "The number of pairs whose two endpoints both survive deletion of S equals C(N - |S|, 2).",
+    "zh": "两端点都在删除集 S 之外而得以保留的配对数，等于 C(N - |S|, 2)。"
+  },
+  "GeneralSoundnessKernel.shor_lift_psd": {
+    "en": "The Shor lift block, the outer product of (1, q) with itself, is PSD: the quadratic in t plus the weighted products of edge squared distances is nonnegative.",
+    "zh": "Shor 提升块，即 (1, q) 与自身的外积，是 PSD 的：关于 t 的二次项加上边平方距离乘积的加权和非负。"
+  },
+  "GeneralSoundnessKernel.sum_sqDist": {
+    "en": "For N points in any dimension d, the sum of all pairwise squared distances equals N times the trace of the centered Gram matrix.",
+    "zh": "对任意维数 d 中的 N 个点，所有成对平方距离之和等于 N 乘以中心化 Gram 矩阵的迹。"
+  },
+  "GeneralSoundnessKernel.sum_sqDist_sq": {
+    "en": "The exact fourth moment of pair distances, the sum of the pairwise squared distances squared, equals N times the sum of squared Gram diagonals plus the squared trace plus twice the trace of the squared Gram matrix.",
+    "zh": "配对距离的精确四阶矩，即成对平方距离各自平方之和，等于 N 乘以 Gram 对角元平方和，加上迹的平方，再加上 Gram 矩阵平方之迹的两倍。"
+  },
+  "GeneralSoundnessKernel.traceless_tensor_gram_psd": {
+    "en": "For any dimension d, the traceless-tensor Gram form, built from squared edge-vector inner products minus scaled products of edge squared distances, is PSD.",
+    "zh": "对任意维数 d，由边向量内积平方减去按比例缩放的边平方距离乘积所构造的无迹张量 Gram 型是 PSD 的。"
+  },
+  "GeneralSoundnessKernel.traceless_tensor_gram_psd_dim2": {
+    "en": "The planar (d = 2) specialization of the traceless-tensor Gram PSD property, where the form is the square of twice the edge-vector inner product minus twice the product of the two edge squared distances.",
+    "zh": "无迹张量 Gram PSD 性在平面 (d = 2) 的特化，此时二次型为边向量内积两倍的平方，减去两边平方距离之积的两倍。"
+  },
+  "GeneralSoundnessKernel.traceless_tensor_gram_psd_dim3": {
+    "en": "The three-dimensional (d = 3) specialization of the traceless-tensor Gram PSD property, where the form is three times the square of twice the edge-vector inner product minus four times the product of the two edge squared distances.",
+    "zh": "无迹张量 Gram PSD 性在三维 (d = 3) 的特化，此时二次型为边向量内积两倍的平方的三倍，减去两边平方距离之积的四倍。"
+  },
+  "GeneralSoundnessKernel.traceless_tensor_gram_sum_squares": {
+    "en": "The traceless-tensor Gram form admits an explicit sum-of-squares representation, equalling the sum over tensor index pairs of the square of the edge-weighted traceless tensor, which makes its nonnegativity manifest.",
+    "zh": "无迹张量 Gram 型具有显式的平方和表示，等于对张量指标对求和的边加权无迹张量之平方，由此其非负性一目了然。"
+  },
+  "GeneralSoundnessKernel.traceless_tensor_lifted_cut_nonneg": {
+    "en": "The lifted traceless-tensor cut, assembled from products of edge squared distances, is nonnegative for every edge weighting.",
+    "zh": "由边平方距离乘积组装的提升无迹张量割，对任意边权都非负。"
+  },
+  "GeneralSoundnessKernel.unordered_pairs_card": {
+    "en": "The number of unordered pairs among N points equals C(N,2).",
+    "zh": "N 个点中无序配对的数目等于 C(N,2)。"
+  },
+  "GeneralSoundnessKernel.vertex_deletion_energy_lower_bound": {
+    "en": "After deleting a vertex set S, the total energy is at least a lower bound L on the retained-subsystem energy, minus the number of incident pairs not counted as weak, minus τ times the weak incident-pair count.",
+    "zh": "删除顶点集 S 后，总能量至少为：保留子系统能量的下界 L，减去未计入弱配对的关联配对数，再减去 τ 乘以弱关联配对数。"
+  },
+  "GeneralSoundnessKernel.weak_edge_count_le": {
+    "en": "If the total energy is at most U, then the weak-pair count m satisfies m times (1 - τ) at most N*(N-1)/2 + U, which bounds how many pairs can be weak.",
+    "zh": "若总能量不超过 U，则弱配对数 m 满足 m 乘以 (1 - τ) 至多为 N*(N-1)/2 + U，从而限制可能的弱配对数量。"
+  }
+}

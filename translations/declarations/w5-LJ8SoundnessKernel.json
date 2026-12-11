@@ -1,0 +1,114 @@
+{
+  "LJ8SoundnessKernel.centered_gram_psd": {
+    "en": "After translating every particle to the center of mass, the Gram matrix of the centered position vectors is positive semidefinite: any real-weighted quadratic form in its entries is nonnegative.",
+    "zh": "将所有粒子平移到质心后，中心化坐标向量的 Gram 矩阵是半正定的：由其元素构成的任意实权二次型都非负。"
+  },
+  "LJ8SoundnessKernel.centered_gram_sqDist": {
+    "en": "The squared distance between two particles equals the sum of their two diagonal centered-Gram entries minus twice the off-diagonal entry linking them.",
+    "zh": "两粒子间的平方距离等于其两个对角 centered Gram 元素之和减去连接二者的非对角元素的两倍。"
+  },
+  "LJ8SoundnessKernel.centered_gram_trace_sq_le": {
+    "en": "The square of the trace of the centered Gram matrix is at most three times the sum of squares of all its entries, the inequality forced by the configuration lying in three dimensions.",
+    "zh": "中心化 Gram 矩阵迹的平方不超过其全部元素平方和的三倍，这是构型处于三维空间所强制的不等式。"
+  },
+  "LJ8SoundnessKernel.collisionFree_iff_pair_positive": {
+    "en": "A configuration has no two coincident particles exactly when every unordered pair has strictly positive squared distance.",
+    "zh": "一个构型中无任何两粒子重合，当且仅当每一对无序粒子的平方距离都严格为正。"
+  },
+  "LJ8SoundnessKernel.dilation_stationary_of_isLocalExtr": {
+    "en": "If uniform scaling of the whole configuration about the origin makes the energy a local extremum at scale one, then the energy's derivative with respect to that scale vanishes at scale one.",
+    "zh": "若对整个构型绕原点作均匀缩放使能量在缩放因子为 1 处取得局部极值，则能量关于该缩放因子在 1 处的导数为零。"
+  },
+  "LJ8SoundnessKernel.edge_inner_eq_sqDist": {
+    "en": "The Euclidean inner product of two edge difference vectors equals the polarization combination of four squared distances (the two cross pairs minus the two like-end pairs) divided by two.",
+    "zh": "两条边向量的欧氏内积等于四个平方距离的极化组合（两个交叉对减去两个同端对）再除以二。"
+  },
+  "LJ8SoundnessKernel.lifted_tensor_entry_eq": {
+    "en": "The pairwise coefficient reconstructed purely from squared distances equals the squared inner product of the two edge vectors minus one third of the product of their squared lengths.",
+    "zh": "仅由平方距离重构出的成对系数，等于两条边向量内积的平方减去两者平方长度之积的三分之一。"
+  },
+  "LJ8SoundnessKernel.lj8_zero_long_pair_lower": {
+    "en": "For squared distance q between zero and 5329/2500, the virial-shifted single-pair term 3 q^-6 - 4 q^-3 lies above an explicit quadratic in q that touches it tangentially at q = 49/50.",
+    "zh": "当平方距离 q 落在从零到 5329/2500 的区间内时，经位力移位的单对项 3 q^-6 - 4 q^-3 被一个在 q = 49/50 处相切的显式二次式从下方控制。"
+  },
+  "LJ8SoundnessKernel.lj8_zero_long_stationary_energy_gt": {
+    "en": "For eight particles stationary under uniform dilation whose every pair squared distance lies between zero and (73/50)^2, the total energy exceeds -87/5.",
+    "zh": "对于在均匀缩放下为驻定、且每对平方距离都介于零与 (73/50)^2 之间的八粒子构型，其总能量大于 -87/5。"
+  },
+  "LJ8SoundnessKernel.lj8_zero_long_stationary_excluded": {
+    "en": "Under the same stationarity and pair squared-distance upper-bound hypotheses for eight particles, the total energy exceeds -1982148919215/100000000000, a bound strictly above the conjectured global minimum and so ruling out such configurations.",
+    "zh": "在相同的驻定性与成对平方距离上界假设下，八粒子构型的总能量大于 -1982148919215/100000000000，该界严格高于猜想的全局最小值，因而排除此类构型。"
+  },
+  "LJ8SoundnessKernel.ljEnergy_dilate": {
+    "en": "Scaling every coordinate by a factor gives an exact closed form for the total energy, with each pair term rescaled by the factor's inverse twelfth and inverse sixth powers.",
+    "zh": "将每个坐标按某一因子缩放后，总能量有精确闭式，每个成对项分别按该因子的负十二次幂与负六次幂重新标度。"
+  },
+  "LJ8SoundnessKernel.ljEnergy_hasDerivAt_dilate_one": {
+    "en": "The derivative of the total energy with respect to a uniform scale factor, evaluated at scale one, equals -12 times the sum over pairs of q^-6 - q^-3 in the squared-distance variable q.",
+    "zh": "总能量关于均匀缩放因子在因子为 1 处的导数，等于以平方距离 q 为变量的各对 q^-6 - q^-3 之和的 -12 倍。"
+  },
+  "LJ8SoundnessKernel.ljEnergy_virial_shift": {
+    "en": "When the configuration is stationary under uniform dilation, the total energy may be rewritten for any shift parameter as a sum over pairs of (1+shift) q^-6 - (2+shift) q^-3.",
+    "zh": "当构型在均匀缩放下驻定时，总能量对任意移位参数都可改写为各对 (1+shift) q^-6 - (2+shift) q^-3 之和。"
+  },
+  "LJ8SoundnessKernel.ljPair_eq_square": {
+    "en": "The pairwise potential, written in the squared-distance variable q, equals (q^-3 - 1)^2 - 1, a perfect square shifted down by one.",
+    "zh": "以平方距离 q 为变量的成对势等于 (q^-3 - 1)^2 - 1，即一个完全平方整体下移一个单位。"
+  },
+  "LJ8SoundnessKernel.ljPair_ge_neg_one": {
+    "en": "The pairwise potential is at least -1 everywhere, the depth of its well.",
+    "zh": "成对势处处不小于 -1，即其势阱的深度。"
+  },
+  "LJ8SoundnessKernel.ljPair_ge_neg_quarter": {
+    "en": "For positive squared distance q with q^3 at least 4 + 2 sqrt 3, the pairwise potential is at least -1/4, the weak-edge bound at that exact threshold.",
+    "zh": "当平方距离 q 为正且 q^3 不小于 4 + 2 sqrt 3 时，成对势不小于 -1/4，即该精确阈值处的弱边界。"
+  },
+  "LJ8SoundnessKernel.lp_dual_certificate_sound": {
+    "en": "For a box-constrained linear program, any nonnegative dual multiplier vector yields through Farkas weak duality a valid lower bound on the objective, given by the dual value plus the per-coordinate minima over the box.",
+    "zh": "对于盒约束线性规划，任意非负对偶乘子向量都通过 Farkas 弱对偶给出目标函数的一个有效下界，该下界由对偶值加上每个坐标在盒约束上的最小值构成。"
+  },
+  "LJ8SoundnessKernel.rank3_distance_moment_ineq": {
+    "en": "For any positive particle count N, eight times the square of the summed pairwise squared distances is at most 3 N^2 times the sum of their squares, a second-moment inequality forced by three-dimensionality.",
+    "zh": "对任意正的粒子数 N，成对平方距离之和的平方的八倍不超过其平方和的 3 N^2 倍，这是三维性所强制的二阶矩不等式。"
+  },
+  "LJ8SoundnessKernel.rank3_distance_moment_ineq_eight": {
+    "en": "For eight particles, the square of the summed pairwise squared distances is at most 24 times the sum of their squares.",
+    "zh": "对八粒子，成对平方距离之和的平方不超过其平方和的 24 倍。"
+  },
+  "LJ8SoundnessKernel.rank3_distance_moment_ineq_seven": {
+    "en": "For seven particles, eight times the square of the summed pairwise squared distances is at most 147 times the sum of their squares.",
+    "zh": "对七粒子，成对平方距离之和的平方的八倍不超过其平方和的 147 倍。"
+  },
+  "LJ8SoundnessKernel.stationary_virial_identity": {
+    "en": "Stationarity of the energy under uniform dilation forces the sum over pairs of q^-6 - q^-3 to vanish, the virial identity.",
+    "zh": "能量在均匀缩放下的驻定性迫使各对 q^-6 - q^-3 之和为零，即位力恒等式。"
+  },
+  "LJ8SoundnessKernel.sum_sqDist": {
+    "en": "The sum of all pairwise squared distances equals N times the trace of the centered Gram matrix.",
+    "zh": "全部成对平方距离之和等于 N 乘以中心化 Gram 矩阵的迹。"
+  },
+  "LJ8SoundnessKernel.sum_sqDist_sq": {
+    "en": "The sum of squared pairwise squared distances equals twice the total sum of squared centered-Gram entries, plus N times the sum of squared diagonal entries, plus the square of the trace.",
+    "zh": "成对平方距离的平方之和等于中心化 Gram 元素平方总和的两倍，加上 N 乘以对角元素平方之和，再加上迹的平方。"
+  },
+  "LJ8SoundnessKernel.traceless_tensor_gram_psd": {
+    "en": "The edge-weighted quadratic form built from the traceless second-moment tensors of the edge vectors is positive semidefinite, nonnegative for every weight vector.",
+    "zh": "由各边向量的无迹二阶矩张量构成的、以边权为变量的二次型是半正定的，对任意权向量都非负。"
+  },
+  "LJ8SoundnessKernel.traceless_tensor_gram_sum_squares": {
+    "en": "That same edge-weighted quadratic form equals an explicit sum of squares over the nine tensor components, exhibiting its positivity.",
+    "zh": "同一以边权为变量的二次型等于对九个张量分量的显式平方和，从而显示其正性。"
+  },
+  "LJ8SoundnessKernel.traceless_tensor_lifted_cut_nonneg": {
+    "en": "The traceless-tensor quadratic form, re-expressed entirely through squared distances via the lifted coefficients, is nonnegative for every edge weight vector.",
+    "zh": "无迹张量二次型经提升系数完全用平方距离重新表达后，对任意边权向量都非负。"
+  },
+  "LJ8SoundnessKernel.vertex_deletion_lower_bound": {
+    "en": "Given a certified lower bound on the energy of a retained subcluster together with the -1/4 weak-edge bound on each specified incident pair, the full energy is at least that cluster bound minus the count of unlisted incident pairs and minus a quarter of the count of listed ones.",
+    "zh": "给定保留子团能量的一个已证下界，以及每条指定关联边上的 -1/4 弱边界，则总能量至少为该子团下界减去未列入的关联对数目、再减去已列入对数目的四分之一。"
+  },
+  "LJ8SoundnessKernel.vertex_deletion_sound": {
+    "en": "The total energy splits exactly into the energy induced on a chosen subset of particles plus the sum of pair terms incident to its complement.",
+    "zh": "总能量精确地分解为选定粒子子集上的诱导能量，加上与其补集关联的各成对项之和。"
+  }
+}

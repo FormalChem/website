@@ -1,0 +1,142 @@
+{
+  "CatalysisHopfERK.FeliuKaihnsa.Statement.net5_branch_eq": {
+    "en": "Along the one-parameter family indexed by m > 0, the branch rate vector is strictly positive and the branch concentration state is a positive equilibrium.",
+    "zh": "沿以 m > 0 为参数的单参数族，该分支的速率常数向量严格为正，且该分支的浓度态是一个正平衡态。"
+  },
+  "CatalysisHopfERK.FeliuKaihnsa.Statement.net5_channels": {
+    "en": "In the three-species, five-reaction network the only reaction channels touching the intermediate species are the designated catalytic ones.",
+    "zh": "在该三物种、五反应网络中，涉及中间体物种的反应通道只有指定的那几条催化通道。"
+  },
+  "CatalysisHopfERK.FeliuKaihnsa.Statement.net5_charpoly": {
+    "en": "At the chosen equilibrium the mass-action Jacobian of the five-reaction network has characteristic polynomial (X+10)(X^2+1), giving eigenvalues -10 and ±i.",
+    "zh": "在所选平衡态处，该五反应网络的质量作用雅可比矩阵的特征多项式为 (X+10)(X^2+1)，对应特征值为 -10 与 ±i。"
+  },
+  "CatalysisHopfERK.FeliuKaihnsa.Statement.net5_crossing": {
+    "en": "The five-reaction network exhibits a simple Hopf crossing, with a conjugate eigenvalue pair meeting the imaginary axis transversally.",
+    "zh": "该五反应网络呈现一个简单 Hopf 穿越，一对共轭特征值横截地穿过虚轴。"
+  },
+  "CatalysisHopfERK.FeliuKaihnsa.Statement.net5_eigenvalue_data": {
+    "en": "Along the family there is a smooth real-eigenvalue branch equal to -10 at the reference point with slope -510/101, satisfying the parameterization relation nearby, while the real part of the complex eigenvalue pair crosses zero with nonzero speed 5/202.",
+    "zh": "沿该参数族存在一条光滑的实特征值分支，在参照点取值 -10、斜率为 -510/101，并在附近满足重参数化关系；与此同时，复特征值对的实部以非零速度 5/202 穿过零点。"
+  },
+  "CatalysisHopfERK.FeliuKaihnsa.Statement.net5_equilibrium": {
+    "en": "The chosen concentration state is a positive equilibrium of the five-reaction network at the chosen rate constants.",
+    "zh": "所选浓度态在所选速率常数下是该五反应网络的一个正平衡态。"
+  },
+  "CatalysisHopfERK.FeliuKaihnsa.Statement.net5_jacobian": {
+    "en": "At the chosen equilibrium the mass-action Jacobian of the five-reaction network equals the explicit matrix with rows (-2, -1, 10/3), (-5, -3, 5), (3, 3, -5).",
+    "zh": "在所选平衡态处，该五反应网络的质量作用雅可比矩阵等于行为 (-2, -1, 10/3)、(-5, -3, 5)、(3, 3, -5) 的显式矩阵。"
+  },
+  "CatalysisHopfERK.FeliuKaihnsa.Statement.net5_molecularity": {
+    "en": "Every complex of the five-reaction network has total molecularity at most 3, so no complex exceeds trimolecular.",
+    "zh": "该五反应网络的每个复合物总分子数至多为 3，即不超过三分子。"
+  },
+  "CatalysisHopfERK.FeliuKaihnsa.Statement.net5_motif": {
+    "en": "The five-reaction network realizes an isolated intermediate motif with the stated counts of core species, intermediates and reactions.",
+    "zh": "该五反应网络实现了一个孤立中间体基序，其核心物种、中间体与反应数目均与声明一致。"
+  },
+  "CatalysisHopfERK.FeliuKaihnsa.Statement.net5_pair": {
+    "en": "At the chosen witness the five-reaction network has a purely imaginary stoichiometric eigenvalue pair ±i.",
+    "zh": "在所选见证点处，该五反应网络拥有一对纯虚的化学计量特征值 ±i。"
+  },
+  "CatalysisHopfERK.FeliuKaihnsa.Statement.net5_positive": {
+    "en": "The chosen rate-constant vector of the five-reaction network is strictly positive.",
+    "zh": "该五反应网络所选的速率常数向量严格为正。"
+  },
+  "CatalysisHopfERK.FeliuKaihnsa.Statement.net5_stoich": {
+    "en": "The stoichiometric subspace of the five-reaction network is the whole three-dimensional space, so the network carries no conservation law.",
+    "zh": "该五反应网络的化学计量子空间是整个三维空间，因此网络不含守恒律。"
+  },
+  "CatalysisHopfERK.FeliuKaihnsa.Statement.net5_third_eigenvalue": {
+    "en": "At the chosen witness the value -10 is a stoichiometric eigenvalue of the five-reaction network and is strictly negative.",
+    "zh": "在所选见证点处，-10 是该五反应网络的一个化学计量特征值，且严格为负。"
+  },
+  "CatalysisHopfERK.FeliuKaihnsa.Statement.net5_witness_on_branch": {
+    "en": "The chosen witness rate vector and concentration state coincide with the one-parameter family evaluated at m = 1.",
+    "zh": "所选见证速率向量与浓度态恰好等于该单参数族在 m = 1 处的取值。"
+  },
+  "CatalysisHopfERK.FeliuKaihnsa.Statement.netLVDeleted_charpoly": {
+    "en": "After the extra reaction is removed, the reduced bimolecular network's characteristic polynomial factors as (X+Y)(X^2+A*B), where A, B, Y are the equilibrium flux-to-concentration ratios.",
+    "zh": "删去那条额外反应后，约化双分子网络的特征多项式分解为 (X+Y)(X^2+A*B)，其中 A、B、Y 为平衡态的通量与浓度之比。"
+  },
+  "CatalysisHopfERK.FeliuKaihnsa.Statement.netLVDeleted_distinct": {
+    "en": "At any positive equilibrium the reduced bimolecular network's characteristic polynomial is never X^3+3X^2+X+2, so removing the reaction changes the spectrum.",
+    "zh": "在任意正平衡态处，约化双分子网络的特征多项式都不等于 X^3+3X^2+X+2，故删去该反应会改变谱。"
+  },
+  "CatalysisHopfERK.FeliuKaihnsa.Statement.netLVDeleted_flux": {
+    "en": "At any positive equilibrium of the reduced bimolecular network all four surviving reaction fluxes equal a single common value.",
+    "zh": "在约化双分子网络的任意正平衡态处，四条保留反应的通量全部相等于同一个公共值。"
+  },
+  "CatalysisHopfERK.FeliuKaihnsa.Statement.netLVDeleted_jac": {
+    "en": "At any positive equilibrium the reduced bimolecular network's Jacobian equals the matrix with rows (0, -B, 0), (A, 0, 0), (0, B, -Y) in the flux ratios A, B, Y.",
+    "zh": "在任意正平衡态处，约化双分子网络的雅可比矩阵等于以通量比 A、B、Y 表示、行为 (0, -B, 0)、(A, 0, 0)、(0, B, -Y) 的矩阵。"
+  },
+  "CatalysisHopfERK.FeliuKaihnsa.Statement.netLVFull_charpoly": {
+    "en": "At any positive equilibrium the full bimolecular network's characteristic polynomial is the cubic X^3 + (q*B+(1+q)*Y)*X^2 + A*B*X + (1+q)*Y*A*B in the flux ratios A, B, Y and the throughput ratio q.",
+    "zh": "在任意正平衡态处，完整双分子网络的特征多项式是以通量比 A、B、Y 和吞吐比 q 表示的三次式 X^3 + (q*B+(1+q)*Y)*X^2 + A*B*X + (1+q)*Y*A*B。"
+  },
+  "CatalysisHopfERK.FeliuKaihnsa.Statement.netLVFull_flux": {
+    "en": "At any positive equilibrium the full bimolecular network's five reaction fluxes take the form (v, v, v, v+t, t) for the two independent flux values v and t.",
+    "zh": "在任意正平衡态处，完整双分子网络的五条反应通量呈 (v, v, v, v+t, t) 形式，其中 v 与 t 为两个独立的通量值。"
+  },
+  "CatalysisHopfERK.FeliuKaihnsa.Statement.netLVFull_jac": {
+    "en": "At any positive equilibrium the full bimolecular network's Jacobian equals the matrix with rows (0, -B, 0), (A, -q*B, q*Y), (0, (1+q)*B, -(1+q)*Y).",
+    "zh": "在任意正平衡态处，完整双分子网络的雅可比矩阵等于行为 (0, -B, 0)、(A, -q*B, q*Y)、(0, (1+q)*B, -(1+q)*Y) 的矩阵。"
+  },
+  "CatalysisHopfERK.FeliuKaihnsa.Statement.netLVFull_no_crossing": {
+    "en": "The full bimolecular network admits no simple Hopf crossing.",
+    "zh": "完整双分子网络不存在任何简单 Hopf 穿越。"
+  },
+  "CatalysisHopfERK.FeliuKaihnsa.Statement.netLVFull_no_pair": {
+    "en": "At every positive rate choice and positive equilibrium the full bimolecular network has no purely imaginary stoichiometric eigenvalue.",
+    "zh": "对任意正速率取值与正平衡态，完整双分子网络都不存在纯虚的化学计量特征值。"
+  },
+  "CatalysisHopfERK.FeliuKaihnsa.Statement.netLV_channels": {
+    "en": "In the bimolecular network the only reaction channels touching the intermediate species are the designated ones.",
+    "zh": "在该双分子网络中，涉及中间体物种的反应通道只有指定的那几条。"
+  },
+  "CatalysisHopfERK.FeliuKaihnsa.Statement.netLV_charpoly": {
+    "en": "At its witness the bimolecular network's mass-action Jacobian has characteristic polynomial X^3+3X^2+X+2.",
+    "zh": "在其见证点处，该双分子网络的质量作用雅可比矩阵的特征多项式为 X^3+3X^2+X+2。"
+  },
+  "CatalysisHopfERK.FeliuKaihnsa.Statement.netLV_equilibrium": {
+    "en": "The chosen concentration state is a positive equilibrium of the bimolecular network at its chosen rate constants.",
+    "zh": "所选浓度态在其所选速率常数下是该双分子网络的一个正平衡态。"
+  },
+  "CatalysisHopfERK.FeliuKaihnsa.Statement.netLV_jacobian": {
+    "en": "At its witness the bimolecular network's Jacobian equals the matrix with rows (0, -1, 0), (1, -1, 1), (0, 2, -2).",
+    "zh": "在其见证点处，该双分子网络的雅可比矩阵等于行为 (0, -1, 0)、(1, -1, 1)、(0, 2, -2) 的矩阵。"
+  },
+  "CatalysisHopfERK.FeliuKaihnsa.Statement.netLV_motif": {
+    "en": "The bimolecular network realizes an isolated intermediate motif with the stated counts of core species, intermediates and reactions.",
+    "zh": "该双分子网络实现了一个孤立中间体基序，其核心物种、中间体与反应数目均与声明一致。"
+  },
+  "CatalysisHopfERK.FeliuKaihnsa.Statement.netLV_positive": {
+    "en": "The chosen rate-constant vector of the bimolecular network is strictly positive.",
+    "zh": "该双分子网络所选的速率常数向量严格为正。"
+  },
+  "CatalysisHopfERK.FeliuKaihnsa.Statement.netLV_stoich": {
+    "en": "The stoichiometric subspace of the bimolecular network is the whole three-dimensional space, so it carries no conservation law.",
+    "zh": "该双分子网络的化学计量子空间是整个三维空间，因此它不含守恒律。"
+  },
+  "CatalysisHopfERK.FeliuKaihnsa.Statement.onLeaf_apply": {
+    "en": "Applying the reduced two-dimensional operator to a tangent vector agrees with applying the full Jacobian to its lift (u0, u1, u0 - u1) on the conservation leaf.",
+    "zh": "将约化的二维算子作用于某切向量，与将完整雅可比矩阵作用于其在守恒叶上的提升 (u0, u1, u0 - u1) 结果一致。"
+  },
+  "CatalysisHopfERK.FeliuKaihnsa.Statement.planar_discriminants": {
+    "en": "For the two-species full and reaction-deleted planar Jacobians with positive parameters, both discriminants trace^2 - 4*det are nonnegative, so each has only real eigenvalues and no oscillatory pair.",
+    "zh": "对参数为正的两物种完整与删反应平面雅可比矩阵，其判别式 trace^2 - 4*det 均非负，故二者都只有实特征值而无振荡对。"
+  },
+  "CatalysisHopfERK.FeliuKaihnsa.Statement.root_isStoich": {
+    "en": "Any nonzero complex root of the complexified mass-action Jacobian's characteristic polynomial is a genuine stoichiometric eigenvalue at that positive state.",
+    "zh": "复化后的质量作用雅可比矩阵特征多项式的任意非零复根，都是该正态处真正的化学计量特征值。"
+  },
+  "CatalysisHopfERK.FeliuKaihnsa.Statement.translated4_real": {
+    "en": "On real inputs the complexified recentered vector field of the rank-two example equals the real mass-action vector field at the equilibrium shifted by the lift (u0, u1, u0 - u1).",
+    "zh": "在实输入上，秩二例子复化后的重心化向量场，等于平衡态按提升 (u0, u1, u0 - u1) 平移后的实质量作用向量场。"
+  },
+  "CatalysisHopfERK.FeliuKaihnsa.Statement.translated5_real": {
+    "en": "On real inputs the complexified recentered vector field of the five-reaction network equals the real mass-action vector field at the equilibrium shifted by the given displacement.",
+    "zh": "在实输入上，五反应网络复化后的重心化向量场，等于平衡态按给定位移平移后的实质量作用向量场。"
+  }
+}

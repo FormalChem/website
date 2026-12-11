@@ -257,5 +257,23 @@
  },
  "Electrochemistry-TafelIdentifiability": {
   "title": "Tafel 斜率的机理非唯一性、显式假设清单与破坏可辨识性的可观测量"
+ },
+ "Conjecture-PerdewSun-ExactExchangeBound": {
+  "title": "Perdew-Sun 精确交换猜想：内核核验的 F_x < 1.20 上界与精确双电子径向转移定理"
+ },
+ "Conjecture-LJ8-GlobalOptimality": {
+  "title": "三维无截断八粒子 Lennard-Jones 团簇的条件性全局唯一性组装，及其证书可靠性、分离、稀疏图排除与局部刚性引理"
+ },
+ "Conjecture-Muller-AtomicQ2-PowerThreshold": {
+  "title": "物理自旋 q=2（类氖原子）下 Müller 下界反例的条件性证明——在显式连续谱模型接口与区间端点假设下，附双侧 CHF 证伪与类氦双电子体系的锐利幂泛函指数 alpha_c = 1/2"
+ },
+ "Conjecture-2DLJ5to7-GlobalOptimality": {
+  "title": "平面无截断 Lennard-Jones 团簇（N = 5、6、7）与 Morse 团簇（N = 4、8）的条件性全局最优性组装及刚性/分离引理"
+ },
+ "Conjecture-PhaseEq-NRTL-Wilson": {
+  "title": "一般 n 组分 NRTL 吉布斯能的严格凸性判据，并附 Wilson、Tsuboka-Katayama 与正规溶液模型配套结果"
+ },
+ "Conjecture-CatalysisHopf-ERK": {
+  "title": "催化逆步删除对 Feliu-Kaihnsa Hopf 猜想的反例，及 ERK 稳态数目的锐利上界"
  }
 }

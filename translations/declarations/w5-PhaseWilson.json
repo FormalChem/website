@@ -1,0 +1,150 @@
+{
+  "PhaseEqThermo.coordFunctional_apply": {
+    "en": "Evaluating the coordinate linear functional assembled from a weight vector returns the weighted sum of those weights against the input vector.",
+    "zh": "由权重向量组装成的坐标线性泛函，作用在输入向量上时给出该权重与输入各分量的加权和。"
+  },
+  "PhaseEqThermo.perspective_log_convex": {
+    "en": "A convex combination of two 'amount times log of amount-over-denominator' entropy terms never lies below the single such term built from the averaged amounts and averaged denominators, the building block behind the Wilson mixing energy's convexity.",
+    "zh": "两个“量乘以（量除以分母）的对数”熵型项的凸组合，永远不低于用平均后的量与平均后的分母构成的单个同型项，这是 Wilson 混合能凸性的基本构件。"
+  },
+  "PhaseEqThermo.perspective_log_eq_iff": {
+    "en": "That averaging inequality collapses to an equality exactly when the two states share the same amount-to-denominator ratio.",
+    "zh": "上述平均不等式取等号，当且仅当两个状态的“量比分母”之比相等。"
+  },
+  "PhaseEqThermo.wilsonDenom_pos": {
+    "en": "Given nonnegative Wilson interaction parameters with at least one positive entry in each component's row and a strictly positive composition, every Wilson local-composition denominator is strictly positive.",
+    "zh": "当 Wilson 交互作用参数非负、每个组分所在行至少有一个正项、且组成严格为正时，每个 Wilson 局部组成分母都严格为正。"
+  },
+  "PhaseEqThermo.wilsonGmix_convexOn_openSimplex": {
+    "en": "With all Wilson interaction parameters strictly positive, the Wilson Gibbs energy of mixing Gmix is convex over all strictly positive compositions that sum to one.",
+    "zh": "当所有 Wilson 交互作用参数严格为正时，Wilson 混合 Gibbs 能 Gmix 在所有和为一的严格正组成上是凸的。"
+  },
+  "PhaseEqThermo.wilsonGmix_convexOn_openSimplex_of_nonneg": {
+    "en": "Even when some Wilson parameters vanish, provided each component's row keeps one positive entry, Gmix stays convex on the composition simplex.",
+    "zh": "即便部分 Wilson 参数为零，只要每个组分所在行仍保留一个正项，Gmix 在组成单纯形上仍保持凸性。"
+  },
+  "PhaseEqThermo.wilsonGmix_convexOn_posOrthant": {
+    "en": "With every Wilson parameter strictly positive, Gmix is convex over all strictly positive mole-number vectors, not merely the normalized compositions.",
+    "zh": "当每个 Wilson 参数严格为正时，Gmix 在所有严格正的摩尔数向量上都是凸的，而不仅限于归一化组成。"
+  },
+  "PhaseEqThermo.wilsonGmix_convexOn_posOrthant_of_nonneg": {
+    "en": "Gmix remains convex on the whole positive mole-number orthant under the weaker requirement that each component's row of parameters merely contains a positive entry.",
+    "zh": "在更弱的条件下（每个组分的参数行只需含有一个正项），Gmix 在整个正摩尔数象限上依旧保持凸性。"
+  },
+  "PhaseEqThermo.wilsonGmix_eq_ideal_add_excess": {
+    "en": "Gmix separates into an ideal-mixing part, the sum of x_i log x_i, plus an excess part carried entirely by the Wilson local-composition denominators.",
+    "zh": "Gmix 分解为理想混合部分（各 x_i log x_i 之和）与一个完全由 Wilson 局部组成分母承载的过量部分之和。"
+  },
+  "PhaseEqThermo.wilsonGmix_eq_iff_ratios": {
+    "en": "Along a mixing line between two compositions, Gmix runs exactly linear only when the two endpoints share identical x_i-over-denominator ratios for every component.",
+    "zh": "在两个组成之间的混合线段上，Gmix 恰好呈线性，当且仅当两端点对每个组分都有相同的 x_i 除以分母之比。"
+  },
+  "PhaseEqThermo.wilsonGmix_eq_iff_ray": {
+    "en": "That linear behaviour of Gmix on the segment occurs only when one composition is a positive scalar multiple of the other, i.e. they lie on the same ray from the origin.",
+    "zh": "Gmix 在该线段上的线性行为，仅当一个组成是另一个的正数倍、即二者位于从原点出发的同一条射线上时才出现。"
+  },
+  "PhaseEqThermo.wilsonGmix_identity": {
+    "en": "When the Wilson interaction matrix is the identity (no cross interactions), Gmix is identically zero at every composition.",
+    "zh": "当 Wilson 交互作用矩阵为单位阵（无交叉作用）时，Gmix 在每个组成处都恒等于零。"
+  },
+  "PhaseEqThermo.wilsonGmix_strictConvexOn_openSimplex": {
+    "en": "With all Wilson parameters strictly positive, Gmix is strictly convex on the composition simplex.",
+    "zh": "当所有 Wilson 参数严格为正时，Gmix 在组成单纯形上严格凸。"
+  },
+  "PhaseEqThermo.wilsonGmix_strictConvexOn_standard": {
+    "en": "For a standard Wilson matrix with unit diagonal and strictly positive off-diagonal entries, Gmix is strictly convex on the composition simplex.",
+    "zh": "对于对角线为一、非对角元严格为正的标准 Wilson 矩阵，Gmix 在组成单纯形上严格凸。"
+  },
+  "PhaseEqThermo.wilson_chemPot_injective": {
+    "en": "Two distinct compositions can never yield the same complete set of Wilson chemical potentials.",
+    "zh": "两个不同的组成绝不会给出完全相同的一整套 Wilson 化学势。"
+  },
+  "PhaseEqThermo.wilson_euler": {
+    "en": "The Wilson chemical potentials obey Euler's relation: the mole-fraction-weighted sum of the potentials reproduces Gmix.",
+    "zh": "Wilson 化学势满足 Euler 关系：以摩尔分数加权的化学势之和复现 Gmix。"
+  },
+  "PhaseEqThermo.wilson_hasFDerivAt": {
+    "en": "Gmix is differentiable, and its gradient is exactly the vector of Wilson chemical potentials.",
+    "zh": "Gmix 可微，其梯度恰为 Wilson 化学势向量。"
+  },
+  "PhaseEqThermo.wilson_no_common_tangent": {
+    "en": "With strictly positive Wilson parameters, no two distinct compositions can meet the common-tangent coexistence condition, so the model supports no such two-phase equilibrium.",
+    "zh": "当 Wilson 参数严格为正时，没有两个不同组成能满足共切线共存条件，故该模型不存在这种两相平衡。"
+  },
+  "PhaseEqThermo.wilson_no_negative_tpd": {
+    "en": "For any trial and reference compositions on the simplex, the Wilson tangent-plane distance TPD is never strictly negative, so no trial point dips below the tangent plane.",
+    "zh": "对单纯形上任意试探组成与参考组成，Wilson 切平面距离 TPD 绝不会严格为负，因此没有试探点落到切平面之下。"
+  },
+  "PhaseEqThermo.wilson_no_phase_split": {
+    "en": "With strictly positive Wilson parameters the model never admits a phase split: splitting a feed into distinct coexisting phases can never lower the energy.",
+    "zh": "当 Wilson 参数严格为正时，模型从不允许相分裂：把进料拆成若干不同共存相都无法降低能量。"
+  },
+  "PhaseEqThermo.wilson_tpd_closed": {
+    "en": "The Wilson tangent-plane distance has a closed form, a sum over components of a log of composition-and-denominator ratios plus the reciprocal of that ratio minus one.",
+    "zh": "Wilson 切平面距离有闭式表达：对各组分求和，每项为组成与分母之比的对数，加上该比值的倒数再减一。"
+  },
+  "PhaseEqThermo.wilson_tpd_nonneg": {
+    "en": "On arbitrary strictly positive mole-number states the Wilson tangent-plane distance TPD is nonnegative.",
+    "zh": "在任意严格正的摩尔数状态下，Wilson 切平面距离 TPD 非负。"
+  },
+  "PhaseEqThermo.wilson_tpd_zero_iff": {
+    "en": "The Wilson tangent-plane distance vanishes if and only if the trial and reference compositions coincide.",
+    "zh": "Wilson 切平面距离为零，当且仅当试探组成与参考组成重合。"
+  },
+  "PhaseEqThermo.tkWilsonChemPot_equal_volumes": {
+    "en": "When all pure-component molar volumes are equal, the Tsuboka-Katayama chemical potentials reduce exactly to the plain Wilson chemical potentials.",
+    "zh": "当各纯组分摩尔体积相等时，Tsuboka-Katayama 化学势恰好退化为普通的 Wilson 化学势。"
+  },
+  "PhaseEqThermo.tkWilsonGmix_eq_ideal_add_excess": {
+    "en": "The Tsuboka-Katayama Gmix decomposes into an ideal-mixing part, a Wilson local-composition excess term, and an additional volume-ratio correction term.",
+    "zh": "Tsuboka-Katayama 的 Gmix 分解为理想混合部分、Wilson 局部组成过量项，以及一个附加的体积比修正项。"
+  },
+  "PhaseEqThermo.tkWilsonGmix_equal_volumes": {
+    "en": "With equal pure-component volumes the Tsuboka-Katayama Gmix reduces exactly to the Wilson Gmix.",
+    "zh": "当各纯组分体积相等时，Tsuboka-Katayama 的 Gmix 恰好退化为 Wilson 的 Gmix。"
+  },
+  "PhaseEqThermo.tkWilsonGmix_homogeneous": {
+    "en": "The Tsuboka-Katayama Gmix is positively homogeneous of degree one in the mole numbers: scaling all amounts by a positive factor scales the energy by the same factor.",
+    "zh": "Tsuboka-Katayama 的 Gmix 关于摩尔数是一次正齐次的：把所有量乘以一个正因子，能量也按同一因子放大。"
+  },
+  "PhaseEqThermo.tkWilsonGmix_simplex": {
+    "en": "On normalized compositions the Tsuboka-Katayama Gmix simplifies to the Wilson Gmix plus a volume-weighted logarithmic correction.",
+    "zh": "在归一化组成上，Tsuboka-Katayama 的 Gmix 简化为 Wilson 的 Gmix 加上一个体积加权的对数修正。"
+  },
+  "PhaseEqThermo.tkWilsonGmix_strictConvexOn_equal_volumes": {
+    "en": "When all pure-component volumes coincide and the Wilson parameters are strictly positive, the Tsuboka-Katayama Gmix is strictly convex on the composition simplex.",
+    "zh": "当各纯组分体积一致且 Wilson 参数严格为正时，Tsuboka-Katayama 的 Gmix 在组成单纯形上严格凸。"
+  },
+  "PhaseEqThermo.tkWilson_binary_common_tangent": {
+    "en": "For the chosen binary Tsuboka-Katayama system with unequal pure-component volumes, there exist two distinct compositions sharing a common tangent, a genuine liquid-liquid coexistence pair.",
+    "zh": "对于所选的、纯组分体积不等的二元 Tsuboka-Katayama 体系，存在两个不同组成共享一条共切线，构成真正的液液共存对。"
+  },
+  "PhaseEqThermo.tkWilson_binary_midpoint_violation": {
+    "en": "In the binary Tsuboka-Katayama example, Gmix at the quarter and three-quarter compositions sums to strictly less than twice its value at the half composition, breaking convexity.",
+    "zh": "在二元 Tsuboka-Katayama 算例中，Gmix 在四分之一与四分之三组成处之和严格小于其在二分之一组成处取值的两倍，破坏了凸性。"
+  },
+  "PhaseEqThermo.tkWilson_binary_negative_tpd": {
+    "en": "In the binary example the three-quarter composition sits strictly below the tangent plane drawn at the half composition, giving a negative tangent-plane distance and exposing instability.",
+    "zh": "在该二元算例中，四分之三组成严格落在二分之一组成处所作切平面之下，给出负的切平面距离，暴露出失稳。"
+  },
+  "PhaseEqThermo.tkWilson_binary_not_convex": {
+    "en": "The binary Tsuboka-Katayama Gmix fails to be convex on the composition simplex.",
+    "zh": "二元 Tsuboka-Katayama 的 Gmix 在组成单纯形上不是凸的。"
+  },
+  "PhaseEqThermo.tkWilson_euler": {
+    "en": "Given strictly positive pure-component volumes, the Tsuboka-Katayama chemical potentials obey Euler's relation, recovering Gmix as the mole-fraction-weighted sum of the potentials.",
+    "zh": "在纯组分体积严格为正的前提下，Tsuboka-Katayama 化学势满足 Euler 关系，将 Gmix 还原为以摩尔分数加权的化学势之和。"
+  },
+  "PhaseEqThermo.tkWilson_hasFDerivAt": {
+    "en": "The Tsuboka-Katayama Gmix is differentiable, with gradient equal to the vector of Tsuboka-Katayama chemical potentials.",
+    "zh": "Tsuboka-Katayama 的 Gmix 可微，其梯度等于 Tsuboka-Katayama 化学势向量。"
+  },
+  "PhaseEqThermo.tkWilson_no_common_tangent_equal_volumes": {
+    "en": "With equal pure-component volumes the Tsuboka-Katayama model admits no common-tangent two-phase equilibrium.",
+    "zh": "当各纯组分体积相等时，Tsuboka-Katayama 模型不存在共切线两相平衡。"
+  },
+  "PhaseEqThermo.tkWilson_no_phase_split_equal_volumes": {
+    "en": "With equal pure-component volumes the Tsuboka-Katayama model never permits a phase split.",
+    "zh": "当各纯组分体积相等时，Tsuboka-Katayama 模型从不允许相分裂。"
+  }
+}

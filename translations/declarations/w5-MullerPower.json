@@ -1,0 +1,142 @@
+{
+  "PowerFunctionalSharpThreshold.HeLikeContinuumModel.chf_eq_hf": {
+    "en": "For nuclear charge Z at least 256, the minimum of the corrected Hartree-Fock functional coincides exactly with the Hartree-Fock energy.",
+    "zh": "当核电荷 Z 不小于 256 时，修正 Hartree-Fock 泛函的基态能量与 Hartree-Fock 能量完全相等。"
+  },
+  "PowerFunctionalSharpThreshold.HeLikeContinuumModel.exact_reference_upper": {
+    "en": "Once the charge is large enough, the true two-electron ground-state energy lies at least one fixed pair-correlation drop below the coherent closed-shell reference determinant.",
+    "zh": "当核电荷足够大时，真实的双电子基态能量至少比相干闭壳层参考行列式低一个固定的成对关联能降。"
+  },
+  "PowerFunctionalSharpThreshold.HeLikeContinuumModel.hf_reference_lower": {
+    "en": "For charge Z at least 256, the Hartree-Fock energy lies no more than 10000/Z^2 below the coherent reference determinant, giving a matching lower bound.",
+    "zh": "当 Z 不小于 256 时，Hartree-Fock 能量比相干参考行列式低出的部分不超过 10000/Z^2，由此给出匹配的下界。"
+  },
+  "PowerFunctionalSharpThreshold.HeLikeContinuumModel.muller_le_power_and_hf": {
+    "en": "For any exponent alpha between 1/2 and 1, the Müller (alpha = 1/2) energy is no greater than the power-alpha energy, which in turn is no greater than the Hartree-Fock energy.",
+    "zh": "对于 1/2 到 1 之间的任意指数 alpha，Müller（alpha = 1/2）能量不超过幂-alpha 能量，而后者又不超过 Hartree-Fock 能量。"
+  },
+  "PowerFunctionalSharpThreshold.HeLikeContinuumModel.power_inf_mono": {
+    "en": "The ground-state energy of the power functional increases monotonically as the exponent alpha grows across the interval from 1/2 to 1.",
+    "zh": "幂泛函的基态能量随指数 alpha 在 1/2 到 1 区间上的增大而单调上升。"
+  },
+  "PowerFunctionalSharpThreshold.HeLikeContinuumModel.power_le_hf": {
+    "en": "For every exponent alpha between 1/2 and 1, the power functional's ground-state energy is a lower bound for the Hartree-Fock energy.",
+    "zh": "对 1/2 到 1 之间的每个指数 alpha，幂泛函的基态能量都是 Hartree-Fock 能量的下界。"
+  },
+  "PowerFunctionalSharpThreshold.HeLikeContinuumModel.power_lower_from_rounding": {
+    "en": "For exponents strictly between 1/2 and 1, the power-alpha energy lies below Hartree-Fock by at most a correction that decays as the charge grows, scaling as Z raised to a negative alpha-dependent exponent.",
+    "zh": "对严格介于 1/2 与 1 之间的指数，幂-alpha 能量低于 Hartree-Fock 的幅度至多是一个随核电荷增大而衰减的修正项，按 Z 的某个与 alpha 相关的负指数幂缩减。"
+  },
+  "PowerFunctionalSharpThreshold.HeLikeContinuumModel.power_one_eq_hf": {
+    "en": "At exponent alpha = 1 and charge at least 256, the power functional's ground-state energy equals the Hartree-Fock energy exactly.",
+    "zh": "当指数 alpha = 1 且核电荷不小于 256 时，幂泛函的基态能量恰好等于 Hartree-Fock 能量。"
+  },
+  "PowerFunctionalSharpThreshold.centered_rayleigh_quotient": {
+    "en": "An algebraic identity rewriting a two-state Rayleigh quotient as its reference value plus a centered remainder in the mixing parameter.",
+    "zh": "一条代数恒等式，把双态 Rayleigh 商改写为其参考值加上一个关于混合参数的居中余项。"
+  },
+  "PowerFunctionalSharpThreshold.chf_correction_trace_weights": {
+    "en": "For occupations between 0 and 1 with nonnegative weights, the weighted trace of the correction factor n(1-n) is bounded both by the weighted occupation trace and by the weighted hole trace.",
+    "zh": "当占据数介于 0 与 1 之间且权重非负时，修正因子 n(1-n) 的加权迹既不超过加权占据迹，也不超过加权空穴迹。"
+  },
+  "PowerFunctionalSharpThreshold.chf_he_like_gap_positive": {
+    "en": "The fixed corrected-Hartree-Fock He-like gap constant 392/43046721 is strictly positive.",
+    "zh": "修正 Hartree-Fock 的 He-like 固定间隙常数 392/43046721 严格为正。"
+  },
+  "PowerFunctionalSharpThreshold.chf_he_like_lower_bound_disproof": {
+    "en": "For charge at least 57397, the corrected Hartree-Fock energy exceeds the exact ground-state energy by at least 392/43046721, disproving the conjectured He-like lower bound.",
+    "zh": "当核电荷不小于 57397 时，修正 Hartree-Fock 能量比精确基态能量至少高出 392/43046721，从而否证了所猜想的 He-like 下界。"
+  },
+  "PowerFunctionalSharpThreshold.chf_natural_orbital_rounding": {
+    "en": "Rounding a density operator to the determinant that fills its two leading natural orbitals raises the corrected Hartree-Fock energy by at least u times (1/2 - 71/Z), positive for charge at least 256.",
+    "zh": "将密度算符舍入为填满其两个主导自然轨道的行列式，会使修正 Hartree-Fock 能量至少升高 u 乘以 (1/2 - 71/Z)，在核电荷不小于 256 时该量为正。"
+  },
+  "PowerFunctionalSharpThreshold.chf_rounding_nonneg": {
+    "en": "For charge at least 256 and a nonnegative weight, that weight times the rounding factor (1/2 - 71/Z) is nonnegative.",
+    "zh": "当核电荷不小于 256 且权重非负时，该权重乘以舍入因子 (1/2 - 71/Z) 非负。"
+  },
+  "PowerFunctionalSharpThreshold.chf_rounding_strict": {
+    "en": "For charge at least 256 and a strictly positive weight, that weight times the rounding factor (1/2 - 71/Z) is strictly positive.",
+    "zh": "当核电荷不小于 256 且权重严格为正时，该权重乘以舍入因子 (1/2 - 71/Z) 严格为正。"
+  },
+  "PowerFunctionalSharpThreshold.heLikeContinuumModel_nonempty": {
+    "en": "A concrete scalar model meeting every axiom of the He-like continuum interface exists for any charge at least 256, confirming the hypotheses are mutually consistent.",
+    "zh": "对任意不小于 256 的核电荷，都存在满足 He-like 连续介质接口全部公理的具体标量模型，表明这些假设彼此相容。"
+  },
+  "PowerFunctionalSharpThreshold.hf_reference_lower_scaled": {
+    "en": "In the Fock expansion about the coherent reference, with t = 1/Z at most 1/256, the candidate determinant energy lies at most 10000 times t^4 below the reference.",
+    "zh": "在围绕相干参考态的 Fock 展开中，当 t = 1/Z 不超过 1/256 时，候选行列式能量比参考态低出的部分至多为 10000 乘以 t^4。"
+  },
+  "PowerFunctionalSharpThreshold.hf_square_completion": {
+    "en": "A completion-of-squares inequality showing that e/8 minus the square-root cross term 2·sqrt(2)·25·t^2·sqrt(e) stays at or above -10000 times t^4.",
+    "zh": "一条配方不等式，表明 e/8 减去平方根交叉项 2·sqrt(2)·25·t^2·sqrt(e) 后不低于 -10000 乘以 t^4。"
+  },
+  "PowerFunctionalSharpThreshold.leading_two_trace_bound": {
+    "en": "A rank-two Ky Fan estimate: when occupations are separated by a cutoff and the hole mass on the head balances the projection mass on the tail, the head-plus-tail weighted trace never exceeds the full head trace.",
+    "zh": "一条秩二 Ky Fan 估计：当占据数被一个截断值分隔、且头部空穴质量与尾部投影质量相平衡时，头部与尾部的加权迹之和绝不超过完整的头部迹。"
+  },
+  "PowerFunctionalSharpThreshold.low_energy_excess": {
+    "en": "If the energy excess delta satisfies delta at most t times (5/8 + sqrt(8·delta+8)) with t at most 1/256, then delta is at most 4t.",
+    "zh": "若能量超额 delta 满足 delta 不超过 t 乘以 (5/8 + sqrt(8·delta+8))，且 t 不超过 1/256，则 delta 至多为 4t。"
+  },
+  "PowerFunctionalSharpThreshold.pair_coupling_radial_formula": {
+    "en": "The radial integral defining the pair coupling evaluates exactly to 112/6561.",
+    "zh": "定义成对耦合的径向积分精确求值为 112/6561。"
+  },
+  "PowerFunctionalSharpThreshold.pair_drop_exact": {
+    "en": "The pair-correlation energy drop equals the rational number 1568/129140163 exactly.",
+    "zh": "成对关联能降恰好等于有理数 1568/129140163。"
+  },
+  "PowerFunctionalSharpThreshold.power_functional_alpha_one": {
+    "en": "At exponent alpha = 1 and charge at least 57397, the power functional energy exceeds the exact ground-state energy by at least 392/43046721, disproving the He-like lower bound there.",
+    "zh": "当指数 alpha = 1 且核电荷不小于 57397 时，幂泛函能量比精确基态能量至少高出 392/43046721，从而在此处否证 He-like 下界。"
+  },
+  "PowerFunctionalSharpThreshold.power_functional_alpha_three_fifths": {
+    "en": "At exponent alpha = 3/5 and charge at least 48010279012118003, the power functional energy exceeds the exact ground-state energy by at least 784/129140163.",
+    "zh": "当指数 alpha = 3/5 且核电荷不小于 48010279012118003 时，幂泛函能量比精确基态能量至少高出 784/129140163。"
+  },
+  "PowerFunctionalSharpThreshold.power_functional_alpha_three_quarters": {
+    "en": "At exponent alpha = 3/4 and charge at least 298243, the power functional energy exceeds the exact ground-state energy by at least 784/129140163.",
+    "zh": "当指数 alpha = 3/4 且核电荷不小于 298243 时，幂泛函能量比精确基态能量至少高出 784/129140163。"
+  },
+  "PowerFunctionalSharpThreshold.power_functional_alpha_two_thirds": {
+    "en": "At exponent alpha = 2/3 and charge at least 1561785796, the power functional energy exceeds the exact ground-state energy by at least 784/129140163.",
+    "zh": "当指数 alpha = 2/3 且核电荷不小于 1561785796 时，幂泛函能量比精确基态能量至少高出 784/129140163。"
+  },
+  "PowerFunctionalSharpThreshold.power_functional_sharp_threshold_general": {
+    "en": "For every exponent alpha strictly between 1/2 and 1 there is an explicit charge threshold above which the power functional energy exceeds the exact ground-state energy by at least a fixed positive gap, disproving the He-like lower bound.",
+    "zh": "对严格介于 1/2 与 1 之间的每个指数 alpha，都存在一个明确的核电荷阈值，超过该阈值后幂泛函能量比精确基态能量至少高出一个固定正间隙，从而否证 He-like 下界。"
+  },
+  "PowerFunctionalSharpThreshold.power_gap_positive": {
+    "en": "The fixed power-functional gap constant 784/129140163 is strictly positive.",
+    "zh": "幂泛函的固定间隙常数 784/129140163 严格为正。"
+  },
+  "PowerFunctionalSharpThreshold.power_natural_orbital_rounding": {
+    "en": "For exponent alpha at least 1/2 with t at most 1/256, rounding to the two leading natural orbitals changes the power functional energy by at least eps/16 minus 5·t·eps^alpha.",
+    "zh": "当指数 alpha 不小于 1/2 且 t 不超过 1/256 时，舍入到两个主导自然轨道使幂泛函能量的变化至少为 eps/16 减去 5·t·eps^alpha。"
+  },
+  "PowerFunctionalSharpThreshold.power_young_minimum": {
+    "en": "A weighted Young inequality: for exponent 0 < alpha < 1 and positive t, the quantity eps/16 minus 5·t·eps^alpha never drops below an explicit negative multiple of t raised to 1/(1-alpha).",
+    "zh": "一条加权 Young 不等式：对指数 0 < alpha < 1 与正的 t，量 eps/16 减去 5·t·eps^alpha 绝不低于 t 的 1/(1-alpha) 次幂的某个明确负倍数。"
+  },
+  "PowerFunctionalSharpThreshold.power_young_scaled": {
+    "en": "The charge-scaled Young bound: for 1/2 < alpha < 1, Z^2 times (eps/16 minus 5·eps^alpha/Z) stays above an explicit negative multiple of Z raised to the negative threshold exponent (2·alpha-1)/(1-alpha).",
+    "zh": "按核电荷缩放的 Young 界：对 1/2 < alpha < 1，Z^2 乘以 (eps/16 减去 5·eps^alpha/Z) 不低于 Z 的负阈值指数 (2·alpha-1)/(1-alpha) 次幂的某个明确负倍数。"
+  },
+  "PowerFunctionalSharpThreshold.radial_response_slope_upper": {
+    "en": "The radial 1s singles-response slope is bounded above by 5/8, established from the first two terms of its exponential series.",
+    "zh": "径向 1s 单激发响应的斜率以 5/8 为上界，该界由其指数级数的前两项即可确立。"
+  },
+  "PowerFunctionalSharpThreshold.rayleigh_quotient_drop": {
+    "en": "Under the stated smallness and coupling conditions, the two-state Rayleigh-quotient shift is at most -(t·d)^2/24, quantifying the energy lowering from mixing.",
+    "zh": "在所述的小量与耦合条件下，双态 Rayleigh 商的偏移至多为 -(t·d)^2/24，由此量化混合带来的能量下降。"
+  },
+  "PowerFunctionalSharpThreshold.tail_power_trace": {
+    "en": "A spectral-tail estimate: for power p greater than 1 with occupations bounded by eps, the kinetic-weighted trace of the p-th powers is at most eps^(p-1) times the kinetic-weighted occupation trace.",
+    "zh": "一条谱尾估计：当幂次 p 大于 1 且占据数以 eps 为界时，p 次幂的动能加权迹至多为 eps^(p-1) 乘以动能加权占据迹。"
+  },
+  "PowerFunctionalSharpThreshold.two_determinant_reference_upper": {
+    "en": "A two-determinant variational estimate: for sufficiently large charge, mixing two determinants places the exact ground-state energy at least one pair-correlation drop below the reference determinant energy.",
+    "zh": "一条双行列式变分估计：当核电荷足够大时，混合两个行列式使精确基态能量比参考行列式能量至少低一个成对关联能降。"
+  }
+}

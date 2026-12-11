@@ -1,0 +1,118 @@
+{
+  "PhaseEqThermo.convex_posOrthant": {
+    "en": "The set of strictly positive composition vectors, where every x_i is positive, is convex.",
+    "zh": "所有分量 x_i 严格为正的组成向量集合（正卦限）是凸集。"
+  },
+  "PhaseEqThermo.convex_openSimplex": {
+    "en": "The set of interior compositions, where every mole fraction x_i is positive and the fractions sum to one, is convex.",
+    "zh": "内部组成集合（每个摩尔分数 x_i 为正且各分数之和为 1）是凸集。"
+  },
+  "PhaseEqThermo.tpdFromGrad_eq_tpdFromChemPot": {
+    "en": "When the Gibbs energy obeys the Euler relation g = sum of x_i times chemical potential on positive compositions, the TPD read off the energy surface and its tangent plane equals the TPD built directly from chemical-potential differences, for any two interior compositions.",
+    "zh": "当 Gibbs 能在正组成上满足 Euler 关系 g = sum x_i·化学势 时，由能量曲面及其切平面得到的 TPD（切平面距离）与直接由化学势之差构造的 TPD 相等，对任意两个内部组成成立。"
+  },
+  "PhaseEqThermo.StrictConvexOn_no_phase_split": {
+    "en": "If a mixing Gibbs energy is strictly convex on the open composition simplex, then no feed can split into distinct phases whose mass-weighted total Gibbs energy is no greater than that of the single mixture.",
+    "zh": "若混合 Gibbs 能在开组成单纯形上严格凸，则任何进料都不能分裂成若干不同相，使各相按量加权的总 Gibbs 能不超过单一混合物的值。"
+  },
+  "PhaseEqThermo.nrtlGmix_simplex": {
+    "en": "On a normalized composition the NRTL molar Gibbs energy of mixing Gmix equals the ideal entropy term, the sum of x_i log(x_i), plus the NRTL excess Gibbs energy.",
+    "zh": "在归一化组成上，NRTL 摩尔混合 Gibbs 能 Gmix 等于理想熵项 sum x_i log(x_i) 加上 NRTL 超额 Gibbs 能。"
+  },
+  "PhaseEqThermo.nrtlGmix_homogeneous": {
+    "en": "The NRTL mixing Gibbs energy Gmix is first-order homogeneous: scaling the whole composition by a positive factor c multiplies Gmix by c, which is the extensivity of the energy.",
+    "zh": "NRTL 混合 Gibbs 能 Gmix 是一阶齐次的：将整个组成按正因子 c 缩放会使 Gmix 乘以 c，即能量的广延性。"
+  },
+  "PhaseEqThermo.nrtl_euler": {
+    "en": "For positive interaction factors G and a positive composition, the composition-weighted sum of NRTL chemical potentials, sum of x_i times the potential of component i, equals Gmix (the Euler adding-up relation).",
+    "zh": "对正的相互作用因子 G 和正组成，NRTL 化学势按组成加权之和 sum x_i·组分 i 的化学势 等于 Gmix（Euler 加和关系）。"
+  },
+  "PhaseEqThermo.nrtl_hasFDerivAt": {
+    "en": "At a positive composition with positive interaction factors G, Gmix is differentiable in the composition and its gradient is exactly the vector of NRTL chemical potentials.",
+    "zh": "在正组成且相互作用因子 G 为正时，Gmix 对组成可微，其梯度恰为 NRTL 化学势向量。"
+  },
+  "PhaseEqThermo.nrtl_line_hasDerivAt": {
+    "en": "Along a straight composition path x + t v kept inside the positive region, the rate of change of Gmix equals the sum over components of the NRTL chemical potential times the direction component v_i.",
+    "zh": "沿保持在正区域内的直线组成路径 x + t v，Gmix 的变化率等于各组分 NRTL 化学势与方向分量 v_i 乘积之和。"
+  },
+  "PhaseEqThermo.nrtl_line_hasDerivAt_deriv": {
+    "en": "Along a straight path in a mass-conserving direction (the v_i sum to zero) from a normalized composition, the second derivative of Gmix equals the ideal curvature term, the sum of v_i squared over (x + t v)_i, plus the NRTL excess second derivative.",
+    "zh": "从归一化组成出发沿守恒方向（v_i 之和为零）的直线路径，Gmix 的二阶导数等于理想曲率项 sum v_i^2/(x + t v)_i 加上 NRTL 超额二阶导数。"
+  },
+  "PhaseEqThermo.nrtl_second_deriv": {
+    "en": "At an interior composition the curvature of Gmix in a mass-conserving direction v (the v_i sum to zero) equals the sum of v_i squared over x_i plus the NRTL excess second derivative.",
+    "zh": "在内部组成处，Gmix 沿守恒方向 v（v_i 之和为零）的曲率等于 sum v_i^2/x_i 加上 NRTL 超额二阶导数。"
+  },
+  "PhaseEqThermo.nrtl_ideal_curvature_lower": {
+    "en": "The ideal-mixing curvature at an interior composition is bounded below for every direction v by (sum of |v_i|) squared, which is at most the sum of v_i squared over x_i.",
+    "zh": "在内部组成处，理想混合曲率对任意方向 v 都有下界：(sum |v_i|)^2 不超过 sum v_i^2/x_i。"
+  },
+  "PhaseEqThermo.nrtl_ideal_curvature_sharp": {
+    "en": "The ideal-mixing curvature lower bound is tight: in a ternary system there exist an interior composition and a nonzero mass-conserving direction for which equality holds.",
+    "zh": "理想混合曲率下界是紧的：在三元体系中存在一个内部组成和一个非零守恒方向使等号成立。"
+  },
+  "PhaseEqThermo.nrtl_excess_curvature_bound": {
+    "en": "When the NRTL interaction parameters satisfy the oscillation bound with constants d and b, the magnitude of the excess second derivative in any mass-conserving direction is at most 2(1+d)b times (sum of |v_i|) squared.",
+    "zh": "当 NRTL 相互作用参数满足以常数 d、b 刻画的振荡界时，沿任意守恒方向的超额二阶导数的绝对值不超过 2(1+d)b·(sum |v_i|)^2。"
+  },
+  "PhaseEqThermo.nrtl_curvature_pos_of_bound": {
+    "en": "When the oscillation bound holds with 2(1+d)b below one and all interaction factors G are positive, the curvature of Gmix in every nonzero mass-conserving direction at an interior composition is strictly positive.",
+    "zh": "当振荡界成立且 2(1+d)b 小于 1、所有相互作用因子 G 为正时，Gmix 在内部组成处沿每个非零守恒方向的曲率严格为正。"
+  },
+  "PhaseEqThermo.nrtlGmix_strictConvexOn_of_bound": {
+    "en": "When the oscillation bound holds with 2(1+d)b below one and all interaction factors G are positive, Gmix is strictly convex on the open composition simplex.",
+    "zh": "当振荡界成立且 2(1+d)b 小于 1、所有相互作用因子 G 为正时，Gmix 在开组成单纯形上严格凸。"
+  },
+  "PhaseEqThermo.nrtl_no_phase_split_of_bound": {
+    "en": "When the oscillation bound holds with 2(1+d)b below one and all interaction factors G are positive, no feed composition can split into distinct phases with equal or lower total Gibbs energy.",
+    "zh": "当振荡界成立且 2(1+d)b 小于 1、所有相互作用因子 G 为正时，任何进料组成都不能分裂成总 Gibbs 能相等或更低的不同相。"
+  },
+  "PhaseEqThermo.nrtl_no_common_tangent_of_bound": {
+    "en": "When the oscillation bound holds with 2(1+d)b below one and all interaction factors G are positive, no pair of distinct compositions can form a common-tangent two-phase equilibrium.",
+    "zh": "当振荡界成立且 2(1+d)b 小于 1、所有相互作用因子 G 为正时，任何两个不同组成都不能构成公切线两相平衡。"
+  },
+  "PhaseEqThermo.nrtl_symmetric_matrix": {
+    "en": "For symmetric NRTL parameters with zero diagonal and common off-diagonal nonrandomness a and interaction t, the derived interaction matrix is symmetric with unit diagonal and off-diagonal entries exp(-a t).",
+    "zh": "对对角为零、非对角非随机性取共同值 a、相互作用取共同值 t 的对称 NRTL 参数，导出的相互作用矩阵对称，对角为 1，非对角为 exp(-a t)。"
+  },
+  "PhaseEqThermo.nrtl_symmetric_curvature_parameters": {
+    "en": "For symmetric NRTL parameters with nonnegative off-diagonal interaction t and off-diagonal interaction factor q in the interval (0,1], the oscillation bound holds with d equal to (1-q)/(2q) and b equal to t/(2q).",
+    "zh": "对非对角相互作用 t 非负、非对角相互作用因子 q 属于区间 (0,1] 的对称 NRTL 参数，振荡界成立，其中 d = (1-q)/(2q)，b = t/(2q)。"
+  },
+  "PhaseEqThermo.nrtl_ternary_three_quarters_bound": {
+    "en": "For the symmetric ternary system with nonrandomness 1/5 and interaction 3/4, the oscillation bound holds and the key quantity 2(1+d)b stays below one.",
+    "zh": "对非随机性为 1/5、相互作用为 3/4 的对称三元体系，振荡界成立且关键量 2(1+d)b 小于 1。"
+  },
+  "PhaseEqThermo.nrtl_ternary_three_quarters_strictConvex": {
+    "en": "For the symmetric ternary system with nonrandomness 1/5 and interaction 3/4, Gmix is strictly convex on the ternary open simplex.",
+    "zh": "对非随机性为 1/5、相互作用为 3/4 的对称三元体系，Gmix 在三元开单纯形上严格凸。"
+  },
+  "PhaseEqThermo.nrtl_ternary_three_quarters_no_phase_split": {
+    "en": "For the symmetric ternary system with nonrandomness 1/5 and interaction 3/4, no feed composition can split into distinct phases with equal or lower total Gibbs energy.",
+    "zh": "对非随机性为 1/5、相互作用为 3/4 的对称三元体系，任何进料组成都不能分裂成总 Gibbs 能相等或更低的不同相。"
+  },
+  "PhaseEqThermo.nrtl_ternary_three_quarters_no_common_tangent": {
+    "en": "For the symmetric ternary system with nonrandomness 1/5 and interaction 3/4, no pair of distinct compositions can form a common-tangent two-phase equilibrium.",
+    "zh": "对非随机性为 1/5、相互作用为 3/4 的对称三元体系，任何两个不同组成都不能构成公切线两相平衡。"
+  },
+  "PhaseEqThermo.nrtl_LLLE_matrix": {
+    "en": "For the chosen LLLE ternary parameters, the interaction matrix has unit entries on the diagonal and 1/2 off the diagonal.",
+    "zh": "对选定的 LLLE 三元参数，相互作用矩阵对角元为 1，非对角元为 1/2。"
+  },
+  "PhaseEqThermo.nrtl_LLLE_simplex_formula": {
+    "en": "For the chosen LLLE parameters, on the ternary simplex Gmix equals the sum over components of x_i log(x_i) plus 5 log 2 times x_i (1 - x_i) / (1 + x_i).",
+    "zh": "对选定的 LLLE 参数，在三元单纯形上 Gmix 等于各组分 x_i log(x_i) 加上 5 log 2 · x_i (1 - x_i) / (1 + x_i) 之和。"
+  },
+  "PhaseEqThermo.nrtl_LLLE_not_convex": {
+    "en": "For the chosen LLLE parameters, Gmix fails to be convex on the ternary open simplex, so the mixture can lower its energy by splitting.",
+    "zh": "对选定的 LLLE 参数，Gmix 在三元开单纯形上不凸，因此混合物可通过分相降低能量。"
+  },
+  "PhaseEqThermo.nrtl_LLLE_negative_tpd": {
+    "en": "For the chosen LLLE parameters, the TPD from the equimolar center to a nearby interior witness composition is negative, showing the equimolar mixture is unstable.",
+    "zh": "对选定的 LLLE 参数，从等摩尔中心到邻近内部见证组成的 TPD（切平面距离）为负，表明等摩尔混合物不稳定。"
+  },
+  "PhaseEqThermo.nrtl_symmetric_strict_LLLE": {
+    "en": "For the chosen LLLE parameters there exist three distinct interior compositions sharing equal chemical potentials for every component and leaving the TPD nonnegative against every interior composition, a genuine three-liquid-phase LLLE equilibrium.",
+    "zh": "对选定的 LLLE 参数，存在三个不同的内部组成，它们对每个组分的化学势都相等，且对任意内部组成的 TPD（切平面距离）均非负，构成真正的三液相 LLLE 平衡。"
+  }
+}

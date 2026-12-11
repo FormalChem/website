@@ -1,0 +1,174 @@
+{
+  "CHFContinuumDisproof.chf_h2plus_continuum_at_twenty": {
+    "en": "For the one-electron H2+ model at nuclear separation 20 with IMS localization length 386/125, the infimum of the corrected Hartree-Fock energy lies strictly below the infimum of the exact energy.",
+    "zh": "对核间距为 20、IMS 局域化长度取 386/125 的单电子 H2+ 模型，修正 Hartree-Fock 能量的下确界严格低于精确能量的下确界。"
+  },
+  "CHFContinuumDisproof.chf_h2plus_continuum_upper_bound_disproof": {
+    "en": "For the one-electron H2+ system, whenever every exact state admits IMS lower-bound data at separation R and localization length L, a spin-orthogonal STO trial exists, and that trial energy falls below the IMS lower bound, the corrected Hartree-Fock infimum is strictly below the exact infimum.",
+    "zh": "对单电子 H2+ 系统，只要每个精确态在核间距 R、局域化长度 L 下都具备 IMS 下界数据、存在自旋正交的 STO 试探态、且该试探能量低于 IMS 下界，则修正 Hartree-Fock 能量的下确界严格低于精确能量的下确界。"
+  },
+  "CHFContinuumDisproof.chf_neutral_h2_continuum_upper_bound_disproof": {
+    "en": "For neutral H2 with the nuclei at separation 200000 and IMS localization length 50000, the exact two-electron infimum exceeds the corrected Hartree-Fock infimum by at least an explicit positive rational amount.",
+    "zh": "对核间距为 200000、IMS 局域化长度取 50000 的中性 H2，精确双电子能量的下确界至少比修正 Hartree-Fock 能量的下确界高出一个显式的正有理数。"
+  },
+  "CHFContinuumDisproof.chf_neutral_hydrogen_upper_bound_disproof": {
+    "en": "For a neutral hydrogen atom whose exact ground energy is -1/2, a corrected Hartree-Fock trial built from a two-configuration 1s/2p mixing with nonnegative direct gap and exchange coupling at least 1/64 has infimum strictly below the exact infimum.",
+    "zh": "对精确基态能量为 -1/2 的中性氢原子，由 1s/2p 双组态混合构造、直接项差非负且交换耦合不小于 1/64 的修正 Hartree-Fock 试探态，其下确界严格低于精确能量的下确界。"
+  },
+  "CHFContinuumDisproof.cutoff_hydrogen_site_upper": {
+    "en": "The corrected Hartree-Fock trial energy for a single cutoff hydrogen site is at most -500040624999999999/1000000000000000000.",
+    "zh": "单个截断氢位点的修正 Hartree-Fock 试探能量至多为 -500040624999999999/1000000000000000000。"
+  },
+  "CHFContinuumDisproof.exp_neg_nat_upper": {
+    "en": "For every natural number n, exp(-n) is at most (3/8)^n.",
+    "zh": "对任意自然数 n，exp(-n) 至多为 (3/8)^n。"
+  },
+  "CHFContinuumDisproof.finite_rank_functional_ordering": {
+    "en": "For occupations in [0,1] and a nonnegative exchange kernel, the finite-rank energy using the square-root exchange weights is at most the corrected Hartree-Fock energy, which is in turn at most the Hartree-Fock energy using plain occupation products.",
+    "zh": "对取值于 [0,1] 的占据数和非负的交换核，采用平方根交换权重的有限秩能量不超过修正 Hartree-Fock 能量，而后者又不超过采用占据数直接乘积的 Hartree-Fock 能量。"
+  },
+  "CHFContinuumDisproof.hydrogen_1s_direct_radial_integral": {
+    "en": "The radial integral giving the 1s same-center direct Coulomb energy evaluates to 5/8.",
+    "zh": "给出 1s 同心直接 Coulomb 能量的径向积分等于 5/8。"
+  },
+  "CHFContinuumDisproof.hydrogen_coupling_gt_one_sixty_fourth": {
+    "en": "1/64 is less than 112/6561.",
+    "zh": "1/64 小于 112/6561。"
+  },
+  "CHFContinuumDisproof.hydrogen_cutoff_1s_radial_integral": {
+    "en": "The 1s radial density integrated beyond radius 64 equals the stated 1s tail survival expression.",
+    "zh": "1s 径向密度在半径 64 以外的积分等于给定的 1s 尾部存活表达式。"
+  },
+  "CHFContinuumDisproof.hydrogen_cutoff_2p_radial_integral": {
+    "en": "The 2p radial density integrated beyond radius 64 equals the stated 2p tail survival expression.",
+    "zh": "2p 径向密度在半径 64 以外的积分等于给定的 2p 尾部存活表达式。"
+  },
+  "CHFContinuumDisproof.hydrogen_cutoff_errors": {
+    "en": "When the tail mass is below 1/10^18, applying the cutoff raises a site energy by at most 1/10^18 and shifts the normalized state by at most 2/10^9 in L2 distance.",
+    "zh": "当尾部质量低于 1/10^18 时，施加截断使位点能量至多升高 1/10^18，并使归一化态在 L2 距离下至多移动 2/10^9。"
+  },
+  "CHFContinuumDisproof.hydrogen_cutoff_exchange_lower": {
+    "en": "When the two cutoff orbitals each lie within 2/10^9 of their exact counterparts, the 1s/2pz exchange coupling is at least 1/64.",
+    "zh": "当两个截断轨道各自与精确轨道的距离都在 2/10^9 以内时，1s/2pz 交换耦合不小于 1/64。"
+  },
+  "CHFContinuumDisproof.hydrogen_cutoff_tail_bounds": {
+    "en": "Both the 1s and the 2p hydrogenic tail masses outside radius 64 are below 1/10^18.",
+    "zh": "1s 与 2p 类氢轨道在半径 64 以外的尾部质量都低于 1/10^18。"
+  },
+  "CHFContinuumDisproof.hydrogen_ims_lower": {
+    "en": "Given IMS localization data for a given electron count at separation R and localization length L, the exact energy is at least that electron count times the IMS lower bound.",
+    "zh": "给定某电子数在核间距 R、局域化长度 L 下的 IMS 局域化数据，精确能量至少为该电子数乘以 IMS 下界。"
+  },
+  "CHFContinuumDisproof.hydrogen_radial_moment": {
+    "en": "For a positive decay rate k, the integral of r^n exp(-k r) over positive r equals n factorial divided by k^(n+1).",
+    "zh": "对正的衰减率 k，r^n exp(-k r) 在正半轴上的积分等于 n 的阶乘除以 k^(n+1)。"
+  },
+  "CHFContinuumDisproof.hydrogen_transition_radial_integral": {
+    "en": "The combined radial integral for the 1s/2pz transition moment evaluates to 112/6561.",
+    "zh": "给出 1s/2pz 跃迁矩的组合径向积分等于 112/6561。"
+  },
+  "CHFContinuumDisproof.hydrogen_trial_expansion": {
+    "en": "For a mixing parameter in [0,1], the two-configuration hydrogen trial energy equals its closed-form expansion in the orbital energies, direct integrals, and exchange coupling.",
+    "zh": "对取值于 [0,1] 的混合参数，双组态氢试探能量等于其以轨道能量、直接积分和交换耦合表示的闭式展开。"
+  },
+  "CHFContinuumDisproof.ims_differentiated_partition": {
+    "en": "For a differentiable partition of unity whose two components square-sum to 1, each component times its own derivative sums to zero.",
+    "zh": "对两分量平方和为 1 的可微单位分解，各分量与其自身导数之积的和为零。"
+  },
+  "CHFContinuumDisproof.ims_gradient_identity": {
+    "en": "For a two-function partition of unity, the summed squared localized gradients equal the summed squared state gradients plus the squared state amplitude times the summed squared cutoff gradients.",
+    "zh": "对两函数的单位分解，局域化梯度平方之和等于态梯度平方之和加上态幅值平方乘以截断函数梯度平方之和。"
+  },
+  "CHFContinuumDisproof.ims_integrated_quadratic_form": {
+    "en": "On any measure space with integrable kinetic, potential, and gradient-correction densities, the integrated localized IMS quadratic form equals the original integrated quadratic form plus the integrated IMS correction.",
+    "zh": "在动能、势能与梯度修正密度均可积的任意测度空间上，局域化后的 IMS 二次型积分等于原二次型积分加上 IMS 修正项的积分。"
+  },
+  "CHFContinuumDisproof.ims_pointwise_quadratic_form": {
+    "en": "With trigonometric cutoffs cos and sin of a mixing angle, the pointwise localized kinetic-plus-potential form equals the original kinetic-plus-potential form plus the IMS gradient correction.",
+    "zh": "取混合角的 cos 与 sin 作为三角截断时，逐点的局域化动能加势能二次型等于原动能加势能二次型加上 IMS 梯度修正。"
+  },
+  "CHFContinuumDisproof.ims_rational_lower": {
+    "en": "Replacing pi by 22/7 in the IMS lower bound gives a value no larger than the exact IMS lower bound.",
+    "zh": "在 IMS 下界中用 22/7 替换 pi 得到的值不超过精确的 IMS 下界。"
+  },
+  "CHFContinuumDisproof.ims_trigonometric_gradient": {
+    "en": "For trigonometric cutoffs cos and sin of an angle, the differentiated-partition orthogonality holds pointwise and the summed squared cutoff gradients equal the summed squared angle gradients.",
+    "zh": "对某角度的 cos 与 sin 三角截断，微分单位分解的正交性逐点成立，且截断函数梯度平方之和等于该角度梯度平方之和。"
+  },
+  "CHFContinuumDisproof.ims_trigonometric_partition_derivatives": {
+    "en": "The derivatives of cos and sin of a differentiable angle function are minus sin times the angle derivative and cos times the angle derivative.",
+    "zh": "可微角度函数的 cos 与 sin 的导数分别为负 sin 乘以角度导数、cos 乘以角度导数。"
+  },
+  "CHFContinuumDisproof.neutral_h2_gap_positive": {
+    "en": "The rational neutral-H2 energy gap 17749240953649020637/489681500000000000000000 is positive.",
+    "zh": "中性 H2 的有理能量间隙 17749240953649020637/489681500000000000000000 为正。"
+  },
+  "CHFContinuumDisproof.neutral_h2_intersite_kernel": {
+    "en": "For orbitals supported within radius 65 of two centers at separation 200000, the intersite Coulomb kernel is at most 1/(200000-2*65).",
+    "zh": "对支集落在两中心（间距 200000）各自半径 65 内的轨道，位点间 Coulomb 核至多为 1/(200000-2*65)。"
+  },
+  "CHFContinuumDisproof.neutral_hydrogen_exact_ground": {
+    "en": "If a state energy attains -1/2 at a ground state and is bounded below by -1/2, its infimum equals -1/2.",
+    "zh": "若某态能量在基态处取到 -1/2 并以 -1/2 为下界，则其下确界等于 -1/2。"
+  },
+  "CHFContinuumDisproof.neutral_hydrogen_trial_strict_upper": {
+    "en": "With 1s energy -1/2, 2p energy -1/8, nonnegative direct gap, and exchange coupling at least 1/64, the two-configuration hydrogen trial at mixing 1/10000 is strictly below -50004/100000.",
+    "zh": "当 1s 能量为 -1/2、2p 能量为 -1/8、直接项差非负且交换耦合不小于 1/64 时，混合参数取 1/10000 的双组态氢试探能量严格低于 -50004/100000。"
+  },
+  "CHFContinuumDisproof.occupation_le_sqrt": {
+    "en": "For an occupation in [0,1], the occupation is at most its square root.",
+    "zh": "对取值于 [0,1] 的占据数，该占据数不超过其平方根。"
+  },
+  "CHFContinuumDisproof.occupation_polynomial": {
+    "en": "For every real n, n^2 + n(1-n) equals n.",
+    "zh": "对任意实数 n，n^2 + n(1-n) 等于 n。"
+  },
+  "CHFContinuumDisproof.occupation_split": {
+    "en": "For an occupation in [0,1], the occupation squared plus the corrected Hartree-Fock pair weight squared equals the occupation, where the pair weight is sqrt(n(1-n)).",
+    "zh": "对取值于 [0,1] 的占据数，占据数的平方加上修正 Hartree-Fock 配对权重的平方等于该占据数，其中配对权重为 sqrt(n(1-n))。"
+  },
+  "CHFContinuumDisproof.pi_lt_twenty_two_sevenths": {
+    "en": "pi is less than 22/7.",
+    "zh": "pi 小于 22/7。"
+  },
+  "CHFContinuumDisproof.single_site_self_interaction": {
+    "en": "For a shared spatial occupation rho in [0,2], the corrected Hartree-Fock single-site self-interaction energy equals rho(rho-1)J/2.",
+    "zh": "对取值于 [0,2] 的共享空间占据数 rho，修正 Hartree-Fock 单位点自相互作用能量等于 rho(rho-1)J/2。"
+  },
+  "CHFContinuumDisproof.single_site_self_interaction_neg": {
+    "en": "For a shared spatial occupation strictly between 0 and 1 and positive repulsion, the single-site self-interaction energy is strictly negative.",
+    "zh": "当共享空间占据数严格介于 0 与 1 之间且排斥为正时，单位点自相互作用能量严格为负。"
+  },
+  "CHFContinuumDisproof.sto_ims_gap_20": {
+    "en": "At separation 20 with localization length 386/125, the IMS lower bound minus the STO trial energy exceeds 131708237/7884868320.",
+    "zh": "在核间距 20、局域化长度 386/125 下，IMS 下界减去 STO 试探能量大于 131708237/7884868320。"
+  },
+  "CHFContinuumDisproof.sto_ims_gap_24": {
+    "en": "At separation 24 with localization length 707/200, the IMS lower bound minus the STO trial energy exceeds 29633357279/663455575888.",
+    "zh": "在核间距 24、局域化长度 707/200 下，IMS 下界减去 STO 试探能量大于 29633357279/663455575888。"
+  },
+  "CHFContinuumDisproof.sto_ims_gap_32": {
+    "en": "At separation 32 with localization length 4369/1000, the IMS lower bound minus the STO trial energy exceeds 107971667674057/1392474320506752.",
+    "zh": "在核间距 32、局域化长度 4369/1000 下，IMS 下界减去 STO 试探能量大于 107971667674057/1392474320506752。"
+  },
+  "CHFContinuumDisproof.sto_ims_gap_48": {
+    "en": "At separation 48 with localization length 5873/1000, the IMS lower bound minus the STO trial energy exceeds 211289472720437/1960748946993088.",
+    "zh": "在核间距 48、局域化长度 5873/1000 下，IMS 下界减去 STO 试探能量大于 211289472720437/1960748946993088。"
+  },
+  "CHFContinuumDisproof.sto_ims_gap_64": {
+    "en": "At separation 64 with localization length 904/125, the IMS lower bound minus the STO trial energy exceeds 12169/100000.",
+    "zh": "在核间距 64、局域化长度 904/125 下，IMS 下界减去 STO 试探能量大于 12169/100000。"
+  },
+  "CHFContinuumDisproof.sto_spin_trial_expansion": {
+    "en": "For opposite-spin half-occupied orbitals, the corrected Hartree-Fock spin trial energy reduces to the one-body term plus (Jab - Jaa)/4.",
+    "zh": "对反自旋、各占据 1/2 的轨道，修正 Hartree-Fock 自旋试探能量化简为单体项加上 (Jab - Jaa)/4。"
+  },
+  "CHFContinuumDisproof.sto_trial_formula": {
+    "en": "The STO trial energy at separation R equals its closed-form expression in 1/R and exp(-2R).",
+    "zh": "核间距为 R 时的 STO 试探能量等于其以 1/R 和 exp(-2R) 表示的闭式表达式。"
+  },
+  "CHFContinuumDisproof.sto_trial_strict_upper": {
+    "en": "For separation at least 4, the STO trial energy is strictly below -21/32 - 3/(4R).",
+    "zh": "当核间距不小于 4 时，STO 试探能量严格低于 -21/32 - 3/(4R)。"
+  }
+}
