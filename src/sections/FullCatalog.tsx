@@ -16,6 +16,17 @@ const LAYER_GROUP: Record<number, string> = {
   4: "applied",
 }
 
+// The library grades each target Starter / Intermediate / Hard; Chinese readers
+// get the same three grades in Chinese rather than the raw English token.
+const DIFFICULTY_ZH: Record<string, string> = {
+  Starter: "入门",
+  Intermediate: "进阶",
+  Hard: "困难",
+}
+function difficultyLabel(difficulty: string, lang: "en" | "zh"): string {
+  return lang === "zh" ? (DIFFICULTY_ZH[difficulty] ?? difficulty) : difficulty
+}
+
 // The statements are a third of a megabyte most readers never open, and they
 // exist per language. Each file is fetched the first time it is needed and kept
 // so a reader downloads one tongue, not both: an English reader never pulls the
@@ -78,7 +89,7 @@ function TargetRow({ row }: { row: CatalogRow }) {
           {lang === "zh" && row.title_zh ? row.title_zh : row.title}
         </span>
         <span className="full-meta">
-          <span className={`diff ${row.difficulty.toLowerCase()}`}>{row.difficulty}</span>
+          <span className={`diff ${row.difficulty.toLowerCase()}`}>{difficultyLabel(row.difficulty, lang)}</span>
           <span>
             {row.statements} {t("full.statements")}
           </span>

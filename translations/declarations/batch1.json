@@ -1,0 +1,538 @@
+{
+ "ChemPaperLib.Biochemistry.FBA.conserved_pool_invariant": {
+  "en": "For a conserved pool given by the vector y, the weighted sum y·x(t) stays equal to its initial value along the whole trajectory.",
+  "zh": "对由向量 y 给出的守恒池，加权和 y·x(t) 沿整条轨迹保持等于初值。"
+ },
+ "ChemPaperLib.Biochemistry.FBA.conserved_pool_invariant_castReal": {
+  "en": "In the real-valued formulation the weighted sum y·x(t) still equals its initial value along the trajectory.",
+  "zh": "在取实数值的形式下，加权和 y·x(t) 仍沿轨迹恒等于初值。"
+ },
+ "ChemPaperLib.Biochemistry.FBA.conserved_pool_species_upper_bound": {
+  "en": "Each species amount x_i(t) is at most the initial pool value divided by y_i.",
+  "zh": "每个物种的量 x_i(t) 不超过守恒池初值除以 y_i。"
+ },
+ "ChemPaperLib.Biochemistry.FBA.conserved_pool_species_upper_bound_castReal": {
+  "en": "In the real-valued formulation each species amount x_i(t) is at most the initial pool value divided by y_i.",
+  "zh": "在取实数值的形式下，每个物种的量 x_i(t) 不超过守恒池初值除以 y_i。"
+ },
+ "ChemPaperLib.Biochemistry.FBA.element_conservation_along_trajectory": {
+  "en": "The elemental composition E·x(t) of the state stays constant along the trajectory.",
+  "zh": "状态的元素组成 E·x(t) 沿轨迹保持不变。"
+ },
+ "ChemPaperLib.Biochemistry.FBA.exists_fba_primal_optimal": {
+  "en": "There exists a feasible flux distribution whose objective value is at least that of every other feasible one.",
+  "zh": "存在一个可行通量分布，其目标值不小于任何其他可行分布的目标值。"
+ },
+ "ChemPaperLib.Biochemistry.FBA.fba_complementary_slackness_iff": {
+  "en": "The primal and dual objective values coincide exactly when complementary slackness holds at every reaction flux.",
+  "zh": "原问题与对偶问题的目标值相等，当且仅当每个反应通量都满足互补松弛条件。"
+ },
+ "ChemPaperLib.Biochemistry.FBA.fba_strong_duality": {
+  "en": "There exist an optimal primal flux distribution and an optimal dual pair of objectives with equal values that satisfy complementary slackness.",
+  "zh": "存在最优的原始通量分布与最优的对偶变量，使两者目标值相等并满足互补松弛条件。"
+ },
+ "ChemPaperLib.Biochemistry.FBA.fba_weak_duality": {
+  "en": "The primal flux objective is at most the dual objective of the flux linear program.",
+  "zh": "通量线性规划的原问题目标值不超过其对偶问题的目标值。"
+ },
+ "ChemPaperLib.Biochemistry.FBA.isCompact_fluxPolytope": {
+  "en": "The polytope of feasible flux distributions is compact.",
+  "zh": "可行通量分布构成的多面体是紧的。"
+ },
+ "ChemPaperLib.Electrochemistry.NernstEquation.equilibrium_constant_from_E0": {
+  "en": "The logarithm of the equilibrium constant derived from the standard potential equals nFE⁰/(RT).",
+  "zh": "由标准电位得到的平衡常数，其对数等于 nFE⁰/(RT)。"
+ },
+ "ChemPaperLib.Electrochemistry.NernstEquation.nernst_additive_in_log": {
+  "en": "The potential at the product quotient Q₁·Q₂ equals the potentials at Q₁ and Q₂ added together minus the standard potential.",
+  "zh": "反应商取 Q₁·Q₂ 时的电位，等于 Q₁ 与 Q₂ 各自对应电位之和再减去标准电位。"
+ },
+ "ChemPaperLib.Electrochemistry.NernstEquation.nernst_at_unit_quotient": {
+  "en": "At reaction quotient 1 the cell potential equals the standard potential.",
+  "zh": "反应商为 1 时，电池电位等于标准电位。"
+ },
+ "ChemPaperLib.Electrochemistry.NernstEquation.nernst_conc_cell": {
+  "en": "For a concentration cell with equal standard potentials, the potential is −(RT/nF)·ln Q.",
+  "zh": "对标准电位相同的浓差电池，其电位为 −(RT/nF)·ln Q。"
+ },
+ "ChemPaperLib.Electrochemistry.NernstEquation.nernst_eq_gibbs": {
+  "en": "Writing the standard potential as −ΔG⁰/(nF), the Nernst potential agrees with the cell potential computed from ΔG⁰ + RT·ln Q.",
+  "zh": "把标准电位写作 −ΔG⁰/(nF) 之后，能斯特电位与由 ΔG⁰ + RT·ln Q 算出的电池电位一致。"
+ },
+ "ChemPaperLib.Electrochemistry.NernstEquation.nernst_eq_standard_add_log_inv": {
+  "en": "The Nernst potential equals the standard potential plus (RT/nF)·ln(1/Q).",
+  "zh": "能斯特电位等于标准电位加上 (RT/nF)·ln(1/Q)。"
+ },
+ "ChemPaperLib.Electrochemistry.NernstEquation.nernst_eq_zero_iff": {
+  "en": "The cell potential vanishes exactly when ln Q equals nFE⁰/(RT).",
+  "zh": "电池电位为零，当且仅当 ln Q 等于 nFE⁰/(RT)。"
+ },
+ "ChemPaperLib.Electrochemistry.NernstEquation.nernst_hasDerivAt_log": {
+  "en": "The derivative of the Nernst potential with respect to the reaction quotient at Q is −(RT/nF)/Q.",
+  "zh": "能斯特电位对反应商求导，在 Q 处的导数为 −(RT/nF)/Q。"
+ },
+ "ChemPaperLib.Electrochemistry.NernstEquation.nernst_le_standard_of_quotient_ge_one": {
+  "en": "When the reaction quotient is at least 1, the cell potential is at most the standard potential.",
+  "zh": "反应商不小于 1 时，电池电位不超过标准电位。"
+ },
+ "ChemPaperLib.Electrochemistry.NernstEquation.nernst_pressureCoefficient_of_gibbs": {
+  "en": "The pressure coefficient of the cell potential is −ΔV/(nF).",
+  "zh": "电池电位的压力系数为 −ΔV/(nF)。"
+ },
+ "ChemPaperLib.Electrochemistry.NernstEquation.nernst_slope_pos": {
+  "en": "The Nernst slope RT/(nF) is positive.",
+  "zh": "能斯特斜率 RT/(nF) 为正。"
+ },
+ "ChemPaperLib.Electrochemistry.NernstEquation.nernst_strictAntiOn": {
+  "en": "On the positive reals the Nernst potential decreases strictly as the reaction quotient increases.",
+  "zh": "在正实数上，能斯特电位随反应商增大严格递减。"
+ },
+ "ChemPaperLib.Electrochemistry.NernstEquation.nernst_strictMono_in_E0": {
+  "en": "A larger standard potential yields a strictly larger cell potential at the same reaction quotient.",
+  "zh": "反应商不变时，标准电位越大，电池电位严格越大。"
+ },
+ "ChemPaperLib.Electrochemistry.NernstEquation.nernst_temperatureCoefficient_of_gibbs": {
+  "en": "The temperature coefficient of the cell potential is ΔS/(nF).",
+  "zh": "电池电位的温度系数为 ΔS/(nF)。"
+ },
+ "ChemPaperLib.Electrochemistry.NernstEquation.nernst_temperature_slope": {
+  "en": "The derivative of the cell potential with respect to temperature is −(R/nF)·ln Q.",
+  "zh": "电池电位对温度的导数为 −(R/nF)·ln Q。"
+ },
+ "ChemPaperLib.OrganicAndInorganic.CoordinationChemistry.barycenter_general": {
+  "en": "The barycentre identity x·a + y·b = b·(y − 2x/3) holds for a crystal-field splitting into a lower set of x and an upper set of y orbitals.",
+  "zh": "对上下两组的晶体场分裂，重心恒等式 x·a + y·b = b·(y − 2x/3) 成立。"
+ },
+ "ChemPaperLib.OrganicAndInorganic.CoordinationChemistry.barycenter_oct": {
+  "en": "In an octahedral field the three orbitals at −2Δ/5 and the two at 3Δ/5 balance to zero.",
+  "zh": "在八面体场中，三个能量为 −2Δ/5 的轨道与两个能量为 3Δ/5 的轨道按重心计相互抵消为零。"
+ },
+ "ChemPaperLib.OrganicAndInorganic.CoordinationChemistry.barycenter_tet": {
+  "en": "In a tetrahedral field the two orbitals at −3Δt/5 and the three at 2Δt/5 balance to zero.",
+  "zh": "在四面体场中，两个能量为 −3Δt/5 的轨道与三个能量为 2Δt/5 的轨道按重心计相互抵消为零。"
+ },
+ "ChemPaperLib.OrganicAndInorganic.CoordinationChemistry.cfseHS_extremum": {
+  "en": "The high-spin crystal-field stabilisation energy is at least −6Δ/5, with equality exactly for d³ and d⁸.",
+  "zh": "高自旋的晶体场稳定化能不小于 −6Δ/5，且等号仅在 d³ 与 d⁸ 时成立。"
+ },
+ "ChemPaperLib.OrganicAndInorganic.CoordinationChemistry.cfseLS_extremum": {
+  "en": "The low-spin crystal-field stabilisation energy is at least −12Δ/5, with equality exactly for d⁶.",
+  "zh": "低自旋的晶体场稳定化能不小于 −12Δ/5，且等号仅在 d⁶ 时成立。"
+ },
+ "ChemPaperLib.OrganicAndInorganic.CoordinationChemistry.cfseO_eq": {
+  "en": "The octahedral crystal-field stabilisation energy for x electrons in the lower orbitals and y in the upper ones equals (3/5)Δ·(y − 2x/3).",
+  "zh": "八面体场中，下组 x 个、上组 y 个电子时的晶体场稳定化能为 (3/5)Δ·(y − 2x/3)。"
+ },
+ "ChemPaperLib.OrganicAndInorganic.CoordinationChemistry.crossover_d4": {
+  "en": "For a d⁴ ion the low-spin state lies below the high-spin state exactly when the pairing energy P is smaller than Δ.",
+  "zh": "对 d⁴ 离子，低自旋态能量低于高自旋态，当且仅当成对能 P 小于 Δ。"
+ },
+ "ChemPaperLib.OrganicAndInorganic.CoordinationChemistry.crossover_d5": {
+  "en": "For a d⁵ ion the low-spin state lies below the high-spin state exactly when 2P − 2Δ is negative.",
+  "zh": "对 d⁵ 离子，低自旋态能量低于高自旋态，当且仅当 2P − 2Δ 为负。"
+ },
+ "ChemPaperLib.OrganicAndInorganic.CoordinationChemistry.crossover_d6": {
+  "en": "For a d⁶ ion the low-spin state lies below the high-spin state exactly when 2P − 2Δ is negative.",
+  "zh": "对 d⁶ 离子，低自旋态能量低于高自旋态，当且仅当 2P − 2Δ 为负。"
+ },
+ "ChemPaperLib.OrganicAndInorganic.CoordinationChemistry.crossover_d7": {
+  "en": "For a d⁷ ion the low-spin state lies below the high-spin state exactly when the pairing energy P is smaller than Δ.",
+  "zh": "对 d⁷ 离子，低自旋态能量低于高自旋态，当且仅当成对能 P 小于 Δ。"
+ },
+ "ChemPaperLib.OrganicAndInorganic.CoordinationChemistry.eighteen_electron": {
+  "en": "An electron count n together with 2L donor electrons totals 18 exactly when L equals (18 − n)/2 and 18 − n is even.",
+  "zh": "电子数 n 加上配体提供的 2L 个电子恰好等于 18，当且仅当 L = (18 − n)/2 且 18 − n 为偶数。"
+ },
+ "ChemPaperLib.OrganicAndInorganic.CoordinationChemistry.hsOcc_capacity": {
+  "en": "A high-spin occupation places at most six electrons in the lower set and at most four in the upper set, and the two counts add up to the total number of electrons.",
+  "zh": "高自旋占据在下组至多放六个电子、上组至多放四个电子，且两组占据数之和等于电子总数。"
+ },
+ "ChemPaperLib.OrganicAndInorganic.CoordinationChemistry.hsOcc_values": {
+  "en": "In the high-spin configuration the lower/upper occupations for d⁴ to d¹⁰ are (3,1), (3,2), (4,2), (5,2), (6,2), (6,3) and (6,4).",
+  "zh": "高自旋下，d⁴ 到 d¹⁰ 的下组与上组占据数依次为 (3,1)、(3,2)、(4,2)、(5,2)、(6,2)、(6,3)、(6,4)。"
+ },
+ "ChemPaperLib.OrganicAndInorganic.CoordinationChemistry.no_eighteen_of_odd": {
+  "en": "For an odd electron count n the total n + 2L can never reach 18.",
+  "zh": "当电子数 n 为奇数时，n + 2L 不可能等于 18。"
+ },
+ "ChemPaperLib.SpectroscopyAndPhotochemistry.RotationalSpectrum.energy_strictMonoOn": {
+  "en": "On the nonnegative integers the rotational energy increases strictly with J.",
+  "zh": "在非负整数上，转动能量随 J 严格递增。"
+ },
+ "ChemPaperLib.SpectroscopyAndPhotochemistry.RotationalSpectrum.energy_zero": {
+  "en": "The rotational level with J = 0 has zero energy.",
+  "zh": "转动量子数 J = 0 的能级能量为零。"
+ },
+ "ChemPaperLib.SpectroscopyAndPhotochemistry.RotationalSpectrum.lineIntensity_deriv_neg_of_peak_lt": {
+  "en": "Above the peak the derivative of the line intensity is negative.",
+  "zh": "在峰值以上，谱线强度的导数为负。"
+ },
+ "ChemPaperLib.SpectroscopyAndPhotochemistry.RotationalSpectrum.lineIntensity_deriv_pos_of_lt_peak": {
+  "en": "Below the peak the derivative of the line intensity is positive.",
+  "zh": "在峰值以下，谱线强度的导数为正。"
+ },
+ "ChemPaperLib.SpectroscopyAndPhotochemistry.RotationalSpectrum.lineIntensity_hasDerivAt": {
+  "en": "The derivative of the line intensity with respect to J is exp(−E(J)/kT)·(2 − B(2J+1)²/kT).",
+  "zh": "谱线强度对 J 的导数为 exp(−E(J)/kT)·(2 − B(2J+1)²/kT)。"
+ },
+ "ChemPaperLib.SpectroscopyAndPhotochemistry.RotationalSpectrum.lineIntensity_nat_max_of_local_peak": {
+  "en": "At an index where the line intensity attains a local maximum, every other line intensity is no larger than that maximum.",
+  "zh": "在谱线强度取得局部极大的位置，其余谱线的强度都不超过该极大值。"
+ },
+ "ChemPaperLib.SpectroscopyAndPhotochemistry.RotationalSpectrum.lineIntensity_pos": {
+  "en": "Every rotational line intensity is positive.",
+  "zh": "每条转动谱线的强度都为正。"
+ },
+ "ChemPaperLib.SpectroscopyAndPhotochemistry.RotationalSpectrum.lineIntensity_ratio": {
+  "en": "The ratio of consecutive line intensities is ((2J+3)/(2J+1))·exp(−2B(J+1)/kT).",
+  "zh": "相邻两条谱线的强度之比为 ((2J+3)/(2J+1))·exp(−2B(J+1)/kT)。"
+ },
+ "ChemPaperLib.SpectroscopyAndPhotochemistry.RotationalSpectrum.lineIntensity_ratio_ge_one_iff": {
+  "en": "The next line is at least as intense as the current one exactly when 2B(J+1) ≤ kT·ln((2J+3)/(2J+1)).",
+  "zh": "后一条谱线强度不低于当前谱线，当且仅当 2B(J+1) ≤ kT·ln((2J+3)/(2J+1))。"
+ },
+ "ChemPaperLib.SpectroscopyAndPhotochemistry.RotationalSpectrum.lineIntensity_strictAntiOn_physical": {
+  "en": "From the peak onward the line intensity strictly decreases.",
+  "zh": "从峰值往后，谱线强度严格递减。"
+ },
+ "ChemPaperLib.SpectroscopyAndPhotochemistry.RotationalSpectrum.lineIntensity_strictMonoOn_physical": {
+  "en": "From J = 0 up to the peak the line intensity strictly increases.",
+  "zh": "从 J = 0 到峰值处，谱线强度严格递增。"
+ },
+ "ChemPaperLib.SpectroscopyAndPhotochemistry.RotationalSpectrum.linePosition_eq": {
+  "en": "The line arising from the transition J → J+1 is located at 2B(J+1).",
+  "zh": "由 J → J+1 跃迁产生的谱线位于 2B(J+1) 处。"
+ },
+ "ChemPaperLib.SpectroscopyAndPhotochemistry.RotationalSpectrum.lineSpacing_pos": {
+  "en": "The spacing between adjacent rotational lines is positive.",
+  "zh": "相邻转动谱线之间的间隔为正。"
+ },
+ "ChemPaperLib.SpectroscopyAndPhotochemistry.RotationalSpectrum.lines_equally_spaced": {
+  "en": "Consecutive rotational lines are separated by the same fixed spacing.",
+  "zh": "相邻两条转动谱线的间隔都等于同一个固定间隔。"
+ },
+ "ChemPaperLib.SpectroscopyAndPhotochemistry.RotationalSpectrum.peakQuantum_stationary": {
+  "en": "At the peak quantum number the stationarity condition B(2J+1)² = 2kT holds.",
+  "zh": "在峰值量子数处，驻点条件 B(2J+1)² = 2kT 成立。"
+ },
+ "ChemPaperLib.Thermodynamics.GibbsDuhem.euler_homogeneous_one": {
+  "en": "Because the internal energy is homogeneous of degree one, it equals its own derivative applied to the state.",
+  "zh": "内能是一次齐次函数，因而等于其自身导数作用在该状态上的值。"
+ },
+ "ChemPaperLib.Thermodynamics.GibbsDuhem.euler_internalEnergy": {
+  "en": "The internal energy equals T·S − p·V plus the sum of μ_i·n_i over the species.",
+  "zh": "内能等于 T·S − p·V 再加上各组分 μ_i·n_i 之和。"
+ },
+ "ChemPaperLib.Thermodynamics.GibbsDuhem.freeEnergy_hasFDerivAt": {
+  "en": "The free energy has derivative given by the potential differential of the intensive variables.",
+  "zh": "自由能的导数由强度变量的势微分给出。"
+ },
+ "ChemPaperLib.Thermodynamics.GibbsDuhem.gibbsDuhem_differential": {
+  "en": "Explicitly, T dS − p dV plus the sum of μ_i dn_i over the species is zero.",
+  "zh": "具体而言，T dS − p dV 再加上各组分 μ_i dn_i 之和为零。"
+ },
+ "ChemPaperLib.Thermodynamics.GibbsDuhem.gibbsDuhem_intensiveResidual": {
+  "en": "The Gibbs–Duhem relation says the intensive residual of the state with the differential of the intensive variables is zero.",
+  "zh": "吉布斯–杜安关系表明，状态与强度变量微分之间的强度残差为零。"
+ },
+ "ChemPaperLib.Thermodynamics.GibbsDuhem.intensiveResidual_apply": {
+  "en": "The intensive residual pairs the state with its conjugate variables, adding the temperature–entropy term, subtracting the pressure–volume term and adding each chemical-potential–amount term.",
+  "zh": "强度残差把状态与其共轭变量配对，加入温度与熵的项、减去压力与体积的项，并加上各化学势与对应物质的量的项。"
+ },
+ "ChemPaperLib.Thermodynamics.GibbsDuhem.internalEnergy_fderiv_apply": {
+  "en": "The derivative of the internal energy in a direction equals the intensive residual of the intensive variables with that direction.",
+  "zh": "内能在某一方向上的导数，等于强度变量与该方向的强度残差。"
+ },
+ "ChemPaperLib.Thermodynamics.cycle_affinity_eq_external": {
+  "en": "The weighted sum of the logarithms of the forward-to-reverse rate ratios equals the same weighted sum of external affinities.",
+  "zh": "各反应正向与逆向速率比之对数的加权和，等于相应外部亲和势的加权和。"
+ },
+ "ChemPaperLib.Thermodynamics.entropyProduction_balance": {
+  "en": "The entropy production equals the external power minus the potential differential of the driving forces along the vector field.",
+  "zh": "熵产生等于外部功率减去驱动力势函数沿向量场的微分。"
+ },
+ "ChemPaperLib.Thermodynamics.entropyProduction_eq_zero_iff": {
+  "en": "The entropy production vanishes exactly when every reaction runs equally fast in the forward and reverse directions.",
+  "zh": "熵产生为零，当且仅当每个反应的正向与逆向速率相等。"
+ },
+ "ChemPaperLib.Thermodynamics.entropyProduction_nonneg": {
+  "en": "The entropy production of the reaction network is nonnegative at every state.",
+  "zh": "反应网络在任意状态下的熵产生都非负。"
+ },
+ "ChemPaperLib.Thermodynamics.free_energy_balance": {
+  "en": "Along a solution the time derivative of the free energy equals the external power minus the entropy production.",
+  "zh": "沿解轨迹，自由能对时间的导数等于外部功率减去熵产生。"
+ },
+ "ChemPaperLib.Thermodynamics.free_energy_balance_equilibrium": {
+  "en": "At equilibrium the shifted free energy decreases at a rate equal to the entropy production, and the entropy production is nonnegative.",
+  "zh": "在平衡态，平移自由能的下降速率恰等于熵产生，而熵产生非负。"
+ },
+ "ChemPaperLib.Thermodynamics.wegscheider_closed_loop": {
+  "en": "Around a closed loop the weighted sum of the logarithms of the forward-to-reverse rate constants is zero.",
+  "zh": "沿闭合回路，各反应正逆速率常数比之对数的加权和为零。"
+ },
+ "ChemPaperLib.Thermodynamics.wegscheider_closed_loop_zpow": {
+  "en": "Around a closed loop the product of the forward-to-reverse rate constant ratios raised to the cycle coefficients equals 1.",
+  "zh": "沿闭合回路，各反应正逆速率常数比按循环系数取幂后的乘积等于 1。"
+ },
+ "MoharD4.mohar_d4_lower_median_ge_neg_sqrt_three": {
+  "en": "In a graph on n vertices whose maximum degree is at most 4, the eigenvalue at index n/2 is at least −√3.",
+  "zh": "在 n 个顶点、最大度不超过 4 的图上，位于 n/2 位置的中央特征值不小于 −√3。"
+ },
+ "MoharD4.mohar_d4_lower_median_ge_neg_sqrt_three_general": {
+  "en": "In a graph whose maximum degree is at most 4, the eigenvalue at index |V|/2, which is one of the two central eigenvalues, is at least −√3.",
+  "zh": "在图的最大度不超过 4 时，位于 |V|/2 位置的中央特征值不小于 −√3。"
+ },
+ "MoharD4.mohar_d4_neg_tail_lt": {
+  "en": "In a graph on n vertices whose maximum degree is at most 4, fewer than half of the n eigenvalues lie below −√3.",
+  "zh": "在 n 个顶点、最大度不超过 4 的图上，n 个特征值中低于 −√3 的少于一半。"
+ },
+ "MoharD4.mohar_d4_neg_tail_lt_general": {
+  "en": "In a graph whose maximum degree is at most 4, fewer than half of the adjacency eigenvalues lie below −√3.",
+  "zh": "在图的最大度不超过 4 时，邻接特征值中低于 −√3 的不到一半。"
+ },
+ "MoharExtensions.block_tail_le_of_one_vector": {
+  "en": "For the block matrix built from B and C, a single nonzero vector satisfying the local quadratic bound forces all but one of the W-indices to have eigenvalue at most t in the ±t sense.",
+  "zh": "对于由 B 与 C 拼成的分块矩阵，只要存在一个满足局部二次型界的不为零向量，至多 |W|−1 个指标的特征值可以超过 ±t。"
+ },
+ "MoharExtensions.card_eigenvalue_tail_add_finrank_le": {
+  "en": "The number of eigenvalues λ with t < s·λ plus the dimension of the subspace W is at most the number of vertices.",
+  "zh": "满足 t < s·λ 的特征值个数加上子空间 W 的维数，不超过顶点总数。"
+ },
+ "MoharExtensions.card_eigenvalue_tail_le_compl": {
+  "en": "The number of eigenvalues λ with t < s·λ is at most the number of vertices outside the chosen set S.",
+  "zh": "满足 t < s·λ 的特征值个数不超过所选集合 S 之外的顶点数。"
+ },
+ "MoharExtensions.conjecture64_connected_disproved": {
+  "en": "For every real d with 39/8 ≤ d < 5 there is a connected graph whose average degree is at most d but whose central eigenvalue exceeds √(d−1) in absolute value.",
+  "zh": "对每个满足 39/8 ≤ d < 5 的实数 d，都存在一个连通、平均度不超过 d、但中央特征值绝对值大于 √(d−1) 的图。"
+ },
+ "MoharExtensions.conjecture64_disproved": {
+  "en": "For every real d with 63/13 ≤ d < 5 there is a graph whose average degree is at most d but whose central eigenvalue exceeds √(d−1) in absolute value.",
+  "zh": "对每个满足 63/13 ≤ d < 5 的实数 d，都存在一个平均度不超过 d、但中央特征值绝对值大于 √(d−1) 的图。"
+ },
+ "MoharExtensions.connectedWitness_average_degree": {
+  "en": "The average degree of the witness graph is 39/8.",
+  "zh": "该见证图的平均度为 39/8。"
+ },
+ "MoharExtensions.connectedWitness_card_eigenvalues_le_neg_two": {
+  "en": "At least 8 of the 16 eigenvalues of the witness graph are at most −2.",
+  "zh": "该见证图的 16 个特征值中至少有 8 个不超过 −2。"
+ },
+ "MoharExtensions.connectedWitness_connected": {
+  "en": "The 16-vertex witness graph used for the connected counterexample is connected.",
+  "zh": "用于连通反例的 16 个顶点的见证图是连通的。"
+ },
+ "MoharExtensions.connectedWitness_degree_sum": {
+  "en": "The degrees of the witness graph over its 16 vertices sum to 78.",
+  "zh": "该见证图在 16 个顶点上的度数和为 78。"
+ },
+ "MoharExtensions.connectedWitness_lower_median_eq_neg_two": {
+  "en": "The eigenvalue at index 8 of the witness graph equals −2.",
+  "zh": "该见证图中位于第 8 位的特征值恰为 −2。"
+ },
+ "MoharExtensions.connectedWitness_lower_median_le_neg_two": {
+  "en": "The eigenvalue at index 8 of the witness graph is at most −2.",
+  "zh": "该见证图中位于第 8 位的特征值不超过 −2。"
+ },
+ "MoharExtensions.cubic_adjacency_tail_counts": {
+  "en": "In a cubic graph whose fourth trace is at most (63/4)|V|, fewer than three quarters of the eigenvalues exceed 2/5 and fewer than a quarter lie below −12/5.",
+  "zh": "在四次迹不超过 (63/4)|V| 的三次正则图中，大于 2/5 的特征值不到四分之三，小于 −12/5 的特征值不到四分之一。"
+ },
+ "MoharExtensions.cubic_squareFree_fourth_trace": {
+  "en": "In a square-free cubic graph, the trace of A⁴ equals 15|V|.",
+  "zh": "在无平方的三次正则图中，A⁴ 的迹等于 15|V|。"
+ },
+ "MoharExtensions.degreeEight_moment_matching_tail_obstruction": {
+  "en": "There are ten rational points in (−4, 4] with positive weights matching the first nine moments of the degree-eight distribution, with weight 1/78 at 4 and with more than half of the mass in the degree-eight tail.",
+  "zh": "存在 10 个位于 (−4, 4] 的有理点，配以正权重，使其前九个矩与八次矩分布一致，在 4 处的权重为 1/78，并且落在八次尾部中的质量超过一半。"
+ },
+ "MoharExtensions.edgeIncidence_mul_transpose": {
+  "en": "The edge–vertex incidence matrix times its transpose equals the adjacency matrix plus the diagonal matrix of degrees.",
+  "zh": "边与顶点的关联矩阵乘以其转置，等于邻接矩阵加上以各顶点度数为对角元的对角矩阵。"
+ },
+ "MoharExtensions.edgeIncidence_transpose_mul": {
+  "en": "The transpose of the incidence matrix times the incidence matrix equals the adjacency matrix of the line graph plus twice the identity on the edges.",
+  "zh": "关联矩阵的转置乘以关联矩阵，等于线图的邻接矩阵加上边集上二倍的单位矩阵。"
+ },
+ "MoharExtensions.girth7_adjacency_moments": {
+  "en": "If every cycle of the graph has length at least 7, then the traces of A³ and A⁵ vanish, the trace of A⁴ equals the sum of fourth powers of the degrees, and the trace of A⁶ is at most the sum of sixth powers of the degrees.",
+  "zh": "若图中每个圈的长度都不小于 7，则 A³ 与 A⁵ 的迹为零，A⁴ 的迹等于各顶点度数的四次方之和，A⁶ 的迹不超过度数六次方之和。"
+ },
+ "MoharExtensions.lineGraph_median_abs_le_seven_fifths": {
+  "en": "The line graph of a cubic graph whose fourth trace is at most (63/4)|V| has both central eigenvalues in [−7/5, 7/5].",
+  "zh": "四次迹不超过 (63/4)|V| 的三次正则图，其线图的两个中央特征值都落在 [−7/5, 7/5] 内。"
+ },
+ "MoharExtensions.lineGraph_squareFree_cubic_median_abs_le_seven_fifths": {
+  "en": "The line graph of a square-free cubic graph has both central eigenvalues in [−7/5, 7/5].",
+  "zh": "无平方三次正则图的线图，其两个中央特征值都落在 [−7/5, 7/5] 内。"
+ },
+ "MoharExtensions.lower_median_ge_neg_one_of_induced_cliques": {
+  "en": "If a strict majority S of the vertices induces a union of cliques, then the central eigenvalue at index |V|/2 is at least −1.",
+  "zh": "若顶点的一个严格多数子集 S 在诱导子图中构成若干团的并，则位于 |V|/2 位置的中央特征值不小于 −1。"
+ },
+ "MoharExtensions.lower_median_of_principal_form": {
+  "en": "If the quadratic form of the adjacency matrix is bounded below by −t on vectors supported in a strict majority S, then the central eigenvalue at index |V|/2 is at least −t.",
+  "zh": "若邻接矩阵的二次型在所有支撑于严格多数子集 S 的向量上都不小于 −t，则位于 |V|/2 位置的中央特征值不小于 −t。"
+ },
+ "MoharExtensions.median_abs_le_of_independent_part_vector": {
+  "en": "If one part U of the graph carries no edges, |W| ≤ |U| + 1 and a nonzero vector on W satisfies the local quadratic bound, then both central eigenvalues lie in [−t, t].",
+  "zh": "若图的一部分 U 内部没有边、|W| ≤ |U| + 1，且 W 上存在满足局部二次型界的不为零向量，则两个中央特征值都落在 [−t, t] 内。"
+ },
+ "MoharExtensions.median_abs_le_of_principal_form": {
+  "en": "If a strict majority S of the vertices keeps the quadratic form of the adjacency matrix bounded by t times the squared norm on every vector supported in S, then both central eigenvalues lie in [−t, t].",
+  "zh": "若顶点的一个严格多数子集 S 使邻接矩阵的二次型在所有支撑于 S 的向量上都不超过 t 倍平方范数，则两个中央特征值都落在 [−t, t] 内。"
+ },
+ "MoharExtensions.median_abs_le_of_weighted_adjacency": {
+  "en": "If a strict majority S carries positive weights whose neighbour sums are bounded by t times the vertex weight, then both central eigenvalues lie in [−t, t].",
+  "zh": "若在顶点的严格多数子集 S 上存在正权，使每个顶点的邻点权和不超过其自身权的 t 倍，则两个中央特征值都落在 [−t, t] 内。"
+ },
+ "MoharExtensions.median_abs_le_sqrt_two_of_cross_neighbor_difference": {
+  "en": "If two non-adjacent vertices of W have the squared difference of their neighbour vectors in U at most 4, then both central eigenvalues have absolute value at most √2.",
+  "zh": "若 W 中两个不相邻顶点在 U 上的邻接向量之差的平方和不大于 4，则两个中央特征值的绝对值都不超过 √2。"
+ },
+ "MoharExtensions.median_abs_le_sqrt_two_of_induced_paths": {
+  "en": "If a strict majority S of vertices induces a graph of maximum degree 2 in which no edge joins two vertices that each have two neighbours in S, then both central eigenvalues have absolute value at most √2.",
+  "zh": "若顶点的严格多数子集 S 在诱导图中最大度不超过 2，且没有一条边连接两个在 S 中各有两个邻点的顶点，则两个中央特征值的绝对值都不超过 √2。"
+ },
+ "MoharExtensions.mohar_d4_girth7_median_abs_le_five_fourths": {
+  "en": "A graph of maximum degree at most 4 and girth at least 7 has both central eigenvalues in [−5/4, 5/4].",
+  "zh": "最大度不超过 4、围长不小于 7 的图，其两个中央特征值都落在 [−5/4, 5/4] 内。"
+ },
+ "MoharExtensions.mohar_d4_girth7_median_abs_le_sqrt_two": {
+  "en": "A graph of maximum degree at most 4 and girth at least 7 has both central eigenvalues of absolute value at most √2.",
+  "zh": "最大度不超过 4、围长不小于 7 的图，其两个中央特征值的绝对值都不超过 √2。"
+ },
+ "MoharExtensions.mohar_d4_median_abs_le_five_fourths_of_traces": {
+  "en": "If a graph has maximum degree at most 4, the traces of A³ and A⁵ vanish, the fourth trace equals the sum of fourth powers of the degrees and the sixth trace is at most the sum of sixth powers of the degrees, then both central eigenvalues lie in [−5/4, 5/4].",
+  "zh": "若图的最大度不超过 4、A³ 与 A⁵ 的迹为零、四次迹等于各顶点度数的四次方之和且六次迹不超过度数六次方之和，则两个中央特征值都落在 [−5/4, 5/4] 内。"
+ },
+ "MoharExtensions.mohar_d4_tf_sparse_cycles_le_seven_fifths": {
+  "en": "If a graph has maximum degree at most 4, vanishing third trace and a short-walk budget bounding its fifth and sixth traces relative to the vertex count, then both central eigenvalues lie in [−7/5, 7/5].",
+  "zh": "若图的最大度不超过 4、三次迹为零，且五次与六次迹相对于顶点数满足给定的短游走预算，则两个中央特征值都落在 [−7/5, 7/5] 内。"
+ },
+ "MoharExtensions.no_degreeEight_tail_majorant": {
+  "en": "Any nonnegative polynomial of degree at most eight that dominates the tail attains a value greater than 1/2 on the eighth moment sum, so it cannot certify a half-mass bound.",
+  "zh": "任何在给定区间上非负、在尾部不小于 1、次数不超过八的多项式，其按八次矩求和的期望都大于 1/2，因而无法给出半质量界。"
+ },
+ "MoharExtensions.not_conjecture64": {
+  "en": "The bound of Conjecture 64 — every graph of average degree at most d has its central eigenvalue bounded by √(d−1) — fails.",
+  "zh": "猜想 64 所断言的平均度不超过 d 的图的中央特征值受 √(d−1) 控制这一结论不成立。"
+ },
+ "MoharExtensions.not_conjecture64_connected": {
+  "en": "The bound of Conjecture 64 restricted to connected graphs fails as well.",
+  "zh": "将猜想 64 限制在连通图上后，其结论同样不成立。"
+ },
+ "MoharExtensions.petersenRookVector_eigen": {
+  "en": "Each of the listed vectors is an eigenvector of the Petersen rook graph's adjacency matrix with eigenvalue −2.",
+  "zh": "所列每一个向量都是 Petersen 车图邻接矩阵以 −2 为特征值的特征向量。"
+ },
+ "MoharExtensions.petersenRookVector_independent": {
+  "en": "The Petersen rook eigenvectors are linearly independent over the reals.",
+  "zh": "Petersen 车图的这些特征向量在实数上线性无关。"
+ },
+ "MoharExtensions.petersenRook_average_degree": {
+  "en": "The average degree of the Petersen rook graph is 63/13.",
+  "zh": "Petersen 车图的平均度为 63/13。"
+ },
+ "MoharExtensions.petersenRook_average_degree_range": {
+  "en": "The average degree 63/13 of the Petersen rook graph lies between 2 and 5.",
+  "zh": "Petersen 车图的平均度 63/13 介于 2 与 5 之间。"
+ },
+ "MoharExtensions.petersenRook_card_eigenvalues_le_neg_two": {
+  "en": "At least 13 of the 26 eigenvalues of the Petersen rook graph are at most −2.",
+  "zh": "Petersen 车图的 26 个特征值中至少有 13 个不超过 −2。"
+ },
+ "MoharExtensions.petersenRook_degree_sum": {
+  "en": "The degrees of the Petersen rook graph over its 26 vertices sum to 126.",
+  "zh": "Petersen 车图在 26 个顶点上的度数和为 126。"
+ },
+ "MoharExtensions.petersenRook_lower_median_le_neg_two": {
+  "en": "The eigenvalue at index 13 of the Petersen rook graph is at most −2.",
+  "zh": "Petersen 车图中位于第 13 位的特征值不超过 −2。"
+ },
+ "MoharExtensions.projectivePlanePolynomial_diagonal_zero": {
+  "en": "In a square-free quartic graph, every diagonal entry of the projective-plane polynomial vanishes.",
+  "zh": "在无平方的四次正则图中，射影平面多项式矩阵的每个对角元都为零。"
+ },
+ "MoharExtensions.projectivePlanePolynomial_indefinite": {
+  "en": "A nonzero projective-plane polynomial of a square-free quartic graph takes both a positive and a negative value on some real vectors.",
+  "zh": "无平方四次正则图的非零射影平面多项式，在实向量上既能取到正值，也能取到负值。"
+ },
+ "MoharExtensions.squareFree_regular_fourth_diag": {
+  "en": "In a square-free d-regular graph, every diagonal entry of A⁴ equals 2d² − d.",
+  "zh": "在无平方的 d-正则图中，A⁴ 的每个对角元都等于 2d² − d。"
+ },
+ "MoharGeneral.bruck_ryser_order_six": {
+  "en": "No 43 × 43 rational matrix N satisfies N·Nᵀ = 6·I + J.",
+  "zh": "不存在 43 × 43 的有理矩阵 N 满足 N·Nᵀ = 6·I + J。"
+ },
+ "MoharGeneral.mohar_d11_triangle_free_lower_gap": {
+  "en": "A triangle-free graph of maximum degree at most 11 with no projective plane of order 10 has its central eigenvalue at index |V|/2 strictly greater than −√10 + 1/4572158008704.",
+  "zh": "无三角形、最大度不超过 11、且不存在 10 阶射影平面的图，其位于 |V|/2 位置的中央特征值严格大于 −√10 + 1/4572158008704。"
+ },
+ "MoharGeneral.mohar_d11_upper_gap": {
+  "en": "A graph of maximum degree at most 11 with no projective plane of order 10 has its central eigenvalue at index (|V|−1)/2 strictly less than √10 − 1/4572158008704.",
+  "zh": "最大度不超过 11、且不存在 10 阶射影平面的图，其位于 (|V|−1)/2 位置的中央特征值严格小于 √10 − 1/4572158008704。"
+ },
+ "MoharGeneral.mohar_d4_connected_nonbipartite_upper_gap": {
+  "en": "A connected non-bipartite graph of maximum degree at most 4 has its central eigenvalue at index (|V|−1)/2 strictly less than √3 − 1/166723584.",
+  "zh": "连通且非二部、最大度不超过 4 的图，其位于 (|V|−1)/2 位置的中央特征值严格小于 √3 − 1/166723584。"
+ },
+ "MoharGeneral.mohar_d7_triangle_free_lower_gap": {
+  "en": "A triangle-free graph of maximum degree at most 7 has its central eigenvalue at index |V|/2 strictly greater than −√6 + 1/47752317312.",
+  "zh": "无三角形、最大度不超过 7 的图，其位于 |V|/2 位置的中央特征值严格大于 −√6 + 1/47752317312。"
+ },
+ "MoharGeneral.mohar_d7_upper_gap": {
+  "en": "A graph of maximum degree at most 7 has its central eigenvalue at index (|V|−1)/2 strictly less than √6 − 1/47752317312.",
+  "zh": "最大度不超过 7 的图，其位于 (|V|−1)/2 位置的中央特征值严格小于 √6 − 1/47752317312。"
+ },
+ "MoharGeneral.mohar_lower_bound": {
+  "en": "For d ≥ 3, the eigenvalue at index |V|/2 of a graph with maximum degree at most d is at least −√(d−1).",
+  "zh": "当 d ≥ 3 时，最大度不超过 d 的图上位于 |V|/2 位置的特征值不小于 −√(d−1)。"
+ },
+ "MoharGeneral.mohar_median_abs_bounds": {
+  "en": "For d ≥ 3, both central eigenvalues of a graph with maximum degree at most d have absolute value at most √(d−1).",
+  "zh": "当 d ≥ 3 时，最大度不超过 d 的图的两个中央特征值的绝对值都不超过 √(d−1)。"
+ },
+ "MoharGeneral.mohar_median_abs_bounds_fin": {
+  "en": "For d ≥ 3, a graph on n vertices with maximum degree at most d has both eigenvalues at indices (n−1)/2 and n/2 of absolute value at most √(d−1).",
+  "zh": "当 d ≥ 3 时，n 个顶点、最大度不超过 d 的图，其位于 (n−1)/2 与 n/2 位置的特征值的绝对值都不超过 √(d−1)。"
+ },
+ "MoharGeneral.mohar_median_abs_bounds_ge_two": {
+  "en": "For d ≥ 2, both central eigenvalues of a graph with maximum degree at most d have absolute value at most √(d−1).",
+  "zh": "当 d ≥ 2 时，最大度不超过 d 的图的两个中央特征值的绝对值都不超过 √(d−1)。"
+ },
+ "MoharGeneral.mohar_median_abs_bounds_ge_two_fin": {
+  "en": "For d ≥ 2, a graph on n vertices with maximum degree at most d has both eigenvalues at indices (n−1)/2 and n/2 of absolute value at most √(d−1).",
+  "zh": "当 d ≥ 2 时，n 个顶点、最大度不超过 d 的图，其位于 (n−1)/2 与 n/2 位置的特征值的绝对值都不超过 √(d−1)。"
+ },
+ "MoharGeneral.mohar_median_bounds": {
+  "en": "For d ≥ 3, a graph with maximum degree at most d has its eigenvalue at index |V|/2 at least −√(d−1) and its eigenvalue at index (|V|−1)/2 at most √(d−1).",
+  "zh": "当 d ≥ 3 时，最大度不超过 d 的图，其位于 |V|/2 位置的特征值不小于 −√(d−1)，位于 (|V|−1)/2 位置的特征值不大于 √(d−1)。"
+ },
+ "MoharGeneral.mohar_neg_tail_lt": {
+  "en": "In a graph whose maximum degree is at most d, fewer than half of the eigenvalues lie below −√(d−1).",
+  "zh": "在图的最大度不超过 d 时，低于 −√(d−1) 的特征值不到总数的一半。"
+ },
+ "MoharGeneral.mohar_non_pp_triangle_free_lower_gap": {
+  "en": "If in addition the third trace vanishes, the central eigenvalue at index |V|/2 is strictly greater than −√(d−1) + gap(d).",
+  "zh": "若此外三次迹为零，则位于 |V|/2 位置的中央特征值严格大于 −√(d−1) + gap(d)。"
+ },
+ "MoharGeneral.mohar_non_pp_upper_gap": {
+  "en": "For a graph of maximum degree at most d that is not a projective plane, the central eigenvalue at index (|V|−1)/2 is strictly less than √(d−1) − gap(d).",
+  "zh": "对非射影平面、最大度不超过 d 的图，位于 (|V|−1)/2 位置的中央特征值严格小于 √(d−1) − gap(d)。"
+ },
+ "MoharGeneral.not_hasProjectivePlane_six": {
+  "en": "There is no projective plane of order 6.",
+  "zh": "不存在 6 阶射影平面。"
+ },
+ "MoharGeneral.projectivePlane_spectral_defect": {
+  "en": "For a graph of maximum degree at most d that is not a projective plane, the reciprocal of the ball bound is at most the spectral defect plus the average squared gap polynomial.",
+  "zh": "对非射影平面、最大度不超过 d 的图，球界值之倒数不超过谱缺陷与间隙多项式平方平均值之和。"
+ },
+ "Papers.ComplexBalancedGAC.ComparatorAdapter.conjectures_complexBalancedGAC": {
+  "en": "This records the complex-balanced global attractor conjecture for reaction kinetics networks.",
+  "zh": "该命题记录的是反应动力学网络的复平衡全局吸引子猜想。"
+ }
+}

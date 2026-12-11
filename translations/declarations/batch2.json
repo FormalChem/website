@@ -1,0 +1,538 @@
+{
+  "ChemPaperLib.SpectroscopyAndPhotochemistry.SelectionRules.projG_apply": {
+    "en": "The gerade projection sends a state to half the sum of the state and its image under the inversion.",
+    "zh": "偶态投影把一个态映到该态与其反演像之和的一半。"
+  },
+  "ChemPaperLib.SpectroscopyAndPhotochemistry.SelectionRules.projU_apply": {
+    "en": "The ungerade projection sends a state to half the difference of the state and its image under the inversion.",
+    "zh": "奇态投影把一个态映到该态与其反演像之差的一半。"
+  },
+  "ChemPaperLib.SpectroscopyAndPhotochemistry.SelectionRules.projG_add_projU": {
+    "en": "The gerade and ungerade projections add up to the identity.",
+    "zh": "偶态投影与奇态投影之和等于恒等映射。"
+  },
+  "ChemPaperLib.SpectroscopyAndPhotochemistry.SelectionRules.decomp_gerade_ungerade": {
+    "en": "Every state decomposes uniquely as the sum of a state even under inversion and a state odd under inversion.",
+    "zh": "每个态都可唯一地分解为一个反演偶态与一个反演奇态之和。"
+  },
+  "ChemPaperLib.SpectroscopyAndPhotochemistry.SelectionRules.isEvenState_iff_snd_eq_zero": {
+    "en": "If a state is written as the sum of an even part and an odd part, it is even exactly when its odd part is zero.",
+    "zh": "把一个态写成一偶态与一奇态之和，则该态为偶态当且仅当其奇分量等于零。"
+  },
+  "ChemPaperLib.SpectroscopyAndPhotochemistry.SelectionRules.isOddState_iff_fst_eq_zero": {
+    "en": "If a state is written as the sum of an even part and an odd part, it is odd exactly when its even part is zero.",
+    "zh": "把一个态写成一偶态与一奇态之和，则该态为奇态当且仅当其偶分量等于零。"
+  },
+  "ChemPaperLib.SpectroscopyAndPhotochemistry.SelectionRules.not_even_and_odd": {
+    "en": "A nonzero state cannot be both even and odd under inversion.",
+    "zh": "非零的态不可能同时为反演偶态与反演奇态。"
+  },
+  "ChemPaperLib.SpectroscopyAndPhotochemistry.SelectionRules.projG_idempotent": {
+    "en": "Applying the gerade projection twice gives the same result as applying it once.",
+    "zh": "偶态投影作用两次与作用一次的结果相同。"
+  },
+  "ChemPaperLib.SpectroscopyAndPhotochemistry.SelectionRules.projU_idempotent": {
+    "en": "Applying the ungerade projection twice gives the same result as applying it once.",
+    "zh": "奇态投影作用两次与作用一次的结果相同。"
+  },
+  "ChemPaperLib.SpectroscopyAndPhotochemistry.SelectionRules.invariantBilin_even_odd_eq_zero": {
+    "en": "An inversion-invariant bilinear form pairs an even state with an odd state to zero.",
+    "zh": "对反演不变的双线性形式，偶态与奇态的配对值为零。"
+  },
+  "ChemPaperLib.SpectroscopyAndPhotochemistry.SelectionRules.invariantBilin_odd_even_eq_zero": {
+    "en": "An inversion-invariant bilinear form pairs an odd state with an even state to zero.",
+    "zh": "对反演不变的双线性形式，奇态与偶态的配对值为零。"
+  },
+  "ChemPaperLib.SpectroscopyAndPhotochemistry.SelectionRules.evenOp_maps_even": {
+    "en": "An operator commuting with inversion sends an even state to an even state.",
+    "zh": "与反演交换的算符把偶态映为偶态。"
+  },
+  "ChemPaperLib.SpectroscopyAndPhotochemistry.SelectionRules.evenOp_maps_odd": {
+    "en": "An operator commuting with inversion sends an odd state to an odd state.",
+    "zh": "与反演交换的算符把奇态映为奇态。"
+  },
+  "ChemPaperLib.SpectroscopyAndPhotochemistry.SelectionRules.oddOp_flips_parity": {
+    "en": "An operator anticommuting with inversion sends every even state to an odd state and every odd state to an even state.",
+    "zh": "与反演反交换的算符把每个偶态映为奇态，把每个奇态映为偶态。"
+  },
+  "ChemPaperLib.SpectroscopyAndPhotochemistry.SelectionRules.evenOp_couples_same_parity": {
+    "en": "If an even operator gives a nonzero pairing between two states of definite inversion parity, then one state is even exactly when the other is.",
+    "zh": "若偶算符在两个宇称确定的态之间给出非零配对，则一态为偶态当且仅当另一态也是偶态。"
+  },
+  "ChemPaperLib.SpectroscopyAndPhotochemistry.SelectionRules.oddOp_couples_opposite_parity": {
+    "en": "If an odd operator gives a nonzero pairing between two states of definite inversion parity, then one state is even exactly when the other is odd.",
+    "zh": "若奇算符在两个宇称确定的态之间给出非零配对，则一态为偶态当且仅当另一态为奇态。"
+  },
+  "ChemPaperLib.SpectroscopyAndPhotochemistry.SelectionRules.mutualExclusion": {
+    "en": "A nonzero infrared matrix element forces the Raman matrix element to vanish, and a nonzero Raman matrix element forces the infrared one to vanish.",
+    "zh": "红外矩阵元非零时拉曼矩阵元必为零，拉曼矩阵元非零时红外矩阵元必为零。"
+  },
+  "ChemPaperLib.SpectroscopyAndPhotochemistry.SelectionRules.mutualExclusion_example": {
+    "en": "On the plane with inversion reflecting the second coordinate, the dot product is invariant, the identity is an even operator, the coordinate swap is an odd operator, and the basis vectors (1, 0) and (0, 1) are respectively even and odd.",
+    "zh": "在以第二个坐标反号为反演的平面模型中，点积是反演不变的，恒等映射是偶算符，坐标交换是奇算符，基矢 (1, 0) 与 (0, 1) 分别是偶态与奇态。"
+  },
+  "ChemPaperLib.SpectroscopyAndPhotochemistry.SelectionRules.example_transition_nonvanishing": {
+    "en": "In the plane example the dot product of (1, 0) with itself is 1 and with the swapped vector is 0, while the dot product of (0, 1) with (1, 0) is 0 and with the swapped (1, 0) is 1.",
+    "zh": "在平面例子中，(1, 0) 与自身的点积为 1、与交换后的向量为 0，而 (0, 1) 与 (1, 0) 的点积为 0、与交换后的 (1, 0) 为 1。"
+  },
+  "ChemPaperLib.SpectroscopyAndPhotochemistry.SelectionRules.morseSpacing_eq": {
+    "en": "The gap between adjacent Morse levels at index v equals ωe times 1 − 2 xe (v + 1).",
+    "zh": "莫尔斯振动在 v 处的相邻能级间距等于 ωe 乘以 1 − 2 xe (v + 1)。"
+  },
+  "ChemPaperLib.SpectroscopyAndPhotochemistry.SelectionRules.morseSpacing_strictAnti": {
+    "en": "For positive ωe and positive anharmonicity xe, the level spacing strictly decreases as v increases over nonnegative v.",
+    "zh": "当 ωe 与非谐性 xe 均为正时，能级间距在非负 v 上随 v 增大而严格递减。"
+  },
+  "ChemPaperLib.SpectroscopyAndPhotochemistry.SelectionRules.morseSpacing_pos_iff": {
+    "en": "For positive ωe and xe, the spacing at v is positive exactly when v + 1 < 1 / (2 xe).",
+    "zh": "当 ωe 与 xe 为正时，v 处的能级间距为正当且仅当 v + 1 < 1 / (2 xe)。"
+  },
+  "ChemPaperLib.SpectroscopyAndPhotochemistry.SelectionRules.isBoundLevel_zero_iff": {
+    "en": "For positive anharmonicity, the ground level v = 0 is bound exactly when xe < 1.",
+    "zh": "当非谐性为正时，基态 v = 0 是束缚能级当且仅当 xe < 1。"
+  },
+  "ChemPaperLib.SpectroscopyAndPhotochemistry.SelectionRules.isBoundLevel_iff_vertex": {
+    "en": "A level index v is bound exactly when v lies below the vertex (1 − xe) / (2 xe) of the energy parabola.",
+    "zh": "能级指标 v 是束缚的当且仅当 v 位于能量抛物线顶点 (1 − xe) / (2 xe) 之下。"
+  },
+  "ChemPaperLib.SpectroscopyAndPhotochemistry.SelectionRules.morseVMax_lt": {
+    "en": "For 0 < xe < 1, the highest bound index morseVMax lies strictly below the vertex, is bound, and the next index is not bound.",
+    "zh": "当 0 < xe < 1 时，最高束缚指标 morseVMax 严格位于顶点之下且是束缚的，而下一个指标已不是束缚能级。"
+  },
+  "ChemPaperLib.SpectroscopyAndPhotochemistry.SelectionRules.birgeSponer_telescope": {
+    "en": "The spacings from v = 0 to n − 1 sum to the energy of level n minus the ground-state energy.",
+    "zh": "从 v = 0 到 n − 1 的能级间距之和等于第 n 能级能量与基态能量之差。"
+  },
+  "ChemPaperLib.SpectroscopyAndPhotochemistry.SelectionRules.morseEnergy_sub_le_dissoc": {
+    "en": "For positive ωe and xe, the excitation energy of any level above the ground state does not exceed the dissociation energy.",
+    "zh": "当 ωe 与 xe 为正时，任一能级相对基态的激发能不超过解离能。"
+  },
+  "ChemPaperLib.SpectroscopyAndPhotochemistry.SelectionRules.morseEnergy_sub_eq_iff": {
+    "en": "For positive ωe and xe, the excitation energy equals the dissociation energy exactly at v = (1 − xe) / (2 xe).",
+    "zh": "当 ωe 与 xe 为正时，激发能等于解离能当且仅当 v = (1 − xe) / (2 xe)。"
+  },
+  "ChemPaperLib.SpectroscopyAndPhotochemistry.SelectionRules.morseDissocBound_attained_iff": {
+    "en": "For positive ωe and xe, some nonnegative v attains the dissociation energy exactly when xe ≤ 1.",
+    "zh": "当 ωe 与 xe 为正时，存在非负的 v 使激发能等于解离能，当且仅当 xe ≤ 1。"
+  },
+  "ChemPaperLib.SpectroscopyAndPhotochemistry.SelectionRules.morse_bound_sum_lt_dissoc": {
+    "en": "For 0 < xe < 1, the spacings below the highest bound index sum to that level's excitation energy, the remaining gap to the dissociation energy equals (ωe / (4 xe)) times ((1 − xe) − 2 xe vMax) squared, and this gap is positive.",
+    "zh": "当 0 < xe < 1 时，最高束缚指标以下的能级间距之和等于该能级的激发能，该激发能与解离能之差等于 (ωe / (4 xe)) 乘以 ((1 − xe) − 2 xe vMax) 的平方，且此差值为正。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.Chromatography.vanDeemter_sub_hMin": {
+    "en": "The van Deemter plate height minus the minimum plate height equals the square of √(B / u) minus √(C u).",
+    "zh": "范德姆特板高与最小板高之差等于 √(B / u) 减去 √(C u) 的平方。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.Chromatography.hMin_le_vanDeemter": {
+    "en": "For positive B and C and positive velocity, the minimum plate height is at most the van Deemter plate height.",
+    "zh": "当 B、C 与流速 u 为正时，最小板高不超过范德姆特板高。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.Chromatography.vanDeemter_ge_hMin": {
+    "en": "The van Deemter plate height at a positive velocity is at least the minimum plate height.",
+    "zh": "正流速下的范德姆特板高不小于最小板高。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.Chromatography.vanDeemter_eq_hMin_iff": {
+    "en": "The plate height reaches its minimum exactly at the optimal velocity √(B / C).",
+    "zh": "板高取到最小值当且仅当流速等于最优流速 √(B / C)。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.Chromatography.hMin_pos": {
+    "en": "For nonnegative A and positive B and C, the minimum plate height is positive.",
+    "zh": "当 A 非负、B 与 C 为正时，最小板高为正。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.Chromatography.vanDeemter_pos": {
+    "en": "For nonnegative A, positive B and C and positive velocity, the van Deemter plate height is positive.",
+    "zh": "当 A 非负、B 与 C 为正且流速为正时，范德姆特板高为正。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.Chromatography.hasDerivAt_vanDeemter": {
+    "en": "The van Deemter equation has derivative −B / u² + C with respect to the velocity u.",
+    "zh": "范德姆特方程对流速 u 的导数为 −B / u² + C。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.Chromatography.deriv_vanDeemter_uOpt": {
+    "en": "The derivative of the plate height vanishes at the optimal velocity.",
+    "zh": "板高的导数在最优流速处为零。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.Chromatography.hasDerivAt_vanDeemter_deriv": {
+    "en": "The derivative of the plate height has derivative 2 B / u³ with respect to the velocity.",
+    "zh": "板高一阶导数对流速的导数为 2 B / u³。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.Chromatography.deriv2_vanDeemter_pos": {
+    "en": "For positive B and positive velocity, the second derivative of the plate height is positive.",
+    "zh": "当 B 与流速为正时，板高的二阶导数为正。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.Chromatography.strictConvexOn_vanDeemter": {
+    "en": "For positive B, the van Deemter plate height is strictly convex in the velocity on the positive reals.",
+    "zh": "当 B 为正时，范德姆特板高在正流速区间上关于流速严格凸。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.Chromatography.strictAntiOn_vanDeemter_left": {
+    "en": "The plate height strictly decreases from velocity 0 up to the optimal velocity.",
+    "zh": "板高在流速从 0 到最优流速的区间上严格递减。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.Chromatography.strictMonoOn_vanDeemter_right": {
+    "en": "The plate height strictly increases beyond the optimal velocity.",
+    "zh": "板高在最优流速以上的区间上严格递增。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.Chromatography.purnellResolution_strictMono_N": {
+    "en": "The Purnell resolution strictly increases with the plate number N over nonnegative N.",
+    "zh": "在板数 N 非负的范围内，Purnell 分离度随 N 严格递增。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.Chromatography.purnellResolution_strictMono_alpha": {
+    "en": "The Purnell resolution strictly increases with the selectivity α above one.",
+    "zh": "在选择性 α 大于一的范围内，Purnell 分离度随 α 严格递增。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.Chromatography.purnellResolution_strictMono_k": {
+    "en": "The Purnell resolution strictly increases with the retention factor k above zero.",
+    "zh": "在保留因子 k 大于零的范围内，Purnell 分离度随 k 严格递增。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.Chromatography.resolutionOfVelocity_le_opt": {
+    "en": "The resolution at any velocity is at most the resolution at the optimal velocity.",
+    "zh": "任一流速下的分离度不超过最优流速下的分离度。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.Chromatography.resolutionOfVelocity_eq_opt_iff": {
+    "en": "The resolution at a velocity equals its value at the optimal velocity exactly when that velocity is the optimal one.",
+    "zh": "某一流速下的分离度等于最优流速下的分离度，当且仅当该流速就是最优流速。"
+  },
+  "ChemPaperLib.MaterialsAndSolidState.BandTheory.disp_periodic": {
+    "en": "For nonzero lattice constant a, the tight-binding dispersion is periodic in the wave vector with period 2π / a.",
+    "zh": "当晶格常数 a 不为零时，紧束缚色散关系关于波矢以 2π / a 为周期。"
+  },
+  "ChemPaperLib.MaterialsAndSolidState.BandTheory.disp_even": {
+    "en": "The tight-binding dispersion is even in the wave vector.",
+    "zh": "紧束缚色散关系关于波矢为偶函数。"
+  },
+  "ChemPaperLib.MaterialsAndSolidState.BandTheory.dispDeriv_hasDerivAt": {
+    "en": "The dispersion has derivative 2 t a sin(k a) at wave vector k.",
+    "zh": "色散关系在波矢 k 处的导数为 2 t a sin(k a)。"
+  },
+  "ChemPaperLib.MaterialsAndSolidState.BandTheory.dispCurv_hasDerivAt": {
+    "en": "The dispersion slope has derivative 2 t a² cos(k a) at wave vector k.",
+    "zh": "色散关系的斜率函数在波矢 k 处的导数为 2 t a² cos(k a)。"
+  },
+  "ChemPaperLib.MaterialsAndSolidState.BandTheory.disp_second_deriv": {
+    "en": "The second derivative of the dispersion is 2 t a² cos(k a).",
+    "zh": "色散关系的二阶导数为 2 t a² cos(k a)。"
+  },
+  "ChemPaperLib.MaterialsAndSolidState.BandTheory.groupVel_zero_center": {
+    "en": "The dispersion slope vanishes at the band centre k = 0.",
+    "zh": "色散斜率在能带中心 k = 0 处为零。"
+  },
+  "ChemPaperLib.MaterialsAndSolidState.BandTheory.groupVel_zero_boundary": {
+    "en": "The dispersion slope vanishes at the zone boundary k = π / a.",
+    "zh": "色散斜率在能带边界 k = π / a 处为零。"
+  },
+  "ChemPaperLib.MaterialsAndSolidState.BandTheory.curv_bottom_pos": {
+    "en": "The dispersion curvature is positive at the band bottom k = 0.",
+    "zh": "色散关系在带底 k = 0 处的曲率为正。"
+  },
+  "ChemPaperLib.MaterialsAndSolidState.BandTheory.curv_top_neg": {
+    "en": "The dispersion curvature is negative at the zone boundary k = π / a.",
+    "zh": "色散关系在带边 k = π / a 处的曲率为负。"
+  },
+  "ChemPaperLib.MaterialsAndSolidState.BandTheory.curv_eq_zero_iff": {
+    "en": "The dispersion curvature vanishes exactly where cos(k a) = 0.",
+    "zh": "色散关系的曲率为零当且仅当 cos(k a) = 0。"
+  },
+  "ChemPaperLib.MaterialsAndSolidState.BandTheory.sshBranchSq_nonneg": {
+    "en": "The squared energy of either SSH branch measured from the common on-site energy is nonnegative.",
+    "zh": "SSH 两支各自相对公共在位能的能量的平方非负。"
+  },
+  "ChemPaperLib.MaterialsAndSolidState.BandTheory.sshGap_ge": {
+    "en": "The direct SSH gap is at least twice the difference of the magnitudes |t1| and |t2|.",
+    "zh": "SSH 直接能隙不小于 |t1| 与 |t2| 之差的绝对值的两倍。"
+  },
+  "ChemPaperLib.MaterialsAndSolidState.BandTheory.ssh_gap_global": {
+    "en": "For positive t1, t2 and a, the gap at k = π / a equals 2 |t1 − t2| and no wave vector gives a smaller gap.",
+    "zh": "当 t1、t2 与 a 均为正时，k = π / a 处的能隙等于 2 |t1 − t2|，且任何波矢处的能隙都不小于该值。"
+  },
+  "ChemPaperLib.MaterialsAndSolidState.BandTheory.ssh_gap_opposite_sign": {
+    "en": "When t1 and t2 have opposite signs, the gap at k = 0 equals 2 ||t1| − |t2|| and no wave vector gives a smaller gap.",
+    "zh": "当 t1 与 t2 符号相反时，k = 0 处的能隙等于 2 ||t1| − |t2||，且任何波矢处的能隙都不小于该值。"
+  },
+  "ChemPaperLib.MaterialsAndSolidState.BandTheory.peierls_gap": {
+    "en": "If |t1| and |t2| differ, the SSH gap is positive at every wave vector.",
+    "zh": "若 |t1| 与 |t2| 不相等，则任意波矢处的 SSH 能隙都为正。"
+  },
+  "ChemPaperLib.MaterialsAndSolidState.BandTheory.sshGap_zero_iff": {
+    "en": "For positive t1 and t2, the gap vanishes exactly when t1 = t2 and cos(k a) = −1.",
+    "zh": "当 t1 与 t2 为正时，能隙为零当且仅当 t1 = t2 且 cos(k a) = −1。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.SolubilityProductPrecipitation.molarSolubility_rpow": {
+    "en": "For a salt with a cations and b anions per formula unit, the molar solubility raised to the power a + b equals Ksp divided by a^a b^b.",
+    "zh": "对每个化学式含 a 个阳离子与 b 个阴离子的盐，摩尔溶解度的 a + b 次方等于 Ksp 除以 a^a b^b。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.SolubilityProductPrecipitation.molarSolubility_pos": {
+    "en": "The molar solubility is positive.",
+    "zh": "摩尔溶解度为正值。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.SolubilityProductPrecipitation.molarSolubility_unique": {
+    "en": "A solubility whose ion product equals Ksp is the molar solubility.",
+    "zh": "离子积等于 Ksp 的溶解度即摩尔溶解度。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.SolubilityProductPrecipitation.ionProduct_eq": {
+    "en": "With ion concentrations a s and b s, the ion product equals Ksp.",
+    "zh": "以 a s 与 b s 作为两种离子的浓度时，离子积等于 Ksp。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.SolubilityProductPrecipitation.solubilityOneOne_pos": {
+    "en": "For a 1:1 salt in the presence of a common ion, the molar solubility is positive.",
+    "zh": "1:1 型难溶盐在同离子存在时的摩尔溶解度为正值。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.SolubilityProductPrecipitation.solubilityOneOne_eq_iff": {
+    "en": "A number s is the 1:1 solubility at common-ion concentration c exactly when s (s + c) = Ksp.",
+    "zh": "s 为 1:1 型盐在同离子浓度 c 下的溶解度当且仅当 s (s + c) = Ksp。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.SolubilityProductPrecipitation.solubilityOneOne_strictAntiOn": {
+    "en": "The 1:1 solubility strictly decreases as the common-ion concentration increases over nonnegative concentrations.",
+    "zh": "1:1 型盐的溶解度在非负同离子浓度范围内随同离子浓度增大而严格递减。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.SolubilityProductPrecipitation.solubilityOneOne_strictConvexOn": {
+    "en": "The 1:1 solubility is a strictly convex function of the common-ion concentration on the nonnegative reals.",
+    "zh": "1:1 型盐的溶解度作为同离子浓度的函数在非负区间上严格凸。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.SolubilityProductPrecipitation.solubilityOneOne_tendsto_zero": {
+    "en": "The 1:1 solubility tends to zero as the common-ion concentration grows without bound.",
+    "zh": "同离子浓度趋于无穷时，1:1 型盐的溶解度趋于零。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.SolubilityProductPrecipitation.solubilityOneOne_at_zero": {
+    "en": "Without a common ion the 1:1 solubility equals √Ksp.",
+    "zh": "无同离子时，1:1 型盐的溶解度等于 √Ksp。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.SolubilityProductPrecipitation.residualFraction_lt_one": {
+    "en": "The residual fraction of the ion left in solution is less than one.",
+    "zh": "沉淀后残留在溶液中的离子分数小于一。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.SolubilityProductPrecipitation.separationCriterion_necessary": {
+    "en": "A necessary condition for selective precipitation is cB / cRes < Ksp₂ / Ksp₁.",
+    "zh": "选择性沉淀的必要条件是 cB / cRes < Ksp₂ / Ksp₁。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.SolubilityProductPrecipitation.separationCriterion_sufficient": {
+    "en": "A sufficient condition for selective precipitation is the existence of a concentration aX with Ksp₁ / cRes ≤ aX < Ksp₂ / cB.",
+    "zh": "选择性沉淀的充分条件是存在浓度 aX 满足 Ksp₁ / cRes ≤ aX < Ksp₂ / cB。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.SolubilityProductPrecipitation.commonIon_strictAnti_general": {
+    "en": "For a salt of general stoichiometry, a higher common-ion concentration gives a strictly lower molar solubility.",
+    "zh": "对一般化学计量的盐，同离子浓度较高时摩尔溶解度严格较小。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.SolubilityProductPrecipitation.commonIon_strictConvex_general": {
+    "en": "For general stoichiometry the molar solubility is strictly convex in the common-ion concentration, so its value lies strictly below the chord between two points.",
+    "zh": "对一般化学计量，摩尔溶解度关于同离子浓度严格凸，即其值严格小于两端点值的凸组合。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.RadiocarbonDating.activity_pos": {
+    "en": "The activity of a sample is positive at every time.",
+    "zh": "样品的放射性活度在任意时刻都为正。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.RadiocarbonDating.activity_zero": {
+    "en": "The activity at time zero equals the initial activity A₀.",
+    "zh": "零时刻的活度等于初始活度 A₀。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.RadiocarbonDating.activity_strictAntiOn": {
+    "en": "The activity strictly decreases over nonnegative times.",
+    "zh": "活度在非负时间上严格递减。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.RadiocarbonDating.age_activity": {
+    "en": "Recovering the age from the activity of a sample returns that sample's true age.",
+    "zh": "由活度反解出的年龄等于该样品的真实年龄。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.RadiocarbonDating.age_eq_meanLife_mul_log": {
+    "en": "The age equals the mean life times the natural logarithm of A₀ / A.",
+    "zh": "年龄等于平均寿命乘以 A₀ / A 的自然对数。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.RadiocarbonDating.age_half_life": {
+    "en": "At half the initial activity the age equals ln 2 / λ.",
+    "zh": "活度降为初始值一半时，年龄等于 ln 2 / λ。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.RadiocarbonDating.age_zero": {
+    "en": "At the initial activity the age is zero.",
+    "zh": "活度仍为初始活度时，年龄为零。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.RadiocarbonDating.age_pos": {
+    "en": "For a sample whose activity is below the initial activity, the age is positive.",
+    "zh": "当样品活度低于初始活度时，反解出的年龄为正。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.RadiocarbonDating.age_strictAntiOn": {
+    "en": "The age strictly decreases as the measured activity increases over positive activities.",
+    "zh": "年龄在正活度范围内随所测活度增大而严格递减。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.RadiocarbonDating.calibration_plateau": {
+    "en": "Within the plateau between t₁ and t₂ the correction curve equals t₁.",
+    "zh": "在校正平台区间 [t₁, t₂] 内，校正曲线取常值 t₁。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.RadiocarbonDating.calibration_left_strictMonoOn": {
+    "en": "The correction curve is strictly increasing below t₁.",
+    "zh": "校正曲线在 t₁ 以下严格递增。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.RadiocarbonDating.calibration_right_strictMonoOn": {
+    "en": "The correction curve is strictly increasing from t₂ onward.",
+    "zh": "校正曲线在 t₂ 及以上严格递增。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.RadiocarbonDating.calibration_not_injective": {
+    "en": "The correction curve is not injective.",
+    "zh": "校正曲线不是单射。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.RadiocarbonDating.age_hasDerivAt": {
+    "en": "The age has derivative −1 / (λ A) with respect to the activity A.",
+    "zh": "年龄对活度 A 的导数为 −1 / (λ A)。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.RadiocarbonDating.age_linear_uncertainty": {
+    "en": "The absolute derivative of the age times an activity error dA equals dA / (λ A), while the actual change in age equals ln((A + dA) / A) / λ.",
+    "zh": "年龄导数的绝对值与活度误差 dA 之积等于 dA / (λ A)，而年龄的实际变化等于 ln((A + dA) / A) / λ。"
+  },
+  "ChemPaperLib.ComputationalChemistry.MolecularDynamics.verletStep_eq_explicit": {
+    "en": "One velocity Verlet step advances the position to q + h p/m + (h²/2) F(q)/m and the momentum to p + (h/2)(F(q) + F(q′)), where q′ is the updated position.",
+    "zh": "一步速度 Verlet 把位置更新为 q + h p/m + (h²/2) F(q)/m，把动量更新为 p + (h/2)(F(q) + F(q′))，其中 q′ 是更新后的位置。"
+  },
+  "ChemPaperLib.ComputationalChemistry.MolecularDynamics.verletStep_reversible": {
+    "en": "Applying the Verlet step with the opposite time step undoes one forward step exactly.",
+    "zh": "以相反的步长再作用一步速度 Verlet，精确回到原来的状态。"
+  },
+  "ChemPaperLib.ComputationalChemistry.MolecularDynamics.verletStep_momFlip_symm": {
+    "en": "Reversing momenta on both sides of a Verlet step and repeating the step returns the initial state.",
+    "zh": "在速度 Verlet 步的两侧各作一次动量反号并重复该步，回到初始状态。"
+  },
+  "ChemPaperLib.ComputationalChemistry.MolecularDynamics.jacobianPhase_verletStep": {
+    "en": "The Jacobian of a Verlet step is the product of a half-kick matrix, the drift matrix and the other half-kick matrix.",
+    "zh": "速度 Verlet 步的雅可比矩阵等于半步冲量矩阵、漂移矩阵与另一半步冲量矩阵的乘积。"
+  },
+  "ChemPaperLib.ComputationalChemistry.MolecularDynamics.verletStep_det_eq_one": {
+    "en": "The Jacobian determinant of a Verlet step equals one.",
+    "zh": "速度 Verlet 步的雅可比行列式等于一。"
+  },
+  "ChemPaperLib.ComputationalChemistry.MolecularDynamics.verletStep_symplectic": {
+    "en": "The Jacobian of a Verlet step belongs to the symplectic group.",
+    "zh": "速度 Verlet 步的雅可比矩阵属于辛群。"
+  },
+  "ChemPaperLib.ComputationalChemistry.MolecularDynamics.verletStep_preserves_J": {
+    "en": "The Jacobian M of a Verlet step satisfies Mᵀ J M = J.",
+    "zh": "速度 Verlet 步的雅可比矩阵满足 Mᵀ J M = J。"
+  },
+  "ChemPaperLib.ComputationalChemistry.MolecularDynamics.verletStep_symplectic_of_potential": {
+    "en": "When the force comes from a twice continuously differentiable potential, the Jacobian of the Verlet step is a symplectic matrix.",
+    "zh": "当力来自二阶连续可微的势函数时，速度 Verlet 步的雅可比矩阵为辛矩阵。"
+  },
+  "ChemPaperLib.ComputationalChemistry.MolecularDynamics.harmonicVerletStep_eq_verletStep": {
+    "en": "On configurations with constant coordinates the scalar harmonic Verlet step agrees with the general phase-space Verlet step.",
+    "zh": "在坐标为常数的构型上，标量形式的谐振子 Verlet 步与一般相空间 Verlet 步一致。"
+  },
+  "ChemPaperLib.ComputationalChemistry.MolecularDynamics.harmonicShadowEnergy_step": {
+    "en": "One Verlet step preserves the shadow energy of the harmonic oscillator exactly.",
+    "zh": "一步 Verlet 精确保持谐振子的影子能量。"
+  },
+  "ChemPaperLib.ComputationalChemistry.MolecularDynamics.harmonicShadowEnergy_conserved": {
+    "en": "Any number of Verlet steps preserves the shadow energy of the harmonic oscillator exactly.",
+    "zh": "任意步数的 Verlet 演化都精确保持谐振子的影子能量。"
+  },
+  "ChemPaperLib.ComputationalChemistry.MolecularDynamics.harmonicShadowEnergy_pos_def": {
+    "en": "Under the stability condition the shadow energy is nonnegative and vanishes only when both position and momentum vanish.",
+    "zh": "在稳定性条件下，影子能量非负，且仅当位置与动量同时为零时为零。"
+  },
+  "ChemPaperLib.ComputationalChemistry.MolecularDynamics.harmonicEnergy_error_bound_all_time": {
+    "en": "At every step the absolute energy error is at most k h² / (4 m − k h²) times the initial shadow energy.",
+    "zh": "在任意步数下，能量误差的绝对值不超过 k h² / (4 m − k h²) 乘以初始影子能量。"
+  },
+  "ChemPaperLib.Biochemistry.FluxCone.mem_fluxCone": {
+    "en": "A flux lies in the steady-state cone exactly when all its components are nonnegative and the stoichiometric matrix sends it to zero.",
+    "zh": "一个通量属于稳态通量锥当且仅当其各分量非负且化学计量矩阵作用于它为零。"
+  },
+  "ChemPaperLib.Biochemistry.FluxCone.fluxCone_salient": {
+    "en": "The steady-state flux cone is salient, that is, it contains no line through the origin.",
+    "zh": "稳态通量锥是尖的，即不含任何过原点的直线。"
+  },
+  "ChemPaperLib.Biochemistry.FluxCone.mem_fluxSupport": {
+    "en": "A reaction belongs to the support of a flux exactly when its flux value is nonzero.",
+    "zh": "反应 r 属于通量的支撑集当且仅当该反应上的通量不为零。"
+  },
+  "ChemPaperLib.Biochemistry.FluxCone.efm_unique_up_to_pos_scale": {
+    "en": "A nonzero feasible flux whose support lies inside the support of an elementary mode is a positive multiple of that mode.",
+    "zh": "若某非零可行通量的支撑集含于一个基本通量模式的支撑集，则该通量是该模式的正常数倍。"
+  },
+  "ChemPaperLib.Biochemistry.FluxCone.isEFM_iff_extremeRay": {
+    "en": "A flux is an elementary mode exactly when it generates an extreme ray of the cone.",
+    "zh": "一个通量是基本通量模式当且仅当它生成通量锥的一条极射线。"
+  },
+  "ChemPaperLib.Biochemistry.FluxCone.fluxCone_eq_efm_conic_span": {
+    "en": "Every feasible flux is a finite sum of positive multiples of elementary modes whose supports all lie inside its own support.",
+    "zh": "任一可行通量都是有限个基本通量模式的正常系数倍数之和，且这些模式的支撑集都含于该通量的支撑集。"
+  },
+  "ChemPaperLib.Biochemistry.FluxCone.splitReversibleMatrix_mulVec": {
+    "en": "After reversible reactions are split into forward and backward directions, the split matrix applied to the rate vector equals the original matrix applied to the net flux.",
+    "zh": "把可逆反应拆成正、逆两个方向后，拆分矩阵作用在速率向量上等于原矩阵作用在净通量上。"
+  },
+  "ChemPaperLib.Biochemistry.FluxCone.trivialReversiblePair_netFlux": {
+    "en": "A pair of equal forward and backward rates has zero net flux.",
+    "zh": "正、逆速率相等的反应对，其净通量为零。"
+  },
+  "ChemPaperLib.Biochemistry.FluxCone.trivialReversiblePair_mem_splitCone": {
+    "en": "Such a pair of equal forward and backward rates lies in the flux cone of the split network.",
+    "zh": "正、逆速率相等的反应对属于拆分后网络的通量锥。"
+  },
+  "ChemPaperLib.Biochemistry.FluxCone.trivialReversiblePair_not_originalEFM": {
+    "en": "The net flux of such a pair is not an elementary mode of the original network.",
+    "zh": "这种反应对的净通量不是原网络的基本通量模式。"
+  },
+  "ChemPaperLib.MaterialsAndSolidState.Crystallography.reciprocal_biorthogonal": {
+    "en": "A reciprocal basis vector pairs with a direct basis vector to 2π when the two indices agree and to zero otherwise.",
+    "zh": "倒格基矢与正格基矢的配对在指标相同时等于 2π，指标不同时为零。"
+  },
+  "ChemPaperLib.MaterialsAndSolidState.Crystallography.det_reciprocal": {
+    "en": "The determinant of the reciprocal matrix equals (2π)³ divided by the determinant of the direct matrix.",
+    "zh": "倒格子矩阵的行列式等于 (2π)³ 除以正格子矩阵的行列式。"
+  },
+  "ChemPaperLib.MaterialsAndSolidState.Crystallography.volume_product": {
+    "en": "The product of the direct and reciprocal determinants equals (2π)³.",
+    "zh": "正格子行列式与倒格子行列式之积等于 (2π)³。"
+  },
+  "ChemPaperLib.MaterialsAndSolidState.Crystallography.dSpacing_pos": {
+    "en": "The spacing of the planes with given Miller indices is positive.",
+    "zh": "给定密勒指数所对应晶面的间距为正。"
+  },
+  "ChemPaperLib.MaterialsAndSolidState.Crystallography.bragg_iff_laue": {
+    "en": "The Bragg condition 2 d sin θ = n λ is equivalent to its reciprocal-space form 4π sin θ / λ = 2π n / d.",
+    "zh": "布拉格条件 2 d sin θ = n λ 与其倒空间形式 4π sin θ / λ = 2π n / d 等价。"
+  },
+  "ChemPaperLib.MaterialsAndSolidState.Crystallography.laue_phase": {
+    "en": "The scalar product of a direct lattice vector and a reciprocal lattice vector is an integer multiple of 2π.",
+    "zh": "正格矢与倒格矢的内积是 2π 的整数倍。"
+  },
+  "ChemPaperLib.MaterialsAndSolidState.Crystallography.dSpacing_neg": {
+    "en": "Reversing the sign of every Miller index leaves the spacing of the planes unchanged.",
+    "zh": "把每个密勒指数取反，晶面间距不变。"
+  },
+  "ChemPaperLib.MaterialsAndSolidState.Crystallography.dSpacing_scale": {
+    "en": "Scaling the lattice by a positive factor c scales the interplanar spacing by c.",
+    "zh": "把晶格按正数 c 缩放，晶面间距也按 c 缩放。"
+  },
+  "ChemPaperLib.MaterialsAndSolidState.Crystallography.dSpacing_cubic_110": {
+    "en": "In the unit cubic lattice the spacing of the (1, 1, 0) planes equals 1 / √2.",
+    "zh": "在单位立方晶格中，(1, 1, 0) 晶面的间距等于 1 / √2。"
+  },
+  "ChemPaperLib.ComputationalChemistry.Equivariance.fderiv_eq_sum_dotProduct": {
+    "en": "The derivative of the potential in a direction h is the sum over atoms of that atom's gradient dotted with its displacement.",
+    "zh": "势函数沿方向 h 的方向导数等于各原子梯度与该原子位移的内积之和。"
+  },
+  "ChemPaperLib.ComputationalChemistry.Equivariance.force_translate": {
+    "en": "Translating all atomic coordinates by a common vector leaves every force unchanged.",
+    "zh": "把所有原子坐标作同一平移，各原子所受的力不变。"
+  },
+  "ChemPaperLib.ComputationalChemistry.Equivariance.force_orthogonal_equivariant": {
+    "en": "Rotating the configuration by an orthogonal matrix Q rotates every force by the same Q.",
+    "zh": "构型经正交矩阵 Q 旋转后，各原子的力也按同一个 Q 旋转。"
+  },
+  "ChemPaperLib.ComputationalChemistry.Equivariance.sum_force_eq_zero": {
+    "en": "For a translation-invariant potential the sum of all forces vanishes.",
+    "zh": "对平移不变的势，所有原子受力的和为零。"
+  },
+  "ChemPaperLib.ComputationalChemistry.Equivariance.sum_torque_eq_zero_of_SO3": {
+    "en": "For an SO(3)-invariant potential the sum of all torques vanishes.",
+    "zh": "对 SO(3) 不变的势，所有力矩之和为零。"
+  },
+  "ChemPaperLib.ComputationalChemistry.Equivariance.sum_torque_eq_zero_of_O3": {
+    "en": "For an O(3)-invariant potential the sum of all torques vanishes.",
+    "zh": "对 O(3) 不变的势，所有力矩之和为零。"
+  },
+  "ChemPaperLib.ComputationalChemistry.Equivariance.harmonicPairPotential_witness": {
+    "en": "The harmonic pair potential is differentiable and invariant under translations and under O(3), yet it produces a nonzero force on a specific configuration.",
+    "zh": "简谐对势可微，且具有平移不变性与 O(3) 不变性，但在某一具体构型上给出的力不为零。"
+  },
+  "Papers.ComplexBalancedGAC.ComparatorAdapter.comparator_globalAttractor": {
+    "en": "Whenever all rate constants are positive and a complex-balanced state exists, each stoichiometric class contains a unique complex-balanced equilibrium to which every positive solution converges.",
+    "zh": "只要所有速率常数都为正且存在复平衡态，每个化学计量类中就存在唯一的复平衡平衡点，且所有正初值的解都收敛于它。"
+  }
+}

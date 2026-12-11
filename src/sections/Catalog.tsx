@@ -10,6 +10,22 @@ import { fmt } from "../lib/utils"
 
 const PAGE = 12
 
+// A declaration name says nothing to a reader outside the project, so each one
+// carries a sentence in plain language. Those sentences live in their own
+// per-language chunk and are fetched when an entry first opens.
+const declChunks: Record<"en" | "zh", Promise<Record<string, string>> | null> = {
+  en: null,
+  zh: null,
+}
+function loadDeclSentences(which: "en" | "zh") {
+  declChunks[which] ??= (
+    which === "zh"
+      ? import("../data/declaration-text.zh.json")
+      : import("../data/declaration-text.en.json")
+  ).then((mod) => mod.default as unknown as Record<string, string>)
+  return declChunks[which]
+}
+
 // The status and axiom tags are raw library values. English shows them as the
 // library writes them; Chinese gets a reading, falling back to the raw value
 // for anything unmapped so a new status never renders blank.
@@ -71,7 +87,25 @@ function Highlight({ text, query }: { text: string; query: string }) {
 function EntryRow({ entry, query }: { entry: Entry; query: string }) {
   const { lang, t } = useLang()
   const [open, setOpen] = React.useState(false)
+  const [sentences, setSentences] = React.useState<Record<string, string> | null>(null)
   const domain = domainRecord(entry.domain)
+
+  // The sentences are a separate chunk, fetched the first time this entry opens
+  // and refetched only if the reader switches language.
+  React.useEffect(() => {
+    if (!open) return
+    let alive = true
+    loadDeclSentences(lang)
+      .then((all) => {
+        if (alive) setSentences(all)
+      })
+      .catch(() => {
+        /* the name alone still renders; nothing else on the page depends on it */
+      })
+    return () => {
+      alive = false
+    }
+  }, [open, lang])
 
   return (
     <article className="entry" data-open={String(open)}>
@@ -116,6 +150,7 @@ function EntryRow({ entry, query }: { entry: Entry; query: string }) {
             </p>
           )}
           <p className="entry-links">
+            <span className="entry-src-label">{t("cat.sourceLabel")}</span>{" "}
             <a href={entry.url} target="_blank" rel="noopener">
               {entry.path} ↗
             </a>
@@ -129,13 +164,25 @@ function EntryRow({ entry, query }: { entry: Entry; query: string }) {
           )}
           {entry.declarations.map((block) => (
             <div className="decl-block" key={block.module}>
+              <p className="decl-label">{t("cat.declLabel")}</p>
               <p className="decl-module">{block.module}</p>
               <ul className="decl-list">
-                {block.declarations.map((name) => (
-                  <li key={name}>
-                    <Highlight text={name} query={query} />
-                  </li>
-                ))}
+                {block.declarations.map((name) => {
+                  // The module is already printed above, so the row shows the
+                  // short name; the full name is what the sentence map keys on.
+                  const short = name.startsWith(block.module + ".")
+                    ? name.slice(block.module.length + 1)
+                    : name
+                  const says = sentences?.[name]
+                  return (
+                    <li key={name}>
+                      <code className="decl-name">
+                        <Highlight text={short} query={query} />
+                      </code>
+                      {says && <span className="decl-say">{says}</span>}
+                    </li>
+                  )
+                })}
               </ul>
             </div>
           ))}

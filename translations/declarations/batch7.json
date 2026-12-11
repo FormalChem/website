@@ -1,0 +1,542 @@
+{
+ "ChemPaperLib.EnvironmentalAndGeochemistry.AtmosphericAndBoxModels.leightonO3_pos": {
+  "en": "The Leighton photostationary ozone concentration is positive.",
+  "zh": "Leighton 光化学稳态的臭氧浓度为正值。"
+ },
+ "ChemPaperLib.EnvironmentalAndGeochemistry.AtmosphericAndBoxModels.leightonO3_steady": {
+  "en": "At the Leighton steady state the photolysis rate J times NO2 equals the loss rate k times NO times the ozone concentration.",
+  "zh": "在 Leighton 稳态下，光解速率 J 与 NO2 之积等于速率常数 k、NO 与臭氧浓度三者之积。"
+ },
+ "ChemPaperLib.EnvironmentalAndGeochemistry.AtmosphericAndBoxModels.leightonO3_strictMono_J": {
+  "en": "The steady-state ozone concentration increases strictly with the photolysis rate J.",
+  "zh": "稳态臭氧浓度随光解速率 J 严格递增。"
+ },
+ "ChemPaperLib.EnvironmentalAndGeochemistry.AtmosphericAndBoxModels.leightonO3_strictAnti_k": {
+  "en": "On positive rate constants, the steady-state ozone concentration decreases strictly as k increases.",
+  "zh": "在正速率常数范围内，稳态臭氧浓度随 k 严格递减。"
+ },
+ "ChemPaperLib.EnvironmentalAndGeochemistry.AtmosphericAndBoxModels.leightonO3_strictAnti_NO": {
+  "en": "On positive nitric oxide concentrations, the steady-state ozone concentration decreases strictly as NO increases.",
+  "zh": "在正的一氧化氮浓度范围内，稳态臭氧浓度随 NO 严格递减。"
+ },
+ "ChemPaperLib.EnvironmentalAndGeochemistry.AtmosphericAndBoxModels.chapmanResidual_unique_pos_root": {
+  "en": "A positive ozone concentration is a Chapman steady state exactly when it equals the Chapman positive root.",
+  "zh": "正的臭氧浓度是 Chapman 稳态，当且仅当它等于 Chapman 稳态的正根。"
+ },
+ "ChemPaperLib.EnvironmentalAndGeochemistry.AtmosphericAndBoxModels.chapmanPosRoot_pos": {
+  "en": "The positive root of the Chapman steady-state equation is positive.",
+  "zh": "Chapman 稳态方程的正根为正值。"
+ },
+ "ChemPaperLib.EnvironmentalAndGeochemistry.AtmosphericAndBoxModels.chapmanSteady_existsUnique": {
+  "en": "The Chapman reaction scheme has exactly one steady-state ozone concentration.",
+  "zh": "Chapman 反应机理存在唯一的稳态臭氧浓度。"
+ },
+ "ChemPaperLib.EnvironmentalAndGeochemistry.AtmosphericAndBoxModels.chapmanO3_sq": {
+  "en": "The square of the Chapman steady-state ozone concentration equals O2 squared times J2, k2 and M divided by J3 times k4.",
+  "zh": "Chapman 稳态臭氧浓度的平方等于 O2 的平方乘以 J2、k2 与 M，再除以 J3 与 k4 之积。"
+ },
+ "ChemPaperLib.EnvironmentalAndGeochemistry.AtmosphericAndBoxModels.chapmanO3_sq_bracket": {
+  "en": "The squared concentration z² lies between the squared steady-state value divided by 1 + δ and the squared steady-state value itself.",
+  "zh": "浓度 z 的平方介于稳态浓度平方除以 1+δ 与稳态浓度平方之间。"
+ },
+ "ChemPaperLib.EnvironmentalAndGeochemistry.AtmosphericAndBoxModels.chapmanO3_error": {
+  "en": "The concentration z does not exceed the Chapman steady-state value, and the squared difference between the two is at most a fraction δ of the squared steady-state value.",
+  "zh": "浓度 z 不超过 Chapman 稳态浓度，且两者平方之差不超过稳态浓度平方的 δ 倍。"
+ },
+ "ChemPaperLib.EnvironmentalAndGeochemistry.AtmosphericAndBoxModels.chapmanO3_strictMono_J2": {
+  "en": "On positive photolysis rates J2, the Chapman steady-state ozone concentration increases strictly with J2.",
+  "zh": "在正的 J2 范围内，Chapman 稳态臭氧浓度随光解速率 J2 严格递增。"
+ },
+ "ChemPaperLib.EnvironmentalAndGeochemistry.AtmosphericAndBoxModels.chapmanO3_strictAnti_J3": {
+  "en": "On positive photolysis rates J3, the Chapman steady-state ozone concentration decreases strictly as J3 increases.",
+  "zh": "在正的 J3 范围内，Chapman 稳态臭氧浓度随光解速率 J3 严格递减。"
+ },
+ "ChemPaperLib.EnvironmentalAndGeochemistry.AtmosphericAndBoxModels.zmatrix_comparison": {
+  "en": "Every entry of the weighting vector v is nonnegative.",
+  "zh": "权重向量 v 的每个分量均非负。"
+ },
+ "ChemPaperLib.EnvironmentalAndGeochemistry.AtmosphericAndBoxModels.negBoxA_inv_nonneg": {
+  "en": "The negative of the box-model matrix is invertible, and every entry of its inverse is nonnegative.",
+  "zh": "箱式模型矩阵的相反数可逆，且其逆矩阵的每个元素均非负。"
+ },
+ "ChemPaperLib.EnvironmentalAndGeochemistry.AtmosphericAndBoxModels.steadyState_solves": {
+  "en": "The steady state solves the box-model balance equation: the transfer matrix applied to it, plus the inflow vector, gives zero.",
+  "zh": "稳态解满足箱式模型的平衡方程：传输矩阵作用于稳态向量，再加上流入向量，结果为零。"
+ },
+ "ChemPaperLib.EnvironmentalAndGeochemistry.AtmosphericAndBoxModels.steadyState_unique": {
+  "en": "Any solution x of the box-model balance equation equals the steady state.",
+  "zh": "箱式模型平衡方程的任何解 x 都等于该稳态。"
+ },
+ "ChemPaperLib.EnvironmentalAndGeochemistry.AtmosphericAndBoxModels.steadyState_eq_zero_of_inflow_zero": {
+  "en": "When the inflow vanishes, the box-model steady state is the zero vector.",
+  "zh": "流入为零时，箱式模型的稳态解为零向量。"
+ },
+ "ChemPaperLib.EnvironmentalAndGeochemistry.AtmosphericAndBoxModels.steadyState_nonneg": {
+  "en": "Every component of the box-model steady state is nonnegative.",
+  "zh": "箱式模型稳态的每个分量均非负。"
+ },
+ "ChemPaperLib.EnvironmentalAndGeochemistry.AtmosphericAndBoxModels.steadyState_pos": {
+  "en": "Every component of the box-model steady state is strictly positive.",
+  "zh": "箱式模型稳态的每个分量均为正。"
+ },
+ "ChemPaperLib.EnvironmentalAndGeochemistry.AtmosphericAndBoxModels.steadyState_massBalance": {
+  "en": "The mass-weighted sum of the steady state, weighted by d, equals the total inflow.",
+  "zh": "以 d 加权的稳态浓度之和等于总流入量。"
+ },
+ "ChemPaperLib.EnvironmentalAndGeochemistry.AtmosphericAndBoxModels.littleLaw": {
+  "en": "Little's law for the box model: the residence time times the total inflow equals the summed steady-state burden over all boxes.",
+  "zh": "箱式模型的 Little 定律：停留时间与总流入量之积等于各箱稳态浓度之和。"
+ },
+ "ChemPaperLib.EnvironmentalAndGeochemistry.AtmosphericAndBoxModels.residenceTime_pos": {
+  "en": "The residence time of the box model is positive.",
+  "zh": "箱式模型的停留时间为正值。"
+ },
+ "ChemPaperLib.EnvironmentalAndGeochemistry.AquaticAndPourbaix.pourbaix_continuous": {
+  "en": "The Pourbaix free-energy function is continuous in its arguments.",
+  "zh": "Pourbaix 自由能函数关于其变量连续。"
+ },
+ "ChemPaperLib.EnvironmentalAndGeochemistry.AquaticAndPourbaix.predominanceDomain_closed": {
+  "en": "The predominance region of each species in the Pourbaix diagram is closed.",
+  "zh": "Pourbaix 图中每个物种的优势区是闭集。"
+ },
+ "ChemPaperLib.EnvironmentalAndGeochemistry.AquaticAndPourbaix.predominanceDomain_convex": {
+  "en": "The predominance region of each species in the Pourbaix diagram is convex.",
+  "zh": "Pourbaix 图中每个物种的优势区是凸集。"
+ },
+ "ChemPaperLib.EnvironmentalAndGeochemistry.AquaticAndPourbaix.predominanceDomain_cover": {
+  "en": "The predominance regions of all species together cover the whole plane.",
+  "zh": "所有物种的优势区合起来覆盖整个平面。"
+ },
+ "ChemPaperLib.EnvironmentalAndGeochemistry.AquaticAndPourbaix.predominanceDomain_can_be_empty": {
+  "en": "A predominance region can be empty: for the given two species functions, the region of the species indexed true is the empty set.",
+  "zh": "优势区可以为空：对给定的两个物种函数，species 指标取 true 的那个物种，其优势区为空集。"
+ },
+ "ChemPaperLib.EnvironmentalAndGeochemistry.AquaticAndPourbaix.predominanceDomain_unbounded": {
+  "en": "A predominance region need not be bounded: for the given parameters, the region of the species indexed false is unbounded.",
+  "zh": "优势区未必有界：对给定参数，species 指标取 false 的那个物种，其优势区无界。"
+ },
+ "ChemPaperLib.EnvironmentalAndGeochemistry.AquaticAndPourbaix.waterWindow_conv": {
+  "en": "The set of potential–pH points lying between the hydrogen and oxygen equilibrium lines is convex.",
+  "zh": "位于析氢平衡线与析氧平衡线之间的电位–pH 点集是凸的。"
+ },
+ "ChemPaperLib.EnvironmentalAndGeochemistry.AquaticAndPourbaix.waterWindow_width": {
+  "en": "The vertical width of the water stability window does not depend on pH and is positive.",
+  "zh": "水稳定窗口的纵向宽度与 pH 无关，且为正值。"
+ },
+ "ChemPaperLib.EnvironmentalAndGeochemistry.AquaticAndPourbaix.triplePoint_unique": {
+  "en": "The triple point is unique: any two points satisfying the triple-point conditions coincide.",
+  "zh": "三相点唯一：任意两个满足三相点条件的点重合。"
+ },
+ "ChemPaperLib.EnvironmentalAndGeochemistry.AquaticAndPourbaix.triplePoint_stable_requires_global_lowest": {
+  "en": "A point lies in the predominance regions of all three species exactly when their free-energy surfaces agree there and that common value is the lowest among all species at that point.",
+  "zh": "一点同时属于三个物种的优势区，当且仅当三者的自由能曲面在该点取值相同，且该值为所有物种在该点处的最低值。"
+ },
+ "ChemPaperLib.EnvironmentalAndGeochemistry.AquaticAndPourbaix.alpha_pos": {
+  "en": "The three carbonate-system fractions alpha0, alpha1 and alpha2 are all positive.",
+  "zh": "碳酸体系的三个分数 alpha0、alpha1、alpha2 均为正。"
+ },
+ "ChemPaperLib.EnvironmentalAndGeochemistry.AquaticAndPourbaix.alpha_sum_one": {
+  "en": "The three carbonate-system fractions sum to one.",
+  "zh": "碳酸体系三个分数之和为一。"
+ },
+ "ChemPaperLib.EnvironmentalAndGeochemistry.AquaticAndPourbaix.alpha0_strictAnti_pH": {
+  "en": "The fraction alpha0 decreases strictly with pH.",
+  "zh": "分数 alpha0 随 pH 严格递减。"
+ },
+ "ChemPaperLib.EnvironmentalAndGeochemistry.AquaticAndPourbaix.alpha2_strictMono_pH": {
+  "en": "The fraction alpha2 increases strictly with pH.",
+  "zh": "分数 alpha2 随 pH 严格递增。"
+ },
+ "ChemPaperLib.EnvironmentalAndGeochemistry.AquaticAndPourbaix.alpha1_max_iff": {
+  "en": "The fraction alpha1 is at most K1 divided by 2 times the square root of K1 K2 plus K1, with equality exactly when the hydrogen ion activity h equals the square root of K1 K2.",
+  "zh": "分数 alpha1 不超过 K1 除以 2√(K1K2)+K1，且取等号当且仅当氢离子活度 h 等于 √(K1K2)。"
+ },
+ "ChemPaperLib.EnvironmentalAndGeochemistry.AquaticAndPourbaix.alpha_crossovers": {
+  "en": "The fractions alpha0 and alpha1 are equal when h equals K1, and alpha1 and alpha2 are equal when h equals K2.",
+  "zh": "当 h 等于 K1 时 alpha0 与 alpha1 相等，当 h 等于 K2 时 alpha1 与 alpha2 相等。"
+ },
+ "ChemPaperLib.EnvironmentalAndGeochemistry.AquaticAndPourbaix.carbAlk_fixedAlkCT": {
+  "en": "For a prescribed total alkalinity L, the total inorganic carbon concentration needed to reproduce it is positive and yields exactly L.",
+  "zh": "给定总碱度 L 时，能复现该碱度的溶解无机碳总浓度为正值，且给出的碱度恰为 L。"
+ },
+ "ChemPaperLib.EnvironmentalAndGeochemistry.AquaticAndPourbaix.fixedAlkCT_hasDerivAt": {
+  "en": "The total inorganic carbon required to hold alkalinity fixed has at h the derivative L times (h² + 4 K2 h + K1 K2) over K1 (h + 2 K2)², and that derivative is positive.",
+  "zh": "维持碱度不变所需的溶解无机碳总量在 h 处的导数为 L(h²+4K2h+K1K2) 除以 K1(h+2K2)²，且该导数为正。"
+ },
+ "ChemPaperLib.EnvironmentalAndGeochemistry.AquaticAndPourbaix.revelleFactor_eq_closed": {
+  "en": "The Revelle factor equals one plus K1 (h + 2 K2)² divided by h (h² + 4 K2 h + K1 K2).",
+  "zh": "Revelle 因子等于一加上 K1(h+2K2)² 除以 h(h²+4K2h+K1K2)。"
+ },
+ "ChemPaperLib.EnvironmentalAndGeochemistry.AquaticAndPourbaix.revelleFactor_eq_implicit": {
+  "en": "The Revelle factor equals the ratio of the fixed-alkalinity carbon inventory to the fixed-CO2 one, multiplied by the ratio of their derivatives with respect to h.",
+  "zh": "Revelle 因子等于固定碱度下碳总量与固定 CO2 下碳总量之比，乘以两者对 h 的导数之比。"
+ },
+ "ChemPaperLib.EnvironmentalAndGeochemistry.AquaticAndPourbaix.revelle_gt_one": {
+  "en": "The Revelle factor is greater than one.",
+  "zh": "Revelle 因子大于一。"
+ },
+ "ChemPaperLib.PolymerAndSoftMatter.FloryHuggins.hasDerivAt_fhFreeEnergy": {
+  "en": "The Flory–Huggins mixing free energy has, at volume fraction phi, the stated first derivative.",
+  "zh": "Flory–Huggins 混合自由能在体积分数 phi 处的导数等于所给的一阶导数表达式。"
+ },
+ "ChemPaperLib.PolymerAndSoftMatter.FloryHuggins.hasDerivAt_fhDeriv1": {
+  "en": "The first derivative of the mixing free energy has, at phi, the stated second derivative.",
+  "zh": "混合自由能的一阶导数函数在 phi 处的导数等于所给的二阶导数表达式。"
+ },
+ "ChemPaperLib.PolymerAndSoftMatter.FloryHuggins.hasDerivAt_fhDeriv2": {
+  "en": "The second derivative has, at phi, the stated third derivative, which does not depend on the interaction parameter chi.",
+  "zh": "二阶导数函数在 phi 处的导数等于所给的三阶导数表达式，它与相互作用参数 chi 无关。"
+ },
+ "ChemPaperLib.PolymerAndSoftMatter.FloryHuggins.fhDeriv2_nonneg_iff": {
+  "en": "The second derivative of the mixing free energy is nonnegative exactly when chi does not exceed the spinodal value at that composition.",
+  "zh": "混合自由能的二阶导数非负，当且仅当 chi 不超过该组成处的旋节线值。"
+ },
+ "ChemPaperLib.PolymerAndSoftMatter.FloryHuggins.fhDeriv2_pos_iff": {
+  "en": "The second derivative is strictly positive exactly when chi is below the spinodal value at that composition.",
+  "zh": "二阶导数为正，当且仅当 chi 小于该组成处的旋节线值。"
+ },
+ "ChemPaperLib.PolymerAndSoftMatter.FloryHuggins.fhDeriv2_neg_iff": {
+  "en": "The second derivative is negative exactly when chi exceeds the spinodal value at that composition.",
+  "zh": "二阶导数为负，当且仅当 chi 大于该组成处的旋节线值。"
+ },
+ "ChemPaperLib.PolymerAndSoftMatter.FloryHuggins.phiCrit_mem_Ioo": {
+  "en": "The critical volume fraction lies strictly between zero and one.",
+  "zh": "临界体积分数严格介于 0 与 1 之间。"
+ },
+ "ChemPaperLib.PolymerAndSoftMatter.FloryHuggins.chiSpinodal_sub_chiCrit": {
+  "en": "The spinodal chi minus the critical chi equals the square of (1 - phi) minus the square root of N times phi, divided by 2 N phi (1 - phi).",
+  "zh": "旋节线 chi 与临界 chi 之差等于 ((1−phi) − √N·phi)² 除以 2N·phi·(1−phi)。"
+ },
+ "ChemPaperLib.PolymerAndSoftMatter.FloryHuggins.chiCrit_le_chiSpinodal": {
+  "en": "The critical chi is at most the spinodal chi at any composition.",
+  "zh": "临界 chi 不超过任意组成处的旋节线 chi。"
+ },
+ "ChemPaperLib.PolymerAndSoftMatter.FloryHuggins.chiSpinodal_eq_chiCrit_iff": {
+  "en": "The spinodal chi equals the critical chi exactly at the critical volume fraction.",
+  "zh": "旋节线 chi 与临界 chi 相等，当且仅当体积分数为临界体积分数。"
+ },
+ "ChemPaperLib.PolymerAndSoftMatter.FloryHuggins.fhDeriv3_phiCrit": {
+  "en": "The third derivative of the mixing free energy vanishes at the critical volume fraction.",
+  "zh": "混合自由能的三阶导数在临界体积分数处为零。"
+ },
+ "ChemPaperLib.PolymerAndSoftMatter.FloryHuggins.phiCrit_one": {
+  "en": "For chain lengths equal to one the critical volume fraction is one half.",
+  "zh": "链长为 1 时，临界体积分数为二分之一。"
+ },
+ "ChemPaperLib.PolymerAndSoftMatter.FloryHuggins.chiCrit_one": {
+  "en": "For chain lengths equal to one the critical interaction parameter is two.",
+  "zh": "链长为 1 时，临界相互作用参数 chi 为 2。"
+ },
+ "ChemPaperLib.PolymerAndSoftMatter.FloryHuggins.convexOn_fhFreeEnergy_of_le_chiCrit": {
+  "en": "When chi is at most the critical value, the mixing free energy is convex on the open interval between zero and one.",
+  "zh": "当 chi 不超过临界值时，混合自由能在 0 到 1 的开区间上为凸函数。"
+ },
+ "ChemPaperLib.PolymerAndSoftMatter.FloryHuggins.strictConvexOn_fhFreeEnergy_of_lt_chiCrit": {
+  "en": "When chi is below the critical value, the mixing free energy is strictly convex on that interval.",
+  "zh": "当 chi 小于临界值时，混合自由能在该开区间上严格凸。"
+ },
+ "ChemPaperLib.PolymerAndSoftMatter.FloryHuggins.exists_spinodal_interval_of_chiCrit_lt": {
+  "en": "When chi exceeds the critical value there is a neighbourhood of the critical volume fraction, contained in the open unit interval, on which the second derivative is negative.",
+  "zh": "当 chi 大于临界值时，临界体积分数附近存在一个含于 0 到 1 开区间内的邻域，其上二阶导数为负。"
+ },
+ "ChemPaperLib.Kinetics.ArrheniusLaw.arrhenius_pos": {
+  "en": "The Arrhenius rate constant is positive.",
+  "zh": "Arrhenius 速率常数为正。"
+ },
+ "ChemPaperLib.Kinetics.ArrheniusLaw.arrhenius_eq_preExp_mul_exp": {
+  "en": "The rate constant equals the pre-exponential factor times the exponential of minus Ea over R times 1 over T.",
+  "zh": "速率常数等于指前因子乘以 exp(−(Ea/R)·(1/T))。"
+ },
+ "ChemPaperLib.Kinetics.ArrheniusLaw.log_arrhenius": {
+  "en": "The logarithm of the rate constant equals the logarithm of the pre-exponential factor minus Ea divided by R times T.",
+  "zh": "速率常数的自然对数等于指前因子的自然对数减去 Ea/(R·T)。"
+ },
+ "ChemPaperLib.Kinetics.ArrheniusLaw.arrhenius_hasDerivAt": {
+  "en": "The derivative of the rate constant with respect to temperature is the rate constant times Ea over R T squared.",
+  "zh": "速率常数对温度的导数等于该速率常数乘以 Ea/(R·T²)。"
+ },
+ "ChemPaperLib.Kinetics.ArrheniusLaw.arrhenius_deriv_hasDerivAt": {
+  "en": "The derivative of that temperature derivative is the rate constant times Ea over R T squared times the quantity Ea over R T squared minus two over T.",
+  "zh": "上述温度导数的导数等于速率常数乘以 Ea/(RT²)，再乘以 (Ea/(RT²) − 2/T)。"
+ },
+ "ChemPaperLib.Kinetics.ArrheniusLaw.arrhenius_deriv_pos": {
+  "en": "The derivative of the rate constant with respect to temperature is positive.",
+  "zh": "速率常数对温度的导数为正。"
+ },
+ "ChemPaperLib.Kinetics.ArrheniusLaw.arrhenius_strictMonoOn_of_pos": {
+  "en": "With positive activation energy, the rate constant increases strictly with temperature.",
+  "zh": "当活化能为正时，速率常数随温度严格递增。"
+ },
+ "ChemPaperLib.Kinetics.ArrheniusLaw.arrhenius_strictAntiOn_of_neg": {
+  "en": "With negative activation energy, the rate constant decreases strictly with temperature.",
+  "zh": "当活化能为负时，速率常数随温度严格递减。"
+ },
+ "ChemPaperLib.Kinetics.ArrheniusLaw.arrhenius_lt_preExp": {
+  "en": "The rate constant is always strictly below the pre-exponential factor.",
+  "zh": "速率常数始终严格小于指前因子。"
+ },
+ "ChemPaperLib.Kinetics.ArrheniusLaw.arrhenius_two_temperatures": {
+  "en": "The logarithm of the ratio of the rates at two temperatures equals minus Ea over R times the difference of the reciprocals of the two temperatures.",
+  "zh": "两个温度下速率之比的自然对数等于 −(Ea/R)·(1/T₂ − 1/T₁)。"
+ },
+ "ChemPaperLib.Kinetics.ArrheniusLaw.activationEnergy_recovered": {
+  "en": "The activation energy equals R times the logarithm of the rate ratio, divided by the difference of reciprocal temperatures.",
+  "zh": "活化能等于 R 乘以两次速率之比的自然对数，再除以 (1/T₂ − 1/T₁)。"
+ },
+ "ChemPaperLib.Kinetics.ArrheniusLaw.arrhenius_strictConvexOn_below_inflection": {
+  "en": "Below the inflection temperature the rate constant is strictly convex in temperature.",
+  "zh": "在拐点温度以下，速率常数关于温度严格凸。"
+ },
+ "ChemPaperLib.Kinetics.ArrheniusLaw.arrhenius_strictConcaveOn_above_inflection": {
+  "en": "Above the inflection temperature the rate constant is strictly concave in temperature.",
+  "zh": "在拐点温度以上，速率常数关于温度严格凹。"
+ },
+ "ChemPaperLib.Kinetics.ArrheniusLaw.arrhenius_tendsto_atTop": {
+  "en": "As the temperature tends to infinity the rate constant tends to the pre-exponential factor.",
+  "zh": "温度趋于无穷时，速率常数趋于指前因子。"
+ },
+ "ChemPaperLib.Kinetics.ArrheniusLaw.arrhenius_tendsto_zero": {
+  "en": "As the temperature tends to zero from above the rate constant tends to zero.",
+  "zh": "温度从正侧趋于零时，速率常数趋于零。"
+ },
+ "ChemPaperLib.Biochemistry.HaldaneRelationReversibleKinetics.rateLaw_eq_ratio": {
+  "en": "The reversible rate equals Vf times S times Kp minus Vr times P times Ks, divided by Ks Kp plus S Kp plus P Ks.",
+  "zh": "可逆速率等于 (Vf·S·Kp − Vr·P·Ks) 除以 (Ks·Kp + S·Kp + P·Ks)。"
+ },
+ "ChemPaperLib.Biochemistry.HaldaneRelationReversibleKinetics.denominator_pos": {
+  "en": "The denominator of the reversible rate law is positive.",
+  "zh": "可逆速率定律的分母为正值。"
+ },
+ "ChemPaperLib.Biochemistry.HaldaneRelationReversibleKinetics.reversibleRate_eq_zero_iff": {
+  "en": "The reversible rate vanishes exactly when Vf times S over Ks equals Vr times P over Kp.",
+  "zh": "可逆速率等于零，当且仅当 Vf·S/Ks 等于 Vr·P/Kp。"
+ },
+ "ChemPaperLib.Biochemistry.HaldaneRelationReversibleKinetics.equilibriumRatio_pos": {
+  "en": "The equilibrium ratio built from the kinetic constants is positive.",
+  "zh": "由动力学常数构造的平衡比为正。"
+ },
+ "ChemPaperLib.Biochemistry.HaldaneRelationReversibleKinetics.haldane_relation": {
+  "en": "The Haldane relation: the equilibrium ratio equals the forward specificity constant divided by the reverse specificity constant.",
+  "zh": "Haldane 关系：平衡比等于正向专一性常数与逆向专一性常数之比。"
+ },
+ "ChemPaperLib.Biochemistry.HaldaneRelationReversibleKinetics.detailedBalance_forces_Keq": {
+  "en": "Detailed balance forces the product-to-substrate ratio to equal the elementary equilibrium constant determined by the four microscopic rate constants.",
+  "zh": "细致平衡要求产物与底物之比等于由四个微观速率常数确定的基元平衡常数。"
+ },
+ "ChemPaperLib.Biochemistry.HaldaneRelationReversibleKinetics.haldane_necessary": {
+  "en": "The product-to-substrate ratio necessarily equals the ratio of the microscopic forward specificity to the microscopic reverse specificity, both built from the microscopic rate constants and the total enzyme concentration.",
+  "zh": "产物与底物之比必然等于微观正向专一性常数与微观逆向专一性常数之比，两者均由微观速率常数与总酶浓度构造。"
+ },
+ "ChemPaperLib.Biochemistry.HaldaneRelationReversibleKinetics.rate_strictMonoOn_S": {
+  "en": "On nonnegative substrate concentrations the rate increases strictly with S.",
+  "zh": "在底物浓度非负的范围内，速率随 S 严格递增。"
+ },
+ "ChemPaperLib.Biochemistry.HaldaneRelationReversibleKinetics.rate_strictAntiOn_P": {
+  "en": "On nonnegative product concentrations the rate decreases strictly as P increases.",
+  "zh": "在产物浓度非负的范围内，速率随 P 严格递减。"
+ },
+ "ChemPaperLib.Biochemistry.HaldaneRelationReversibleKinetics.rate_le_Vf": {
+  "en": "The reversible rate never exceeds Vf.",
+  "zh": "可逆速率不超过 Vf。"
+ },
+ "ChemPaperLib.Biochemistry.HaldaneRelationReversibleKinetics.rate_scale_invariant": {
+  "en": "Scaling both Vf and Vr by the same factor leaves the equilibrium ratio unchanged.",
+  "zh": "将 Vf 与 Vr 同乘一个因子，平衡比保持不变。"
+ },
+ "ChemPaperLib.Biochemistry.HaldaneRelationReversibleKinetics.haldane_reverse": {
+  "en": "The equilibrium ratio equals the reciprocal of the equilibrium ratio obtained by interchanging forward and reverse constants.",
+  "zh": "平衡比等于交换正逆常数后所得平衡比的倒数。"
+ },
+ "ChemPaperLib.Biochemistry.HaldaneRelationReversibleKinetics.rate_sign_iff_below_equilibrium": {
+  "en": "The rate is positive exactly when the product-to-substrate ratio lies below the equilibrium ratio.",
+  "zh": "速率大于零，当且仅当产物与底物之比低于平衡比。"
+ },
+ "ChemPaperLib.Biochemistry.HaldaneRelationReversibleKinetics.rate_eq_zero_iff_product_ratio": {
+  "en": "The rate vanishes exactly when the product-to-substrate ratio equals the equilibrium ratio.",
+  "zh": "速率等于零，当且仅当产物与底物之比等于平衡比。"
+ },
+ "ChemPaperLib.Biochemistry.HaldaneRelationReversibleKinetics.specificity_pos": {
+  "en": "The specificity constant, the ratio of V to K, is positive.",
+  "zh": "专一性常数 V/K 为正值。"
+ },
+ "ChemPaperLib.Foundations.JensenConvexity.jensen": {
+  "en": "Jensen's inequality: for a convex function, the value at a weighted average of points is at most the weighted average of the values.",
+  "zh": "Jensen 不等式：凸函数在加权平均点处的取值不超过各点函数值的加权平均。"
+ },
+ "ChemPaperLib.Foundations.JensenConvexity.secant_bound": {
+  "en": "A convex function lies below the chord joining the values at two points.",
+  "zh": "凸函数的图像位于两点连线之下。"
+ },
+ "ChemPaperLib.Foundations.JensenConvexity.convex_of_deriv2_nonneg": {
+  "en": "A nonnegative second derivative on an open interval implies convexity there.",
+  "zh": "二阶导数在开区间上非负，则函数在该区间上为凸。"
+ },
+ "ChemPaperLib.Foundations.JensenConvexity.deriv2_nonneg_of_convex": {
+  "en": "A function convex on an open interval has nonnegative second derivative there.",
+  "zh": "在开区间上凸的函数，其二阶导数在该区间上非负。"
+ },
+ "ChemPaperLib.Foundations.JensenConvexity.convex_iff_deriv2_nonneg": {
+  "en": "Convexity on an open interval is equivalent to a nonnegative second derivative there.",
+  "zh": "函数在开区间上凸，当且仅当其二阶导数在该区间上非负。"
+ },
+ "ChemPaperLib.Foundations.JensenConvexity.local_min_is_global": {
+  "en": "For a convex function, any local minimum is a global minimum.",
+  "zh": "对凸函数而言，任何局部极小点都是全局极小点。"
+ },
+ "ChemPaperLib.Foundations.JensenConvexity.strict_unique_min": {
+  "en": "A strictly convex function has at most one minimizer, so any two minimizers coincide.",
+  "zh": "严格凸函数的极小点至多一个，任意两个极小点重合。"
+ },
+ "ChemPaperLib.Foundations.JensenConvexity.jensen_uniform": {
+  "en": "For the uniform average, Jensen's inequality says the value of the function at the mean of the points is at most the mean of the function values.",
+  "zh": "对均匀平均，Jensen 不等式给出：函数在各点均值处的取值不超过各点函数值的均值。"
+ },
+ "ChemPaperLib.Foundations.JensenConvexity.convex_zero": {
+  "en": "The zero function is convex.",
+  "zh": "零函数是凸函数。"
+ },
+ "ChemPaperLib.Foundations.JensenConvexity.convex_smul_sq": {
+  "en": "Any constant multiple of the square function is convex.",
+  "zh": "平方函数的任意常数倍都是凸函数。"
+ },
+ "ChemPaperLib.Foundations.JensenConvexity.strict_convex_sq": {
+  "en": "The square function is strictly convex on the real line.",
+  "zh": "平方函数在实轴上严格凸。"
+ },
+ "ChemPaperLib.Foundations.JensenConvexity.convex_add_linear": {
+  "en": "Adding a linear term to a convex function leaves it convex.",
+  "zh": "凸函数加上线性项后仍为凸函数。"
+ },
+ "ChemPaperLib.Foundations.JensenConvexity.convex_sum": {
+  "en": "The sum of two convex functions is convex.",
+  "zh": "两个凸函数之和为凸函数。"
+ },
+ "ChemPaperLib.Foundations.JensenConvexity.convex_max": {
+  "en": "The pointwise maximum of two convex functions is convex.",
+  "zh": "两个凸函数的逐点最大值仍为凸函数。"
+ },
+ "ChemPaperLib.Foundations.JensenConvexity.convex_sq": {
+  "en": "The square function is convex on the real line.",
+  "zh": "平方函数在实轴上为凸函数。"
+ },
+ "Papers.FrumkinMultistationarity.frumkin_monostable_iff": {
+  "en": "The lateral-interaction matrix is monostable exactly when every loading vector b admits a unique equilibrium in the reduced open simplex.",
+  "zh": "侧向相互作用矩阵为单稳态，当且仅当每个载荷向量 b 在约化开单纯形中都有唯一平衡点。"
+ },
+ "Papers.FrumkinMultistationarity.frumkin_network_global_convergence": {
+  "en": "The Frumkin surface network has a unique equilibrium in the reduced open simplex, every trajectory starting in the closed simplex converges to a steady state, the closed simplex is forward invariant, and the associated current takes a single value.",
+  "zh": "Frumkin 表面网络在约化开单纯形中有唯一平衡点，从闭单纯形出发的每条轨线都收敛到某个稳态，闭单纯形正向不变，且相应的电流取唯一值。"
+ },
+ "Papers.FrumkinMultistationarity.twoIntermJac_is_derivative": {
+  "en": "The Jacobian gives the derivative of the two-intermediate vector field at a point, along any direction.",
+  "zh": "Jacobi 矩阵给出两中间体向量场在该点处沿任意方向的导数。"
+ },
+ "Papers.FrumkinMultistationarity.twoInterm_cycle_affinity": {
+  "en": "The two-intermediate cycle affinity equals the natural logarithm of nine plus eta, and it vanishes exactly when eta equals minus the logarithm of nine.",
+  "zh": "两中间体网络的循环亲和势等于 ln 9 加 eta，它等于零当且仅当 eta 等于 −ln 9。"
+ },
+ "Papers.FrumkinMultistationarity.twoInterm_network_identification": {
+  "en": "Specialising the general Frumkin vector field and current to the two-intermediate network reproduces that network's own vector field and current.",
+  "zh": "将一般的 Frumkin 向量场与电流限制到两中间体网络上，所得即为该网络自身的向量场与电流。"
+ },
+ "Papers.FrumkinMultistationarity.twoInterm_matrix_threshold": {
+  "en": "The two-intermediate lateral-interaction matrix is monostable exactly when a is at most four.",
+  "zh": "两中间体网络的侧向相互作用矩阵为单稳态，当且仅当 a 不超过 4。"
+ },
+ "Papers.FrumkinMultistationarity.twoInterm_steady_state_iff": {
+  "en": "A reduced state is a steady state exactly when its first coordinate lies between zero and one, it equals the one-parameter state at that coordinate, and the fold condition hFold a at that coordinate equals eta over two minus three.",
+  "zh": "约化状态为稳态，当且仅当其第一个分量介于 0 与 1 之间、该状态等于以该分量为参数的一参数状态，且在该分量处折叠条件 hFold a 等于 eta/2 − 3。"
+ },
+ "Papers.FrumkinMultistationarity.twoInterm_monostable_of_le_four": {
+  "en": "When a is at most four, the two-intermediate network has a unique steady state in the reduced open simplex.",
+  "zh": "当 a 不超过 4 时，两中间体网络在约化开单纯形中有唯一稳态。"
+ },
+ "Papers.FrumkinMultistationarity.twoInterm_global_convergence_of_le_four": {
+  "en": "When a is at most four, there is a steady state to which every trajectory starting in the closed simplex converges, the closed simplex is forward invariant, and every open steady state carries the same current.",
+  "zh": "当 a 不超过 4 时，存在一个稳态使闭单纯形中出发的每条轨线都收敛到它，闭单纯形正向不变，且所有开稳态对应的电流相同。"
+ },
+ "Papers.FrumkinMultistationarity.twoInterm_tristable_window_of_gt_four": {
+  "en": "When a exceeds four, every eta strictly between the two fold values admits exactly three steady states, with the outer two stable nodes and the middle one a saddle of negative determinant, and the lower fold value is below the upper one, both being nondegenerate saddle-nodes.",
+  "zh": "当 a 大于 4 时，介于两个折叠值之间的每个 eta 都给出恰好三个稳态，外侧两个为稳定结点，中间一个为行列式为负的鞍点；下折叠值小于上折叠值，且两者都是非退化鞍结。"
+ },
+ "Papers.FrumkinMultistationarity.twoInterm_witness_a6_eta0": {
+  "en": "At a equal to six and eta equal to zero there are three distinct steady states: one with first coordinate between 1/16 and 1/12, a stable node with current between 1/32 and 1/24; the saddle exactly at (1/2, 1/4) with trace -2 and determinant -2; and one with first coordinate between 11/12 and 15/16, a stable node with current between 11/24 and 15/32.",
+  "zh": "当 a 等于 6、eta 等于 0 时存在三个互不相同的稳态：其一第一个分量介于 1/16 与 1/12 之间，为稳定结点，电流介于 1/32 与 1/24 之间；其二是恰位于 (1/2, 1/4) 的鞍点，迹与行列式均为 −2；其三第一个分量介于 11/12 与 15/16 之间，为稳定结点，电流介于 11/24 与 15/32 之间。"
+ },
+ "ChemPaperLib.StatisticalMechanics.IdealGasAndEnsembles.sackurTetrode_extensive": {
+  "en": "The Sackur–Tetrode entropy is extensive: scaling both particle number and volume by the same factor scales the entropy by that factor.",
+  "zh": "Sackur–Tetrode 熵具有广延性：粒子数与体积同乘一个因子，熵也随之乘以同一因子。"
+ },
+ "ChemPaperLib.StatisticalMechanics.IdealGasAndEnsembles.gibbs_gap": {
+  "en": "For the uncorrected Sackur–Tetrode formula, doubling both particle number and volume raises the entropy by 2 N ln 2 instead of doubling it, which is the Gibbs paradox gap.",
+  "zh": "对未作粒子不可分辨修正的 Sackur–Tetrode 公式，粒子数与体积同时加倍时熵增加 2N·ln 2 而非加倍，这正是 Gibbs 佯谬的差值。"
+ },
+ "ChemPaperLib.StatisticalMechanics.IdealGasAndEnsembles.mixing_entropy_corrected": {
+  "en": "With the indistinguishability correction, doubling particle number and volume exactly doubles the entropy, leaving no spurious mixing entropy.",
+  "zh": "加入粒子不可分辨修正后，粒子数与体积同时加倍恰使熵加倍，不残留虚假的混合熵。"
+ },
+ "ChemPaperLib.StatisticalMechanics.IdealGasAndEnsembles.adiabat_pvGamma": {
+  "en": "Along an adiabat the combination of pressure-like factor nR over V, temperature and V to the power gamma stays equal to its initial value.",
+  "zh": "沿绝热线，(nR/V) 与温度及 V 的 gamma 次幂三者之积始终保持为初值。"
+ },
+ "ChemPaperLib.StatisticalMechanics.IdealGasAndEnsembles.adiabaticT_strictAnti": {
+  "en": "On positive volumes the adiabatic temperature decreases strictly with volume.",
+  "zh": "在正体积范围内，绝热温度随体积严格递减。"
+ },
+ "ChemPaperLib.StatisticalMechanics.IdealGasAndEnsembles.carnot_efficiency_le": {
+  "en": "The efficiency of any engine, one minus QC over QH, is at most the Carnot value one minus TC over TH.",
+  "zh": "任何热机的效率 1 − QC/QH 都不超过 Carnot 效率 1 − TC/TH。"
+ },
+ "ChemPaperLib.StatisticalMechanics.IdealGasAndEnsembles.carnot_reversible_eq": {
+  "en": "A reversible Carnot cycle attains efficiency one minus TC over TH, so one minus QC over QH equals one minus TC over TH.",
+  "zh": "可逆 Carnot 循环的效率恰为 1 − TC/TH，即 1 − QC/QH 等于 1 − TC/TH。"
+ },
+ "ChemPaperLib.StatisticalMechanics.IdealGasAndEnsembles.meanN_hasDerivAt": {
+  "en": "The grand-canonical mean particle number has derivative with respect to chemical potential equal to beta times the particle-number variance.",
+  "zh": "巨正则平均粒子数对化学势的导数等于 beta 乘以粒子数方差。"
+ },
+ "ChemPaperLib.StatisticalMechanics.IdealGasAndEnsembles.grandVarN_nonneg": {
+  "en": "The grand-canonical particle-number variance is nonnegative.",
+  "zh": "巨正则粒子数方差非负。"
+ },
+ "ChemPaperLib.StatisticalMechanics.IdealGasAndEnsembles.grandVarN_eq_zero_iff": {
+  "en": "The grand-canonical particle-number variance vanishes exactly when no particles are counted.",
+  "zh": "巨正则粒子数方差为零，当且仅当所计粒子数为零。"
+ },
+ "ChemPaperLib.SurfaceAndCatalysis.dropVacancy_withVacancy": {
+  "en": "Dropping the vacancy coordinate after appending it returns the original coverage vector.",
+  "zh": "补上空位坐标后再将其去掉，得到原来的覆盖度向量。"
+ },
+ "ChemPaperLib.SurfaceAndCatalysis.withVacancy_dropVacancy": {
+  "en": "Appending a vacancy coordinate to a reduced coverage vector recovers the original vector whose coordinates sum to one.",
+  "zh": "对约化覆盖度向量重新补上空位坐标，回到各分量之和为一的原向量。"
+ },
+ "ChemPaperLib.SurfaceAndCatalysis.sum_withVacancy": {
+  "en": "The coverage vector together with its vacancy coordinate sums to one.",
+  "zh": "覆盖度向量连同其空位坐标之和为一。"
+ },
+ "ChemPaperLib.SurfaceAndCatalysis.withVacancy_closed_iff": {
+  "en": "The extended vector lies in the closed simplex exactly when the reduced vector lies in the reduced closed simplex.",
+  "zh": "补入空位后的向量属于闭单纯形，当且仅当原约化向量属于约化闭单纯形。"
+ },
+ "ChemPaperLib.SurfaceAndCatalysis.withVacancy_open_iff": {
+  "en": "The extended vector lies in the open simplex exactly when the reduced vector lies in the reduced open simplex.",
+  "zh": "补入空位后的向量属于开单纯形，当且仅当原约化向量属于约化开单纯形。"
+ },
+ "ChemPaperLib.Electrochemistry.hasDerivAt_real_exp": {
+  "en": "The exponential function is its own derivative.",
+  "zh": "指数函数的导数等于自身。"
+ },
+ "ChemPaperLib.Electrochemistry.bvForward_pos": {
+  "en": "The forward Butler–Volmer rate is positive.",
+  "zh": "Butler–Volmer 正向速率为正值。"
+ },
+ "ChemPaperLib.Electrochemistry.bvReverse_pos": {
+  "en": "The reverse Butler–Volmer rate is positive.",
+  "zh": "Butler–Volmer 逆向速率为正值。"
+ },
+ "ChemPaperLib.Electrochemistry.bv_ratio": {
+  "en": "The ratio of the forward to the reverse Butler–Volmer rate equals kp over km times the exponential of f times eta.",
+  "zh": "Butler–Volmer 正向速率与逆向速率之比等于 (kp/km)·exp(f·eta)。"
+ }
+}

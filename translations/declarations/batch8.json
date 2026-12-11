@@ -1,0 +1,538 @@
+{
+  "ChemPaperLib.PolymerAndSoftMatter.StepGrowth.carothersNonStoichDPn_one": {
+    "en": "When the two functional groups are present in equal amounts (r = 1), the Carothers degree of polymerization for unequal stoichiometry reduces to the balanced Carothers value 1/(1 - p).",
+    "zh": "当两种官能团等量（r = 1）时，非等摩尔 Carothers 聚合度退化为等摩尔情况下的 1/(1 − p)。"
+  },
+  "ChemPaperLib.PolymerAndSoftMatter.StepGrowth.carothersNonStoichDPn_denom_pos": {
+    "en": "For a group ratio r between 0 and 1 and conversion p below 1, the denominator 1 + r - 2rp of the nonstoichiometric degree of polymerization is positive.",
+    "zh": "当基团比 r 落在 0 到 1 之间且转化率 p 小于 1 时，非等摩尔聚合度公式的分母 1 + r − 2rp 为正。"
+  },
+  "ChemPaperLib.PolymerAndSoftMatter.StepGrowth.carothersNonStoichDPn_ge_one": {
+    "en": "For r in (0, 1] and conversion p in [0, 1), the number-average degree of polymerization is at least 1.",
+    "zh": "当 r 属于 (0, 1] 且转化率 p 属于 [0, 1) 时，数均聚合度不小于 1。"
+  },
+  "ChemPaperLib.PolymerAndSoftMatter.StepGrowth.carothersNonStoichDPn_strictMono_p": {
+    "en": "For a fixed group ratio r in (0, 1], the number-average degree of polymerization increases strictly with conversion on [0, 1).",
+    "zh": "固定基团比 r 属于 (0, 1] 时，数均聚合度在转化率区间 [0, 1) 上随 p 严格递增。"
+  },
+  "ChemPaperLib.PolymerAndSoftMatter.StepGrowth.carothersDPn_strictMonoOn": {
+    "en": "The balanced Carothers degree of polymerization 1/(1 - p) increases strictly with conversion on [0, 1).",
+    "zh": "等摩尔 Carothers 聚合度 1/(1 − p) 在 [0, 1) 上随转化率严格递增。"
+  },
+  "ChemPaperLib.PolymerAndSoftMatter.StepGrowth.carothersNonStoichDPn_strictMono_r": {
+    "en": "For a conversion p in (0, 1), the number-average degree of polymerization increases strictly with the group ratio r on (0, 1].",
+    "zh": "当初转化率 p 属于 (0, 1) 时，数均聚合度在 r 属于 (0, 1] 上随基团比严格递增。"
+  },
+  "ChemPaperLib.PolymerAndSoftMatter.StepGrowth.carothersNonStoichDPn_complete_conversion": {
+    "en": "At complete conversion the nonstoichiometric number-average degree of polymerization equals (1 + r)/(1 - r).",
+    "zh": "在完全转化时，非等摩尔体系的数均聚合度等于 (1 + r)/(1 − r)。"
+  },
+  "ChemPaperLib.PolymerAndSoftMatter.StepGrowth.sfNumber_of_model": {
+    "en": "Under equal reactivity and no cyclization, the fraction of chains terminating at length k + 1 is the difference of consecutive survival fractions, which is the Schulz-Flory number fraction (1 - p)·p^k.",
+    "zh": "在等活性且无成环的假设下，终止于长度 k + 1 的链分数等于相邻存活分数之差，即 Schulz–Flory 数量分数 (1 − p)·p^k。"
+  },
+  "ChemPaperLib.PolymerAndSoftMatter.StepGrowth.hasSum_sfNumber": {
+    "en": "For conversion p in [0, 1), the Schulz-Flory number fractions form a summable family whose sum is 1.",
+    "zh": "当转化率 p 属于 [0, 1) 时，Schulz–Flory 数量分数构成可和族，其和为 1。"
+  },
+  "ChemPaperLib.PolymerAndSoftMatter.StepGrowth.tsum_sfNumber": {
+    "en": "For conversion p in [0, 1), the infinite sum of the Schulz-Flory number fractions equals 1.",
+    "zh": "当转化率 p 属于 [0, 1) 时，Schulz–Flory 数量分数的无穷和为 1。"
+  },
+  "ChemPaperLib.PolymerAndSoftMatter.StepGrowth.tsum_sfNumberAt": {
+    "en": "For conversion p in [0, 1), the fractions of chains containing at least n units sum to 1 over all n.",
+    "zh": "当转化率 p 属于 [0, 1) 时，含至少 n 个重复单元的链分数对 n 求和等于 1。"
+  },
+  "ChemPaperLib.PolymerAndSoftMatter.StepGrowth.hasSum_sfWeight": {
+    "en": "For conversion p in [0, 1), the Schulz-Flory weight fractions form a summable family whose sum is 1.",
+    "zh": "当转化率 p 属于 [0, 1) 时，Schulz–Flory 重量分数构成可和族，其和为 1。"
+  },
+  "ChemPaperLib.PolymerAndSoftMatter.StepGrowth.tsum_sfWeight": {
+    "en": "For conversion p in [0, 1), the infinite sum of the Schulz-Flory weight fractions equals 1.",
+    "zh": "当转化率 p 属于 [0, 1) 时，Schulz–Flory 重量分数的无穷和为 1。"
+  },
+  "ChemPaperLib.PolymerAndSoftMatter.StepGrowth.sfDPn_eq_carothers": {
+    "en": "The number-average degree of polymerization computed from the Schulz-Flory number distribution equals the Carothers value 1/(1 - p).",
+    "zh": "由 Schulz–Flory 数量分布算得的数均聚合度等于 Carothers 值 1/(1 − p)。"
+  },
+  "ChemPaperLib.PolymerAndSoftMatter.StepGrowth.sfDPw_eq": {
+    "en": "The weight-average degree of polymerization computed from the Schulz-Flory weight distribution equals (1 + p)/(1 - p).",
+    "zh": "由 Schulz–Flory 重量分布算得的重均聚合度等于 (1 + p)/(1 − p)。"
+  },
+  "ChemPaperLib.PolymerAndSoftMatter.StepGrowth.dispersity_eq": {
+    "en": "The dispersity, the ratio of weight-average to number-average degree of polymerization, equals 1 + p.",
+    "zh": "分散度即重均聚合度与数均聚合度之比，等于 1 + p。"
+  },
+  "ChemPaperLib.PolymerAndSoftMatter.StepGrowth.dispersity_lt_two": {
+    "en": "For conversion p in [0, 1), the dispersity lies between 1 inclusive and 2 exclusive.",
+    "zh": "当转化率 p 属于 [0, 1) 时，分散度介于 1（含）与 2（不含）之间。"
+  },
+  "ChemPaperLib.PolymerAndSoftMatter.StepGrowth.gelPoint_pos": {
+    "en": "For a functionality f of at least 3, the Flory-Stockmayer gel point 1/(f - 1) is positive.",
+    "zh": "当官能度 f 不小于 3 时，Flory–Stockmayer 凝胶点 1/(f − 1) 为正。"
+  },
+  "ChemPaperLib.PolymerAndSoftMatter.StepGrowth.gelPoint_le_half": {
+    "en": "For a functionality f of at least 3, the gel point is at most 1/2.",
+    "zh": "当官能度 f 不小于 3 时，凝胶点不超过 1/2。"
+  },
+  "ChemPaperLib.PolymerAndSoftMatter.StepGrowth.floryStockmayerDPw_ge_one": {
+    "en": "Below the gel point, the branched weight-average degree of polymerization is at least 1.",
+    "zh": "在凝胶点以下，支化体系的重均聚合度不小于 1。"
+  },
+  "ChemPaperLib.PolymerAndSoftMatter.StepGrowth.floryStockmayerDPw_strictMonoOn": {
+    "en": "For a functionality f of at least 3, the Flory-Stockmayer weight-average degree of polymerization increases strictly with conversion on [0, gel point).",
+    "zh": "当官能度 f 不小于 3 时，Flory–Stockmayer 重均聚合度在 [0, 凝胶点) 上随转化率严格递增。"
+  },
+  "ChemPaperLib.PolymerAndSoftMatter.StepGrowth.tendsto_floryStockmayerDPw_atTop": {
+    "en": "As conversion approaches the gel point from below, the Flory-Stockmayer weight-average degree of polymerization diverges to infinity.",
+    "zh": "当转化率从下方趋近凝胶点时，Flory–Stockmayer 重均聚合度趋于无穷。"
+  },
+  "ChemPaperLib.ChemicalEngineering.Separations.fenskeNmin_pos": {
+    "en": "For relative volatility above 1 and bottoms and distillate compositions with 0 < xB < xD < 1, the Fenske minimum stage count is positive.",
+    "zh": "当相对挥发度大于 1 且釜液与馏出液组成满足 0 < xB < xD < 1 时，Fenske 最小理论级数为正。"
+  },
+  "ChemPaperLib.ChemicalEngineering.Separations.fenskeNmin_spec": {
+    "en": "The relative volatility raised to the Fenske minimum stage count equals the ratio of the light-component odds x/(1 - x) in distillate and bottoms.",
+    "zh": "相对挥发度的 Fenske 最小级数次幂等于馏出液与釜液中轻组分几率 x/(1 − x) 之比。"
+  },
+  "ChemPaperLib.ChemicalEngineering.Separations.fenskeNmin_strictMono_xD": {
+    "en": "With α > 1 and xB > 0 fixed, the Fenske minimum stage count increases strictly with distillate composition on (xB, 1).",
+    "zh": "固定相对挥发度 α > 1 与釜液组成 xB > 0 时，Fenske 最小级数在 xD 属于 (xB, 1) 上随馏出液组成严格递增。"
+  },
+  "ChemPaperLib.ChemicalEngineering.Separations.fenskeNmin_strictAnti_xB": {
+    "en": "With α > 1 and a distillate composition in (0, 1) fixed, the Fenske minimum stage count decreases strictly with bottoms composition on (0, xD).",
+    "zh": "固定相对挥发度 α > 1 与馏出液组成属于 (0, 1) 时，Fenske 最小级数在 xB 属于 (0, xD) 上随釜液组成严格递减。"
+  },
+  "ChemPaperLib.ChemicalEngineering.Separations.fenskeNmin_strictAnti_alpha": {
+    "en": "For a fixed separation 0 < xB < xD < 1, the Fenske minimum stage count decreases strictly as the relative volatility increases above 1.",
+    "zh": "对固定的 0 < xB < xD < 1 的分离，Fenske 最小级数随相对挥发度在 1 以上增大而严格减小。"
+  },
+  "ChemPaperLib.ChemicalEngineering.Separations.fenskeStages_spec": {
+    "en": "The rounded stage count is the least whole number not below the real Fenske minimum, so a natural number lies below the minimum exactly when it lies below the rounded count, and the minimum never exceeds the rounded count.",
+    "zh": "取整后的级数是不小于实数 Fenske 最小级数的最小整数，因此任一自然数小于实数最小级数当且仅当它小于取整级数，且实数最小级数不超过取整级数。"
+  },
+  "ChemPaperLib.ChemicalEngineering.Separations.kremserRecovery_eq_one_sub_inv_sum": {
+    "en": "For a positive absorption factor, the N-stage Kremser recovery equals 1 minus the reciprocal of the geometric sum 1 + A + … + A^N.",
+    "zh": "当吸收因子 A 为正时，N 级 Kremser 回收率等于 1 减去几何和 1 + A + … + A^N 的倒数。"
+  },
+  "ChemPaperLib.ChemicalEngineering.Separations.kremserRecovery_nonneg": {
+    "en": "For a positive absorption factor, the Kremser recovery is nonnegative.",
+    "zh": "当吸收因子为正时，Kremser 回收率非负。"
+  },
+  "ChemPaperLib.ChemicalEngineering.Separations.kremserRecovery_lt_one": {
+    "en": "For a positive absorption factor, the Kremser recovery is strictly less than 1.",
+    "zh": "当吸收因子为正时，Kremser 回收率严格小于 1。"
+  },
+  "ChemPaperLib.ChemicalEngineering.Separations.kremserRecovery_zero_stages": {
+    "en": "With no stages, the Kremser recovery is 0.",
+    "zh": "级数为零时，Kremser 回收率为 0。"
+  },
+  "ChemPaperLib.ChemicalEngineering.Separations.kremserRecovery_unit_factor": {
+    "en": "At unit absorption factor, the N-stage recovery equals N/(N + 1).",
+    "zh": "吸收因子为 1 时，N 级回收率等于 N/(N + 1)。"
+  },
+  "ChemPaperLib.ChemicalEngineering.Separations.kremserRecovery_strictMono_nat": {
+    "en": "For a positive absorption factor, the Kremser recovery increases strictly with the number of stages.",
+    "zh": "当吸收因子为正时，Kremser 回收率随级数严格递增。"
+  },
+  "ChemPaperLib.ChemicalEngineering.Separations.kremserRecovery_strictMono_A": {
+    "en": "With at least one stage, the Kremser recovery increases strictly with the absorption factor on (0, ∞).",
+    "zh": "级数不少于 1 时，Kremser 回收率在吸收因子 (0, ∞) 上严格递增。"
+  },
+  "ChemPaperLib.ChemicalEngineering.Separations.tendsto_kremserRecovery_atTop_one": {
+    "en": "For absorption factor at least 1, the recovery tends to 1 as the number of stages grows without bound.",
+    "zh": "当吸收因子不小于 1 时，回收率随级数趋于无穷而趋于 1。"
+  },
+  "ChemPaperLib.ChemicalEngineering.Separations.tendsto_kremserRecovery_atTop_self": {
+    "en": "For absorption factor between 0 and 1, the recovery tends to that factor as the number of stages grows without bound.",
+    "zh": "当吸收因子属于 0 到 1 之间时，回收率随级数趋于无穷而趋于该吸收因子。"
+  },
+  "ChemPaperLib.ChemicalEngineering.Separations.atomEconomy_pos": {
+    "en": "For a positive product mass and nonnegative waste mass, the atom economy mProd/(mProd + mWaste) is positive.",
+    "zh": "当产物质量为正且废物质量非负时，原子经济性 mProd/(mProd + mWaste) 为正。"
+  },
+  "ChemPaperLib.ChemicalEngineering.Separations.atomEconomy_le_one": {
+    "en": "For a positive product mass and nonnegative waste mass, the atom economy is at most 1.",
+    "zh": "当产物质量为正且废物质量非负时，原子经济性不超过 1。"
+  },
+  "ChemPaperLib.ChemicalEngineering.Separations.eFactor_eq_atomEconomy_inv_sub_one": {
+    "en": "The E-factor equals the reciprocal of the atom economy minus 1.",
+    "zh": "E 因子等于原子经济性的倒数减 1。"
+  },
+  "ChemPaperLib.ChemicalEngineering.Separations.eFactorActual_sub_eq": {
+    "en": "The actual E-factor at yield Y, minus the reciprocal atom economy, plus 1, equals (1 - Y)(mProd + mWaste)/(Y·mProd).",
+    "zh": "收率 Y 下的实际 E 因子减去原子经济性的倒数再加 1，等于 (1 − Y)(mProd + mWaste)/(Y·mProd)。"
+  },
+  "ChemPaperLib.ChemicalEngineering.Separations.eFactorActual_ge": {
+    "en": "For a yield between 0 and 1, the actual E-factor is at least the ideal E-factor, namely the reciprocal atom economy minus 1.",
+    "zh": "当收率介于 0 与 1 之间时，实际 E 因子不小于理想 E 因子，即原子经济性的倒数减 1。"
+  },
+  "ChemPaperLib.ChemicalEngineering.Separations.eFactorActual_eq_iff": {
+    "en": "The actual E-factor equals the ideal E-factor exactly when the yield is 1.",
+    "zh": "实际 E 因子等于理想 E 因子，当且仅当收率为 1。"
+  },
+  "ChemPaperLib.Thermodynamics.GibbsPhaseRule.finrank_state": {
+    "en": "The state space, with one chemical potential per species plus two intensive variables, has dimension equal to the number of species plus 2.",
+    "zh": "状态空间由每个组分一个化学势再加两个强度量构成，其维数等于组分数加 2。"
+  },
+  "ChemPaperLib.Thermodynamics.GibbsPhaseRule.affinityResidual_apply": {
+    "en": "The affinity residual of a state is the transpose of the stoichiometric matrix applied to the chemical potentials.",
+    "zh": "状态的反应亲和势残差等于化学计量矩阵的转置作用于化学势向量。"
+  },
+  "ChemPaperLib.Thermodynamics.GibbsPhaseRule.jointResidual_eq_zero_iff": {
+    "en": "The joint residual of phase conditions and affinities vanishes exactly when the phase conditions hold and the transposed stoichiometric matrix sends the chemical potentials to zero.",
+    "zh": "相条件与亲和势的联合残差为零，当且仅当相条件成立且化学计量矩阵的转置作用于化学势为零。"
+  },
+  "ChemPaperLib.Thermodynamics.GibbsPhaseRule.gibbsDuhemPhaseDeriv_apply": {
+    "en": "The Gibbs-Duhem phase derivative of a state gives, in each phase, the intensive Gibbs-Duhem residual at that phase's composition.",
+    "zh": "Gibbs–Duhem 相导数作用于一个状态，在每一相上给出该相组成处的强度 Gibbs–Duhem 残差。"
+  },
+  "ChemPaperLib.Thermodynamics.GibbsPhaseRule.finrank_affinitySpace": {
+    "en": "The space of attainable reaction affinities has dimension equal to the rank of the stoichiometric matrix.",
+    "zh": "可达反应亲和势空间的维数等于化学计量矩阵的秩。"
+  },
+  "ChemPaperLib.Thermodynamics.GibbsPhaseRule.jointResidual_hasStrictFDerivAt": {
+    "en": "If the phase map is strictly differentiable at z₀ with derivative DΦ, then the joint residual is strictly differentiable there with the paired derivative of DΦ and the affinity residual.",
+    "zh": "若相条件映射在 z₀ 处以 DΦ 为导数严格可微，则联合残差在 z₀ 处严格可微，其导数由 DΦ 与亲和势残差配对而成。"
+  },
+  "ChemPaperLib.Thermodynamics.GibbsPhaseRule.finrank_jointResidual_codomain": {
+    "en": "The codomain of the joint residual, one equation per phase plus the affinity space, has dimension equal to the number of phases plus the rank of the stoichiometric matrix.",
+    "zh": "联合残差的余域由每相一个方程再加亲和势空间构成，其维数等于相数加化学计量矩阵的秩。"
+  },
+  "ChemPaperLib.Thermodynamics.GibbsPhaseRule.exists_local_coexistence_parametrization": {
+    "en": "At a regular coexistence point where the joint derivative is surjective, an open neighbourhood of the origin in its kernel maps bijectively onto the nearby zero set of the joint residual, fixing z₀ at the origin and having the kernel inclusion as derivative.",
+    "zh": "在联合导数满射的正则共存点处，核空间中原点的一个邻域与该点附近联合残差的零点集之间存在双射，该映射把原点映为 z₀，并以核的嵌入为导数。"
+  },
+  "ChemPaperLib.Thermodynamics.GibbsPhaseRule.gibbs_phase_rule_add": {
+    "en": "At a regular point the degrees of freedom plus the number of phases plus the rank of the stoichiometric matrix equal the number of species plus 2.",
+    "zh": "在正则点处，自由度、相数与化学计量矩阵的秩之和等于组分数加 2。"
+  },
+  "ChemPaperLib.Thermodynamics.GibbsPhaseRule.gibbs_phase_rule_components": {
+    "en": "The degrees of freedom equal the independent component count plus 2, minus the number of phases.",
+    "zh": "自由度等于独立组分数加 2 再减去相数。"
+  },
+  "ChemPaperLib.Thermodynamics.GibbsPhaseRule.gibbs_phase_rule_nonreactive": {
+    "en": "When the stoichiometric matrix has rank 0, so that no reaction is independent, the degrees of freedom plus the number of phases equal the number of species plus 2.",
+    "zh": "当化学计量矩阵的秩为 0、即不存在独立反应时，自由度与相数之和等于组分数加 2。"
+  },
+  "ChemPaperLib.Thermodynamics.GibbsPhaseRule.gibbs_phase_rule_triple_point": {
+    "en": "For a one-component system in three phases at a regular point, the degrees of freedom are 0.",
+    "zh": "对单组分三相体系的正则点，自由度为零。"
+  },
+  "ChemPaperLib.Thermodynamics.GibbsPhaseRule.gibbs_phase_rule_add_int": {
+    "en": "For a stoichiometric matrix with integer coefficients, the same identity holds: degrees of freedom plus phases plus rank equal species plus 2.",
+    "zh": "对整系数化学计量矩阵，同一恒等式成立：自由度、相数与秩之和等于组分数加 2。"
+  },
+  "ChemPaperLib.Thermodynamics.GibbsPhaseRule.gibbs_phase_rule_components_int": {
+    "en": "For integer stoichiometric coefficients, the degrees of freedom equal the independent component count plus 2, minus the number of phases.",
+    "zh": "对整系数化学计量矩阵，自由度等于独立组分数加 2 再减去相数。"
+  },
+  "ChemPaperLib.Thermodynamics.GibbsPhaseRule.gibbs_phase_rule_nonreactive_int": {
+    "en": "For integer stoichiometric coefficients of rank 0, the degrees of freedom plus the number of phases equal the number of species plus 2.",
+    "zh": "对秩为 0 的整系数化学计量矩阵，自由度与相数之和等于组分数加 2。"
+  },
+  "ChemPaperLib.Thermodynamics.GibbsPhaseRule.gibbs_phase_rule_triple_point_int": {
+    "en": "For integer stoichiometric coefficients, a one-component system in three phases has zero degrees of freedom.",
+    "zh": "对整系数化学计量矩阵，单组分三相体系的自由度为零。"
+  },
+  "ChemPaperLib.Thermodynamics.GibbsPhaseRule.gibbs_phase_rule_gibbsDuhem_int": {
+    "en": "When the constraints are built from one Gibbs-Duhem row per phase together with integer stoichiometry, the degrees of freedom still equal the independent component count plus 2, minus the number of phases.",
+    "zh": "当约束由每相一行 Gibbs–Duhem 关系与整数化学计量共同构成时，自由度仍等于独立组分数加 2 再减去相数。"
+  },
+  "ChemPaperLib.QuantumChemistry.SpinHalf.pauli_isHermitian": {
+    "en": "Each Pauli matrix is Hermitian.",
+    "zh": "每个 Pauli 矩阵都是厄米矩阵。"
+  },
+  "ChemPaperLib.QuantumChemistry.SpinHalf.pauli_trace_zero": {
+    "en": "Each Pauli matrix has trace zero.",
+    "zh": "每个 Pauli 矩阵的迹为零。"
+  },
+  "ChemPaperLib.QuantumChemistry.SpinHalf.pauli_sq": {
+    "en": "The square of each Pauli matrix is the identity.",
+    "zh": "每个 Pauli 矩阵的平方都是单位矩阵。"
+  },
+  "ChemPaperLib.QuantumChemistry.SpinHalf.pauli_anticommute": {
+    "en": "Any two distinct Pauli matrices anticommute, so the sum of the two products vanishes.",
+    "zh": "任意两个不同的 Pauli 矩阵反对易，两种相乘次序之和为零。"
+  },
+  "ChemPaperLib.QuantumChemistry.SpinHalf.pauli_cyclic_commutator": {
+    "en": "The commutator of two cyclically consecutive Pauli matrices equals 2i times the third one.",
+    "zh": "两个下标相邻的 Pauli 矩阵的对易子等于 2i 乘以第三个 Pauli 矩阵。"
+  },
+  "ChemPaperLib.QuantumChemistry.SpinHalf.spin_state_dimension": {
+    "en": "The state space of a spin-half degree of freedom is two-dimensional over the complex numbers.",
+    "zh": "自旋 1/2 自由度的态空间是复二维的。"
+  },
+  "ChemPaperLib.QuantumChemistry.SpinHalf.sigma1_eigen_pair": {
+    "en": "The matrix σ₁ has eigenvalue +1 on (1, 1) and eigenvalue -1 on (1, -1).",
+    "zh": "矩阵 σ₁ 在向量 (1, 1) 上的特征值为 +1，在向量 (1, −1) 上的特征值为 −1。"
+  },
+  "ChemPaperLib.QuantumChemistry.SpinHalf.sigma2_eigen_pair": {
+    "en": "The matrix σ₂ has eigenvalue +1 on (1, i) and eigenvalue -1 on (1, -i).",
+    "zh": "矩阵 σ₂ 在向量 (1, i) 上的特征值为 +1，在向量 (1, −i) 上的特征值为 −1。"
+  },
+  "ChemPaperLib.QuantumChemistry.SpinHalf.sigma3_eigen_pair": {
+    "en": "The matrix σ₃ has eigenvalue +1 on (1, 0) and eigenvalue -1 on (0, 1).",
+    "zh": "矩阵 σ₃ 在向量 (1, 0) 上的特征值为 +1，在向量 (0, 1) 上的特征值为 −1。"
+  },
+  "ChemPaperLib.QuantumChemistry.SpinHalf.pauli_eigenvalue_sq": {
+    "en": "Every eigenvalue of a Pauli matrix squares to 1.",
+    "zh": "Pauli 矩阵的每个特征值平方都等于 1。"
+  },
+  "ChemPaperLib.QuantumChemistry.SpinHalf.spin_half_spectrum": {
+    "en": "Each spin operator has +1/2 and -1/2 among its eigenvalues, with nonzero eigenvectors for both.",
+    "zh": "每个自旋算符都以 +1/2 与 −1/2 为特征值，且两者都有非零特征向量。"
+  },
+  "ChemPaperLib.QuantumChemistry.SpinHalf.blochVector_dot_self": {
+    "en": "The Bloch vector of a state is a unit vector, so its self inner product is 1.",
+    "zh": "一个态的 Bloch 矢量是单位矢量，其自内积为 1。"
+  },
+  "ChemPaperLib.QuantumChemistry.SpinHalf.bloch_sphere_surjective": {
+    "en": "Every unit vector on the Bloch sphere is the Bloch vector of some pure spin-half state.",
+    "zh": "Bloch 球面上的每个单位矢量都是某个纯自旋 1/2 态的 Bloch 矢量。"
+  },
+  "ChemPaperLib.QuantumChemistry.SpinHalf.blochVector_third_eq_population_difference": {
+    "en": "The third component of the Bloch vector equals the squared amplitude of the first basis component minus that of the second.",
+    "zh": "Bloch 矢量的第三个分量等于第一个基分量的模平方减去第二个基分量的模平方。"
+  },
+  "ChemPaperLib.QuantumChemistry.SpinHalf.bloch_orthogonal_iff_antipodal": {
+    "en": "Two spin-half states are orthogonal exactly when their Bloch vectors are antipodal.",
+    "zh": "两个自旋 1/2 态正交，当且仅当它们的 Bloch 矢量互为对径。"
+  },
+  "ChemPaperLib.MaterialsAndSolidState.CrystalPacking.packingFraction_pos": {
+    "en": "For a positive number of atoms, atomic radius and lattice parameter, the packing fraction is positive.",
+    "zh": "当原子数、原子半径与晶格参数均为正时，堆积分数为正。"
+  },
+  "ChemPaperLib.MaterialsAndSolidState.CrystalPacking.simpleCubic_contact": {
+    "en": "In the simple cubic structure, atoms touching along a cube edge make the lattice parameter equal to twice the radius.",
+    "zh": "在简单立方结构中，沿立方体棱相切的原子使晶格参数等于半径的两倍。"
+  },
+  "ChemPaperLib.MaterialsAndSolidState.CrystalPacking.bodyCentred_contact": {
+    "en": "In the body-centred cubic structure, contact along the body diagonal makes √3 times the lattice parameter equal to four radii.",
+    "zh": "在体心立方结构中，沿体对角线相切使 √3 倍晶格参数等于四倍半径。"
+  },
+  "ChemPaperLib.MaterialsAndSolidState.CrystalPacking.faceCentred_contact": {
+    "en": "In the face-centred cubic structure, contact along a face diagonal makes √2 times the lattice parameter equal to four radii.",
+    "zh": "在面心立方结构中，沿面对角线相切使 √2 倍晶格参数等于四倍半径。"
+  },
+  "ChemPaperLib.MaterialsAndSolidState.CrystalPacking.simpleCubic_packing": {
+    "en": "The simple cubic packing fraction is π/6.",
+    "zh": "简单立方结构的堆积分数为 π/6。"
+  },
+  "ChemPaperLib.MaterialsAndSolidState.CrystalPacking.bodyCentred_packing": {
+    "en": "The body-centred cubic packing fraction is π√3/8.",
+    "zh": "体心立方结构的堆积分数为 π√3/8。"
+  },
+  "ChemPaperLib.MaterialsAndSolidState.CrystalPacking.faceCentred_packing": {
+    "en": "The face-centred cubic packing fraction is π/(3√2).",
+    "zh": "面心立方结构的堆积分数为 π/(3√2)。"
+  },
+  "ChemPaperLib.MaterialsAndSolidState.CrystalPacking.simpleCubic_lt_bodyCentred": {
+    "en": "The simple cubic structure packs less densely than the body-centred cubic structure.",
+    "zh": "简单立方结构的堆积密度低于体心立方结构。"
+  },
+  "ChemPaperLib.MaterialsAndSolidState.CrystalPacking.bodyCentred_lt_faceCentred": {
+    "en": "The body-centred cubic structure packs less densely than the face-centred cubic structure.",
+    "zh": "体心立方结构的堆积密度低于面心立方结构。"
+  },
+  "ChemPaperLib.MaterialsAndSolidState.CrystalPacking.simpleCubic_lt_faceCentred": {
+    "en": "The simple cubic structure packs less densely than the face-centred cubic structure.",
+    "zh": "简单立方结构的堆积密度低于面心立方结构。"
+  },
+  "ChemPaperLib.MaterialsAndSolidState.CrystalPacking.faceCentred_greatest": {
+    "en": "Among the three cubic structures, the face-centred cubic structure has the greatest packing fraction.",
+    "zh": "在三种立方结构中，面心立方结构的堆积分数最大。"
+  },
+  "ChemPaperLib.MaterialsAndSolidState.CrystalPacking.simpleCubic_least": {
+    "en": "Among the three cubic structures, the simple cubic structure has the smallest packing fraction.",
+    "zh": "在三种立方结构中，简单立方结构的堆积分数最小。"
+  },
+  "ChemPaperLib.MaterialsAndSolidState.CrystalPacking.faceCentred_lt_one": {
+    "en": "The face-centred cubic packing fraction is less than 1.",
+    "zh": "面心立方结构的堆积分数小于 1。"
+  },
+  "ChemPaperLib.MaterialsAndSolidState.CrystalPacking.packing_ratio_bodyCentred_simpleCubic": {
+    "en": "The ratio of the body-centred to the simple cubic packing fraction is 3√3/4.",
+    "zh": "体心立方与简单立方堆积分数之比为 3√3/4。"
+  },
+  "ChemPaperLib.MaterialsAndSolidState.CrystalPacking.packing_ratio_faceCentred_simpleCubic": {
+    "en": "The ratio of the face-centred to the simple cubic packing fraction is 2/√2.",
+    "zh": "面心立方与简单立方堆积分数之比为 2/√2。"
+  },
+  "ChemPaperLib.Dynamics.LogisticGrowth.logisticDenominator_pos": {
+    "en": "For growth parameters satisfying the solution's hypotheses, the denominator of the logistic solution is positive.",
+    "zh": "在解所要求的参数条件下，Logistic 解的分母为正。"
+  },
+  "ChemPaperLib.Dynamics.LogisticGrowth.logisticDenominator_ge": {
+    "en": "The denominator of the logistic solution is at least the carrying capacity K.",
+    "zh": "Logistic 解的分母不小于环境容量 K。"
+  },
+  "ChemPaperLib.Dynamics.LogisticGrowth.logistic_zero": {
+    "en": "The logistic solution starts at the initial population x₀.",
+    "zh": "Logistic 解在初始时刻取初值 x₀。"
+  },
+  "ChemPaperLib.Dynamics.LogisticGrowth.logistic_eq_zero_of_x0_eq_zero": {
+    "en": "A logistic population starting from zero stays at zero.",
+    "zh": "初值为零的 Logistic 种群始终为零。"
+  },
+  "ChemPaperLib.Dynamics.LogisticGrowth.logistic_eq_capacity": {
+    "en": "A logistic population starting exactly at the carrying capacity stays at K.",
+    "zh": "初值恰为环境容量的 Logistic 种群始终保持 K。"
+  },
+  "ChemPaperLib.Dynamics.LogisticGrowth.logistic_pos": {
+    "en": "For a positive initial population, the logistic solution is positive at all times.",
+    "zh": "当初值为正时，Logistic 解在任意时刻都为正。"
+  },
+  "ChemPaperLib.Dynamics.LogisticGrowth.logistic_lt_capacity": {
+    "en": "For a positive initial population below the carrying capacity, the solution stays strictly below K.",
+    "zh": "当正的初值低于环境容量时，解始终严格小于 K。"
+  },
+  "ChemPaperLib.Dynamics.LogisticGrowth.logistic_gt_capacity": {
+    "en": "For an initial population above the carrying capacity, the solution stays strictly above K.",
+    "zh": "当初值高于环境容量时，解始终严格大于 K。"
+  },
+  "ChemPaperLib.Dynamics.LogisticGrowth.logistic_hasDerivAt": {
+    "en": "The logistic solution satisfies the logistic equation at every time, its derivative being the logistic right-hand side evaluated there.",
+    "zh": "Logistic 解在任意时刻都满足 Logistic 方程，其导数等于该时刻右端项的取值。"
+  },
+  "ChemPaperLib.Dynamics.LogisticGrowth.logistic_strictMono": {
+    "en": "When the initial population is below the carrying capacity, the logistic solution increases strictly on t ≥ 0.",
+    "zh": "当初值低于环境容量时，Logistic 解在 t ≥ 0 上严格递增。"
+  },
+  "ChemPaperLib.Dynamics.LogisticGrowth.logistic_strictAnti": {
+    "en": "When the initial population is above the carrying capacity, the logistic solution decreases strictly on t ≥ 0.",
+    "zh": "当初值高于环境容量时，Logistic 解在 t ≥ 0 上严格递减。"
+  },
+  "ChemPaperLib.Dynamics.LogisticGrowth.logistic_tendsto": {
+    "en": "The logistic solution tends to the carrying capacity as time grows without bound.",
+    "zh": "Logistic 解随时间趋于无穷而趋于环境容量。"
+  },
+  "ChemPaperLib.Dynamics.LogisticGrowth.equilibrium_zero": {
+    "en": "Zero is an equilibrium of the logistic right-hand side.",
+    "zh": "零是 Logistic 方程右端项的一个平衡点。"
+  },
+  "ChemPaperLib.Dynamics.LogisticGrowth.equilibrium_capacity": {
+    "en": "The carrying capacity is an equilibrium of the logistic right-hand side.",
+    "zh": "环境容量是 Logistic 方程右端项的一个平衡点。"
+  },
+  "ChemPaperLib.Dynamics.LogisticGrowth.solution_unique": {
+    "en": "Any solution of the logistic equation with the same initial value agrees with the explicit logistic solution for all t ≥ 0.",
+    "zh": "具有相同初值的 Logistic 方程任一解在 t ≥ 0 上都与显式 Logistic 解一致。"
+  },
+  "ChemPaperLib.Structure.MolecularGraph.cycleRank_nonneg": {
+    "en": "The cycle rank of a finite graph, the number of edges minus vertices plus connected components, is nonnegative.",
+    "zh": "有限图的圈秩，即边数减去顶点数再加连通分支数，非负。"
+  },
+  "ChemPaperLib.Structure.MolecularGraph.cycleRank_eq_zero_of_isAcyclic": {
+    "en": "An acyclic graph has cycle rank zero.",
+    "zh": "无环图的圈秩为零。"
+  },
+  "ChemPaperLib.Structure.MolecularGraph.alkane_hydrogenCount": {
+    "en": "For a tree carbon skeleton with tetravalent carbons, the hydrogen count is twice the number of vertices plus 2.",
+    "zh": "对以四价碳为顶点的树状碳骨架，氢原子数等于顶点数的两倍加 2。"
+  },
+  "ChemPaperLib.Structure.MolecularGraph.tree_leaves_bound": {
+    "en": "A tree with at least two vertices has at least two leaves, that is, vertices of degree 1.",
+    "zh": "顶点数不少于 2 的树至少有两个叶顶点，即度为 1 的顶点。"
+  },
+  "ChemPaperLib.Structure.MolecularGraph.nat_truncation_single_vertex": {
+    "en": "In the one-vertex case the expression 0 - 1 + 1 equals 1 in the natural numbers but 0 in the integers, reflecting truncation of subtraction at zero.",
+    "zh": "在单顶点情形下，表达式 0 − 1 + 1 在自然数中等于 1、在整数中等于 0，反映减法在零处的截断。"
+  },
+  "ChemPaperLib.Structure.MolecularGraph.isTree_of_connected_and_card": {
+    "en": "A finite connected graph whose number of edges plus 1 equals its number of vertices is a tree.",
+    "zh": "边数加 1 等于顶点数的有限连通图是树。"
+  },
+  "ChemPaperLib.Structure.MolecularGraph.isTree_of_connected_and_hydrogenCount": {
+    "en": "A connected carbon skeleton whose hydrogen count equals twice the number of vertices plus 2 is a tree.",
+    "zh": "氢原子数等于顶点数两倍加 2 的连通碳骨架是树。"
+  },
+  "ChemPaperLib.Structure.MolecularGraph.walk_parity": {
+    "en": "Along a walk in a parity two-coloured graph, the colour label at the endpoint equals the label at the start plus the walk length modulo 2.",
+    "zh": "在按奇偶二着色的图中沿一条路径行走，终点的标号等于起点的标号加上路径长度对 2 取模。"
+  },
+  "ChemPaperLib.Structure.MolecularGraph.even_closed_walk": {
+    "en": "Every closed walk in a parity two-coloured graph has even length.",
+    "zh": "按奇偶二着色的图中每条闭路径的长度都是偶数。"
+  },
+  "ChemPaperLib.Structure.MolecularGraph.C5_not_twoColorable": {
+    "en": "The five-membered ring admits no parity two-colouring.",
+    "zh": "五元环不存在按奇偶的二着色。"
+  },
+  "ChemPaperLib.Structure.MolecularGraph.C6_twoColorable": {
+    "en": "The six-membered ring admits a parity two-colouring.",
+    "zh": "六元环存在按奇偶的二着色。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.AromaticityAndPericyclic.orb_lt_alpha_iff": {
+    "en": "With β < 0 and k < N, the k-th Hückel orbital of an N-membered ring lies below α exactly when 4k < N or 3N < 4k.",
+    "zh": "当 β < 0 且 k < N 时，N 元环第 k 个 Hückel 轨道低于 α，当且仅当 4k < N 或 3N < 4k。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.AromaticityAndPericyclic.closedShellSet_eq_lowEnergy": {
+    "en": "For a 4n+2 ring with β < 0, the closed-shell index set consists exactly of the orbitals lying below α.",
+    "zh": "对满足 β < 0 的 4n+2 元环，闭壳层指标集恰由低于 α 的轨道组成。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.AromaticityAndPericyclic.annulene_4n2": {
+    "en": "The closed shell of a 4n+2 annulene occupies 2n+1 orbitals, holding 4n+2 π electrons.",
+    "zh": "4n+2 元轮烯的闭壳层占据 2n+1 个轨道，容纳 4n+2 个 π 电子。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.AromaticityAndPericyclic.annulene_4n2_gap": {
+    "en": "In a 4n+2 annulene with β < 0, orbital n lies below α and orbital n+1 above it, so the HOMO-LUMO gap straddles α.",
+    "zh": "对满足 β < 0 的 4n+2 元轮烯，第 n 个轨道低于 α 而第 n+1 个轨道高于 α，最高占据与最低空轨道之间跨过 α。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.AromaticityAndPericyclic.annulene_4n_degenerate": {
+    "en": "In a 4n annulene, orbitals n and 3n are distinct and both lie exactly at α, forming a degenerate pair.",
+    "zh": "4n 元轮烯中第 n 与第 3n 个轨道互不相同且都恰为能量 α，构成一对简并轨道。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.AromaticityAndPericyclic.annulene_4n_bondingCount": {
+    "en": "A 4n annulene has 2n - 1 orbitals below α, counted over indices from 0 to 4n - 1.",
+    "zh": "4n 元轮烯在 0 至 4n − 1 的指标中有 2n − 1 个轨道低于 α。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.AromaticityAndPericyclic.mirror_parity": {
+    "en": "Reflecting the site index j to N + 1 - j multiplies the orbital coefficient by (-1)^(k+1).",
+    "zh": "把位点指标 j 映为 N + 1 − j 的镜面反射使轨道系数乘以 (−1)^(k+1)。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.AromaticityAndPericyclic.wh_thermal": {
+    "en": "Under thermal conditions a 4n chain closes conrotatorily at orbital 2n and a 4n+2 chain disrotatorily at orbital 2n+1.",
+    "zh": "热反应条件下，4n 链在第 2n 号轨道上发生同旋闭环，4n+2 链在第 2n+1 号轨道上发生对旋闭环。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.AromaticityAndPericyclic.wh_photochemical": {
+    "en": "Under photochemical conditions a 4n chain closes disrotatorily at orbital 2n+1 and a 4n+2 chain conrotatorily at orbital 2n+2.",
+    "zh": "光化学反应条件下，4n 链在第 2n+1 号轨道上发生对旋闭环，4n+2 链在第 2n+2 号轨道上发生同旋闭环。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.AromaticityAndPericyclic.wh_dichotomy": {
+    "en": "For a given chain length and orbital, conrotatory bonding and disrotatory bonding exclude each other.",
+    "zh": "对给定链长与轨道，同旋成键与对旋成键互斥。"
+  },
+  "Papers.ComplexBalancedGAC.single_linkage_complex_balanced_gac": {
+    "en": "For a single-linkage-class network with positive rate constants, a positive complex-balanced state and a positive initial state, the complex-balanced global attractor property holds at that initial state.",
+    "zh": "对于单一连接类的网络，若速率常数全正、存在正复平衡态且初值为正，则该初值满足复平衡全局吸引子性质。"
+  },
+  "Papers.ComplexBalancedGAC.wiuf_2026_complex_balanced_gac": {
+    "en": "For a weakly reversible network with positive rates, a positive complex-balanced state and the siphon and diamond conditions, every positive initial state satisfies the complex-balanced global attractor property.",
+    "zh": "对弱可逆网络，在速率常数全正、存在正复平衡态并满足虹吸集与菱形条件时，每个正初值都满足复平衡全局吸引子性质。"
+  },
+  "Papers.ComplexBalancedGAC.wiuf_2026_local_boundary_exclusion": {
+    "en": "Under weak reversibility, a nonempty siphon, survival on its complement and the diamond condition, the solution's coordinates in the siphon stay eventually bounded away from zero, so there are ε > 0 and T with norm at least ε for all t ≥ T.",
+    "zh": "在弱可逆、虹吸集非空、其补集上坐标有界存活并满足菱形条件时，解在虹吸集上的坐标最终远离零，即存在 ε > 0 与 T，使所有 t ≥ T 时其范数不小于 ε。"
+  },
+  "Papers.ComplexBalancedGAC.general_complex_balanced_gac": {
+    "en": "For any network with positive rates, a positive complex-balanced state and a positive initial state, the complex-balanced global attractor property holds without further linkage or reversibility assumptions.",
+    "zh": "对任意网络，只要速率常数全正、存在正复平衡态且初值为正，无需额外的连接类或可逆性假设即可满足复平衡全局吸引子性质。"
+  },
+  "ChemPaperLib.Kinetics.ReactionNetwork.sum_laplacian": {
+    "en": "Summing the Laplacian fluxes over all complexes gives zero.",
+    "zh": "把所有复合物上的 Laplacian 通量求和为零。"
+  },
+  "ChemPaperLib.Kinetics.ReactionNetwork.massActionVF_eq_sum": {
+    "en": "The mass-action vector field equals the sum over reactions of the rate times the source-complex monomial, multiplied by the reaction vector.",
+    "zh": "质量作用向量场等于各反应「速率乘以源复合物单项式、再乘以反应向量」之和。"
+  },
+  "ChemPaperLib.Kinetics.ReactionNetwork.massActionVF_apply": {
+    "en": "For each species, the mass-action velocity is the sum over reactions of the rate, the source-complex monomial and that species' component of the reaction vector.",
+    "zh": "对每个物种，质量作用速度等于各反应的速率、源复合物单项式与该物种在反应向量中分量三者乘积之和。"
+  },
+  "ChemPaperLib.Kinetics.ReactionNetwork.IsComplexBalanced.isPosEquilibrium": {
+    "en": "A complex-balanced state, being positive with vanishing Laplacian flux, is in particular a positive equilibrium of the mass-action system.",
+    "zh": "复平衡态是正状态且 Laplacian 通量为零，因此也是质量作用系统的正平衡态。"
+  }
+}

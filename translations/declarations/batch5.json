@@ -1,0 +1,534 @@
+{
+  "Papers.NonIdealCRNT.nonIdealActivity_zero": {
+    "en": "When the interaction matrix N is zero, the non-ideal activity of a species reduces to the ideal monomial activity.",
+    "zh": "当非理想相互作用矩阵 N 取零时，各物种的非理想活度退化为理想情形的单幂式活度。"
+  },
+  "Papers.NonIdealCRNT.isNonIdealComplexBalanced_zero_iff": {
+    "en": "With a zero interaction matrix, non-ideal complex balance is equivalent to ordinary complex balance.",
+    "zh": "相互作用矩阵取零时，网络的非理想复平衡与通常意义下的复平衡等价。"
+  },
+  "Papers.NonIdealCRNT.nonIdealVF_zero": {
+    "en": "With a zero interaction matrix, the non-ideal vector field coincides with the mass-action vector field.",
+    "zh": "矩阵 N 取零时，非理想向量场与质量作用动力学向量场相同。"
+  },
+  "Papers.NonIdealCRNT.nonIdeal_reduces_to_ideal_gac": {
+    "en": "With a zero interaction matrix the non-ideal theory reproduces the ideal picture: a unique positive complex-balanced state xStar attracts every global forward solution, which stays positive for all t ≥ 0, converges to xStar, and is unique.",
+    "zh": "当相互作用矩阵取零时，非理想理论回到理想情形：正相容类内存在唯一的非理想复平衡态 xStar，每个全局正向解在 t ≥ 0 上保持为正并收敛到 xStar，且这样的解至多一个。"
+  },
+  "Papers.NonIdealCRNT.interQuad_nonneg": {
+    "en": "The interaction quadratic form is nonnegative.",
+    "zh": "相互作用二次型非负。"
+  },
+  "Papers.NonIdealCRNT.hornJacksonTerm_nonneg": {
+    "en": "The Horn–Jackson term b(log(b/a) − 1) + a is nonnegative for positive a and b.",
+    "zh": "对正数 a、b，Horn–Jackson 项 b(log(b/a) − 1) + a 非负。"
+  },
+  "Papers.NonIdealCRNT.hornJacksonTerm_eq_zero_iff": {
+    "en": "The Horn–Jackson term vanishes exactly when b equals a.",
+    "zh": "Horn–Jackson 项为零当且仅当 b 等于 a。"
+  },
+  "Papers.NonIdealCRNT.hornJacksonEnergy_eq_zero_iff": {
+    "en": "The Horn–Jackson energy vanishes exactly at the reference composition c.",
+    "zh": "Horn–Jackson 能量为零当且仅当 x 等于参考组成 c。"
+  },
+  "Papers.NonIdealCRNT.generalizedFreeEnergy_nonneg": {
+    "en": "The generalized free energy is nonnegative.",
+    "zh": "广义自由能非负。"
+  },
+  "Papers.NonIdealCRNT.generalizedFreeEnergy_eq_zero_iff": {
+    "en": "The generalized free energy vanishes exactly at the reference state c.",
+    "zh": "广义自由能为零当且仅当 x 等于参考状态 c。"
+  },
+  "Papers.NonIdealCRNT.activityRatio_pos": {
+    "en": "The activity ratio of every reaction is positive.",
+    "zh": "每一反应的活度比为正。"
+  },
+  "Papers.NonIdealCRNT.log_activityRatio_eq": {
+    "en": "The logarithm of the activity ratio of reaction j is the sum over the species of its complex of the stoichiometric coefficients times the log concentration ratio plus the non-ideality correction (G(x − c)).",
+    "zh": "反应 j 的活度比的对数，等于其源复合物各物种的化学计量系数与 log(xᵢ/cᵢ) + (G(x − c))ᵢ 之积的总和。"
+  },
+  "Papers.NonIdealCRNT.generalizedFreeEnergy_line": {
+    "en": "Along the line t ↦ x + t·v, the generalized free energy has derivative at t = 0 equal to the sum over species of log(xᵢ/cᵢ) plus the non-ideality correction, weighted by vᵢ.",
+    "zh": "沿直线 t ↦ x + t·v，广义自由能在 t = 0 处的导数为 Σᵢ [log(xᵢ/cᵢ) + (G(x − c))ᵢ]·vᵢ。"
+  },
+  "Papers.NonIdealCRNT.laplacian_eq_inflow_sub_outflow": {
+    "en": "The Laplacian of the network at species j equals the inflow from reactions producing j minus the outflow from reactions consuming j.",
+    "zh": "网络在物种 j 处的拉普拉斯算子等于生成 j 的反应带来的流入量减去消耗 j 的反应带来的流出量。"
+  },
+  "Papers.NonIdealCRNT.dissipation_hasDerivAt": {
+    "en": "At time t along a trajectory x, the generalized free energy has derivative equal to minus the sum over reactions of the rate constant times the non-ideal activity of the source complex times the ratio factor φ of the source and target activity ratios.",
+    "zh": "沿轨迹 x 演化的广义自由能在时刻 t 的导数，等于负的各反应速率加权项之和，其中每项为速率常数、源复合物非理想活度与由源、目标活度比给出的因子 φ 三者之积。"
+  },
+  "Papers.NonIdealCRNT.dissipation_hasDerivWithinAt_zero": {
+    "en": "The right derivative at time 0 of the generalized free energy along a trajectory equals the same dissipation sum, evaluated with the activity ratios at the initial state.",
+    "zh": "沿轨迹演化的广义自由能在时间区间 [0, ∞) 起点处的单侧导数，等于以初始状态活度比计算的同一耗散和。"
+  },
+  "Papers.NonIdealCRNT.dissipation_nonpos": {
+    "en": "The dissipation term along reaction directions is nonpositive.",
+    "zh": "沿反应方向计算的耗散项非正。"
+  },
+  "Papers.NonIdealCRNT.dissipation_eq_zero_iff": {
+    "en": "The dissipation vanishes exactly when every reaction has equal activity ratios at its source and target complexes.",
+    "zh": "耗散项为零当且仅当每个反应的源复合物与目标复合物活度比相等。"
+  },
+  "Papers.NonIdealCRNT.nonIdealComplexBalanced_unique_pos": {
+    "en": "Two positive non-ideally complex-balanced states lying in the same compatibility class coincide.",
+    "zh": "同一相容类内两个正的、非理想复平衡的状态必然相同。"
+  },
+  "Papers.NonIdealCRNT.nonIdealBalanced_witness_identity": {
+    "en": "An explicit witness identity, built from the symmetric matrix G, holds for states that are non-ideally complex balanced.",
+    "zh": "该定理给出一个由对称矩阵 G 显式构造的见证恒等式，用于刻画非理想复平衡。"
+  },
+  "Papers.NonIdealCRNT.frumkinMonostableMatrix_of_psd": {
+    "en": "Every positive semidefinite matrix G is a Frumkin monostable interaction matrix.",
+    "zh": "半正定矩阵 G 必为 Frumkin 单稳态相互作用矩阵。"
+  },
+  "Papers.NonIdealCRNT.curvature_twoInterm_dir": {
+    "en": "The curvature of the two-intermediate matrix with parameter a at the point (1/2, 1/4) along the direction (2, −1) equals 16 − 4a.",
+    "zh": "含参数 a 的双中间体矩阵在点 (1/2, 1/4) 沿方向 (2, −1) 的曲率为 16 − 4a。"
+  },
+  "Papers.NonIdealCRNT.curvature_twoInterm_dir_neg_iff": {
+    "en": "That curvature is negative exactly when a exceeds 4.",
+    "zh": "该曲率为负当且仅当 a 大于 4。"
+  },
+  "Papers.NonIdealCRNT.nonWR_posEquilibrium_not_persistent": {
+    "en": "In a network that is not weakly reversible, a positive equilibrium need not be persistent: there is a global forward solution starting at 1/2 that stays positive for all times yet converges to zero.",
+    "zh": "在非弱可逆网络中，正平衡态未必具有持续性：存在自 1/2 出发的全局正向解，它始终为正却收敛到零。"
+  },
+  "ChemPaperLib.Thermodynamics.LiebYngvason.ScaledProduct.weightedSum_state": {
+    "en": "The weighted sum over a single state x equals the value of f at x.",
+    "zh": "单点状态 x 的加权和等于 f 在该状态处的取值。"
+  },
+  "ChemPaperLib.Thermodynamics.LiebYngvason.ScaledProduct.totalScale_state": {
+    "en": "A single state has total scale one.",
+    "zh": "单点状态的总规模为 1。"
+  },
+  "ChemPaperLib.Thermodynamics.LiebYngvason.ScaledProduct.weightedSum_add": {
+    "en": "The weighted sum is additive under concatenation of scaled products.",
+    "zh": "加权和在两个标度积拼接时可加。"
+  },
+  "ChemPaperLib.Thermodynamics.LiebYngvason.ScaledProduct.weightedSum_smul": {
+    "en": "Scaling a scaled product by r scales its weighted sum by r.",
+    "zh": "标度积按因子 r 缩放时，其加权和同样乘以 r。"
+  },
+  "ChemPaperLib.Thermodynamics.LiebYngvason.ScaledProduct.weightedSum_ofFamily": {
+    "en": "For a family of states taken with weights t, the weighted sum equals the sum of tᵢ times f(xᵢ).",
+    "zh": "对以权重 t 组成的态族，加权和等于 Σᵢ tᵢ·f(xᵢ)。"
+  },
+  "ChemPaperLib.Thermodynamics.LiebYngvason.ScaledProduct.totalScale_ofFamily": {
+    "en": "The total scale of such a state family is the sum of its weights.",
+    "zh": "该态族的总规模等于其各权重之和。"
+  },
+  "ChemPaperLib.Thermodynamics.LiebYngvason.cancel": {
+    "en": "The cancellation axiom: from the adiabatic accessibility of one scaled product to another, a common component can be cancelled on both sides, yielding that p is adiabatically accessible from the corresponding remainder q.",
+    "zh": "消去公理：若两侧各去掉同一组分后仍满足绝热可达比较，则比较本身成立，即 p 可由 q 绝热到达。"
+  },
+  "ChemPaperLib.Thermodynamics.LiebYngvason.mem_referenceCut_iff": {
+    "en": "A number t belongs to the reference cut of x exactly when the blend of the low and high reference states with weights 1 − t and t is adiabatically accessible from x after the same reference amounts are subtracted.",
+    "zh": "数值 t 属于 x 的参考割，当且仅当由低温参考态与高温参考态按权重 1 − t 与 t 混合所得状态，可由 x 减去同样权重的两个参考态后绝热到达。"
+  },
+  "ChemPaperLib.Thermodynamics.LiebYngvason.referenceCut_nonempty": {
+    "en": "The reference cut of every state is nonempty.",
+    "zh": "每个状态的参考割都非空。"
+  },
+  "ChemPaperLib.Thermodynamics.LiebYngvason.referenceCut_bddAbove": {
+    "en": "The reference cut of every state is bounded above.",
+    "zh": "每个状态的参考割都有上界。"
+  },
+  "ChemPaperLib.Thermodynamics.LiebYngvason.referenceCut_band": {
+    "en": "Zero lies in the reference cut of x and one is an upper bound for it.",
+    "zh": "0 属于 x 的参考割，且 1 是该参考割的上界。"
+  },
+  "ChemPaperLib.Thermodynamics.LiebYngvason.canonicalEntropy_ref_zero": {
+    "en": "The canonical entropy of the low reference state is zero.",
+    "zh": "低温参考态的标准熵为 0。"
+  },
+  "ChemPaperLib.Thermodynamics.LiebYngvason.canonicalEntropy_ref_one": {
+    "en": "The canonical entropy of the high reference state is one.",
+    "zh": "高温参考态的标准熵为 1。"
+  },
+  "ChemPaperLib.Thermodynamics.LiebYngvason.canonicalEntropy_scaledProduct_iff_prec": {
+    "en": "For scaled products, p is adiabatically accessible from q exactly when the weighted canonical entropies satisfy the corresponding inequality.",
+    "zh": "对两个标度积，绝热可达比较成立，当且仅当二者的加权标准熵满足相应的小于等于关系。"
+  },
+  "ChemPaperLib.Thermodynamics.LiebYngvason.canonicalEntropy_ofFamily_iff_prec": {
+    "en": "For state families, the adiabatic comparison holds exactly when the weight-summed canonical entropies of the two sides compare in the same direction.",
+    "zh": "对由态族组成的标度积，绝热可达比较成立，当且仅当两侧按权重求和的标准熵满足同向的大小关系。"
+  },
+  "ChemPaperLib.Thermodynamics.LiebYngvason.canonicalEntropy_iff_prec": {
+    "en": "For single states, x is adiabatically accessible from y exactly when the canonical entropy of x is at most that of y.",
+    "zh": "对单个状态，x 绝热可达于 y，当且仅当 x 的标准熵不大于 y 的标准熵。"
+  },
+  "ChemPaperLib.Thermodynamics.LiebYngvason.canonicalEntropy_affine_unique": {
+    "en": "Any other entropy function representing the same adiabatic order is an affine function of the canonical entropy, f(x) = a·S(x) + b.",
+    "zh": "任何表示同一绝热次序的熵函数都是标准熵的仿射函数，即 f(x) = a·S(x) + b。"
+  },
+  "ChemPaperLib.Thermodynamics.LiebYngvason.canonicalEntropy_affine_unique_scaled": {
+    "en": "The same affine relation carries over verbatim to every positive scaling: t·f(x) = a·(t·S(x)) + t·b for all t > 0.",
+    "zh": "对任意正标度 t，同一仿射关系照旧成立，即 t·f(x) = a·(t·S(x)) + t·b。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.IsotopeAndStability.bwMass_eq_quadratic": {
+    "en": "At fixed mass number A, the Bethe–Weizsäcker mass is a quadratic in Z with coefficient 4a_A/A + a_C·A^(−1/3) on Z², coefficient m_H − m_n − 4a_A on Z, and constant term (a_A + m_n)·A.",
+    "zh": "固定质量数 A 时，贝特–魏茨泽克质量是 Z 的二次式：Z² 项系数为 4a_A/A + a_C·A^(−1/3)，Z 项系数为 m_H − m_n − 4a_A，常数项为 (a_A + m_n)·A。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.IsotopeAndStability.bwMass_strictConvex": {
+    "en": "As a function of the proton number Z, the Bethe–Weizsäcker mass is strictly convex on the whole real line.",
+    "zh": "作为质子数 Z 的函数，贝特–魏茨泽克质量在整个实数轴上严格凸。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.IsotopeAndStability.bwMass_sub_betaStableZ": {
+    "en": "The difference between the mass at Z and the mass at the β-stable charge Z_β is the quadratic coefficient times (Z − Z_β)².",
+    "zh": "在 Z 处的质量与在 β 稳定电荷数 Z_β 处的质量之差，等于二次项系数乘以 (Z − Z_β)²。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.IsotopeAndStability.bwMass_ge": {
+    "en": "The Bethe–Weizsäcker mass at the β-stable charge Z_β is the minimum over Z.",
+    "zh": "在 β 稳定电荷数 Z_β 处，贝特–魏茨泽克质量取到关于 Z 的最小值。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.IsotopeAndStability.bwMass_eq_iff": {
+    "en": "Equality with the minimal mass holds exactly at Z = Z_β.",
+    "zh": "质量等于最小值当且仅当 Z 等于 Z_β。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.IsotopeAndStability.bwMass_int_min_le_floor_ceil": {
+    "en": "Restricted to integer proton numbers, the minimal mass is no larger than the masses at the floor and the ceiling of the β-stable charge.",
+    "zh": "局限于整数质子数时，质量的整点最小值不大于在 β 稳定电荷数的下整数与上整数处取到的两个值。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.IsotopeAndStability.bwMass_int_min_at_floor": {
+    "en": "The mass at the integer charge ⌊A⌋ is strictly smaller than the mass at any other integer n.",
+    "zh": "在整数电荷 ⌊A⌋ 处的质量，严格小于在任何其他整数 n 处的质量。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.IsotopeAndStability.rayleighR_hasDerivAt": {
+    "en": "With respect to the remaining fraction f, the Rayleigh distillation function has derivative (α − 1)·R(f)/f.",
+    "zh": "瑞利蒸馏函数对剩余分数 f 的导数等于 (α − 1)·R(f)/f。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.IsotopeAndStability.rayleighR_unique": {
+    "en": "Any function R on (0, 1] obeying that same initial value and differential relation must coincide pointwise with the Rayleigh function.",
+    "zh": "在区间 (0, 1] 上满足同一初值与微分关系的函数 R，必与瑞利蒸馏函数逐点相等。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.IsotopeAndStability.rayleighR_strictMono": {
+    "en": "When the fractionation factor exceeds one, the Rayleigh function is strictly increasing on (0, 1].",
+    "zh": "当分馏因子大于 1 时，瑞利蒸馏函数在 (0, 1] 上严格递增。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.IsotopeAndStability.rayleighR_strictAnti": {
+    "en": "When the fractionation factor is below one, the Rayleigh function is strictly decreasing on (0, 1].",
+    "zh": "当分馏因子小于 1 时，瑞利蒸馏函数在 (0, 1] 上严格递减。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.IsotopeAndStability.rayleighR_const": {
+    "en": "For a fractionation factor of one, the Rayleigh function is constant and equal to R0.",
+    "zh": "当分馏因子为 1 时，瑞利蒸馏函数恒等于 R0。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.IsotopeAndStability.kieRatio_gt_one": {
+    "en": "The kinetic isotope effect ratio k_H/k_D is greater than one.",
+    "zh": "动力学同位素效应比 k_H/k_D 大于 1。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.IsotopeAndStability.kieRatio_strictAnti_T": {
+    "en": "The isotope effect ratio is strictly decreasing as a function of temperature on T > 0.",
+    "zh": "该同位素效应比作为温度的函数，在 T > 0 上严格递减。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.IsotopeAndStability.tendsto_kieRatio_atZero": {
+    "en": "As the temperature approaches zero from above, the isotope effect ratio tends to infinity.",
+    "zh": "温度自右侧趋于 0 时，该同位素效应比趋于正无穷。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.IsotopeAndStability.tendsto_kieRatio_atTop": {
+    "en": "As the temperature tends to infinity, the isotope effect ratio tends to ωH/ωD.",
+    "zh": "温度趋于无穷时，该同位素效应比趋于 ωH/ωD。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.IsotopeAndStability.kieRatio_forceConstant": {
+    "en": "The vibration frequency ratio ωH/ωD equals the square root of the reduced-mass ratio μD/μH.",
+    "zh": "振动频率比 ωH/ωD 等于约化质量之比 μD/μH 的平方根。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.IsotopeAndStability.freq_order_of_mass_order": {
+    "en": "The heavier isotope vibrates at the lower frequency, that is ωD < ωH.",
+    "zh": "较重同位素的振动频率较低，即 ωD < ωH。"
+  },
+  "ChemPaperLib.Foundations.Stoichiometry.castRat_apply": {
+    "en": "Every entry of the matrix cast to the rationals is the corresponding original entry viewed as a rational number.",
+    "zh": "将矩阵元素嵌入有理数后，所得矩阵的每个元素等于原元素视为有理数的值。"
+  },
+  "ChemPaperLib.Foundations.Stoichiometry.castReal_apply": {
+    "en": "Every entry of the matrix cast to the reals is the corresponding original entry viewed as a real number.",
+    "zh": "将矩阵元素嵌入实数后，所得矩阵的每个元素等于原元素视为实数的值。"
+  },
+  "ChemPaperLib.Foundations.Stoichiometry.ratCastReal_castRat": {
+    "en": "Casting first to the rationals and then to the reals gives the same matrix as casting directly to the reals.",
+    "zh": "先嵌入有理数再嵌入实数，与直接嵌入实数得到同一个矩阵。"
+  },
+  "ChemPaperLib.Foundations.Stoichiometry.stoichSubspace_eq_span_cols": {
+    "en": "The stoichiometric subspace is the span of the columns of the stoichiometric matrix S.",
+    "zh": "化学计量子空间等于化学计量矩阵 S 各列张成的子空间。"
+  },
+  "ChemPaperLib.Foundations.Stoichiometry.mem_conservationSubspace_iff": {
+    "en": "A vector y lies in the conservation subspace exactly when it is orthogonal to every column of S.",
+    "zh": "向量 y 属于守恒子空间，当且仅当它与 S 的每一列都正交。"
+  },
+  "ChemPaperLib.Foundations.Stoichiometry.dotProduct_eq_zero_of_mem_conservationSubspace": {
+    "en": "A conservation vector is orthogonal to every vector in the stoichiometric subspace.",
+    "zh": "守恒子空间中的向量与化学计量子空间中的任一向量正交，二者内积为零。"
+  },
+  "ChemPaperLib.Foundations.Stoichiometry.elementBalanced_iff_mul_eq_zero": {
+    "en": "The element matrix E is balanced against the stoichiometric matrix S exactly when the product E·S is zero.",
+    "zh": "元素矩阵 E 关于化学计量矩阵 S 守恒，当且仅当乘积 E·S 为零。"
+  },
+  "ChemPaperLib.Foundations.Stoichiometry.mul_eq_zero_iff_range_le_ker": {
+    "en": "The product E·S vanishes exactly when the range of S is contained in the kernel of E.",
+    "zh": "乘积 E·S 为零，当且仅当 S 的值域包含于 E 的核中。"
+  },
+  "ChemPaperLib.Foundations.Stoichiometry.elementBalanced_iff_range_le_ker": {
+    "en": "Element balance holds exactly when the real stoichiometric subspace is contained in the kernel of the real element matrix.",
+    "zh": "元素守恒成立，当且仅当实值化学计量子空间包含于实值元素矩阵的核中。"
+  },
+  "ChemPaperLib.Foundations.Stoichiometry.finrank_conservationSubspace_add_rank": {
+    "en": "The dimension of the conservation subspace plus the rank of the stoichiometric matrix equals the size of the index set ι.",
+    "zh": "守恒子空间的维数与化学计量矩阵 S 的秩之和，等于指标集 ι 的元素个数。"
+  },
+  "ChemPaperLib.Foundations.Stoichiometry.conservation_on_compatClass": {
+    "en": "A conservation vector takes the same inner-product value at every composition x in a compatibility class as at its reference composition c.",
+    "zh": "对守恒向量 y，同一相容类中任一组成 x 与其参考组成 c 的内积相等。"
+  },
+  "ChemPaperLib.Foundations.Stoichiometry.element_conservation_on_compatClass": {
+    "en": "All compositions in one compatibility class share the same element totals, so applying the element matrix to x and to c gives the same vector.",
+    "zh": "同一相容类中各组成的元素总量相同，即元素矩阵作用于 x 与作用于 c 得到同一向量。"
+  },
+  "ChemPaperLib.Foundations.Stoichiometry.fullStoichMatrix_internal_flux": {
+    "en": "On the internal block, the full stoichiometric matrix applied to a flux vector reproduces the internal stoichiometry SX applied to that flux.",
+    "zh": "全化学计量矩阵作用于通量向量时，其内部反应分块上的结果与内部化学计量矩阵 SX 作用于同一通量的结果相同。"
+  },
+  "ChemPaperLib.Foundations.Stoichiometry.fullStoichMatrix_balance_blocks": {
+    "en": "The block element matrix times the full stoichiometric matrix equals the internal balance block plus the external exchange block plus the electron balance block.",
+    "zh": "分块元素矩阵与全化学计量矩阵之积，等于内部反应、外部交换与电子三项守恒矩阵之和。"
+  },
+  "ChemPaperLib.Foundations.Stoichiometry.openSystem_full_conservation": {
+    "en": "In the open system, the element totals of a composition still coincide with those of the reference composition.",
+    "zh": "在开放系统中，组成的元素总量仍与参考组成的元素总量相同。"
+  },
+  "ChemPaperLib.PolymerAndSoftMatter.StokesEinstein.stokesDrag_pos": {
+    "en": "The Stokes drag force is positive.",
+    "zh": "斯托克斯阻力为正。"
+  },
+  "ChemPaperLib.PolymerAndSoftMatter.StokesEinstein.terminalVelocity_eq_mobility_mul_force": {
+    "en": "The terminal velocity equals the mobility times the applied force.",
+    "zh": "终端速度等于迁移率与作用力之积。"
+  },
+  "ChemPaperLib.PolymerAndSoftMatter.StokesEinstein.mobility_pos": {
+    "en": "The mobility is positive.",
+    "zh": "迁移率为正。"
+  },
+  "ChemPaperLib.PolymerAndSoftMatter.StokesEinstein.diffusionCoefficient_pos": {
+    "en": "The diffusion coefficient is positive.",
+    "zh": "扩散系数为正。"
+  },
+  "ChemPaperLib.PolymerAndSoftMatter.StokesEinstein.einstein_relation": {
+    "en": "The diffusion coefficient equals the product of mobility, Boltzmann constant k and temperature T.",
+    "zh": "扩散系数等于迁移率、玻尔兹曼常数 k 与温度 T 三者之积。"
+  },
+  "ChemPaperLib.PolymerAndSoftMatter.StokesEinstein.stokesEinstein": {
+    "en": "The Stokes–Einstein formula gives the diffusion coefficient as k·T divided by 6πηa.",
+    "zh": "斯托克斯–爱因斯坦公式给出扩散系数为 k·T 除以 6πηa。"
+  },
+  "ChemPaperLib.PolymerAndSoftMatter.StokesEinstein.meanSquareDisplacement_eq_six_mul_D_mul": {
+    "en": "The three-dimensional mean-square displacement equals six times the diffusion coefficient times the elapsed time.",
+    "zh": "三维均方位移等于 6 乘以扩散系数 D 与时间 t 之积。"
+  },
+  "ChemPaperLib.PolymerAndSoftMatter.StokesEinstein.meanSquareDisplacement_strictMono_t": {
+    "en": "The mean-square displacement strictly increases with elapsed time.",
+    "zh": "均方位移随经过的时间严格增大。"
+  },
+  "ChemPaperLib.PolymerAndSoftMatter.StokesEinstein.diffusion_strictMono_T": {
+    "en": "The diffusion coefficient is larger at the higher temperature.",
+    "zh": "温度较高时，扩散系数较大。"
+  },
+  "ChemPaperLib.PolymerAndSoftMatter.StokesEinstein.diffusion_strictAnti_radius": {
+    "en": "The diffusion coefficient is smaller for the larger particle radius.",
+    "zh": "颗粒半径较大时，扩散系数较小。"
+  },
+  "ChemPaperLib.PolymerAndSoftMatter.StokesEinstein.diffusion_strictAnti_viscosity": {
+    "en": "The diffusion coefficient is smaller at the higher viscosity.",
+    "zh": "黏度较高时，扩散系数较小。"
+  },
+  "ChemPaperLib.PolymerAndSoftMatter.StokesEinstein.diffusionTime_pos": {
+    "en": "The diffusion time over a distance r is positive.",
+    "zh": "跨越距离 r 的扩散时间为正。"
+  },
+  "ChemPaperLib.PolymerAndSoftMatter.StokesEinstein.diffusionTime_strictAnti_D": {
+    "en": "A larger diffusion coefficient gives a shorter diffusion time over the same distance.",
+    "zh": "扩散系数较大时，同一距离上的扩散时间较短。"
+  },
+  "ChemPaperLib.PolymerAndSoftMatter.StokesEinstein.einsteinRadius_identifies_radius": {
+    "en": "Inverting the Stokes–Einstein relation at the corresponding diffusion coefficient recovers the original particle radius a.",
+    "zh": "在相应扩散系数处反解斯托克斯–爱因斯坦关系，得到的爱因斯坦半径恰为原半径 a。"
+  },
+  "ChemPaperLib.PolymerAndSoftMatter.StokesEinstein.einsteinRadius_strictAnti_D": {
+    "en": "The Einstein radius inferred from a larger diffusion coefficient is smaller.",
+    "zh": "由较大扩散系数反解得到的爱因斯坦半径较小。"
+  },
+  "ChemPaperLib.ComputationalChemistry.ConformationalAveraging.weight_pos": {
+    "en": "Every single-conformation Boltzmann weight is positive.",
+    "zh": "每个构象的玻尔兹曼权重为正。"
+  },
+  "ChemPaperLib.ComputationalChemistry.ConformationalAveraging.weight_ratio": {
+    "en": "The ratio of the weights of two conformations is exp(−(Eᵢ − Eⱼ)/kT).",
+    "zh": "两个构象的权重之比等于 exp(−(Eᵢ − Eⱼ)/kT)。"
+  },
+  "ChemPaperLib.ComputationalChemistry.ConformationalAveraging.weights_sum_one": {
+    "en": "The normalized Boltzmann weights sum to one.",
+    "zh": "归一化后的玻尔兹曼权重之和为 1。"
+  },
+  "ChemPaperLib.ComputationalChemistry.ConformationalAveraging.average_bounds": {
+    "en": "If every value of the observable lies between m and M, so does its Boltzmann average.",
+    "zh": "若可观测量的各构象取值都介于 m 与 M 之间，则其玻尔兹曼平均也介于二者之间。"
+  },
+  "ChemPaperLib.ComputationalChemistry.ConformationalAveraging.average_const": {
+    "en": "A constant observable averages to that constant.",
+    "zh": "常值可观测量的构象平均等于该常数。"
+  },
+  "ChemPaperLib.ComputationalChemistry.ConformationalAveraging.partition_pos": {
+    "en": "The partition function is positive.",
+    "zh": "配分函数为正。"
+  },
+  "ChemPaperLib.ComputationalChemistry.ConformationalAveraging.partition_ge_lowest": {
+    "en": "The partition function is at least as large as the weight of the lowest-energy conformation i₀.",
+    "zh": "配分函数不小于最低能构象 i₀ 的权重。"
+  },
+  "ChemPaperLib.ComputationalChemistry.ConformationalAveraging.freeEnergy_le_energy": {
+    "en": "The free energy is at most the energy of the lowest-energy conformation.",
+    "zh": "自由能不超过最低能构象 i₀ 的能量。"
+  },
+  "ChemPaperLib.ComputationalChemistry.ConformationalAveraging.freeEnergy_ge_min": {
+    "en": "The free energy is at least the lowest energy minus kT times the logarithm of the number of conformations.",
+    "zh": "自由能不小于最低能量减去 kT 与构象数自然对数之积。"
+  },
+  "ChemPaperLib.ComputationalChemistry.ConformationalAveraging.freeEnergy_shift": {
+    "en": "Shifting all conformation energies up by c shifts the free energy up by the same amount.",
+    "zh": "所有构象能量同时加上 c 时，自由能也增加 c。"
+  },
+  "ChemPaperLib.ComputationalChemistry.ConformationalAveraging.partition_shift": {
+    "en": "Shifting all conformation energies up by c multiplies the partition function by exp(−c/kT).",
+    "zh": "所有构象能量同时加上 c 时，配分函数乘以 exp(−c/kT)。"
+  },
+  "ChemPaperLib.ComputationalChemistry.ConformationalAveraging.weight_le_of_energy_le": {
+    "en": "A conformation of higher energy has no greater weight than one of lower energy.",
+    "zh": "能量较高的构象，其权重不超过能量较低的构象。"
+  },
+  "ChemPaperLib.ComputationalChemistry.ConformationalAveraging.partition_antitone": {
+    "en": "Lowering every conformation energy pointwise does not increase the partition function.",
+    "zh": "若每个构象的能量都逐点降低，则配分函数不减反降，即不超过原值。"
+  },
+  "ChemPaperLib.ComputationalChemistry.ConformationalAveraging.gap_decay": {
+    "en": "A conformation lying more than Δ above the minimum has weight at most the minimum weight times exp(−Δ/kT).",
+    "zh": "能量比最低值高出 Δ 的构象，其权重不超过最低构象权重乘以 exp(−Δ/kT)。"
+  },
+  "ChemPaperLib.ComputationalChemistry.ConformationalAveraging.average_highEnergy_contribution": {
+    "en": "The contribution of a set of high-energy conformations to the average, in absolute value, is at most the set's size times the bound M times exp(−Δ/kT).",
+    "zh": "一组高能构象对平均值的贡献，其绝对值不超过该集合的元素个数、可观测量的界 M 与 exp(−Δ/kT) 之积。"
+  },
+  "ChemPaperLib.ChemicalEngineering.Transport.etaSlab_pos": {
+    "en": "The internal effectiveness factor of a slab catalyst is positive.",
+    "zh": "平板催化剂的内部有效因子为正。"
+  },
+  "ChemPaperLib.ChemicalEngineering.Transport.etaSlab_lt_one": {
+    "en": "The slab effectiveness factor is less than one.",
+    "zh": "平板催化剂的内部有效因子小于 1。"
+  },
+  "ChemPaperLib.ChemicalEngineering.Transport.etaSlab_strictAntiOn": {
+    "en": "The slab effectiveness factor strictly decreases with the Thiele modulus φ on φ > 0.",
+    "zh": "平板有效因子在 φ > 0 上随 Thiele 模数 φ 严格递减。"
+  },
+  "ChemPaperLib.ChemicalEngineering.Transport.tendsto_etaSlab_nhdsGT_zero": {
+    "en": "As the Thiele modulus tends to zero from above, the slab effectiveness factor tends to one.",
+    "zh": "当 Thiele 模数 φ 自右侧趋于 0 时，平板有效因子趋于 1。"
+  },
+  "ChemPaperLib.ChemicalEngineering.Transport.tendsto_phi_mul_etaSlab_atTop": {
+    "en": "As the Thiele modulus tends to infinity, φ times the slab effectiveness factor tends to one.",
+    "zh": "当 Thiele 模数趋于无穷时，φ 与平板有效因子之积趋于 1。"
+  },
+  "ChemPaperLib.ChemicalEngineering.Transport.etaSphere_eq_frac": {
+    "en": "The sphere effectiveness factor equals its closed-form fractional expression.",
+    "zh": "球形催化剂的内部有效因子等于其闭式分式表达式。"
+  },
+  "ChemPaperLib.ChemicalEngineering.Transport.etaSphere_pos": {
+    "en": "The internal effectiveness factor of a spherical catalyst is positive.",
+    "zh": "球形催化剂的内部有效因子为正。"
+  },
+  "ChemPaperLib.ChemicalEngineering.Transport.etaSphere_lt_one": {
+    "en": "The sphere effectiveness factor is less than one.",
+    "zh": "球形催化剂的内部有效因子小于 1。"
+  },
+  "ChemPaperLib.ChemicalEngineering.Transport.etaSphere_strictAntiOn": {
+    "en": "The sphere effectiveness factor strictly decreases with the Thiele modulus φ on φ > 0.",
+    "zh": "球形有效因子在 φ > 0 上随 Thiele 模数 φ 严格递减。"
+  },
+  "ChemPaperLib.ChemicalEngineering.Transport.etaSphere_eq_helper_div": {
+    "en": "The sphere effectiveness factor equals three times the ratio of sinh φ over φ³ to sinh φ over φ.",
+    "zh": "球形有效因子等于 3 乘以 (sinh φ/φ³) 与 (sinh φ/φ) 之比。"
+  },
+  "ChemPaperLib.ChemicalEngineering.Transport.tendsto_etaSphere_nhdsGT_zero": {
+    "en": "As the Thiele modulus tends to zero from above, the sphere effectiveness factor tends to one.",
+    "zh": "当 Thiele 模数 φ 自右侧趋于 0 时，球形有效因子趋于 1。"
+  },
+  "ChemPaperLib.ChemicalEngineering.Transport.tendsto_phi_mul_etaSphere_atTop": {
+    "en": "As the Thiele modulus tends to infinity, φ times the sphere effectiveness factor tends to three.",
+    "zh": "当 Thiele 模数趋于无穷时，φ 与球形有效因子之积趋于 3。"
+  },
+  "Papers.ElectrocatalysisHER_OER.vht_2d_equiv_1d": {
+    "en": "A global forward solution of the two-site VHT kinetics that stays in the closed simplex is equivalent to a scalar forward solution starting from the lifted initial value, staying in [0, 1], and equal to the lifted scalar trajectory.",
+    "zh": "二维 VHT 动力学中始终落在闭单形内的全局正向解，等价于如下一维情形：标量解自提升后的初值出发，始终落在 [0, 1] 内，且二维解恰为该标量解的提升。"
+  },
+  "Papers.ElectrocatalysisHER_OER.vht_existsUnique_ness_and_exp_convergence": {
+    "en": "The VHT microkinetic model possesses a unique non-equilibrium steady state, and every forward solution converges to it exponentially fast.",
+    "zh": "VHT 微观动力学模型存在唯一的非平衡稳态，且每个正向解都以指数速度收敛到该稳态。"
+  },
+  "Papers.ElectrocatalysisHER_OER.vht_ness_nonzero_current_of_overpotential": {
+    "en": "At any nonzero overpotential, the steady-state current of the VHT model is nonzero.",
+    "zh": "在任一非零过电位下，VHT 模型的稳态电流不为零。"
+  },
+  "Papers.ElectrocatalysisHER_OER.vht_no_wegscheider_zero_current_counterexample": {
+    "en": "Without the Wegscheider relation among the rate constants, the VHT scheme admits steady rates yielding zero current, giving a counterexample to the converse.",
+    "zh": "当速率常数不满足 Wegscheider 关系时，VHT 模型存在电流为零的稳态速率配置，从而构成反例。"
+  },
+  "Papers.ElectrocatalysisHER_OER.vht_polarization_strictMono": {
+    "en": "The VHT steady-state current is everywhere differentiable in the overpotential with positive derivative, hence strictly increasing.",
+    "zh": "VHT 稳态电流作为过电位的函数处处可微且导数处处为正，因而严格递增。"
+  },
+  "Papers.ElectrocatalysisHER_OER.oer_existsUnique_steady_and_exp_convergence": {
+    "en": "The OER microkinetic model possesses a unique steady state, and its forward solutions converge to that steady state exponentially.",
+    "zh": "OER 微观动力学模型存在唯一的稳态，其正向解以指数速度收敛到该稳态。"
+  },
+  "Papers.ElectrocatalysisHER_OER.oer_polarization_strictMono_of_alpha_mem_Icc": {
+    "en": "When the transfer coefficient α lies in the admissible interval, the OER net flux is differentiable in the overpotential with positive derivative, hence strictly increasing.",
+    "zh": "当传递系数 α 落在允许区间内时，OER 净通量对过电位的导数处处为正，因而严格递增。"
+  },
+  "Papers.ElectrocatalysisHER_OER.oer_polarization_ndc_of_alpha_not_mem_Icc": {
+    "en": "When α falls outside that interval, some overpotential has a negative derivative of the OER net flux, so the polarization curve is non-monotone there.",
+    "zh": "当 α 不在该区间内时，存在某个过电位使 OER 净通量的导数为负，即出现负微分电导。"
+  },
+  "ChemPaperLib.QuantumChemistry.VariationalPrinciple.rayleigh_ge_groundEnergy": {
+    "en": "The Rayleigh quotient of any trial function is at least the ground-state energy.",
+    "zh": "任意试探函数的瑞利商不低于基态能量。"
+  },
+  "ChemPaperLib.QuantumChemistry.VariationalPrinciple.localExtremum_is_eigenvector": {
+    "en": "A local extremum of the Rayleigh quotient is an eigenvector of the Hamiltonian, with some real eigenvalue λ.",
+    "zh": "瑞利商的局部极值点必为哈密顿量的本征向量，即存在实数 λ 使 Hψ = λψ。"
+  },
+  "ChemPaperLib.QuantumChemistry.VariationalPrinciple.rayleigh_eq_groundEnergy_iff": {
+    "en": "The Rayleigh quotient equals the ground-state energy exactly when the trial function is a ground-state eigenvector.",
+    "zh": "瑞利商等于基态能量，当且仅当试探函数是基态本征向量，即 Hψ 等于基态能量乘以 ψ。"
+  },
+  "ChemPaperLib.QuantumChemistry.VariationalPrinciple.groundEnergy_attained": {
+    "en": "There is a unit-norm vector in the n-dimensional complex Euclidean space whose Rayleigh quotient is exactly the ground-state energy.",
+    "zh": "在 n 维复欧氏空间中存在单位范数向量 ψ，其瑞利商恰等于基态能量。"
+  },
+  "ChemPaperLib.QuantumChemistry.VariationalPrinciple.stationaryPoint_is_eigenvector": {
+    "en": "A stationary point of the Rayleigh quotient is an eigenvector of the Hamiltonian with some real eigenvalue λ.",
+    "zh": "瑞利商的驻点必为哈密顿量的本征向量，即存在实数 λ 使 Hψ = λψ。"
+  },
+  "ChemPaperLib.QuantumChemistry.VariationalPrinciple.excited_state_bound": {
+    "en": "A trial function orthogonal to the ground state has Rayleigh quotient at least the next eigenvalue μ.",
+    "zh": "与基态正交的试探函数，其瑞利商不低于下一个本征值 μ。"
+  },
+  "ChemPaperLib.QuantumChemistry.VariationalPrinciple.secular_two": {
+    "en": "In the two-state secular problem the discriminant ((a − c)/2)² + |b|² is nonnegative, and the lower secular root is attained by some normalized combination and is the minimum of the Rayleigh quotient over all normalized combinations.",
+    "zh": "二能级久期问题的判别式 ((a − c)/2)² + |b|² 非负，下久期根可由某个归一化线性组合取到，并且是所有归一化线性组合所给瑞利商中的最小值。"
+  },
+  "ChemPaperLib.QuantumChemistry.VariationalPrinciple.hellmann_feynman": {
+    "en": "The derivative of the energy with respect to the parameter λ equals the expectation value of the derivative operator V in the corresponding eigenstate.",
+    "zh": "能量对本征值参数 λ 的导数，等于微扰算子 V 在该本征态上的期望值。"
+  }
+}

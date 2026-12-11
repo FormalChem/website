@@ -216,6 +216,28 @@ def load_translations(base: Path) -> dict:
     return merged
 
 
+def load_declaration_texts(base: Path) -> dict:
+    """Read translations/declarations/*.json: one natural sentence per theorem.
+
+    A declaration name such as `concentration_add_volume` means nothing to a
+    reader outside the project. These files say, in plain language, what the
+    theorem asserts; they are the site's own writing and are committed.
+    """
+    out = {}
+    folder = base / "declarations"
+    if not folder.is_dir():
+        return out
+    # Batch files first; the redo file carries corrected statements and must
+    # win over anything it repeats, so it is applied last whatever the sort.
+    for path in sorted(folder.glob("*.json")):
+        if path.name != "redo.json":
+            out.update(_read_json(path))
+    redo = folder / "redo.json"
+    if redo.is_file():
+        out.update(_read_json(redo))
+    return out
+
+
 def load_domain_catalog(src: Path, translations: dict | None = None) -> tuple[dict, dict, dict]:
     """Read catalog/domains/<Domain>.yaml when the library ships them.
 
@@ -610,6 +632,13 @@ def main() -> None:
     size = write(args.out, catalog)
     en_size = write(data_dir / "statements.en.json", statements_en)
     zh_size = write(data_dir / "statements.zh.json", statements_zh)
+
+    decl_texts = load_declaration_texts(tr_dir)
+    decl_en = {k: v.get("en", "") for k, v in decl_texts.items() if v.get("en")}
+    decl_zh = {k: v.get("zh", "") for k, v in decl_texts.items() if v.get("zh")}
+    d_en = write(data_dir / "declaration-text.en.json", decl_en)
+    d_zh = write(data_dir / "declaration-text.zh.json", decl_zh)
+
     s = catalog["stats"]
     print(
         f"wrote {args.out} ({size / 1024:.1f} KB)  "
@@ -619,6 +648,8 @@ def main() -> None:
     )
     print(f"wrote statements.en.json ({en_size / 1024:.1f} KB, {len(statements_en)} targets)")
     print(f"wrote statements.zh.json ({zh_size / 1024:.1f} KB, {len(statements_zh)} targets)")
+    print(f"wrote declaration-text.en.json ({d_en / 1024:.1f} KB, {len(decl_en)} declarations)")
+    print(f"wrote declaration-text.zh.json ({d_zh / 1024:.1f} KB, {len(decl_zh)} declarations)")
 
 
 if __name__ == "__main__":

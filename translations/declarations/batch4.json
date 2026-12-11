@@ -1,0 +1,534 @@
+{
+ "ChemPaperLib.Biochemistry.QSSA.MMParams.K_M_pos": {
+  "en": "The Michaelis constant K_M is positive.",
+  "zh": "米氏常数 K_M 为正。"
+ },
+ "ChemPaperLib.Biochemistry.QSSA.epsSS_eq_eta_div": {
+  "en": "The parameter epsSS equals eta divided by one plus sigma.",
+  "zh": "参数 epsSS 等于 eta 除以 (1 + sigma)。"
+ },
+ "ChemPaperLib.Biochemistry.QSSA.tC_div_tS_eq": {
+  "en": "The complex time scale t_C divided by the substrate time scale t_S equals epsSS divided by (1 + kappa)(1 + sigma).",
+  "zh": "复合物时间尺度 t_C 与底物时间尺度 t_S 之比等于 epsSS 除以 (1 + kappa)(1 + sigma)。"
+ },
+ "ChemPaperLib.Biochemistry.QSSA.tC_div_tS_le_epsSS": {
+  "en": "The complex time scale is at most epsSS times the substrate time scale.",
+  "zh": "复合物时间尺度不超过底物时间尺度的 epsSS 倍。"
+ },
+ "ChemPaperLib.Biochemistry.QSSA.enzyme_conservation": {
+  "en": "Free enzyme plus enzyme–substrate complex stays constant at the initial enzyme concentration e0.",
+  "zh": "游离酶与酶–底物复合物之和守恒，恒等于初始酶浓度 e0。"
+ },
+ "ChemPaperLib.Biochemistry.QSSA.substrate_plus_complex_antitone": {
+  "en": "The sum of substrate and complex is non-increasing in time on [0, T].",
+  "zh": "底物与复合物之和在 [0, T] 上随时间单调不增。"
+ },
+ "ChemPaperLib.Biochemistry.QSSA.substrate_plus_complex_le_initial": {
+  "en": "The sum of substrate and complex never exceeds its initial value.",
+  "zh": "底物与复合物之和不超过其初始值。"
+ },
+ "ChemPaperLib.Biochemistry.QSSA.invariant_box_bounds": {
+  "en": "The substrate concentration stays between 0 and its initial value s0, and the complex between 0 and the total enzyme e0.",
+  "zh": "底物浓度始终位于 0 与初始值 s0 之间，复合物浓度始终位于 0 与总酶量 e0 之间。"
+ },
+ "ChemPaperLib.Biochemistry.QSSA.cQSS_nonneg": {
+  "en": "The quasi-steady-state complex concentration cQSS is non-negative.",
+  "zh": "准稳态复合物浓度 cQSS 非负。"
+ },
+ "ChemPaperLib.Biochemistry.QSSA.cQSS_lt_e0": {
+  "en": "The quasi-steady-state complex concentration is strictly below the total enzyme e0.",
+  "zh": "准稳态复合物浓度严格小于总酶量 e0。"
+ },
+ "ChemPaperLib.Biochemistry.QSSA.cQSS_strictMonoOn": {
+  "en": "cQSS increases strictly with substrate concentration on the non-negative axis.",
+  "zh": "在非负底物浓度上，cQSS 严格递增。"
+ },
+ "ChemPaperLib.Biochemistry.QSSA.hasDerivAt_cQSS": {
+  "en": "The derivative of cQSS at x is cQSSDeriv.",
+  "zh": "cQSS 在 x 处的导数为 cQSSDeriv。"
+ },
+ "ChemPaperLib.Biochemistry.QSSA.cQSS_deriv_le": {
+  "en": "The derivative of cQSS is positive and no larger than e0 divided by K_M.",
+  "zh": "cQSS 的导数严格为正，且不超过 e0 除以 K_M。"
+ },
+ "ChemPaperLib.Biochemistry.QSSA.cQSS_nullcline": {
+  "en": "On the quasi-steady-state nullcline the association rate k1(e0 − c)s equals the sum of dissociation and catalysis, (km1 + k2)c.",
+  "zh": "在准稳态零斜线上，结合速率 k1(e0 − c)s 等于解离与催化速率之和 (km1 + k2)c。"
+ },
+ "ChemPaperLib.Biochemistry.QSSA.relaxation_rate_le_mu": {
+  "en": "At non-negative substrate the relaxation rate k1(s + K_M) is at most the effective rate mu.",
+  "zh": "在非负底物浓度处，弛豫速率 k1(s + K_M) 不超过有效速率 mu。"
+ },
+ "ChemPaperLib.Biochemistry.QSSA.drift_nonneg": {
+  "en": "The drift term is non-negative at non-negative substrate.",
+  "zh": "在非负底物浓度处，漂移项非负。"
+ },
+ "ChemPaperLib.Biochemistry.QSSA.hasDerivWithinAt_qssaResidual": {
+  "en": "Along a Michaelis–Menten trajectory the residual c − cQSS(s) has derivative −mu(s) times the residual plus drift(s).",
+  "zh": "沿米氏反应轨迹，残量 c − cQSS(s) 的导数等于 −mu(s) 与该残量之积再加 drift(s)。"
+ },
+ "ChemPaperLib.Biochemistry.QSSA.exp_decay_of_deriv_le_neg_mul": {
+  "en": "If u′ ≤ −mu·u with mu ≥ L on [0, T], then u(t) ≤ max(u(0), 0)·e^(−L t).",
+  "zh": "若 u 在 [0, T] 上满足 u′ ≤ −mu·u 且 mu ≥ L，则 u(t) ≤ max(u(0), 0)·e^(−L t)。"
+ },
+ "ChemPaperLib.Biochemistry.QSSA.driftBound_eq": {
+  "en": "At substrate floor a the drift bound equals k2·e0² divided by 4·k1·(K_M + a)².",
+  "zh": "在底物下界 a 处，漂移界等于 k2·e0² 除以 4·k1·(K_M + a)²。"
+ },
+ "ChemPaperLib.Biochemistry.QSSA.drift_domination": {
+  "en": "For x ≥ a ≥ 0 the drift is at most k1(K_M + x) times the drift bound at a, and that product is at most mu(x) times the same bound.",
+  "zh": "当 x ≥ a ≥ 0 时，漂移项不超过 k1(K_M + x) 与 a 处漂移界之积，该乘积又不超过 mu(x) 与同一界之积。"
+ },
+ "ChemPaperLib.Biochemistry.QSSA.qssa_error_bound_of_substrate_floor": {
+  "en": "If the substrate stays at or above a ≥ 0 on [0, T], the residual z = c − cQSS(s) obeys two-sided exponential bounds with rate k1(K_M + a) and satisfies |z(t)| ≤ |z(0)|·e^(−k1(K_M+a)t) + driftBound(a).",
+  "zh": "若底物在 [0, T] 上不低于 a ≥ 0，则残量 z = c − cQSS(s) 满足以 k1(K_M + a) 为速率的双侧指数界，且 |z(t)| ≤ |z(0)|·e^(−k1(K_M+a)t) + driftBound(a)。"
+ },
+ "ChemPaperLib.Biochemistry.QSSA.qssa_error_bound_global": {
+  "en": "The QSSA residual decays at rate km1 + k2 from its initial value, up to the constant term e0·eta divided by 4(1 + kappa).",
+  "zh": "准稳态残量以速率 km1 + k2 从初值衰减，余项为常数 e0·eta 除以 4(1 + kappa)。"
+ },
+ "ChemPaperLib.Biochemistry.QSSA.qssa_error_bound_segel_slemrod": {
+  "en": "If the substrate stays at or above α·s0, the QSSA residual decays at rate k1(K_M + α·s0), with Segel–Slemrod error term e0·epsSS divided by 4α²(1 + kappa)(1 + sigma).",
+  "zh": "若底物不低于 α·s0，则准稳态残量以速率 k1(K_M + α·s0) 衰减，Segel–Slemrod 误差项为 e0·epsSS 除以 4α²(1 + kappa)(1 + sigma)。"
+ },
+ "ChemPaperLib.Biochemistry.QSSA.segel_slemrod_drift_term_le": {
+  "en": "The Segel–Slemrod error term is at most e0·epsSS divided by 4α².",
+  "zh": "Segel–Slemrod 误差项不超过 e0·epsSS 除以 4α²。"
+ },
+ "Papers.ElectrocatalysisScalingWall.oerSteps_sum": {
+  "en": "The four OER step energies sum to four times the applied potential U.",
+  "zh": "析氧反应四步能量之和等于外加电位 U 的四倍。"
+ },
+ "Papers.ElectrocatalysisScalingWall.oerScalingFamily_eq_oerSteps": {
+  "en": "The scaling family is the OER step pattern with step energies a, b and a + c at potential U.",
+  "zh": "标度族指在电位 U 下步骤能量依次为 a、b、a + c 的 OER 步骤能量组。"
+ },
+ "Papers.ElectrocatalysisScalingWall.oerScalingFamily_pairSum": {
+  "en": "In the scaling family the first two step energies sum to c.",
+  "zh": "在该标度族中，前两步能量之和等于 c。"
+ },
+ "Papers.ElectrocatalysisScalingWall.oerScalingFamily_complementSum": {
+  "en": "The first and fourth step energies of the scaling family sum to 4U − c.",
+  "zh": "在该标度族中，第一步与第四步能量之和等于 4U − c。"
+ },
+ "Papers.ElectrocatalysisScalingWall.pair_le_sup": {
+  "en": "The maximum of x is at least c/2.",
+  "zh": "x 的最大值不小于 c 的一半。"
+ },
+ "Papers.ElectrocatalysisScalingWall.inf_le_pair": {
+  "en": "The minimum of x is at most c/2.",
+  "zh": "x 的最小值不大于 c 的一半。"
+ },
+ "Papers.ElectrocatalysisScalingWall.oer_scaling_wall_lower": {
+  "en": "The largest step energy in the scaling family is at least the larger of c/2 and 2U − c/2.",
+  "zh": "标度族中最大的步骤能量至少为 c/2 与 2U − c/2 中的较大者。"
+ },
+ "Papers.ElectrocatalysisScalingWall.oer_overpotential_lower": {
+  "en": "The theoretical OER overpotential is at least |c/2 − U|.",
+  "zh": "OER 理论过电位至少为 |c/2 − U|。"
+ },
+ "Papers.ElectrocatalysisScalingWall.orr_overpotential_lower": {
+  "en": "The theoretical ORR overpotential is at least |c/2 − U|.",
+  "zh": "ORR 理论过电位至少为 |c/2 − U|。"
+ },
+ "Papers.ElectrocatalysisScalingWall.oer_sharp": {
+  "en": "The bound |c/2 − U| on the OER overpotential is attained within the two-parameter scaling family.",
+  "zh": "在双参数标度族中，OER 过电位的下界 |c/2 − U| 可以取到。"
+ },
+ "Papers.ElectrocatalysisScalingWall.orr_sharp": {
+  "en": "The bound |c/2 − U| on the ORR overpotential is attained within the two-parameter scaling family.",
+  "zh": "在双参数标度族中，ORR 过电位的下界 |c/2 − U| 可以取到。"
+ },
+ "Papers.ElectrocatalysisScalingWall.oer_wall_eq_iff": {
+  "en": "The OER overpotential equals c/2 − U exactly when b = a + c/2 and a lies between 4U − 3c/2 and c/2.",
+  "zh": "OER 过电位等于 c/2 − U，当且仅当 b = a + c/2 且 a 位于 4U − 3c/2 与 c/2 之间。"
+ },
+ "Papers.ElectrocatalysisScalingWall.oer_wall_eq_iff_lower": {
+  "en": "The OER overpotential equals U − c/2 exactly when a = 2U − c/2 and b lies between c and 4U − c.",
+  "zh": "OER 过电位等于 U − c/2，当且仅当 a = 2U − c/2 且 b 位于 c 与 4U − c 之间。"
+ },
+ "Papers.ElectrocatalysisScalingWall.oer_wall_value_3_2": {
+  "en": "For step energies (0.86, 2.46, 4.06) at U = 1.23 the theoretical OER overpotential is 0.37.",
+  "zh": "在 U = 1.23 时，步骤能量 (0.86, 2.46, 4.06) 对应的 OER 理论过电位为 0.37。"
+ },
+ "Papers.ElectrocatalysisScalingWall.oer_wall_zero_at_c_eq_two_U": {
+  "en": "When c = 2U the corresponding family member has zero OER overpotential.",
+  "zh": "当 c = 2U 时，相应的族成员具有零 OER 过电位。"
+ },
+ "Papers.ElectrocatalysisScalingWall.wall_breaking_witness": {
+  "en": "Step energies (U, 2U, 3U) at potential U give zero OER overpotential even though their scaling offset differs from c.",
+  "zh": "在电位 U 下，步骤能量 (U, 2U, 3U) 给出零 OER 过电位，而其标度偏移量不等于 c。"
+ },
+ "Papers.ElectrocatalysisScalingWall.flat_face_sup_iff": {
+  "en": "The largest step energy equals U exactly when every step energy equals U.",
+  "zh": "最大步骤能量等于 U，当且仅当每一步能量都等于 U。"
+ },
+ "Papers.ElectrocatalysisScalingWall.flat_face_overpotential_iff": {
+  "en": "The OER overpotential vanishes exactly when all step energies equal U.",
+  "zh": "OER 理论过电位为零，当且仅当所有步骤能量都等于 U。"
+ },
+ "Papers.ElectrocatalysisScalingWall.chain_wall": {
+  "en": "For a chain of sites the largest chain step energy is at least half the largest pairwise sum.",
+  "zh": "对链状多位点体系，链上最大的步骤能量至少为各成对能量之和最大值的一半。"
+ },
+ "Papers.ElectrocatalysisScalingWall.chain_sharp": {
+  "en": "Over all chain configurations with the given pair sums and total energy 2mU, the bound on the chain step energy minus U is attained.",
+  "zh": "在所有成对能量之和给定、总能量为 2mU 的链构型上，链步骤能量减去 U 的下界可以取到。"
+ },
+ "Papers.ElectrocatalysisScalingWall.chain_card": {
+  "en": "A chain of m sites with two states each has exactly 2m configurations.",
+  "zh": "含 m 个位点、每个位点两种状态的链恰有 2m 种构型。"
+ },
+ "ChemPaperLib.QuantumChemistry.HohenbergKohnAndHuckel.hk_first": {
+  "en": "If two potentials share a ground-state density, the second ground state is an eigenvector of the first Hamiltonian with the same energy and differs from the first only by a sign.",
+  "zh": "若两个势共享同一基态密度，则第二个基态是第一个哈密顿量能量相同的本征向量，且与第一个至多相差一个符号。"
+ },
+ "ChemPaperLib.QuantumChemistry.HohenbergKohnAndHuckel.hk_first_const": {
+  "en": "If one wavefunction is an eigenvector of both Hamiltonians and all its entries are nonzero, the two potentials differ by the constant E − E′.",
+  "zh": "若同一波函数各分量均非零且为两个哈密顿量的本征向量，则两个势之差为常数 E − E′。"
+ },
+ "ChemPaperLib.QuantumChemistry.HohenbergKohnAndHuckel.hk_counterexample": {
+  "en": "A two-site example in which the potentials (0, 0) and (0, 5) share the eigenvector (1, 0) at energy 0, while their difference is not constant.",
+  "zh": "双位点反例：(0, 0) 与 (0, 5) 两个势共享本征向量 (1, 0) 与本征值 0，但两者之差不是常数。"
+ },
+ "ChemPaperLib.QuantumChemistry.HohenbergKohnAndHuckel.hk_second": {
+  "en": "Every density's Levy–Lieb energy plus its external-potential energy is at least the ground-state energy, with equality for the ground-state density.",
+  "zh": "任一密度的 Levy–Lieb 能量加上外势能后不低于基态能量，且基态密度恰好取到等号。"
+ },
+ "ChemPaperLib.QuantumChemistry.HohenbergKohnAndHuckel.twoSiteN1_strictAnti": {
+  "en": "In a two-site one-electron system the ground-state occupancy of the first site decreases strictly with the site bias Δ.",
+  "zh": "对双位点单电子体系，第一位点上的基态占据随位点偏置 Δ 增大而严格减小。"
+ },
+ "ChemPaperLib.QuantumChemistry.HohenbergKohnAndHuckel.twoSite_density_injective": {
+  "en": "Two-site systems with nonzero hopping that share a ground-state density have the same site bias.",
+  "zh": "跃迁不为零时，若双位点体系的基态密度相同，则位点偏置相同。"
+ },
+ "ChemPaperLib.QuantumChemistry.HohenbergKohnAndHuckel.twoSite_degenerate": {
+  "en": "With zero hopping the two-site density map is not injective, so different biases give the same density.",
+  "zh": "跃迁为零时，双位点密度映射不是单射，不同偏置会给出相同密度。"
+ },
+ "ChemPaperLib.QuantumChemistry.HohenbergKohnAndHuckel.twoSiteN1_ground_density": {
+  "en": "The two-site Hamiltonian with site energies ±Δ/2 has ground energy −√(Δ² + 4t²)/2, attained by a state whose first-site occupancy is twoSiteN1.",
+  "zh": "位点能量为 ±Δ/2 的双位点哈密顿量，基态能量为 −√(Δ² + 4t²)/2，且由第一位点占据为 twoSiteN1 的态取到。"
+ },
+ "ChemPaperLib.QuantumChemistry.HohenbergKohnAndHuckel.hueckel_eigen": {
+  "en": "The Hückel coefficient vector of a cyclic conjugated ring is an eigenvector of the ring Hamiltonian with eigenvalue hueckelEnergy.",
+  "zh": "环状共轭体系的 Hückel 系数向量是环哈密顿量的本征向量，本征值为 hueckelEnergy。"
+ },
+ "ChemPaperLib.QuantumChemistry.HohenbergKohnAndHuckel.hueckelCoeff_zero": {
+  "en": "The Hückel coefficient at the zeroth site equals one, fixing the normalization.",
+  "zh": "Hückel 系数在第 0 个位点取值 1，从而固定归一化。"
+ },
+ "ChemPaperLib.QuantumChemistry.HohenbergKohnAndHuckel.hueckel_pairing": {
+  "en": "Ring orbital energies are symmetric: level k and level N − k have the same energy.",
+  "zh": "环状体系的轨道能量关于中点对称，第 k 个与第 N − k 个轨道能量相同。"
+ },
+ "ChemPaperLib.QuantumChemistry.HohenbergKohnAndHuckel.hueckel_cos_sum_zero": {
+  "en": "The sum of cos(2πk/N) over all N ring sites is zero.",
+  "zh": "对全部 N 个环位点求和，cos(2πk/N) 之和为零。"
+ },
+ "ChemPaperLib.QuantumChemistry.HohenbergKohnAndHuckel.hueckel_trace": {
+  "en": "The sum of the ring orbital energies equals N times the on-site energy α.",
+  "zh": "环上各轨道能量之和等于位点数 N 与在位能 α 之积。"
+ },
+ "ChemPaperLib.QuantumChemistry.HohenbergKohnAndHuckel.hueckelEnergy_not_const": {
+  "en": "When β is nonzero the ring orbital energies are not all equal.",
+  "zh": "当 β 不为零时，环上各轨道能量不全相等。"
+ },
+ "ChemPaperLib.QuantumChemistry.HohenbergKohnAndHuckel.hueckel_totalPiEnergy": {
+  "en": "The total π-electron energy of an occupied level set equals 2|S|α plus 4β times the sum of the corresponding cosines.",
+  "zh": "占据能级集合的总 π 电子能量等于 2|S|α 加上 4β 与相应余弦之和的乘积。"
+ },
+ "ChemPaperLib.QuantumChemistry.HohenbergKohnAndHuckel.openChain_eigen": {
+  "en": "The Hückel coefficient vector of an open chain is an eigenvector of the chain Hamiltonian with eigenvalue openEnergy.",
+  "zh": "开链体系的 Hückel 系数向量是链哈密顿量的本征向量，本征值为 openEnergy。"
+ },
+ "ChemPaperLib.SurfaceAndCatalysis.LangmuirIsotherm.coverage_eq_of_site_balance": {
+  "en": "At equilibrium the site balance forces the fractional coverage to equal the Langmuir isotherm value at pressure p.",
+  "zh": "平衡时，位点平衡关系使覆盖度等于郎缪尔等温线在压力 p 处的取值。"
+ },
+ "ChemPaperLib.SurfaceAndCatalysis.LangmuirIsotherm.coverage_pos": {
+  "en": "The Langmuir coverage is positive.",
+  "zh": "郎缪尔覆盖度为正。"
+ },
+ "ChemPaperLib.SurfaceAndCatalysis.LangmuirIsotherm.coverage_lt_one": {
+  "en": "The Langmuir coverage is less than one.",
+  "zh": "郎缪尔覆盖度小于 1。"
+ },
+ "ChemPaperLib.SurfaceAndCatalysis.LangmuirIsotherm.coverage_half_saturation_unique": {
+  "en": "Coverage equals one half exactly when the pressure equals 1/K.",
+  "zh": "覆盖度等于 1/2，当且仅当压力等于 1/K。"
+ },
+ "ChemPaperLib.SurfaceAndCatalysis.LangmuirIsotherm.coverage_strictMonoOn": {
+  "en": "Coverage increases strictly with pressure on the positive axis.",
+  "zh": "在正压力区间上，覆盖度随压力严格递增。"
+ },
+ "ChemPaperLib.SurfaceAndCatalysis.LangmuirIsotherm.coverage_tendsto_zero": {
+  "en": "Coverage tends to zero as the pressure tends to zero from above.",
+  "zh": "压力从正侧趋于零时，覆盖度趋于零。"
+ },
+ "ChemPaperLib.SurfaceAndCatalysis.LangmuirIsotherm.coverage_tendsto_one": {
+  "en": "Coverage tends to one as the pressure grows without bound.",
+  "zh": "压力无限增大时，覆盖度趋于 1。"
+ },
+ "ChemPaperLib.SurfaceAndCatalysis.LangmuirIsotherm.coverage_strictConcaveOn": {
+  "en": "Coverage is strictly concave in pressure on the positive axis.",
+  "zh": "在正压力区间上，覆盖度关于压力严格凹。"
+ },
+ "ChemPaperLib.SurfaceAndCatalysis.LangmuirIsotherm.inv_coverage_eq": {
+  "en": "The reciprocal coverage equals one plus 1/(K·p).",
+  "zh": "覆盖度的倒数等于 1 加上 1/(K·p)。"
+ },
+ "ChemPaperLib.SurfaceAndCatalysis.LangmuirIsotherm.coverage_over_vacancy": {
+  "en": "The ratio of covered to vacant sites equals K·p.",
+  "zh": "已覆盖位点与空位的比值等于 K·p。"
+ },
+ "ChemPaperLib.SurfaceAndCatalysis.LangmuirIsotherm.adsorbedAmount_lineweaverBurk": {
+  "en": "The reciprocal adsorbed amount is linear in reciprocal pressure, with intercept 1/nMax and slope 1/(nMax·K).",
+  "zh": "吸附量的倒数是压力倒数的线性函数，截距为 1/nMax，斜率为 1/(nMax·K)。"
+ },
+ "ChemPaperLib.SurfaceAndCatalysis.LangmuirIsotherm.lineweaverBurk_identifies_capacity": {
+  "en": "Two Langmuir isotherms with the same Lineweaver–Burk line have the same saturation capacity.",
+  "zh": "Lineweaver–Burk 直线相同的两条郎缪尔等温线，其饱和容量相同。"
+ },
+ "ChemPaperLib.SurfaceAndCatalysis.LangmuirIsotherm.competitive_coverage_eq_of_site_balance": {
+  "en": "At equilibrium the competitive site balance gives species i the coverage computed from its ratio ka_i/kd_i.",
+  "zh": "平衡时，竞争位点平衡给出组分 i 的覆盖度，即按其比值 ka_i/kd_i 计算所得的值。"
+ },
+ "ChemPaperLib.SurfaceAndCatalysis.LangmuirIsotherm.competitiveCoverage_sum_lt_one": {
+  "en": "The competitive coverages of all species sum to less than one.",
+  "zh": "所有组分的竞争覆盖度之和小于 1。"
+ },
+ "ChemPaperLib.SurfaceAndCatalysis.LangmuirIsotherm.tendsto_inv_adsorbedAmount_eq_intercept": {
+  "en": "As the pressure grows without bound the reciprocal adsorbed amount tends to the intercept 1/nMax.",
+  "zh": "压力无限增大时，吸附量的倒数趋于截距 1/nMax。"
+ },
+ "ChemPaperLib.OrganicAndInorganic.HammettEquation.log10_exp": {
+  "en": "The base-10 logarithm of e raised to log 10 · x equals x.",
+  "zh": "以 10 为底、对 e 的 log 10·x 次幂取对数，结果等于 x。"
+ },
+ "ChemPaperLib.OrganicAndInorganic.HammettEquation.rateRatio_pos": {
+  "en": "The Hammett rate ratio is positive.",
+  "zh": "哈米特速率比为正。"
+ },
+ "ChemPaperLib.OrganicAndInorganic.HammettEquation.rateRatio_zero": {
+  "en": "A substituent constant of zero gives a unit rate ratio.",
+  "zh": "取代基常数为零时，速率比为 1。"
+ },
+ "ChemPaperLib.OrganicAndInorganic.HammettEquation.hammett_relation": {
+  "en": "The base-10 logarithm of the rate ratio equals rho times sigma.",
+  "zh": "速率比的以 10 为底的对数等于 rho 与 sigma 之积。"
+ },
+ "ChemPaperLib.OrganicAndInorganic.HammettEquation.hammett_relation_of_rates": {
+  "en": "For substituted and parent rate constants the base-10 logarithm of kx/kh equals rho·sigma, and the ratio is positive.",
+  "zh": "对取代物与母体的速率常数，kx/kh 的以 10 为底的对数等于 rho·sigma，且该比值为正。"
+ },
+ "ChemPaperLib.OrganicAndInorganic.HammettEquation.hammett_iff_freeEnergy": {
+  "en": "The logarithmic rate relation holds exactly when the free-energy difference of the two reactions equals deltaG.",
+  "zh": "对数速率关系成立，当且仅当两个反应的自由能差等于 deltaG。"
+ },
+ "ChemPaperLib.OrganicAndInorganic.HammettEquation.barrier_lowered_iff": {
+  "en": "The barrier is lowered exactly when rho·sigma is positive.",
+  "zh": "活化能降低，当且仅当 rho·sigma 为正。"
+ },
+ "ChemPaperLib.OrganicAndInorganic.HammettEquation.sigmaFromRatio_mul": {
+  "en": "The substituent constant read off a ratio is additive: it equals the difference of the two individual constants.",
+  "zh": "由比值读出的取代基常数可加，等于两者各自常数之差。"
+ },
+ "ChemPaperLib.OrganicAndInorganic.HammettEquation.sigmaFromRatio_one": {
+  "en": "A unit ratio gives substituent constant zero.",
+  "zh": "比值为 1 时取代基常数为零。"
+ },
+ "ChemPaperLib.OrganicAndInorganic.HammettEquation.sigmaFromRatio_pos_iff": {
+  "en": "The substituent constant is positive exactly when Kx exceeds Kh.",
+  "zh": "取代基常数为正，当且仅当 Kx 大于 Kh。"
+ },
+ "ChemPaperLib.OrganicAndInorganic.HammettEquation.sigmaFromRatio_swap": {
+  "en": "Swapping numerator and denominator reverses the sign of the substituent constant.",
+  "zh": "交换分子与分母，取代基常数变号。"
+ },
+ "ChemPaperLib.OrganicAndInorganic.HammettEquation.sigmaFromRatio_neg_iff": {
+  "en": "The substituent constant is negative exactly when Kx is below Kh.",
+  "zh": "取代基常数为负，当且仅当 Kx 小于 Kh。"
+ },
+ "ChemPaperLib.OrganicAndInorganic.HammettEquation.rateRatio_strictMono": {
+  "en": "For positive rho the rate ratio increases strictly with the substituent constant.",
+  "zh": "rho 为正时，速率比随取代基常数严格递增。"
+ },
+ "ChemPaperLib.OrganicAndInorganic.HammettEquation.rateRatio_strictAnti": {
+  "en": "For negative rho the rate ratio decreases strictly with the substituent constant.",
+  "zh": "rho 为负时，速率比随取代基常数严格递减。"
+ },
+ "ChemPaperLib.OrganicAndInorganic.HammettEquation.rateRatio_add": {
+  "en": "Substituent constants add in the exponent: the rate ratio of sigma₁ + sigma₂ is the product of the two rate ratios.",
+  "zh": "取代基常数在指数上相加：sigma₁ + sigma₂ 对应的速率比等于两个速率比之积。"
+ },
+ "ChemPaperLib.ChemicalEngineering.Reactors.tauPFR_lt_tauCSTR": {
+  "en": "For the same conversion the plug-flow space time is smaller than the CSTR space time.",
+  "zh": "在相同转化率下，平推流反应器的空时小于全混流反应器的空时。"
+ },
+ "ChemPaperLib.ChemicalEngineering.Reactors.tauPFR_conversion_strictMonoOn": {
+  "en": "The PFR space time needed to reach conversion X increases strictly with X on (0, 1).",
+  "zh": "在 (0, 1) 上，平推流反应器达到转化率 X 所需空时随 X 严格递增。"
+ },
+ "ChemPaperLib.ChemicalEngineering.Reactors.tauCSTR_conversion_strictMonoOn": {
+  "en": "The CSTR space time needed to reach conversion X increases strictly with X on (0, 1).",
+  "zh": "在 (0, 1) 上，全混流反应器达到转化率 X 所需空时随 X 严格递增。"
+ },
+ "ChemPaperLib.ChemicalEngineering.Reactors.conversion_PFR_gt_CSTR": {
+  "en": "At the same space time the PFR conversion exceeds the CSTR conversion.",
+  "zh": "在相同空时下，平推流反应器的转化率高于全混流反应器。"
+ },
+ "ChemPaperLib.ChemicalEngineering.Reactors.tauPFRFirstOrder_eq": {
+  "en": "For first-order kinetics the closed-form PFR space time agrees with the general integrated formula using the rate k·c.",
+  "zh": "对一级反应，平推流空时的闭式公式与取速率 k·c 的一般积分式一致。"
+ },
+ "ChemPaperLib.ChemicalEngineering.Reactors.tauNCSTRFirstOrder_eq": {
+  "en": "The cascade space time of N first-order CSTRs in series is the unique positive τ with 1 − X = (1 + k·τ/N)^(−N).",
+  "zh": "一级反应 N 釜串联的空时，是满足 1 − X = (1 + k·τ/N)^(−N) 的唯一正 τ。"
+ },
+ "ChemPaperLib.ChemicalEngineering.Reactors.tauPFRFirstOrder_lt_tauNCSTRFirstOrder": {
+  "en": "The PFR space time is smaller than that of any finite cascade of first-order CSTRs.",
+  "zh": "平推流空时小于任何有限釜数的一级反应串联全混流空时。"
+ },
+ "ChemPaperLib.ChemicalEngineering.Reactors.tauNCSTRFirstOrder_strictAnti": {
+  "en": "The cascade space time decreases strictly as the number of tanks N grows.",
+  "zh": "串联釜数 N 增大时，所需空时严格减小。"
+ },
+ "ChemPaperLib.ChemicalEngineering.Reactors.tendsto_tauNCSTRFirstOrder_atTop": {
+  "en": "As the number of tanks grows without bound the cascade space time tends to the PFR space time.",
+  "zh": "釜数无限增大时，串联空时趋于平推流空时。"
+ },
+ "ChemPaperLib.ChemicalEngineering.Reactors.semenov_mul_exp_le": {
+  "en": "The function θ·e^(−θ) is bounded above by the Semenov critical value.",
+  "zh": "函数 θ·e^(−θ) 不超过 Semenov 临界值。"
+ },
+ "ChemPaperLib.ChemicalEngineering.Reactors.semenov_eq_iff": {
+  "en": "The critical value of θ·e^(−θ) is attained exactly at θ = 1.",
+  "zh": "θ·e^(−θ) 仅在 θ = 1 处取到其临界值。"
+ },
+ "ChemPaperLib.ChemicalEngineering.Reactors.semenov_no_steady_of_gt": {
+  "en": "When ψ exceeds the critical value, θ < ψ·e^θ holds for every θ, so no steady state exists.",
+  "zh": "当 ψ 超过临界值时，对一切 θ 都有 θ < ψ·e^θ，故不存在稳态。"
+ },
+ "ChemPaperLib.ChemicalEngineering.Reactors.semenov_unique_steady_of_eq": {
+  "en": "At the critical value of ψ the Semenov residual is non-negative, vanishes only at θ = 1, and has zero derivative there.",
+  "zh": "在临界 ψ 处，Semenov 残量处处非负，仅在 θ = 1 处为零，且在该点导数为零。"
+ },
+ "ChemPaperLib.ChemicalEngineering.Reactors.semenov_two_steady_of_lt": {
+  "en": "Below the critical value the residual has exactly two zeros lo and hi, is positive outside them and negative between them.",
+  "zh": "当 ψ 低于临界值时，残量恰有 lo 与 hi 两个零点，在两者之外取正，在两者之间取负。"
+ },
+ "ChemPaperLib.AnalyticalChemistry.BeerLambert.identifiable_tfae": {
+  "en": "Concentration recovery is unique exactly when the absorptivity matrix has full rank; equivalently its map is injective with trivial kernel and its Gram matrix is positive definite.",
+  "zh": "浓度可唯一反演，等价于吸光系数矩阵列满秩，也等价于其映射单射、核为零、格拉姆矩阵正定。"
+ },
+ "ChemPaperLib.AnalyticalChemistry.BeerLambert.leftInvOLS_mul_self": {
+  "en": "The least-squares left inverse times the absorptivity matrix is the identity.",
+  "zh": "最小二乘左逆与吸光系数矩阵之积为单位矩阵。"
+ },
+ "ChemPaperLib.AnalyticalChemistry.BeerLambert.recoverConc_leftInvOLS": {
+  "en": "Applied to a noise-free spectrum, the least-squares left inverse recovers the exact concentrations.",
+  "zh": "作用于无噪声光谱时，最小二乘左逆精确还原浓度。"
+ },
+ "ChemPaperLib.AnalyticalChemistry.BeerLambert.error_propagation_exact": {
+  "en": "A spectral perturbation δA produces a concentration error of exactly l⁻¹ times L applied to δA.",
+  "zh": "光谱扰动 δA 引起的浓度误差恰好等于 l⁻¹ 与 L·δA 之积。"
+ },
+ "ChemPaperLib.AnalyticalChemistry.BeerLambert.error_propagation_bound": {
+  "en": "The norm of the concentration error is at most l⁻¹ times the operator norm of L times the norm of δA.",
+  "zh": "浓度误差的范数不超过 l⁻¹、L 的算子范数与 δA 范数三者之积。"
+ },
+ "ChemPaperLib.AnalyticalChemistry.BeerLambert.leftInv_gram_pythagoras": {
+  "en": "The Gram matrix of any left inverse splits into that of the least-squares inverse plus a positive semidefinite square.",
+  "zh": "任意左逆的格拉姆矩阵可分解为最小二乘左逆的格拉姆矩阵与一个半正定平方项之和。"
+ },
+ "ChemPaperLib.AnalyticalChemistry.BeerLambert.leftInvOLS_gauss_markov_optimal": {
+  "en": "For every vector v the quadratic form of the least-squares left inverse is no larger than that of any other left inverse, which is Gauss–Markov optimality.",
+  "zh": "对任意向量 v，最小二乘左逆的二次型不大于其他任何左逆的二次型，即 Gauss–Markov 最优性。"
+ },
+ "ChemPaperLib.AnalyticalChemistry.BeerLambert.leftInvOLS_frobenius_sq_eq": {
+  "en": "The squared Frobenius norm of any left inverse equals that of the least-squares inverse plus a non-negative term.",
+  "zh": "任意左逆的 Frobenius 范数平方等于最小二乘左逆的对应值加上一个非负项。"
+ },
+ "ChemPaperLib.AnalyticalChemistry.BeerLambert.leftInvOLS_frobenius_le": {
+  "en": "The sum of squared entries of the least-squares left inverse is no larger than that of any left inverse.",
+  "zh": "最小二乘左逆各元素平方之和不超过任意左逆的对应和。"
+ },
+ "ChemPaperLib.AnalyticalChemistry.BeerLambert.leftInvOLS_opNorm_le": {
+  "en": "The operator norm of the least-squares left inverse is no larger than that of any left inverse.",
+  "zh": "最小二乘左逆的算子范数不超过任意左逆的算子范数。"
+ },
+ "ChemPaperLib.AnalyticalChemistry.BeerLambert.recoverConc_leftInvOLS_min_residual": {
+  "en": "The squared spectral residual at any concentration equals that at the least-squares concentration plus the squared absorbance of the concentration difference.",
+  "zh": "任一浓度下的光谱残差平方，等于最小二乘浓度处的残差平方加上浓度差向量的吸光度平方。"
+ },
+ "ChemPaperLib.AnalyticalChemistry.BeerLambert.recoverConc_leftInvOLS_min_residual_eq_iff": {
+  "en": "The residual norm at a concentration equals the minimum exactly when that concentration is the least-squares one.",
+  "zh": "某浓度处的残差范数取到最小值，当且仅当该浓度就是最小二乘解。"
+ },
+ "Papers.DeficiencyTheory.dzt_not_weaklyReversible_no_posEquilibrium": {
+  "en": "A deficiency-zero network that is not weakly reversible has no positive equilibrium.",
+  "zh": "亏零网络若非弱可逆，则不存在正平衡点。"
+ },
+ "Papers.DeficiencyTheory.dzt_not_weaklyReversible_no_posPeriodic": {
+  "en": "A deficiency-zero network that is not weakly reversible has no positive periodic solution.",
+  "zh": "亏零网络若非弱可逆，则不存在正周期解。"
+ },
+ "Papers.DeficiencyTheory.dzt_weaklyReversible_existsUnique_complexBalanced": {
+  "en": "A weakly reversible deficiency-zero network has a unique positive equilibrium in each positive compatibility class, and every such equilibrium is complex-balanced.",
+  "zh": "弱可逆的亏零网络在每个正相容类中恰有一个正平衡点，且该平衡点为复平衡。"
+ },
+ "Papers.DeficiencyTheory.dzt_weaklyReversible_locallyAsymptoticallyStable": {
+  "en": "The positive equilibrium of a weakly reversible deficiency-zero network is locally asymptotically stable within its compatibility class.",
+  "zh": "弱可逆亏零网络的正平衡点在其相容类内局部渐近稳定。"
+ },
+ "Papers.DeficiencyTheory.dzt_weaklyReversible_no_nonconstant_posPeriodic": {
+  "en": "A weakly reversible deficiency-zero network has no nonconstant positive periodic solution.",
+  "zh": "弱可逆的亏零网络不存在非常数的正周期解。"
+ },
+ "Papers.DeficiencyTheory.d1t_existsUnique_of_exists_posEquilibrium": {
+  "en": "A deficiency-one network with a positive equilibrium in a compatibility class has a unique one there.",
+  "zh": "亏一网络若在某相容类中存在正平衡点，则该相容类中的正平衡点唯一。"
+ },
+ "Papers.DeficiencyTheory.d1t_atMostOne_posEquilibrium": {
+  "en": "Two positive equilibria in the same compatibility class are equal.",
+  "zh": "同一相容类中的两个正平衡点相等。"
+ },
+ "Papers.DeficiencyTheory.d1t_weaklyReversible_existsUnique": {
+  "en": "A weakly reversible deficiency-one network has a unique positive equilibrium in each compatibility class.",
+  "zh": "弱可逆的亏一网络在每个相容类中恰有一个正平衡点。"
+ },
+ "ChemPaperLib.Foundations.Farkas.farkas_eq": {
+  "en": "Farkas' lemma: b lies in the cone generated by the columns of A exactly when every y with Aᵀy ≥ 0 satisfies y·b ≥ 0.",
+  "zh": "Farkas 引理：b 属于 A 的列所生成的锥，当且仅当所有满足 Aᵀy ≥ 0 的 y 都有 y·b ≥ 0。"
+ },
+ "ChemPaperLib.Foundations.Farkas.isClosed_nonnegImage": {
+  "en": "Every finitely generated cone in real coordinate space is closed.",
+  "zh": "实坐标空间中有限生成的锥是闭集。"
+ },
+ "ChemPaperLib.Foundations.Farkas.farkas_le": {
+  "en": "In inequality form, A·x ≤ b is solvable with some non-negative x exactly when every non-negative y with Aᵀy ≥ 0 satisfies y·b ≥ 0.",
+  "zh": "不等式的 Farkas 形式：存在非负 x 使 A·x ≤ b，当且仅当所有非负且满足 Aᵀy ≥ 0 的 y 都有 y·b ≥ 0。"
+ },
+ "ChemPaperLib.Foundations.Farkas.exists_rat_kernel_approx": {
+  "en": "A non-negative real kernel vector of an integer matrix can be approximated within ε by a rational kernel vector with the same support.",
+  "zh": "整数矩阵的非负实核向量，可由支撑相同的有理核向量在 ε 精度内逼近。"
+ },
+ "ChemPaperLib.Foundations.Farkas.exists_rat_kernel_pos_of_real": {
+  "en": "A non-negative real kernel vector of an integer matrix can be replaced by a rational kernel vector with exactly the same support.",
+  "zh": "整数矩阵的非负实核向量可替换为支撑完全相同的非负有理核向量。"
+ },
+ "ChemPaperLib.Foundations.Farkas.exists_nat_kernel_pos_of_real": {
+  "en": "A non-negative real kernel vector of an integer matrix can be replaced by a non-negative integer kernel vector with the same support.",
+  "zh": "整数矩阵的非负实核向量可替换为支撑相同的非负整数核向量。"
+ },
+ "ChemPaperLib.Foundations.Farkas.gordan_int": {
+  "en": "Gordan's alternative: an integer matrix has a non-negative nonzero integer kernel vector exactly when no real y makes all entries of Aᵀy strictly positive.",
+  "zh": "Gordan 择一定理：整数矩阵存在非负非零的整数核向量，当且仅当不存在使 Aᵀy 各分量严格为正的实向量 y。"
+ },
+ "ChemPaperLib.Foundations.Farkas.stiemke_int": {
+  "en": "Stiemke's alternative: an integer matrix has a strictly positive integer kernel vector exactly when no real y makes Aᵀy non-negative with at least one positive entry.",
+  "zh": "Stiemke 择一定理：整数矩阵存在各分量严格为正的整数核向量，当且仅当不存在使 Aᵀy 各分量非负且至少一个为正的实向量 y。"
+ }
+}

@@ -1,0 +1,262 @@
+{
+  "Papers.ComplexBalancedGAC.wiuf_2026_local_boundary_exclusion": {
+    "en": "There are ε > 0 and T ≥ 0 such that for every t ≥ T the norm of the boundary components of the trajectory x(t) is at least ε.",
+    "zh": "存在 ε > 0 与 T ≥ 0，使得对一切 t ≥ T，轨迹 x(t) 在边界坐标上取值的向量其范数不小于 ε。"
+  },
+  "Papers.ElectrocatalysisHER_OER.vht_existsUnique_ness_and_exp_convergence": {
+    "en": "Letting s be the steady state, the decay rate is positive, s lies strictly inside the open interval (0,1) and is the only zero of the right-hand side on [0,1]; from every initial value h₀ in [0,1] there is a unique forward solution, it stays in [0,1] and strictly inside it for t > 0, and it converges to s exponentially at the decay rate, |h(t) − s| ≤ |h₀ − s| e^(−γt).",
+    "zh": "设 s 为系统的稳态，则衰减率为正，s 严格落在开区间 (0,1) 内，且是右端函数在 [0,1] 上的唯一零点；从任意初值 h₀ ∈ [0,1] 出发的前向解唯一存在，始终留在 [0,1] 内、且 t > 0 时留在其内部，并按衰减率 γ 指数收敛到 s，即 |h(t) − s| ≤ |h₀ − s| e^(−γt)。"
+  },
+  "Papers.ElectrocatalysisHER_OER.vht_ness_nonzero_current_of_overpotential": {
+    "en": "With u the drive −p.f·η, r the rate constants at that drive and s the resulting steady state, s violates detailed balance, its entropy production is positive, the steady-state current is nonzero, and η and that current have opposite signs.",
+    "zh": "设 u 为偏压 −p.f·η、r 为该偏压下的速率常数、s 为相应的稳态，则该非平衡稳态不满足细致平衡，其熵产生为正，稳态电流不为零，且 η 与该稳态电流异号。"
+  },
+  "Papers.ElectrocatalysisHER_OER.vht_no_wegscheider_zero_current_counterexample": {
+    "en": "In the explicit case with rate constants (kV, kmV, kT, kmT, kH, kmH) = (3, 1, 1, 3, 5, 1) and h = 1/2, all rates are positive and the product (kV/kmV)(kT/kmT) differs from kH/kmH, yet h = 1/2 is still a zero of the right-hand side, its flux is (1, −1, 1), and detailed balance fails while the current vanishes.",
+    "zh": "取速率常数 (kV, kmV, kT, kmT, kH, kmH) = (3, 1, 1, 3, 5, 1) 与 h = 1/2 的算例：速率为正，且 (kV/kmV)(kT/kmT) 不等于 kH/kmH，但 h = 1/2 仍是右端函数的零点，其通量为 (1, −1, 1)；细致平衡不成立，电流却为零。"
+  },
+  "Papers.ElectrocatalysisHER_OER.oer_existsUnique_steady_and_exp_convergence": {
+    "en": "Letting π be the steady state and γ the decay rate, γ is positive, π lies in the open simplex and in its closure, the vector field vanishes at π, every edge flux equals the net flux, π is the only zero in the closed simplex, and from any initial value θ₀ in the closed simplex there is a unique global forward solution that stays in the closed simplex and converges to π exponentially, in χ² distance at rate 2γ and in L¹ distance at rate γ.",
+    "zh": "设 π 为 OER 动力学的稳态、γ 为衰减率，则 γ > 0，π 位于开单纯形内且其闭包落在闭单纯形内，向量场在 π 处为零，各边通量都等于净通量，且 π 是闭单纯形内唯一的零点；从闭单纯形内任意初值 θ₀ 出发的全局前向解唯一，始终留在闭单纯形内，并按 χ² 距离以 2γ、按 L¹ 距离以 γ 的速率指数收敛到 π。"
+  },
+  "Papers.ElectrocatalysisHER_OER.oer_polarization_ndc_of_alpha_not_mem_Icc": {
+    "en": "There is an overpotential η at which the Butler–Volmer net current of the OER has a negative derivative d with respect to η.",
+    "zh": "存在一个过电位 η，使 OER 的 Butler–Volmer 净电流在该处对 η 的导数为负值 d。"
+  },
+  "Papers.FrumkinMultistationarity.twoInterm_monostable_of_le_four": {
+    "en": "For every η there is exactly one point θ in the reduced open simplex at which the two-intermediate vector field vanishes.",
+    "zh": "对任意 η，在缩减的开单纯形内恰有一个点 θ 使双中间体向量场为零。"
+  },
+  "Papers.FrumkinMultistationarity.twoInterm_witness_a6_eta0": {
+    "en": "At parameters a = 6 and η = 0 there are exactly three open steady states θ₁, θ₂, θ₃: θ₂ = (1/2, 1/4) has Jacobian trace and determinant both equal to −2; the first component of θ₁ lies in (1/16, 1/12), θ₁ is a stable node with current between 1/32 and 1/24; the first component of θ₃ lies in (11/12, 15/16), θ₃ is a stable node with current between 11/24 and 15/32.",
+    "zh": "在参数 a = 6、η = 0 处恰有三个开稳态 θ₁、θ₂、θ₃：θ₂ = (1/2, 1/4)，其 Jacobi 矩阵的迹与行列式都等于 −2；θ₁ 的第一个分量位于 (1/16, 1/12) 之间，是稳定结点，电流介于 1/32 与 1/24 之间；θ₃ 的第一个分量位于 (11/12, 15/16) 之间，也是稳定结点，电流介于 11/24 与 15/32 之间。"
+  },
+  "ChemPaperLib.Foundations.Farkas.farkas_eq": {
+    "en": "The system A x = b has a nonnegative solution if and only if every real vector y whose components of Aᵀ y are all nonnegative satisfies y·b ≥ 0.",
+    "zh": "线性方程组 A x = b 有各分量非负的解，当且仅当每个使 Aᵀ y 各分量都非负的实向量 y 都满足 y·b ≥ 0。"
+  },
+  "ChemPaperLib.Foundations.Farkas.farkas_le": {
+    "en": "The system A x ≤ b has a nonnegative solution if and only if every real vector y that is componentwise nonnegative and for which Aᵀ y is componentwise nonnegative satisfies y·b ≥ 0.",
+    "zh": "不等式组 A x ≤ b 有各分量非负的解，当且仅当每个分量非负、且使 Aᵀ y 各分量也非负的实向量 y 都满足 y·b ≥ 0。"
+  },
+  "ChemPaperLib.Foundations.Farkas.exists_rat_kernel_approx": {
+    "en": "For a given real vector x there is a rational vector q whose components are nonnegative, positive exactly where those of x are, satisfying A q = 0, and differing from x in every component by less than ε.",
+    "zh": "对给定的实向量 x，存在有理向量 q：其分量非负，正分量的位置与 x 完全一致，满足 A q = 0，且每个分量与 x 的偏差都小于 ε。"
+  },
+  "ChemPaperLib.Foundations.Farkas.exists_rat_kernel_pos_of_real": {
+    "en": "For a given real vector x there is a rational vector q with nonnegative components, positive exactly where those of x are, and satisfying A q = 0.",
+    "zh": "对给定的实向量 x，存在有理向量 q，其分量非负、正分量的位置与 x 完全一致，且满足 A q = 0。"
+  },
+  "ChemPaperLib.Foundations.Farkas.exists_nat_kernel_pos_of_real": {
+    "en": "For a given real vector x there is a vector k with nonnegative integer entries, positive exactly where those of x are, satisfying A k = 0.",
+    "zh": "对给定的实向量 x，存在取非负整数值的向量 k，其正分量的位置与 x 一致，且满足 A k = 0。"
+  },
+  "ChemPaperLib.Foundations.Farkas.gordan_int": {
+    "en": "A nonzero nonnegative integer vector lies in the kernel of A if and only if there is no real vector y for which every component of Aᵀ y is positive.",
+    "zh": "存在非零的、取非负整数值的向量落在矩阵 A 的核中，当且仅当不存在使 Aᵀ y 各分量全为正的实向量 y。"
+  },
+  "ChemPaperLib.Foundations.Farkas.stiemke_int": {
+    "en": "A positive integer vector lies in the kernel of A if and only if there is no real vector y for which Aᵀ y is componentwise nonnegative and has at least one positive component.",
+    "zh": "存在分量全为正的整数值向量落在 A 的核中，当且仅当不存在使 Aᵀ y 各分量非负、且至少有一个分量为正的实向量 y。"
+  },
+  "ChemPaperLib.Foundations.ReactionBalancing.exists_nontrivial_balancing_iff": {
+    "en": "A nontrivial integer balancing of reactants and products, with at least one positive coefficient, exists if and only if there is no real weight vector w that is positive on every reactant and negative on every product.",
+    "zh": "存在非平凡的反应物与产物整数配平（至少有一个系数为正），当且仅当不存在这样的实权向量 w：它在反应物侧的各分量全为正、在产物侧的各分量全为负。"
+  },
+  "ChemPaperLib.Foundations.ReactionBalancing.exists_pos_balancing_iff": {
+    "en": "A balancing in which every reactant and product coefficient is strictly positive exists if and only if there is no real weight vector w that is nonnegative on the reactant side, nonpositive on the product side, and not identically zero.",
+    "zh": "存在所有系数都严格为正的反应物与产物配平，当且仅当不存在这样的实权向量 w：它在反应物侧的分量非负、在产物侧的分量非正，且至少有一个分量不为零。"
+  },
+  "ChemPaperLib.Foundations.ReactionBalancing.exists_nat_steadyStateFlux_of_real": {
+    "en": "For a given real flux v there is a vector k with nonnegative integer entries, positive exactly where v is, that is a steady-state flux of the stoichiometric matrix S.",
+    "zh": "对给定的实通量 v，存在取非负整数值的通量 k，其正分量的位置与 v 相同，且 k 是化学计量矩阵 S 的稳态通量。"
+  },
+  "ChemPaperLib.Foundations.ReactionBalancing.exists_nontrivial_steadyStateFlux_iff": {
+    "en": "The network has a nonzero nonnegative integer steady-state flux if and only if there is no real vector y for which every component of Sᵀ y is positive.",
+    "zh": "网络存在非零的、取非负整数值的稳态通量，当且仅当不存在使 Sᵀ y 各分量全为正的实向量 y。"
+  },
+  "ChemPaperLib.Foundations.ReactionBalancing.exists_pos_steadyStateFlux_iff": {
+    "en": "The network has an integer steady-state flux with all components positive if and only if there is no real vector y for which Sᵀ y is componentwise nonnegative with at least one positive component.",
+    "zh": "网络存在分量全为正的整数值稳态通量，当且仅当不存在使 Sᵀ y 各分量非负、且至少有一个分量为正的实向量 y。"
+  },
+  "ChemPaperLib.Biochemistry.FluxCone.efm_unique_up_to_pos_scale": {
+    "en": "w differs from e only by a positive scale factor: there is a > 0 with w = a·e.",
+    "zh": "w 与 e 只相差一个正的比例因子：存在 a > 0 使 w = a·e。"
+  },
+  "ChemPaperLib.Biochemistry.FluxCone.fluxCone_eq_efm_conic_span": {
+    "en": "The flux v is a finite nonnegative combination of elementary flux modes, each supported inside the support of v.",
+    "zh": "通量 v 可写成有限个基元通量模式的非负线性组合，且每个模式的支撑都包含在 v 的支撑之内。"
+  },
+  "ChemPaperLib.Thermodynamics.LiebYngvason.canonicalEntropy_affine_unique": {
+    "en": "There are a > 0 and a constant b such that f equals a times the canonical entropy plus b at every state x.",
+    "zh": "存在 a > 0 与常数 b，使 f 在每个状态 x 上都等于 a 倍的正则熵再加上 b。"
+  },
+  "ChemPaperLib.Thermodynamics.LiebYngvason.canonicalEntropy_affine_unique_scaled": {
+    "en": "There are a > 0 and a constant b such that for every positive scale t and every state x, t·f(x) = a·(t·canonical entropy of x) + t·b.",
+    "zh": "存在 a > 0 与常数 b，使对任意正标度 t 和任意状态 x，都有 t·f(x) = a·(t 倍的正则熵) + t·b。"
+  },
+  "ChemPaperLib.Thermodynamics.LegendreStability.isothermalCompressibility_localInverse": {
+    "en": "At volume v the pressure has derivative −F″ with respect to volume; the pressure function has a local inverse volume, the two are mutually inverse near the point, that inverse has derivative −1/F″ and this derivative is negative, and the isothermal compressibility equals −(1/v) times it and is positive.",
+    "zh": "在体积 v 处，压力对体积的导数等于自由能二阶导数的相反数 −F″；压力函数在此处有局部反函数 volume，二者互为反函数，该反函数对压力的导数为 −1/F″ 且为负，等温压缩率等于 −(1/v) 乘以这一导数，并且为正。"
+  },
+  "ChemPaperLib.ComputationalChemistry.MolecularDynamics.verletStep_eq_explicit": {
+    "en": "Letting q′ be the position obtained by updating the momentum by a half step and then drifting, one velocity Verlet step gives the new position qᵢ + h·pᵢ/mᵢ + (h²/2)·F(q)ᵢ/mᵢ and the new momentum pᵢ + (h/2)·(F(q)ᵢ + F(q′)ᵢ).",
+    "zh": "设 q′ 为动量先走半步、再作位置漂移后所得的位置，则速度 Verlet 一步给出的新位置为 qᵢ + h·pᵢ/mᵢ + (h²/2)·F(q)ᵢ/mᵢ，新动量为 pᵢ + (h/2)·(F(q)ᵢ + F(q′)ᵢ)。"
+  },
+  "ChemPaperLib.ComputationalChemistry.MolecularDynamics.verletStep_preserves_J": {
+    "en": "The phase-space Jacobian M of one velocity Verlet step satisfies Mᵀ J M = J, so the step is symplectic; this holds in particular for forces coming from a twice differentiable potential.",
+    "zh": "速度 Verlet 一步在相空间上的 Jacobi 矩阵 M 满足 Mᵀ J M = J，因而该步是辛的；对由二阶可微势能给出的保守力，这一点同样成立。"
+  },
+  "ChemPaperLib.ComputationalChemistry.MolecularDynamics.harmonicVerletStep_eq_verletStep": {
+    "en": "For the one-dimensional harmonic oscillator the specialized harmonic Verlet step agrees componentwise with the general Verlet step at constant mass m under the linear restoring force −k·x.",
+    "zh": "对一维谐振子，专用的谐振荡子 Verlet 步在常质量 m 与线性回复力 −k·x 下与一般 Verlet 步逐分量相同。"
+  },
+  "ChemPaperLib.ComputationalChemistry.MolecularDynamics.harmonicShadowEnergy_step": {
+    "en": "For a harmonic oscillator of positive mass, one Verlet step leaves the shadow energy unchanged: the shadow energy of the new state equals that of the old one.",
+    "zh": "对质量为正的谐振子，一步 Verlet 使影子能量保持不变：新状态的影子能量等于旧状态的影子能量。"
+  },
+  "ChemPaperLib.ComputationalChemistry.MolecularDynamics.harmonicShadowEnergy_conserved": {
+    "en": "The shadow energy of the harmonic oscillator is unchanged after any number n of Verlet steps.",
+    "zh": "谐振子的影子能量在任意 n 步 Verlet 迭代后都保持不变。"
+  },
+  "ChemPaperLib.ComputationalChemistry.MolecularDynamics.harmonicEnergy_error_bound_all_time": {
+    "en": "After n Verlet steps the true energy differs from its initial value by at most k·h²/(4m − k·h²) times the initial shadow energy.",
+    "zh": "经过 n 步 Verlet 迭代后，真实能量与初始能量之差的绝对值不超过 k·h²/(4m − k·h²) 倍的初始影子能量。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.BeerLambert.recoverConc_leftInvOLS_min_residual": {
+    "en": "Taking c* to be the concentration recovered by the left-inverse least-squares estimator, the squared residual splits orthogonally as the squared residual at c* plus the squared norm of the absorbance of c − c*.",
+    "zh": "设 c* 为用左逆最小二乘估计得到的浓度，则残差平方正交分解为：在 c 处的残差平方等于在 c* 处的残差平方再加上 c − c* 的吸光度范数的平方。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.BeerLambert.recoverConc_leftInvOLS_min_residual_eq_iff": {
+    "en": "The residual norm at c equals the minimum residual norm if and only if c is exactly the least-squares estimate c*.",
+    "zh": "在浓度 c 处的残差范数取到最小值，当且仅当 c 恰等于最小二乘估计 c*。"
+  },
+  "ChemPaperLib.Biochemistry.QSSA.qssa_error_bound_of_substrate_floor": {
+    "en": "Letting z be the deviation of the true concentration from the quasi-steady concentration and E(t) the exponential factor e^(−k₁(K_M + a)t), z(t) lies between −max(−z(0), 0)·E and the drift bound plus max(z(0) − drift bound, 0)·E, and |z(t)| ≤ |z(0)|·E plus the drift bound.",
+    "zh": "设 z 为实际浓度与准稳态浓度之差、E(t) 为指数因子 e^(−k₁(K_M + a)t)，则 z(t) 落在 −max(−z(0), 0)·E 与漂移界加上 max(z(0) − 漂移界, 0)·E 之间，并且 |z(t)| ≤ |z(0)|·E 加上漂移界。"
+  },
+  "ChemPaperLib.Electrochemistry.Marcus.log_crossFactor_denominator": {
+    "en": "Taking D to be four times the logarithm of the product of the two zero-driving-force Marcus rates divided by A₁₁A₂₂, D equals −2λ₁₂/k_BT and is therefore negative.",
+    "zh": "设 D 为 4 倍的对数，其内为两个零驱动力 Marcus 速率（参数分别为 A₁₁、λ₁₁ 与 A₂₂、λ₂₂）之积除以 A₁₁A₂₂，则 D = −2λ₁₂/k_BT，因而为负。"
+  },
+  "ChemPaperLib.ChemicalEngineering.Reactors.semenov_two_steady_of_lt": {
+    "en": "Below the critical parameter value the Semenov residual has exactly two positive-temperature zeros, lo in (0,1) and hi above 1: it vanishes there, is negative between them and positive outside the interval.",
+    "zh": "当参数小于临界值时，Semenov 残差在正温度上恰有两个零点 lo ∈ (0,1) 与 hi > 1：残差在这两点为零，在两者之间为负，在区间之外为正。"
+  },
+  "ChemPaperLib.SpectroscopyAndPhotochemistry.SelectionRules.decomp_gerade_ungerade": {
+    "en": "Every vector v decomposes uniquely as the sum of an even (g) part and an odd (u) part.",
+    "zh": "任意向量 v 都唯一地分解为一个偶（g）分量与一个奇（u）分量之和。"
+  },
+  "ChemPaperLib.SpectroscopyAndPhotochemistry.Photophysics.integral_dampedPhase": {
+    "en": "Integrating the damped phase factor over the positive half-line gives its reciprocal.",
+    "zh": "阻尼相位因子在正半轴上的积分等于自身的倒数。"
+  },
+  "ChemPaperLib.SpectroscopyAndPhotochemistry.Photophysics.blochSteadyState_unique": {
+    "en": "Given the relaxation times T1 and T2, the equilibrium magnetization M0, the drive strength ω1 and the detuning Δω, the Bloch equations have exactly one steady state, uniquely fixing all three of its components.",
+    "zh": "给定纵向与横向弛豫时间 T1、T2、热平衡磁化强度 M0、驱动强度 ω1 与失谐量 Δω，Bloch 方程恰有一个稳态，其三个分量因而被唯一确定。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.IsotopeAndStability.bwMass_int_min_le_floor_ceil": {
+    "en": "Letting z be the beta-stable proton number for mass number A and M the Bethe–Weizsäcker mass formula, both the floor and the ceiling of z are at most A, and among all n up to A the mass M(n) is never below the smaller of M at the floor and M at the ceiling of z.",
+    "zh": "设 z 为给定质量数 A 的 β 稳定核电荷数、M 为 Bethe–Weizsäcker 质量公式，则 z 的下取整与上取整都不超过 A；并且对任意不超过 A 的 n，质量 M(n) 都不小于 z 的下取整与上取整两点处质量中的较小者。"
+  },
+  "ChemPaperLib.Structure.MolecularGraph.C5_not_twoColorable": {
+    "en": "The five-membered cycle admits no two-coloring into Z/2, that is, no coloring in which adjacent vertices always receive different colors.",
+    "zh": "五元环不存在到 Z/2 的二着色，即不存在使每条边两端颜色都不同的着色。"
+  },
+  "ChemPaperLib.Structure.MolecularGraph.C6_twoColorable": {
+    "en": "The six-membered cycle admits a two-coloring into Z/2 in which adjacent vertices always receive different colors.",
+    "zh": "六元环存在到 Z/2 的二着色，使每条边两端的颜色都不同。"
+  },
+  "ChemPaperLib.QuantumChemistry.VariationalPrinciple.groundEnergy_attained": {
+    "en": "In the n-dimensional complex space there is a unit vector ψ whose Rayleigh quotient equals the ground-state energy, so the variational bound is attained.",
+    "zh": "在 n 维复空间中存在单位向量 ψ，其 Rayleigh 商恰等于基态能量，即变分下界可被某个归一化态取到。"
+  },
+  "ChemPaperLib.QuantumChemistry.VariationalPrinciple.hellmann_feynman": {
+    "en": "For every parameter value λ the derivative of the energy E at λ equals the real part of the inner product of the state γ(λ) with the perturbation applied to it.",
+    "zh": "对任意参数值 λ，能量 E 在 λ 处的导数等于状态 γ(λ) 与扰动算符作用于其上所得向量的内积的实部，即 Hellmann–Feynman 关系成立。"
+  },
+  "ChemPaperLib.QuantumChemistry.HohenbergKohnAndHuckel.hk_counterexample": {
+    "en": "On a two-site system with a symmetric diagonal density matrix, both the zero potential and the potential (0, 5) make the same state (1, 0) an eigenvector with zero eigenvalue, while the difference of the two potentials is not constant, so the external potential is not determined by the ground-state density.",
+    "zh": "在一个两格点系统上取对称的对角密度矩阵，零势与势 (0, 5) 都使同一个态 (1, 0) 成为零本征值的本征向量，而这两个势之差 (0, −5) 不是常数，因此外部势不能由基态密度唯一确定。"
+  },
+  "ChemPaperLib.QuantumChemistry.HohenbergKohnAndHuckel.twoSiteN1_ground_density": {
+    "en": "For the two-site one-electron model with site potentials ±Δ/2 there is a normalized ground state ψ whose squared components are the two given occupation numbers, ψ is an eigenvector of the Hamiltonian with eigenvalue −√(Δ² + 4t²)/2, and that eigenvalue minimizes the Rayleigh quotient over all normalized vectors.",
+    "zh": "两格点、格点势为 ±Δ/2 的单电子模型存在归一化基态 ψ，其两个分量的平方分别等于给定的两个占据数，ψ 是哈密顿量相应于本征值 −√(Δ² + 4t²)/2 的本征向量，并且该本征值是所有归一化向量上 Rayleigh 商的最小值。"
+  },
+  "ChemPaperLib.QuantumChemistry.HohenbergKohnAndHuckel.hueckel_cos_sum_zero": {
+    "en": "The cosines taken in N equally spaced directions around the circle sum to zero, that is, the sum of cos(2πk/N) over k from 0 to N − 1 vanishes.",
+    "zh": "圆周上等分的 N 个方向上的余弦之和为零，即从 0 到 N − 1 的 cos(2πk/N) 之和等于零。"
+  },
+  "ChemPaperLib.QuantumChemistry.HohenbergKohnAndHuckel.hueckel_trace": {
+    "en": "The N orbital energies of the cyclic Hückel model sum to Nα, that is, the trace of the Hückel matrix is Nα.",
+    "zh": "环状 Hückel 模型中 N 个轨道能量之和为 Nα，即 Hückel 矩阵的迹等于 Nα。"
+  },
+  "ChemPaperLib.QuantumChemistry.HohenbergKohnAndHuckel.hueckelEnergy_not_const": {
+    "en": "In the cyclic Hückel model with α = 0 the orbital energies are not all equal: some two indices k and l give different energies.",
+    "zh": "在 α = 0 的环状 Hückel 模型中，各轨道能量并不相同：存在两个序号 k、l 使相应的 Hückel 能量不相等。"
+  },
+  "ChemPaperLib.MaterialsAndSolidState.Crystallography.laue_phase": {
+    "en": "The componentwise product of a reciprocal lattice vector G with a real-space lattice vector R sums to an integer multiple of 2π.",
+    "zh": "倒格矢 G 与实空间格矢 R 的逐分量乘积之和是 2π 的整数倍。"
+  },
+  "ChemPaperLib.MaterialsAndSolidState.BandTheory.ssh_gap_global": {
+    "en": "The SSH gap at wave vector π/a equals 2|t₁ − t₂|, and it is never smaller than that value at any wave vector, so this is its minimum over the whole Brillouin zone.",
+    "zh": "SSH 链的能隙在波矢 π/a 处等于 2|t₁ − t₂|，且对任意波矢 k 都不小于该值，因而是整个布里渊区上的最小值。"
+  },
+  "ChemPaperLib.MaterialsAndSolidState.BandTheory.ssh_gap_opposite_sign": {
+    "en": "When the two hopping integrals have opposite signs the SSH gap at wave vector 0 equals 2||t₁| − |t₂||, and it is never smaller than that at any wave vector.",
+    "zh": "当两个跃迁积分的符号相反时，SSH 能隙在波矢 0 处等于 2||t₁| − |t₂||，且对任意波矢 k 都不小于该值。"
+  },
+  "Papers.NonIdealCRNT.nonIdeal_reduces_to_ideal_gac": {
+    "en": "There is a non-ideal complex-balanced point x* in the same positive compatibility class as the initial value x₀, and it is the only such point in that class; from x₀ a global forward solution exists, every forward solution stays positive for t ≥ 0 and converges to x*, and the solution is unique.",
+    "zh": "存在与初值 x₀ 处于同一正相容类的非理想复平衡点 x*，且它在该相容类中唯一；从 x₀ 出发存在全局前向解，所有前向解在 t ≥ 0 上都保持正性并收敛到 x*，并且解是唯一的。"
+  },
+  "Papers.NonIdealCRNT.nonIdealBalanced_witness_identity": {
+    "en": "On the exchange network with the 2×2 identity interaction matrix and all rates and concentrations equal to 1, the definition of non-ideal complex balance is met: the interaction matrix is nonzero and symmetric with a nonnegative quadratic form, the rates and the state are positive, every complex has activity exactly e, and the state is non-ideally complex balanced.",
+    "zh": "在交互矩阵取二阶单位阵、速率与浓度全为 1 的交换网络上，非理想复平衡的定义得到落实：交互矩阵非零且对称、其二次型非负，速率为正、状态为正，每个复合物的活度恰为 e，因此该状态是非理想复平衡的。"
+  },
+  "Papers.NonIdealCRNT.nonWR_posEquilibrium_not_persistent": {
+    "en": "There is a reaction network that is not weakly reversible yet has a positive equilibrium x*, and the global forward solution started from the positive value 1/2 compatible with x* stays positive for all time while its single component tends to 0.",
+    "zh": "存在一个不满足弱可逆性的反应网络，它有正平衡点 x*，而从与 x* 正相容的初值 1/2 出发的全局前向解始终保持为正，其唯一分量却随 t → ∞ 收敛到 0。"
+  },
+  "MoharExtensions.petersenRook_degree_sum": {
+    "en": "The 26 vertices of the Petersen rook graph have degrees summing to 126.",
+    "zh": "Petersen rook 图的 26 个顶点度数之和为 126。"
+  },
+  "MoharExtensions.conjecture64_disproved": {
+    "en": "For every real d with 63/13 ≤ d < 5 there is a finite simple graph on n vertices whose average degree is at most d while its median eigenvalue has absolute value greater than √(d − 1).",
+    "zh": "对任意满足 63/13 ≤ d < 5 的实数 d，都存在一个 n 个顶点的简单图，其平均度数不超过 d，而其中位特征值的绝对值大于 √(d − 1)。"
+  },
+  "MoharExtensions.connectedWitness_degree_sum": {
+    "en": "The 16 vertices of the connected witness graph have degrees summing to 78.",
+    "zh": "连通见证图的 16 个顶点度数之和为 78。"
+  },
+  "MoharExtensions.block_tail_le_of_one_vector": {
+    "en": "For the Hermitian block matrix built from a zero block, B, Bᵀ and C, the number of eigenvalues λᵢ of A exceeding t/s, plus one, is at most the size of W.",
+    "zh": "设 A 是由零块、B、Bᵀ 与 C 拼成的厄米分块矩阵，则 A 的特征值中大于 t/s 的个数加一，不超过 W 的元素个数。"
+  },
+  "MoharExtensions.median_abs_le_of_independent_part_vector": {
+    "en": "The predicate MedianAbsLe G t states that the absolute value of the median eigenvalue of G is at most t.",
+    "zh": "谓词 MedianAbsLe G t 表示图 G 中位特征值的绝对值不超过 t。"
+  },
+  "MoharExtensions.squareFree_regular_fourth_diag": {
+    "en": "At every vertex i the diagonal entry of the fourth power of the adjacency matrix equals 2d² − d.",
+    "zh": "对每个顶点 i，邻接矩阵四次方的对角元都等于 2d² − d。"
+  },
+  "MoharExtensions.degreeEight_moment_matching_tail_obstruction": {
+    "en": "There are ten nodes xᵢ in (−4, 4] with positive rational weights wᵢ whose moments up to order eight all match the prescribed values, only the last node sits at x = 4 with weight 1/78, and yet the total weight falling in the tail still exceeds 1/2.",
+    "zh": "存在 10 个位于 (−4, 4] 内的节点 xᵢ 及对应的正有理权重 wᵢ，使直到八阶为止的各阶矩都吻合给定值，只有最后一个节点取在 4 处、权重为 1/78，而落在尾部的权重之和仍超过 1/2。"
+  },
+  "ChemPaperLib.QuantumChemistry.SpinHalf.bloch_sphere_surjective": {
+    "en": "Every point of the Bloch sphere is the Bloch vector of some pure state: there is a normalized two-level state ψ whose Bloch vector is exactly that point.",
+    "zh": "Bloch 球上的每个点都是某个纯态的 Bloch 向量：存在归一化的二能级态 ψ，其 Bloch 向量恰为该点。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.SolubilityProductPrecipitation.separationCriterion_sufficient": {
+    "en": "There is an anion activity aX with Ksp₁/cRes ≤ aX < Ksp₂/cB, so the first precipitate is already allowed while the second is not.",
+    "zh": "存在这样的阴离子活度 aX：它不低于第一种沉淀所需的下限 Ksp₁/cRes，又低于第二种沉淀开始析出的上界 Ksp₂/cB。"
+  },
+  "ChemPaperLib.SpectroscopyAndPhotochemistry.RotationalSpectrum.lineIntensity_nat_max_of_local_peak": {
+    "en": "For every rotational quantum number m the line intensity is at most the intensity at J, so this line is a peak of the intensity envelope.",
+    "zh": "对任意转动量子数 m，谱线强度都不超过在 J 处的强度，因而该处是强度包络的峰。"
+  }
+}

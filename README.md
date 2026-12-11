@@ -55,16 +55,32 @@ one-line scope blurb and display names live in the maps at the top of
 
 | Path | Role |
 | --- | --- |
-| `build_catalog.py` | Extracts and normalises the catalog into `src/data/catalog.json` |
+| `build_catalog.py` | Extracts and normalises the catalog into `src/data/catalog.json` plus the on-demand chunks |
+| `translations/` | The site's own Chinese rendering of target titles, statements, boundaries, proved-catalog entries, conjectures, and one plain-language sentence per theorem |
 | `src/App.tsx` | Section order and the shared catalog filter state |
 | `src/sections/` | One component per page section |
 | `src/components/ui/` | Button, chip and input primitives |
 | `src/components/Rich.tsx` | Renders the four inline tags allowed in copy strings |
 | `src/lib/i18n.ts` | English and Chinese copy |
 | `src/lib/data.ts` | Typed access to the generated payload |
+| `src/lib/mathText.tsx` | Renders the catalog's ASCII mathematics as real sub/superscripts and Greek |
 | `src/styles.css` | Design tokens, layout, components (light and dark) |
 | `vite.config.ts` | Build config; `base` matches the GitHub Pages path |
 | `.github/workflows/deploy.yml` | Builds from the library's `main` and deploys to GitHub Pages |
+
+### What is shipped on demand
+
+Three things are too large to put in the main bundle, so Vite splits each into
+its own chunk, fetched the first time a reader needs it:
+
+| Chunk | Fetched when | Holds |
+| --- | --- | --- |
+| `statements.en.json` / `statements.zh.json` | a target row opens | the three key theorems and boundaries of every catalog target, per language |
+| `declaration-text.en.json` / `declaration-text.zh.json` | a proved entry opens | one plain-language sentence per theorem, per language |
+
+A reader therefore downloads one language, not both; the English file is pulled
+in Chinese only when the reader asks for the original.
+
 
 ## Deployment
 

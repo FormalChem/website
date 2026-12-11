@@ -1,0 +1,538 @@
+{
+ "ChemPaperLib.NuclearAndRadiochemistry.DecayChains.serialChain_total_conserved": {
+  "en": "For a serial decay chain, the sum of all nuclide amounts plus the accumulated stable product is the same at every time as it was initially.",
+  "zh": "对串联衰变链，各核素量之和加上累积的稳定产物，在任意时刻都等于初始时刻的数值。"
+ },
+ "ChemPaperLib.NuclearAndRadiochemistry.DecayChains.hasDerivAt_batemanN1": {
+  "en": "The Bateman amount of the first nuclide has time derivative equal to −λ₁ times itself, so it decays with rate constant λ₁.",
+  "zh": "链中第一个核素的 Bateman 量对时间的导数等于负的 λ₁ 乘其自身，即按速率常数 λ₁ 衰减。"
+ },
+ "ChemPaperLib.NuclearAndRadiochemistry.DecayChains.hasDerivAt_batemanN2": {
+  "en": "The daughter's Bateman amount changes at the rate λ₁N₁ supplied by its parent, minus its own decay λ₂N₂.",
+  "zh": "子体的 Bateman 量随时间的变化率等于母体供给率 λ₁N₁ 减去自身衰变率 λ₂N₂。"
+ },
+ "ChemPaperLib.NuclearAndRadiochemistry.DecayChains.bateman_total_conserved": {
+  "en": "In a three-member chain with unequal decay constants, the first three nuclide amounts always add up to their initial total.",
+  "zh": "衰变常数不相等时，三代衰变链中前三个核素的量之和恒等于初始总量。"
+ },
+ "ChemPaperLib.NuclearAndRadiochemistry.DecayChains.hasDerivAt_batemanN3": {
+  "en": "The third member's Bateman amount grows at exactly the rate at which the second nuclide decays, λ₂N₂.",
+  "zh": "第三个核素的 Bateman 量恰以第二级衰变通量 λ₂N₂ 的速率增长。"
+ },
+ "ChemPaperLib.NuclearAndRadiochemistry.DecayChains.hasDerivAt_resonantN2": {
+  "en": "When parent and daughter share the same decay constant λ, the daughter's amount changes at λN₁ − λN₂.",
+  "zh": "母体与子体衰变常数同为 λ 时，子体量的变化率为 λN₁ − λN₂。"
+ },
+ "ChemPaperLib.NuclearAndRadiochemistry.DecayChains.batemanN3Res_zero": {
+  "en": "In the equal-rate case the accumulated third-member amount starts at the initial value N₃₀.",
+  "zh": "速率相等情形下，第三个核素的累积量在初始时刻取 N₃₀。"
+ },
+ "ChemPaperLib.NuclearAndRadiochemistry.DecayChains.hasDerivAt_batemanN3Res": {
+  "en": "In the equal-rate case the accumulated third-member amount grows at λ times the daughter amount.",
+  "zh": "速率相等情形下，第三个核素的累积量以 λ 乘子体量的速率增长。"
+ },
+ "ChemPaperLib.NuclearAndRadiochemistry.DecayChains.resonant_total_conserved": {
+  "en": "With a single decay constant throughout, the first, second and accumulated third amounts still sum to their initial total.",
+  "zh": "各代衰变常数相等时，第一、第二级与累积的第三级核素之和仍等于初始总量。"
+ },
+ "ChemPaperLib.NuclearAndRadiochemistry.DecayChains.bateman_initial": {
+  "en": "Each of the three Bateman amounts starts at its own initial value at time zero.",
+  "zh": "三个 Bateman 量在初始时刻分别取各自的初始值。"
+ },
+ "ChemPaperLib.NuclearAndRadiochemistry.DecayChains.resonantN2_zero": {
+  "en": "In the equal-rate case the daughter's amount equals its initial value N₂₀ at time zero.",
+  "zh": "速率相等情形下，子体量在初始时刻等于其初始值 N₂₀。"
+ },
+ "ChemPaperLib.NuclearAndRadiochemistry.DecayChains.bateman_nonneg": {
+  "en": "With non-negative initial amounts, all three Bateman amounts stay non-negative at every non-negative time.",
+  "zh": "初始量非负时，三个 Bateman 量在一切非负时刻都非负。"
+ },
+ "ChemPaperLib.NuclearAndRadiochemistry.DecayChains.resonant_nonneg": {
+  "en": "In the equal-rate case, non-negative initial amounts keep all three nuclide amounts non-negative at every non-negative time.",
+  "zh": "速率相等情形下，初始量非负则三个核素的量在一切非负时刻都非负。"
+ },
+ "ChemPaperLib.NuclearAndRadiochemistry.DecayChains.daughterPeakTime_pos": {
+  "en": "When the daughter starts empty and the two decay constants differ, the time at which the daughter amount peaks is positive.",
+  "zh": "子体初始量为零且两个衰变常数不相等时，子体量达到峰值的时间为正。"
+ },
+ "ChemPaperLib.NuclearAndRadiochemistry.DecayChains.daughterPeak_time_iff": {
+  "en": "With the daughter starting empty, its amount has vanishing time derivative exactly at the single peak time.",
+  "zh": "子体初始量为零时，其量对时间的导数恰在唯一的那个峰值时刻为零。"
+ },
+ "ChemPaperLib.NuclearAndRadiochemistry.DecayChains.daughterPeak_mono": {
+  "en": "Before the peak time the daughter amount increases strictly with time.",
+  "zh": "在峰值时刻之前，子体量随时间严格增加。"
+ },
+ "ChemPaperLib.NuclearAndRadiochemistry.DecayChains.daughterPeak_antitone": {
+  "en": "After the peak time the daughter amount decreases strictly with time.",
+  "zh": "在峰值时刻之后，子体量随时间严格减少。"
+ },
+ "ChemPaperLib.NuclearAndRadiochemistry.DecayChains.resonantPeakTime": {
+  "en": "In the equal-rate case the daughter amount has its only stationary point at t = 1/λ, and that point is a strict maximum.",
+  "zh": "速率相等情形下，子体量只在 t = 1/λ 处有驻点，且该处为严格最大值。"
+ },
+ "ChemPaperLib.NuclearAndRadiochemistry.DecayChains.tendsto_transient_equilibrium": {
+  "en": "When the parent decays more slowly than the daughter, the ratio of daughter to parent amount tends to a/(b − a) as time grows.",
+  "zh": "母体衰变慢于子体时，子体量与母体量之比随时间趋于 a/(b − a)。"
+ },
+ "ChemPaperLib.NuclearAndRadiochemistry.DecayChains.tendsto_activity_ratio": {
+  "en": "In the same regime the ratio of daughter activity to parent activity tends to b/(b − a).",
+  "zh": "同样条件下，子体活度与母体活度之比趋于 b/(b − a)。"
+ },
+ "ChemPaperLib.NuclearAndRadiochemistry.DecayChains.activityRatio_eq_of_rates": {
+  "en": "For decay constants with a < b, the activity ratio b/(b − a) equals 1/(1 − a/b).",
+  "zh": "当衰变常数满足 a < b 时，活度比 b/(b − a) 等于 1/(1 − a/b)。"
+ },
+ "ChemPaperLib.NuclearAndRadiochemistry.DecayChains.activityRatio_tendsto_one": {
+  "en": "As the rate ratio r tends to zero from above, 1/(1 − r) tends to one.",
+  "zh": "当速率比 r 从正方向趋于零时，1/(1 − r) 趋于 1。"
+ },
+ "ChemPaperLib.NuclearAndRadiochemistry.DecayChains.activityRatio_diverges_of_gt": {
+  "en": "When the parent decays faster than the daughter, both the amount ratio and the activity ratio grow without bound as time goes on.",
+  "zh": "母体衰变快于子体时，量比与活度比都随时间无限增大。"
+ },
+ "ChemPaperLib.SpectroscopyAndPhotochemistry.Photophysics.phi_total": {
+  "en": "The radiative, internal-conversion, intersystem-crossing and quenching quantum yields add up to one.",
+  "zh": "辐射、内转换、系间窜越与猝灭四种量子产率之和为 1。"
+ },
+ "ChemPaperLib.SpectroscopyAndPhotochemistry.Photophysics.phi_mem_Icc": {
+  "en": "Each of the four quantum yields lies between zero and one.",
+  "zh": "四种量子产率各自位于 0 与 1 之间。"
+ },
+ "ChemPaperLib.SpectroscopyAndPhotochemistry.Photophysics.phi_radiative_le_one": {
+  "en": "The three non-quenching quantum yields sum to at most one, and reach exactly one precisely when the quenching product k_q·Q vanishes.",
+  "zh": "非猝灭的三种量子产率之和不超过 1，且恰在猝灭乘积 k_q·Q 为零时等于 1。"
+ },
+ "ChemPaperLib.SpectroscopyAndPhotochemistry.Photophysics.sternVolmer_intensity": {
+  "en": "The ratio of the unquenched to the quenched radiative quantum yield equals 1 + K_SV·Q.",
+  "zh": "无猝灭与有猝灭时辐射量子产率之比等于 1 + K_SV·Q。"
+ },
+ "ChemPaperLib.SpectroscopyAndPhotochemistry.Photophysics.sternVolmer_lifetime": {
+  "en": "The ratio of the unquenched to the quenched excited-state lifetime equals the same factor 1 + K_SV·Q.",
+  "zh": "无猝灭与有猝灭时激发态寿命之比等于同一因子 1 + K_SV·Q。"
+ },
+ "ChemPaperLib.SpectroscopyAndPhotochemistry.Photophysics.integral_dampedPhase": {
+  "en": "The integral over positive times of the damped phase exponential equals the reciprocal of the complex decay rate 1/T₂ + i(ω − ω₀).",
+  "zh": "阻尼相位指数在正半轴上的积分等于复衰变率 1/T₂ + i(ω − ω₀) 的倒数。"
+ },
+ "ChemPaperLib.SpectroscopyAndPhotochemistry.Photophysics.lorenzAbs_eq_re": {
+  "en": "The Lorentzian absorption profile is the real part of the reciprocal of that complex decay rate.",
+  "zh": "洛伦兹吸收线型是该复衰变率倒数的实部。"
+ },
+ "ChemPaperLib.SpectroscopyAndPhotochemistry.Photophysics.lorenzDisp_eq_im": {
+  "en": "The Lorentzian dispersion profile is the imaginary part of that same reciprocal.",
+  "zh": "洛伦兹色散线型是同一倒数的虚部。"
+ },
+ "ChemPaperLib.SpectroscopyAndPhotochemistry.Photophysics.lorenzAbs_pos": {
+  "en": "The Lorentzian absorption profile is strictly positive at every frequency.",
+  "zh": "洛伦兹吸收线型在任意频率处都严格为正。"
+ },
+ "ChemPaperLib.SpectroscopyAndPhotochemistry.Photophysics.lorenzAbs_max": {
+  "en": "The absorption profile never exceeds T₂, and reaches exactly T₂ only at resonance ω = ω₀.",
+  "zh": "吸收线型不超过 T₂，且仅在共振 ω = ω₀ 处取到 T₂。"
+ },
+ "ChemPaperLib.SpectroscopyAndPhotochemistry.Photophysics.lorenzAbs_half_max_iff": {
+  "en": "The profile drops to half its peak height exactly when the detuning magnitude equals 1/T₂.",
+  "zh": "线型降至峰值一半，当且仅当失谐量的绝对值为 1/T₂。"
+ },
+ "ChemPaperLib.SpectroscopyAndPhotochemistry.Photophysics.lorenzAbs_fwhm": {
+  "en": "The frequencies ω₀ ± 1/T₂ both sit at half maximum, and their separation is 2/T₂.",
+  "zh": "频率 ω₀ ± 1/T₂ 都处于半高处，二者间隔为 2/T₂。"
+ },
+ "ChemPaperLib.SpectroscopyAndPhotochemistry.Photophysics.blochV_denom_pos": {
+  "en": "The Bloch denominator 1 + (Δω·T₂)² + ω₁²·T₁·T₂ is strictly positive.",
+  "zh": "Bloch 分母 1 + (Δω·T₂)² + ω₁²·T₁·T₂ 严格为正。"
+ },
+ "ChemPaperLib.SpectroscopyAndPhotochemistry.Photophysics.blochV_pos": {
+  "en": "With positive relaxation times, positive equilibrium polarization and positive drive, the steady-state Bloch absorption is positive.",
+  "zh": "弛豫时间、平衡极化与驱动均取正值时，稳态 Bloch 吸收为正。"
+ },
+ "ChemPaperLib.SpectroscopyAndPhotochemistry.Photophysics.blochSteadyState_exists": {
+  "en": "For positive T₁ and T₂ the Bloch equations admit the steady state (ΔωT₂v, v, M₀ − T₁ω₁v), where v is the steady absorption.",
+  "zh": "T₁、T₂ 为正时，Bloch 方程存在稳态解，三个分量依次为 ΔωT₂v、v 与 M₀ − T₁ω₁v，其中 v 为稳态吸收。"
+ },
+ "ChemPaperLib.SpectroscopyAndPhotochemistry.Photophysics.blochSteadyState_v_eq": {
+  "en": "Any steady state of the Bloch equations has its absorption component equal to the steady absorption value.",
+  "zh": "Bloch 方程的任何稳态解，其吸收分量都等于该稳态吸收值。"
+ },
+ "ChemPaperLib.SpectroscopyAndPhotochemistry.Photophysics.blochSteadyState_unique": {
+  "en": "For positive T₁ and T₂ the Bloch steady state exists and is unique.",
+  "zh": "T₁、T₂ 为正时，Bloch 稳态解存在且唯一。"
+ },
+ "ChemPaperLib.SpectroscopyAndPhotochemistry.Photophysics.blochV_saturated_fwhm": {
+  "en": "The saturated linewidth is (2/T₂)√(1 + ω₁²T₁T₂), and the signal falls to half its zero-detuning value exactly at detuning √(1 + ω₁²T₁T₂)/T₂.",
+  "zh": "饱和线宽为 (2/T₂)√(1 + ω₁²T₁T₂)，信号降至零失谐值一半时，失谐量恰为 √(1 + ω₁²T₁T₂)/T₂。"
+ },
+ "ChemPaperLib.SpectroscopyAndPhotochemistry.Photophysics.tendsto_blochV_weak_punctured": {
+  "en": "As the drive tends to zero from either side, the drive-normalised Bloch signal tends to the Lorentzian absorption profile.",
+  "zh": "驱动从任意一侧趋于零时，按驱动归一化的 Bloch 信号趋于洛伦兹吸收线型。"
+ },
+ "ChemPaperLib.SpectroscopyAndPhotochemistry.Photophysics.tendsto_blochV_weak": {
+  "en": "As the drive tends to zero from above, the drive-normalised Bloch signal tends to the Lorentzian absorption profile.",
+  "zh": "驱动从正方向趋于零时，按驱动归一化的 Bloch 信号趋于洛伦兹吸收线型。"
+ },
+ "ChemPaperLib.SpectroscopyAndPhotochemistry.Photophysics.tendsto_fwhmSat_weak": {
+  "en": "As the drive tends to zero, the saturated linewidth tends to the unsaturated value 2/T₂.",
+  "zh": "驱动趋于零时，饱和线宽趋于未饱和值 2/T₂。"
+ },
+ "ChemPaperLib.Foundations.Units.concentration_add_volume": {
+  "en": "The dimension of concentration plus that of volume is the dimension of amount.",
+  "zh": "浓度的量纲加上体积的量纲，等于物质的量的量纲。"
+ },
+ "ChemPaperLib.Foundations.Units.reactionRate_add_time": {
+  "en": "The dimension of reaction rate plus that of time is the dimension of concentration.",
+  "zh": "反应速率的量纲加上时间的量纲，等于浓度的量纲。"
+ },
+ "ChemPaperLib.Foundations.Units.electricPotential_add_charge": {
+  "en": "The dimension of electric potential plus that of charge, current times time, equals that of molar energy plus amount.",
+  "zh": "电势的量纲加上电荷（电流乘时间）的量纲，等于摩尔能量的量纲加上物质的量的量纲。"
+ },
+ "ChemPaperLib.Foundations.Units.avogadroConstant_pos": {
+  "en": "The Avogadro constant is positive.",
+  "zh": "阿伏伽德罗常数为正。"
+ },
+ "ChemPaperLib.Foundations.Units.boltzmannConstant_pos": {
+  "en": "The Boltzmann constant is positive.",
+  "zh": "玻尔兹曼常数为正。"
+ },
+ "ChemPaperLib.Foundations.Units.elementaryCharge_pos": {
+  "en": "The elementary charge is positive.",
+  "zh": "元电荷为正。"
+ },
+ "ChemPaperLib.Foundations.Units.planckConstant_pos": {
+  "en": "The Planck constant is positive.",
+  "zh": "普朗克常数为正。"
+ },
+ "ChemPaperLib.Foundations.Units.gasConstant_pos": {
+  "en": "The molar gas constant is positive.",
+  "zh": "摩尔气体常数为正。"
+ },
+ "ChemPaperLib.Foundations.Units.faradayConstant_pos": {
+  "en": "The Faraday constant is positive.",
+  "zh": "法拉第常数为正。"
+ },
+ "ChemPaperLib.Foundations.Units.gasConstant_value_eq": {
+  "en": "The gas constant equals the Avogadro constant times the Boltzmann constant.",
+  "zh": "气体常数等于阿伏伽德罗常数与玻尔兹曼常数之积。"
+ },
+ "ChemPaperLib.Foundations.Units.faradayConstant_value_eq": {
+  "en": "The Faraday constant equals the Avogadro constant times the elementary charge.",
+  "zh": "法拉第常数等于阿伏伽德罗常数与元电荷之积。"
+ },
+ "ChemPaperLib.Foundations.Units.Quantity.add_value": {
+  "en": "The numerical value of a sum of two quantities is the sum of their numerical values.",
+  "zh": "两个量之和的数值等于二者数值之和。"
+ },
+ "ChemPaperLib.Foundations.Units.Quantity.sub_value": {
+  "en": "The numerical value of a difference of two quantities is the difference of their numerical values.",
+  "zh": "两个量之差的数值等于二者数值之差。"
+ },
+ "ChemPaperLib.Foundations.Units.Quantity.mul_value": {
+  "en": "The numerical value of a product of two quantities is the product of their numerical values.",
+  "zh": "两个量之积的数值等于二者数值之积。"
+ },
+ "ChemPaperLib.Foundations.Units.Quantity.div_value": {
+  "en": "The numerical value of a quotient of two quantities is the quotient of their numerical values.",
+  "zh": "两个量之商的数值等于二者数值之商。"
+ },
+ "ChemPaperLib.Foundations.Units.Quantity.add_sub_cancel": {
+  "en": "Adding a quantity and then subtracting the same one returns the original quantity.",
+  "zh": "一个量加上某个量再减去同一个量，回到原值。"
+ },
+ "ChemPaperLib.Thermodynamics.IdealSolutionMixing.moleFraction_pos": {
+  "en": "Every component present in positive amount has a strictly positive mole fraction.",
+  "zh": "各组分的摩尔分数都严格为正。"
+ },
+ "ChemPaperLib.Thermodynamics.IdealSolutionMixing.sum_moleFraction_eq_one": {
+  "en": "The mole fractions of all components sum to one.",
+  "zh": "所有组分的摩尔分数之和为 1。"
+ },
+ "ChemPaperLib.Thermodynamics.IdealSolutionMixing.moleFraction_le_one": {
+  "en": "No mole fraction exceeds one.",
+  "zh": "任一摩尔分数都不超过 1。"
+ },
+ "ChemPaperLib.Thermodynamics.IdealSolutionMixing.gibbsMixing_eq_RT_mul_sum_log": {
+  "en": "The ideal mixing Gibbs energy equals R·T times the sum of Nᵢ ln Nᵢ minus the total amount times its logarithm.",
+  "zh": "理想混合吉布斯能等于 R·T 乘以「各组分 Nᵢ ln Nᵢ 之和减去总量乘其对数」。"
+ },
+ "ChemPaperLib.Thermodynamics.IdealSolutionMixing.gibbsMixing_nonpos": {
+  "en": "The ideal mixing Gibbs energy is never positive.",
+  "zh": "理想混合吉布斯能不为正。"
+ },
+ "ChemPaperLib.Thermodynamics.IdealSolutionMixing.gibbsMixing_neg_of_two_components": {
+  "en": "With at least two distinct components present, the mixing Gibbs energy is strictly negative.",
+  "zh": "存在两个及以上不同组分时，混合吉布斯能严格为负。"
+ },
+ "ChemPaperLib.Thermodynamics.IdealSolutionMixing.gibbsMixing_eq_zero_iff": {
+  "en": "The mixing Gibbs energy vanishes exactly when there is only a single component.",
+  "zh": "混合吉布斯能为零，当且仅当体系只有一个组分。"
+ },
+ "ChemPaperLib.Thermodynamics.IdealSolutionMixing.entropyMixing_eq_neg_gibbs_div_T": {
+  "en": "The mixing entropy equals minus the mixing Gibbs energy divided by T.",
+  "zh": "混合熵等于负的混合吉布斯能除以 T。"
+ },
+ "ChemPaperLib.Thermodynamics.IdealSolutionMixing.entropyMixing_pos": {
+  "en": "The ideal mixing entropy is strictly positive.",
+  "zh": "理想混合熵严格为正。"
+ },
+ "ChemPaperLib.Thermodynamics.IdealSolutionMixing.entropyMixing_extensive": {
+  "en": "Scaling every component amount by c scales the mixing entropy by the same factor c.",
+  "zh": "把各组分物质的量同乘 c，混合熵也乘同一因子 c。"
+ },
+ "ChemPaperLib.Thermodynamics.IdealSolutionMixing.raoultPressure_pos": {
+  "en": "Each component's Raoult partial pressure is strictly positive.",
+  "zh": "各组分的拉乌尔分压严格为正。"
+ },
+ "ChemPaperLib.Thermodynamics.IdealSolutionMixing.raoultPressure_lt_pure": {
+  "en": "Each component's partial pressure is lower than its pure-component vapour pressure.",
+  "zh": "各组分的分压低于其纯物质的蒸气压。"
+ },
+ "ChemPaperLib.Thermodynamics.IdealSolutionMixing.totalPressure_eq_sum_mul_div": {
+  "en": "The total vapour pressure equals the amount-weighted average of the pure-component vapour pressures.",
+  "zh": "总蒸气压等于各纯组分蒸气压以物质的量加权平均的结果。"
+ },
+ "ChemPaperLib.Thermodynamics.IdealSolutionMixing.totalPressure_between_extremes": {
+  "en": "The total pressure lies between the smallest and the largest pure-component vapour pressure.",
+  "zh": "总蒸气压位于各纯组分蒸气压的最小值与最大值之间。"
+ },
+ "ChemPaperLib.Thermodynamics.IdealSolutionMixing.moleFraction_strictMono_in_component": {
+  "en": "Increasing one component's amount strictly increases that component's mole fraction.",
+  "zh": "增加某一组分的量，该组分的摩尔分数随之严格增大。"
+ },
+ "ChemPaperLib.ChemicalEngineering.HeatExchangerLMTD.logMean_mul_log_sub": {
+  "en": "The logarithmic mean of two temperatures, multiplied by the difference of their logarithms, equals the difference of the temperatures.",
+  "zh": "两个温度的对数平均乘以二者对数之差，等于这两个温度之差。"
+ },
+ "ChemPaperLib.ChemicalEngineering.HeatExchangerLMTD.logMean_continuous_extension": {
+  "en": "As the second temperature tends to the first, the logarithmic mean tends to that common temperature.",
+  "zh": "第二个温度趋于第一个温度时，对数平均趋于二者共同的值。"
+ },
+ "ChemPaperLib.ChemicalEngineering.HeatExchangerLMTD.logMean_continuousOn": {
+  "en": "The logarithmic mean is continuous on the positive quadrant of temperature pairs.",
+  "zh": "对数平均在正温度构成的象限上连续。"
+ },
+ "ChemPaperLib.ChemicalEngineering.HeatExchangerLMTD.logMean_pos": {
+  "en": "The logarithmic mean of two positive temperatures is positive.",
+  "zh": "两个正温度的对数平均为正。"
+ },
+ "ChemPaperLib.ChemicalEngineering.HeatExchangerLMTD.logMean_symm": {
+  "en": "The logarithmic mean is symmetric in its two temperatures.",
+  "zh": "对数平均对两个温度对称。"
+ },
+ "ChemPaperLib.ChemicalEngineering.HeatExchangerLMTD.geom_le_logMean": {
+  "en": "The logarithmic mean of two positive temperatures is at least their geometric mean.",
+  "zh": "两个正温度的对数平均不小于其几何平均。"
+ },
+ "ChemPaperLib.ChemicalEngineering.HeatExchangerLMTD.logMean_le_arith": {
+  "en": "The logarithmic mean of two positive temperatures is at most their arithmetic mean.",
+  "zh": "两个正温度的对数平均不大于其算术平均。"
+ },
+ "ChemPaperLib.ChemicalEngineering.HeatExchangerLMTD.logMean_strict_between": {
+  "en": "For distinct temperatures the logarithmic mean lies strictly between the geometric and the arithmetic mean.",
+  "zh": "两个温度不相等时，对数平均严格介于几何平均与算术平均之间。"
+ },
+ "ChemPaperLib.ChemicalEngineering.HeatExchangerLMTD.geom_eq_logMean_iff": {
+  "en": "The logarithmic mean equals the geometric mean exactly when the two temperatures coincide.",
+  "zh": "对数平均等于几何平均，当且仅当两个温度相等。"
+ },
+ "ChemPaperLib.ChemicalEngineering.HeatExchangerLMTD.logMean_eq_arith_iff": {
+  "en": "The logarithmic mean equals the arithmetic mean exactly when the two temperatures coincide.",
+  "zh": "对数平均等于算术平均，当且仅当两个温度相等。"
+ },
+ "ChemPaperLib.ChemicalEngineering.HeatExchangerLMTD.logMean_strictMono_in_y": {
+  "en": "The logarithmic mean increases strictly with its second temperature.",
+  "zh": "对数平均对第二个温度严格递增。"
+ },
+ "ChemPaperLib.ChemicalEngineering.HeatExchangerLMTD.logMean_hasDerivAt": {
+  "en": "The logarithmic mean, as a function of y, has derivative ((x − y)/y − (ln x − ln y))/(ln x − ln y)².",
+  "zh": "对数平均作为 y 的函数，其导数为 ((x − y)/y − (ln x − ln y))/(ln x − ln y)²。"
+ },
+ "ChemPaperLib.ChemicalEngineering.HeatExchangerLMTD.requiredArea_factors": {
+  "en": "The required exchanger area times the overall coefficient times the logarithmic mean equals the heat duty Q.",
+  "zh": "所需传热面积乘以总传热系数再乘以对数平均温差，等于热负荷 Q。"
+ },
+ "ChemPaperLib.ChemicalEngineering.HeatExchangerLMTD.requiredArea_strictAntiOn_U": {
+  "en": "The required area decreases strictly as the overall heat-transfer coefficient increases.",
+  "zh": "所需面积随总传热系数的增大而严格减小。"
+ },
+ "ChemPaperLib.ChemicalEngineering.HeatExchangerLMTD.requiredArea_strictAntiOn_logMean": {
+  "en": "At fixed duty and coefficient, the required area Q/(U·L) decreases strictly as the mean temperature difference L increases.",
+  "zh": "热负荷与总传热系数固定时，所需面积 Q/(U·L) 随平均温差 L 的增大而严格减小。"
+ },
+ "ChemPaperLib.EnvironmentalAndGeochemistry.IsotopeMixing.delta_affine": {
+  "en": "The δ value of a mixture is the fraction-weighted mean of the two endmember δ values.",
+  "zh": "混合样品的 δ 值是两端元 δ 值按混合份额的加权平均。"
+ },
+ "ChemPaperLib.EnvironmentalAndGeochemistry.IsotopeMixing.delta_affine_decomposition": {
+  "en": "A δ value equals one thousand times the ratio to the standard, minus one thousand.",
+  "zh": "δ 值等于样品与标准比值之商的一千倍再减去一千。"
+ },
+ "ChemPaperLib.EnvironmentalAndGeochemistry.IsotopeMixing.delta_zero": {
+  "en": "The standard reference has δ value zero against itself.",
+  "zh": "标准参照物对自身的 δ 值为零。"
+ },
+ "ChemPaperLib.EnvironmentalAndGeochemistry.IsotopeMixing.delta_strictMono": {
+  "en": "The δ value increases strictly with the isotope ratio.",
+  "zh": "δ 值随同位素比值严格递增。"
+ },
+ "ChemPaperLib.EnvironmentalAndGeochemistry.IsotopeMixing.mix_zero": {
+  "en": "A mixture with fraction zero reduces to the second endmember.",
+  "zh": "混合份额为零时，混合物退化为第二个端元。"
+ },
+ "ChemPaperLib.EnvironmentalAndGeochemistry.IsotopeMixing.mix_one": {
+  "en": "A mixture with fraction one reduces to the first endmember.",
+  "zh": "混合份额为 1 时，混合物退化为第一个端元。"
+ },
+ "ChemPaperLib.EnvironmentalAndGeochemistry.IsotopeMixing.mix_pos": {
+  "en": "A mixture of two positive endmember values with a fraction between zero and one is positive.",
+  "zh": "两个正端元值按介于 0 与 1 之间的份额混合，结果仍为正。"
+ },
+ "ChemPaperLib.EnvironmentalAndGeochemistry.IsotopeMixing.mixtureAmounts_mem_compatClass": {
+  "en": "The mixture's species amounts differ from the heavy endmember's amounts by a stoichiometric combination of the two mixing reactions.",
+  "zh": "混合物各物种的量与重端元的量之差，是两条混合反应的化学计量组合。"
+ },
+ "ChemPaperLib.EnvironmentalAndGeochemistry.IsotopeMixing.total_amount_conserved": {
+  "en": "The light and heavy isotope amounts after mixing add up to the summed endmember totals.",
+  "zh": "混合后轻、重同位素的量之和等于两端元对应总量之和。"
+ },
+ "ChemPaperLib.EnvironmentalAndGeochemistry.IsotopeMixing.mixture_ratio_eq_mix": {
+  "en": "The mixture's isotope ratio is the effective-fraction mix of the two endmember ratios.",
+  "zh": "混合物的同位素比等于两端元同位素比按有效份额的混合。"
+ },
+ "ChemPaperLib.EnvironmentalAndGeochemistry.IsotopeMixing.effectiveFraction_eq_q": {
+  "en": "When the two endmembers carry equal light-isotope amounts, the effective fraction reduces to the nominal fraction q.",
+  "zh": "两端元轻同位素量相等时，有效份额退化为名义份额 q。"
+ },
+ "ChemPaperLib.EnvironmentalAndGeochemistry.IsotopeMixing.effectiveFraction_sub": {
+  "en": "The effective fraction differs from q by q(1 − q)(L_A − L_B) divided by the mixed light-isotope total.",
+  "zh": "有效份额与 q 的差，等于 q(1 − q)(L_A − L_B) 除以混合后的轻同位素总量。"
+ },
+ "ChemPaperLib.EnvironmentalAndGeochemistry.IsotopeMixing.delta_mixture_exact": {
+  "en": "The δ value of the mixture is the effective-fraction mix of the two endmember δ values.",
+  "zh": "混合物的 δ 值等于两端元 δ 值按有效份额的混合。"
+ },
+ "ChemPaperLib.EnvironmentalAndGeochemistry.IsotopeMixing.two_isotope_collinear": {
+  "en": "For two isotope systems the mixing relations are collinear, so the δ shifts of each mixture relative to its heavy endmember are proportional across the two systems.",
+  "zh": "对两个同位素体系，混合关系共线，即各混合样相对其重端元的 δ 偏移在两个体系间成比例。"
+ },
+ "ChemPaperLib.EnvironmentalAndGeochemistry.IsotopeMixing.fraction_from_delta": {
+  "en": "The endmember fraction equals the mixture's δ shift from the second endmember divided by the full endmember δ difference.",
+  "zh": "端元份额等于混合物相对第二端元的 δ 偏移，除以两端元的 δ 差值。"
+ },
+ "ChemPaperLib.Structure.Stereochemistry.orient_perm": {
+  "en": "Permuting the four substituents multiplies the oriented volume by the sign of the permutation.",
+  "zh": "对四个取代基作置换，定向体积乘以该置换的符号。"
+ },
+ "ChemPaperLib.Structure.Stereochemistry.orient_eq_diffDet": {
+  "en": "The orientation determinant equals the difference determinant built from the four position vectors.",
+  "zh": "定向行列式等于由四个位置向量构成的差分行列式。"
+ },
+ "ChemPaperLib.Structure.Stereochemistry.orient_reflection": {
+  "en": "Applying a linear reflection of determinant −1 reverses the sign of the oriented volume.",
+  "zh": "以行列式为 −1 的矩阵作镜像变换，定向体积反号。"
+ },
+ "ChemPaperLib.Structure.Stereochemistry.orient_perm_iff_even": {
+  "en": "For a non-degenerate tetrahedron, a permutation leaves the sign of the oriented volume unchanged exactly when it is even.",
+  "zh": "对非退化四面体，置换不改变定向体积的符号，当且仅当该置换为偶置换。"
+ },
+ "ChemPaperLib.Structure.Stereochemistry.chiralSign_wellDefined": {
+  "en": "For a non-degenerate tetrahedron, a permutation preserves the handedness sign exactly when it is even.",
+  "zh": "对非退化四面体，置换保持手性符号不变，当且仅当该置换为偶置换。"
+ },
+ "ChemPaperLib.Structure.Stereochemistry.achiral_even_is_planar": {
+  "en": "If a tetrahedron is carried onto itself by a reflection of determinant −1 through an even permutation of its vertices, the four points are coplanar and the oriented volume vanishes.",
+  "zh": "若行列式为 −1 的镜像操作经顶点上的偶置换把四面体映到自身，则四点共面，定向体积为零。"
+ },
+ "ChemPaperLib.Structure.Stereochemistry.meso_example": {
+  "en": "There exist four points of non-zero oriented volume, an odd permutation of them, and a reflection of determinant −1 mapping each point to its permuted image.",
+  "zh": "存在四点构成的非退化构型、其顶点上的一个奇置换，以及一个行列式为 −1 的镜像矩阵，使镜像把每一点送到置换后的位置。"
+ },
+ "ChemPaperLib.Structure.Stereochemistry.orient_eq_zero_of_affine_dependent": {
+  "en": "If the four points admit a non-trivial affine dependence with coefficients summing to zero, the oriented volume vanishes.",
+  "zh": "若四个点存在系数和为零的非平凡仿射相关关系，其定向体积为零。"
+ },
+ "ChemPaperLib.Structure.Stereochemistry.orbit_stabilizer_general": {
+  "en": "For a finite group acting on a set, the orbit size times the stabilizer size equals the order of the group.",
+  "zh": "有限群作用在集合上时，轨道大小与稳定化子大小之积等于群的阶。"
+ },
+ "ChemPaperLib.Structure.Stereochemistry.orbit_stabilizer_label_preserving": {
+  "en": "Under a label-preserving action, every point of an orbit carries the base point's label, and orbit size times stabilizer size equals the group order.",
+  "zh": "在保持标签的群作用下，轨道上每一点的标签都与基点相同，且轨道大小与稳定化子大小之积等于群的阶。"
+ },
+ "ChemPaperLib.Structure.Stereochemistry.orbit_stabilizer": {
+  "en": "For permutations of four positions, the orbit size times the stabilizer size equals 24.",
+  "zh": "对四个位置的置换群，轨道大小与稳定化子大小之积为 24。"
+ },
+ "ChemPaperLib.Structure.Stereochemistry.stabilizer_card": {
+  "en": "The stabilizer of a single position under the permutation group on four elements has six elements.",
+  "zh": "在四元置换群下，单个位置的稳定化子含 6 个元素。"
+ },
+ "ChemPaperLib.Kinetics.ReactionNetwork.columnMap_single": {
+  "en": "Applying a column-combination map to the unit vector at index i returns the i-th column.",
+  "zh": "把列组合映射作用于第 i 个单位向量，得到第 i 列。"
+ },
+ "ChemPaperLib.Kinetics.ReactionNetwork.incidenceMap_single": {
+  "en": "Applying the incidence map to the unit vector at reaction r returns that reaction's incidence column.",
+  "zh": "把关联映射作用于反应 r 的单位向量，得到该反应的关联列。"
+ },
+ "ChemPaperLib.Kinetics.ReactionNetwork.complexMap_incidenceColumn": {
+  "en": "The complex map sends a reaction's incidence column to that reaction's stoichiometric vector.",
+  "zh": "复形映射把某反应的关联列送到该反应的化学计量向量。"
+ },
+ "ChemPaperLib.Kinetics.ReactionNetwork.sum_incidenceColumn": {
+  "en": "The entries of every incidence column sum to zero.",
+  "zh": "每个关联列的分量之和为零。"
+ },
+ "ChemPaperLib.Kinetics.ReactionNetwork.sum_incidenceMap": {
+  "en": "For any weighting of the reactions, the incidence map's components summed over complexes vanish.",
+  "zh": "对反应作任意加权，关联映射在各复形上的分量之和为零。"
+ },
+ "ChemPaperLib.Kinetics.ReactionNetwork.isSiphon_iff": {
+  "en": "A species set is a siphon exactly when every reaction consuming some species in it also produces some species in it.",
+  "zh": "一个物种集合是虹吸集，当且仅当任何消耗其中某个物种的反应，也同时生成其中某个物种。"
+ },
+ "ChemPaperLib.Kinetics.ReactionNetwork.SblindSubspace_le_S0Subspace": {
+  "en": "The σ-blind stoichiometric subspace is contained in the stoichiometric subspace whose vectors vanish on σ.",
+  "zh": "σ-盲的化学计量子空间包含于在 σ 上取零的化学计量子空间之中。"
+ },
+ "ChemPaperLib.Kinetics.ReactionNetwork.embeddedNetwork_hasNoIsolatedComplexes": {
+  "en": "The network embedded on a species set σ has no isolated complexes.",
+  "zh": "在物种集合 σ 上嵌入所得的网络不含孤立复形。"
+ },
+ "ChemPaperLib.Kinetics.StoichiometryBridge.castReal_netStoichMatrix_col_eq_rxnVec": {
+  "en": "The r-th column of the realified net stoichiometric matrix is the r-th reaction vector.",
+  "zh": "实化后的净化学计量矩阵第 r 列就是第 r 个反应向量。"
+ },
+ "ChemPaperLib.Kinetics.StoichiometryBridge.stoichSubspace_netStoichMatrix_eq": {
+  "en": "The stoichiometric subspace of the realified net stoichiometric matrix is the network's own stoichiometric subspace.",
+  "zh": "实化后净化学计量矩阵的化学计量子空间，等于该网络自身的化学计量子空间。"
+ },
+ "ChemPaperLib.Kinetics.StoichiometryBridge.conservation_on_compatClass": {
+  "en": "Any vector in the conservation subspace has the same inner product with a point of a compatibility class as with the class representative.",
+  "zh": "守恒子空间中的任一向量，与相容类中任意一点的内积都等于它与该类代表点的内积。"
+ },
+ "ChemPaperLib.Kinetics.StoichiometryBridge.conservation_on_posCompatClass": {
+  "en": "The same conservation holds for positive compatibility classes.",
+  "zh": "对正相容类同样成立：守恒子空间中向量的内积在该类上保持不变。"
+ },
+ "ChemPaperLib.Kinetics.StoichiometryBridge.elementBalanced_conservation_on_compatClass": {
+  "en": "If the network's reactions balance every element, the element-count vector is the same at every point of a compatibility class.",
+  "zh": "若网络各反应关于各元素均守恒，则相容类中任意一点的元素计数向量都等于代表点的元素计数向量。"
+ },
+ "ChemPaperLib.Kinetics.StoichiometryBridge.rank_netStoichMatrix_eq_finrank_stoichSubspace": {
+  "en": "The rank of the net stoichiometric matrix equals the dimension of the network's stoichiometric subspace.",
+  "zh": "净化学计量矩阵的秩等于该网络化学计量子空间的维数。"
+ },
+ "ChemPaperLib.Kinetics.StoichiometryBridge.finrank_conservationSubspace_add_stoichRank": {
+  "en": "The dimension of the conservation subspace plus the dimension of the stoichiometric subspace equals the number of species.",
+  "zh": "守恒子空间的维数加上化学计量子空间的维数，等于物种数。"
+ },
+ "ChemPaperLib.Dynamics.isGlobalForwardSolution_iff_ici": {
+  "en": "A global forward solution is the same as a forward solution whose defining equation holds on the half-line of non-negative times.",
+  "zh": "全局前向解与仅在非负时间半直线上满足方程的前向解是同一回事。"
+ },
+ "ChemPaperLib.Dynamics.hornJacksonEnergy_nonneg": {
+  "en": "For a strictly positive reference state and non-negative concentrations, the Horn–Jackson energy is non-negative.",
+  "zh": "参考态各分量严格为正且各浓度非负时，Horn–Jackson 能量非负。"
+ }
+}

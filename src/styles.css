@@ -438,23 +438,35 @@
   .entry-notes { font-size: .88rem; color: var(--muted); margin: 0 0 .9rem; max-width: 80ch; }
   .entry-links { font-size: .8rem; margin: 0 0 1rem; display: flex; gap: 1rem; flex-wrap: wrap; }
 
-  .decl-block { margin-bottom: 1.1rem; }
+  .decl-block { margin-bottom: 1.4rem; }
+  .decl-label {
+    font: 500 .72rem/1.4 var(--sans); letter-spacing: .04em;
+    color: var(--faint); margin: 0 0 .3rem;
+  }
   .decl-module {
     font: 500 .74rem/1 var(--mono); color: var(--amber);
-    margin: 0 0 .55rem; word-break: break-all;
+    margin: 0 0 .6rem; word-break: break-all;
   }
   .decl-list {
     list-style: none; margin: 0; padding: 0;
-    display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
-    gap: .1rem .9rem;
-    max-height: 17rem; overflow: auto;
+    display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+    gap: .1rem 1.2rem;
+    max-height: 24rem; overflow: auto;
   }
   .decl-list li {
-    font: 400 .8rem/1.5 var(--mono); color: var(--ink-soft);
-    padding: .12rem 0; border-bottom: 1px dotted var(--line-soft);
+    padding: .4rem 0; border-bottom: 1px dotted var(--line-soft);
+  }
+  .decl-name {
+    display: block; background: none; padding: 0;
+    font: 400 .76rem/1.45 var(--mono); color: var(--ink-soft);
     word-break: break-word;
   }
+  .decl-say {
+    display: block; margin-top: .2rem;
+    font: 400 .83rem/1.55 var(--sans); color: var(--muted);
+  }
   .decl-list li mark { background: var(--amber-wash); color: inherit; padding: 0 .1em; }
+  .entry-src-label { color: var(--faint); }
 
   .more { margin-top: 1.4rem; }
   .empty { padding: 2.4rem 0; color: var(--muted); font-size: .92rem; }

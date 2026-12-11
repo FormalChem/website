@@ -138,6 +138,8 @@ const en: Copy = {
   "cat.resultNone": "0 entries · {scope}",
   "cat.theorem": "theorem",
   "cat.theorems": "theorems",
+  "cat.declLabel": "Lean declarations — each name is searchable in the repository",
+  "cat.sourceLabel": "Source file:",
 
   "conj.h2": "Open problems",
   "conj.p": "These are open problems in theoretical chemistry, kept as candidate targets until a Lean statement survives semantic audit. Claim one by opening an issue: that timestamp is what keeps two people from formalizing the same lemma.",
@@ -335,6 +337,8 @@ const zh: Copy = {
   "cat.resultNone": "0 个条目 · {scope}",
   "cat.theorem": "条定理",
   "cat.theorems": "条定理",
+  "cat.declLabel": "以下为 Lean 声明名，可直接在仓库中检索",
+  "cat.sourceLabel": "源文件：",
 
   "conj.h2": "开放问题",
   "conj.p": "这些是理论化学中的开放问题，在 Lean 陈述通过语义审计之前，作为候选目标保留。通过开 Issue 认领：这个时间戳正是防止两个人重复形式化同一条引理的方式。",

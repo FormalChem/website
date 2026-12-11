@@ -1,0 +1,538 @@
+{
+  "ChemPaperLib.Electrochemistry.Marcus.reorgEnergy_pos": {
+    "en": "The reorganization energy of a diabatic electron transfer is positive.",
+    "zh": "透热电子转移的重组能为正。"
+  },
+  "ChemPaperLib.Electrochemistry.Marcus.G_R_at_qP_sub_qR": {
+    "en": "Evaluating the reactant diabatic free-energy surface at the product equilibrium coordinate and subtracting its value at the reactant equilibrium coordinate gives the reorganization energy.",
+    "zh": "把反应物的透热自由能面在产物平衡坐标处的取值减去其在反应物平衡坐标处的取值，得到重组能。"
+  },
+  "ChemPaperLib.Electrochemistry.Marcus.G_P_at_qR_sub_qP": {
+    "en": "Evaluating the product diabatic free-energy surface at the reactant equilibrium coordinate and subtracting its value at the product equilibrium coordinate gives the reorganization energy.",
+    "zh": "把产物的透热自由能面在反应物平衡坐标处的取值减去其在产物平衡坐标处的取值，得到重组能。"
+  },
+  "ChemPaperLib.Electrochemistry.Marcus.crossing_iff_eq_qTS": {
+    "en": "The two diabatic free-energy surfaces take equal values at a coordinate exactly when that coordinate is the crossing point q_TS.",
+    "zh": "两个透热自由能面在某个坐标处取值相等，当且仅当该坐标就是交叉点 q_TS。"
+  },
+  "ChemPaperLib.Electrochemistry.Marcus.marcusBarrier_from_parabolas": {
+    "en": "The height of the reactant parabola at the crossing point, measured from its minimum, equals the Marcus barrier evaluated at the reorganization energy and the driving force.",
+    "zh": "反应物抛物线在交叉点处相对其最低点的高度，等于以重组能和驱动力为自变量取值的 Marcus 势垒。"
+  },
+  "ChemPaperLib.Electrochemistry.Marcus.marcusBarrier_nonneg": {
+    "en": "The Marcus barrier is nonnegative.",
+    "zh": "Marcus 势垒非负。"
+  },
+  "ChemPaperLib.Electrochemistry.Marcus.marcusBarrier_eq_zero_iff": {
+    "en": "The Marcus barrier vanishes exactly when the driving force equals the negative of the reorganization energy.",
+    "zh": "Marcus 势垒为零，当且仅当驱动力等于重组能的相反数。"
+  },
+  "ChemPaperLib.Electrochemistry.Marcus.hasDerivAt_marcusBarrier": {
+    "en": "The derivative of the Marcus barrier with respect to the driving force is the transfer coefficient.",
+    "zh": "Marcus 势垒对驱动力的导数等于转移系数。"
+  },
+  "ChemPaperLib.Electrochemistry.Marcus.transferCoeff_mem_Ioo_iff": {
+    "en": "The magnitude of the driving force is smaller than the reorganization energy exactly when the transfer coefficient lies strictly between zero and one.",
+    "zh": "驱动力绝对值小于重组能，当且仅当转移系数严格介于 0 与 1 之间。"
+  },
+  "ChemPaperLib.Electrochemistry.Marcus.transferCoeff_selfExchange": {
+    "en": "For a self-exchange reaction with zero driving force the transfer coefficient is one half.",
+    "zh": "驱动力为零的自交换反应，其转移系数为二分之一。"
+  },
+  "ChemPaperLib.Electrochemistry.Marcus.transferCoeff_activationless": {
+    "en": "At a driving force equal to the negative of the reorganization energy the transfer coefficient is zero.",
+    "zh": "驱动力等于重组能的相反数时，转移系数为零。"
+  },
+  "ChemPaperLib.Electrochemistry.Marcus.transferCoeff_neg_iff": {
+    "en": "The transfer coefficient is negative exactly when the driving force is more negative than the negative of the reorganization energy.",
+    "zh": "转移系数为负，当且仅当驱动力比重组能的相反数更负。"
+  },
+  "ChemPaperLib.Electrochemistry.Marcus.marcusRate_pos": {
+    "en": "The Marcus rate constant is positive.",
+    "zh": "Marcus 速率常数为正。"
+  },
+  "ChemPaperLib.Electrochemistry.Marcus.marcusRate_le_A": {
+    "en": "The Marcus rate constant never exceeds the prefactor A.",
+    "zh": "Marcus 速率常数不超过指前因子 A。"
+  },
+  "ChemPaperLib.Electrochemistry.Marcus.marcusRate_eq_A_iff": {
+    "en": "The Marcus rate constant reaches the prefactor A exactly when the driving force equals the negative of the reorganization energy.",
+    "zh": "Marcus 速率常数取到指前因子 A，当且仅当驱动力等于重组能的相反数。"
+  },
+  "ChemPaperLib.Electrochemistry.Marcus.marcusRate_normal_strictMono": {
+    "en": "For driving forces up to the reorganization energy the Marcus rate constant increases strictly with the driving force.",
+    "zh": "驱动力不超过重组能时，Marcus 速率常数随驱动力严格增大。"
+  },
+  "ChemPaperLib.Electrochemistry.Marcus.marcusRate_inverted_strictAnti": {
+    "en": "Beyond the reorganization energy the Marcus rate constant decreases strictly as the driving force increases.",
+    "zh": "驱动力超过重组能后，Marcus 速率常数随驱动力增大而严格减小。"
+  },
+  "ChemPaperLib.Electrochemistry.Marcus.marcus_cross_barrier": {
+    "en": "The barrier of a cross reaction equals the mean of the two self-exchange barriers plus half its reaction free energy plus the square of that free energy divided by four times the cross reorganization energy.",
+    "zh": "交叉反应的势垒等于两个自交换势垒的平均值，加上其反应自由能的一半，再加上该自由能平方除以四倍交叉重组能。"
+  },
+  "ChemPaperLib.Electrochemistry.Marcus.marcus_cross_relation": {
+    "en": "The cross-reaction rate equals the square root of the product of the two self-exchange rates, the equilibrium constant and the cross factor.",
+    "zh": "交叉反应的速率等于两个自交换速率、平衡常数与交叉因子四者乘积的平方根。"
+  },
+  "ChemPaperLib.Electrochemistry.Marcus.log_crossFactor_denominator": {
+    "en": "Writing D for four times the logarithm of the ratio of the two self-exchange rate constants to the product of their prefactors, D equals minus twice the cross reorganization energy divided by the thermal energy and is negative.",
+    "zh": "记 D 为两个自交换速率常数之积与两个指前因子之积的比值的对数的四倍，则 D 等于负的二倍交叉重组能除以热动能，且 D 为负。"
+  },
+  "ChemPaperLib.Electrochemistry.Marcus.log_crossFactor_eq": {
+    "en": "The logarithm of the cross factor equals the square of the logarithm of the equilibrium constant, divided by four times the logarithm of the ratio of the two self-exchange rate constants to the product of their prefactors.",
+    "zh": "交叉因子的对数等于平衡常数对数的平方，除以两个自交换速率常数之积与两个指前因子之积的比值的对数的四倍。"
+  },
+  "ChemPaperLib.Electrochemistry.Marcus.crossFactor_pos_le_one": {
+    "en": "The cross factor is positive and at most one.",
+    "zh": "交叉因子为正，且不超过 1。"
+  },
+  "ChemPaperLib.Electrochemistry.Marcus.crossFactor_eq_one_iff": {
+    "en": "The cross factor equals one exactly when the reaction free energy of the cross reaction is zero.",
+    "zh": "交叉因子等于 1，当且仅当交叉反应的自由能变化为零。"
+  },
+  "ChemPaperLib.Electrochemistry.Marcus.marcus_cross_le_sqrt": {
+    "en": "The cross-reaction rate is at most the square root of the product of the two self-exchange rates and the equilibrium constant.",
+    "zh": "交叉反应的速率不超过两个自交换速率与平衡常数三者乘积的平方根。"
+  },
+  "ChemPaperLib.Electrochemistry.Marcus.marcus_cross_eq_sqrt_iff": {
+    "en": "The cross-reaction rate reaches that square-root bound exactly when the reaction free energy of the cross reaction is zero.",
+    "zh": "交叉反应的速率取到该平方根上界，当且仅当其自由能变化为零。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.AcidBase.hOfPH_pos": {
+    "en": "The hydrogen ion concentration corresponding to any pH value is positive.",
+    "zh": "任一 pH 值所对应的氢离子浓度都为正。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.AcidBase.pH_hOfPH": {
+    "en": "Converting a pH value to a hydrogen ion concentration and back to pH returns the original pH.",
+    "zh": "由 pH 换算成氢离子浓度、再换算回 pH，得到原来的 pH 值。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.AcidBase.hOfPH_pH": {
+    "en": "Converting a positive hydrogen ion concentration to pH and back returns the original concentration.",
+    "zh": "由正的氢离子浓度换算成 pH、再换算回浓度，得到原来的浓度。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.AcidBase.hasDerivAt_hOfPH": {
+    "en": "The derivative of the hydrogen ion concentration with respect to pH is minus ln 10 times that concentration.",
+    "zh": "氢离子浓度对 pH 的导数等于负的 ln 10 乘以该浓度。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.AcidBase.cbExactOfH_iff_chargeBalance": {
+    "en": "A strong-base concentration equals the value demanded by electroneutrality exactly when the charge balance holds between free ions, base and acid.",
+    "zh": "强碱浓度等于电中性所要求的取值，当且仅当自由离子、强碱与酸之间的电荷平衡成立。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.AcidBase.henderson_hasselbalch": {
+    "en": "The pH equals the pKa plus the base-ten logarithm of the ratio of the acid dissociation fraction to its complement.",
+    "zh": "pH 等于 pKa 加上酸解离分数与其补数之比的以 10 为底的对数。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.AcidBase.hendersonHasselbalch": {
+    "en": "The Henderson–Hasselbalch relation: the pH equals the pKa plus the base-ten logarithm of the ratio of the dissociation fraction to its complement.",
+    "zh": "Henderson–Hasselbalch 关系：pH 等于 pKa 加上解离分数与其补数之比的以 10 为底的对数。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.AcidBase.hasDerivAt_cbAcidPairOfPH": {
+    "en": "In the acid–conjugate-base pair model the derivative of the base concentration with respect to pH equals the Van Slyke buffer capacity of that pair at the corresponding hydrogen ion concentration.",
+    "zh": "在酸与共轭碱的模型中，碱浓度对 pH 的导数等于该缓冲对在相应氢离子浓度处的 Van Slyke 缓冲容量。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.AcidBase.hasDerivAt_cbExactOfPH": {
+    "en": "In the full aqueous model, water included, the derivative of the base concentration with respect to pH equals the full Van Slyke buffer capacity.",
+    "zh": "在计入水的完整水溶液模型中，碱浓度对 pH 的导数等于完整的 Van Slyke 缓冲容量。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.AcidBase.vanSlykeFull_pos": {
+    "en": "The full Van Slyke buffer capacity is positive at every pH.",
+    "zh": "完整的 Van Slyke 缓冲容量在任意 pH 处都为正。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.AcidBase.strictMono_cbExactOfPH": {
+    "en": "The base concentration demanded by electroneutrality increases strictly with pH.",
+    "zh": "电中性所要求的碱浓度随 pH 严格增大。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.AcidBase.hasDerivAt_vanSlykeFull_at_Ka": {
+    "en": "The derivative of the full buffer capacity with respect to the acid dissociation constant, taken at a hydrogen ion concentration equal to that constant, equals ln 10 times one minus the water ion product divided by the square of the constant.",
+    "zh": "完整缓冲容量对酸解离常数在氢离子浓度等于该常数处的导数，等于 ln 10 乘以 1 减去水的离子积除以该常数平方。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.AcidBase.deriv_vanSlykeFull_at_Ka_ne_zero": {
+    "en": "The derivative of the full buffer capacity with respect to the acid dissociation constant at that same point is nonzero.",
+    "zh": "完整缓冲容量在同一点处对酸解离常数的导数不为零。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.AcidBase.tendsto_vanSlykeFull_atTop": {
+    "en": "As the hydrogen ion concentration grows without bound, the full buffer capacity also grows without bound.",
+    "zh": "氢离子浓度趋于无穷时，完整缓冲容量也趋于无穷。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.AcidBase.tendsto_vanSlykeFull_nhdsGT_zero": {
+    "en": "As the hydrogen ion concentration approaches zero from above, the full buffer capacity grows without bound.",
+    "zh": "氢离子浓度从右侧趋于零时，完整缓冲容量趋于无穷。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.AcidBase.vanSlykeAcidPair_le_max": {
+    "en": "The Van Slyke buffer capacity of a monoprotic acid–base pair never exceeds a quarter of ln 10 times the analytical acid concentration.",
+    "zh": "一元酸碱对的 Van Slyke 缓冲容量不超过 ln 10 的四分之一乘以酸的分析浓度。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.AcidBase.vanSlykeAcidPair_eq_max_iff": {
+    "en": "It attains that maximum exactly when the hydrogen ion concentration equals the acid dissociation constant.",
+    "zh": "该上界取等，当且仅当氢离子浓度等于酸解离常数。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.AcidBase.pH_eq_pKa_iff": {
+    "en": "The pH equals the pKa exactly when the hydrogen ion concentration equals the acid dissociation constant.",
+    "zh": "pH 等于 pKa，当且仅当氢离子浓度等于酸解离常数。"
+  },
+  "ChemPaperLib.StatisticalMechanics.BoltzmannGibbs.Z_pos": {
+    "en": "The canonical partition function is positive.",
+    "zh": "正则配分函数为正。"
+  },
+  "ChemPaperLib.StatisticalMechanics.BoltzmannGibbs.boltz_pos": {
+    "en": "Every Boltzmann weight of the canonical ensemble is positive.",
+    "zh": "正则系综中每个态的玻尔兹曼权重都为正。"
+  },
+  "ChemPaperLib.StatisticalMechanics.BoltzmannGibbs.boltz_sum_one": {
+    "en": "The Boltzmann weights over the microstates sum to one.",
+    "zh": "各微观态的玻尔兹曼权重之和为 1。"
+  },
+  "ChemPaperLib.StatisticalMechanics.BoltzmannGibbs.boltz_ratio": {
+    "en": "The ratio of two Boltzmann weights is e to the power minus β times their energy difference.",
+    "zh": "两个玻尔兹曼权重之比等于 e 的 −β(E_i − E_j) 次幂。"
+  },
+  "ChemPaperLib.StatisticalMechanics.BoltzmannGibbs.boltz_ratio_strictAnti": {
+    "en": "When one state has lower energy than another, the ratio of the higher-energy weight to the lower-energy weight decreases strictly as the inverse temperature grows.",
+    "zh": "当某一状态的能量高于另一状态时，高能量状态的权重与低能量状态权重之比随逆温度增大而严格减小。"
+  },
+  "ChemPaperLib.StatisticalMechanics.BoltzmannGibbs.gibbs_inequality": {
+    "en": "The relative entropy of one probability distribution with respect to another is nonnegative.",
+    "zh": "一个概率分布相对于另一个概率分布的相对熵非负。"
+  },
+  "ChemPaperLib.StatisticalMechanics.BoltzmannGibbs.gibbs_inequality_eq_iff": {
+    "en": "The relative entropy vanishes exactly when the two distributions coincide.",
+    "zh": "相对熵为零，当且仅当两个分布相同。"
+  },
+  "ChemPaperLib.StatisticalMechanics.BoltzmannGibbs.entropy_eq_beta_energy_sub_logZ": {
+    "en": "The canonical entropy equals the inverse temperature times the mean energy plus the logarithm of the partition function.",
+    "zh": "正则系综的熵等于逆温度乘以平均能量再加上配分函数的对数。"
+  },
+  "ChemPaperLib.StatisticalMechanics.BoltzmannGibbs.entropy_le_boltz": {
+    "en": "The Gibbs entropy of any probability distribution is at most the canonical entropy.",
+    "zh": "任一概率分布的 Gibbs 熵不超过正则系综的熵。"
+  },
+  "ChemPaperLib.StatisticalMechanics.BoltzmannGibbs.meanE_hasDerivAt": {
+    "en": "The derivative of the mean energy with respect to the inverse temperature is minus the energy variance.",
+    "zh": "平均能量对逆温度的导数等于能量方差的相反数。"
+  },
+  "ChemPaperLib.StatisticalMechanics.BoltzmannGibbs.varE_nonneg": {
+    "en": "The energy variance is nonnegative.",
+    "zh": "能量方差非负。"
+  },
+  "ChemPaperLib.StatisticalMechanics.BoltzmannGibbs.varE_eq_zero_iff": {
+    "en": "The energy variance vanishes exactly when all microstates share the same energy.",
+    "zh": "能量方差为零，当且仅当所有微观态能量相同。"
+  },
+  "ChemPaperLib.StatisticalMechanics.BoltzmannGibbs.heatCapacity_nonneg": {
+    "en": "The constant-volume heat capacity is nonnegative.",
+    "zh": "定容热容非负。"
+  },
+  "ChemPaperLib.StatisticalMechanics.BoltzmannGibbs.heatCapacity_eq_zero_iff": {
+    "en": "The heat capacity vanishes exactly when all microstates share the same energy.",
+    "zh": "热容为零，当且仅当所有微观态能量相同。"
+  },
+  "ChemPaperLib.StatisticalMechanics.BoltzmannGibbs.logZ_hasDerivAt": {
+    "en": "The derivative of the logarithm of the partition function with respect to the inverse temperature is minus the mean energy.",
+    "zh": "配分函数的对数对逆温度的导数等于平均能量的相反数。"
+  },
+  "ChemPaperLib.StatisticalMechanics.BoltzmannGibbs.logZ_second_deriv": {
+    "en": "The derivative of minus the mean energy with respect to the inverse temperature is the energy variance.",
+    "zh": "负的平均能量对逆温度的导数等于能量方差。"
+  },
+  "ChemPaperLib.StatisticalMechanics.BoltzmannGibbs.freeEnergy_eq_energy_sub_entropy": {
+    "en": "The Helmholtz free energy equals the mean energy minus the entropy divided by the inverse temperature.",
+    "zh": "亥姆霍兹自由能等于平均能量减去熵除以逆温度。"
+  },
+  "ChemPaperLib.StatisticalMechanics.BoltzmannGibbs.heatCapacity_eq_derivT": {
+    "en": "The derivative with respect to temperature of the mean energy written at inverse temperature one over the temperature equals the heat capacity at that temperature.",
+    "zh": "以逆温度等于温度倒数写出的平均能量对温度的导数，等于该温度下的热容。"
+  },
+  "ChemPaperLib.StatisticalMechanics.Equipartition.gaussZ_eq": {
+    "en": "The configurational partition function of a single quadratic degree of freedom equals the square root of pi divided by its coefficient.",
+    "zh": "单个二次自由度的构型配分函数等于 π 除以该系数之商的平方根。"
+  },
+  "ChemPaperLib.StatisticalMechanics.Equipartition.gaussMoment2_eq": {
+    "en": "The mean square amplitude of a single quadratic degree of freedom equals one divided by twice its coefficient.",
+    "zh": "单个二次自由度的均方振幅等于其系数的二分之一。"
+  },
+  "ChemPaperLib.StatisticalMechanics.Equipartition.gaussZ_pos": {
+    "en": "That quadratic configurational partition function is positive.",
+    "zh": "该二次自由度的构型配分函数为正。"
+  },
+  "ChemPaperLib.StatisticalMechanics.Equipartition.gaussMoment2_pos": {
+    "en": "That mean square amplitude is positive.",
+    "zh": "该均方振幅为正。"
+  },
+  "ChemPaperLib.StatisticalMechanics.Equipartition.equipartition_per_degree": {
+    "en": "Each quadratic degree of freedom contributes k_B T / 2 to the mean energy.",
+    "zh": "每个二次自由度对平均能量的贡献为 k_B T / 2。"
+  },
+  "ChemPaperLib.StatisticalMechanics.Equipartition.equipartition_dofSum": {
+    "en": "n independent quadratic degrees of freedom contribute n k_B T / 2 in total to the mean energy.",
+    "zh": "n 个独立的二次自由度对平均能量的总贡献为 n k_B T / 2。"
+  },
+  "ChemPaperLib.StatisticalMechanics.Equipartition.equipartition_ratio_independent_of_T": {
+    "en": "The ratio of the mean square amplitudes of two quadratic degrees of freedom equals the inverse ratio of their coefficients and does not depend on temperature.",
+    "zh": "两个二次自由度的均方振幅之比等于其系数的反比，与温度无关。"
+  },
+  "ChemPaperLib.StatisticalMechanics.Equipartition.equipartition_strictMono_in_T": {
+    "en": "For a fixed positive coefficient, the mean energy of a quadratic degree of freedom increases strictly with temperature.",
+    "zh": "系数固定且为正时，二次自由度的平均能量随温度严格增大。"
+  },
+  "ChemPaperLib.StatisticalMechanics.Equipartition.idealGasMeanEnergy_eq": {
+    "en": "A monatomic ideal gas of N particles has mean energy three halves of N k_B T.",
+    "zh": "N 个粒子的单原子理想气体，其平均能量为 N k_B T 的二分之三。"
+  },
+  "ChemPaperLib.StatisticalMechanics.Equipartition.idealGasHeatCapacity": {
+    "en": "The derivative of the ideal gas mean energy with respect to temperature is three halves of N k_B.",
+    "zh": "理想气体平均能量对温度的导数等于 N k_B 的二分之三。"
+  },
+  "ChemPaperLib.StatisticalMechanics.Equipartition.harmonic_kinetic_eq_potential": {
+    "en": "For a harmonic oscillator the mean kinetic energy equals the mean potential energy.",
+    "zh": "谐振子的平均动能与平均势能相等。"
+  },
+  "ChemPaperLib.StatisticalMechanics.Equipartition.harmonicMeanEnergy_eq": {
+    "en": "A one-dimensional harmonic oscillator has mean energy k_B T.",
+    "zh": "一维谐振子的平均能量为 k_B T。"
+  },
+  "ChemPaperLib.StatisticalMechanics.Equipartition.harmonicHeatCapacity": {
+    "en": "The derivative of the harmonic oscillator mean energy with respect to temperature is k_B.",
+    "zh": "谐振子平均能量对温度的导数等于 k_B。"
+  },
+  "ChemPaperLib.StatisticalMechanics.Equipartition.dulongPetit": {
+    "en": "The derivative of the classical crystal mean energy with respect to temperature is three times N k_B.",
+    "zh": "经典晶体平均能量对温度的导数等于 N k_B 的三倍。"
+  },
+  "ChemPaperLib.StatisticalMechanics.Equipartition.dofSumEnergy_nonneg": {
+    "en": "The total mean energy of independent quadratic degrees of freedom is nonnegative.",
+    "zh": "各独立二次自由度的平均能量总和为非负。"
+  },
+  "ChemPaperLib.Structure.BurnsideOrbits.fixedPointCount_one": {
+    "en": "The identity group element fixes every colouring, so the number of fixed colourings is the size of the whole set.",
+    "zh": "单位元固定全部着色，因此被固定的着色数等于整个集合的大小。"
+  },
+  "ChemPaperLib.Structure.BurnsideOrbits.fixedPointCount_le_card": {
+    "en": "The number of colourings fixed by any group element is at most the total number of colourings.",
+    "zh": "任一元素所固定的着色数不超过着色的总数。"
+  },
+  "ChemPaperLib.Structure.BurnsideOrbits.orbit_card_eq_card_div_stabilizer": {
+    "en": "The orbit of a site has size equal to the group order divided by the size of its stabilizer, whose size is positive and divides the group order.",
+    "zh": "某一位点轨道的大小等于群的阶除以其稳定子的大小；稳定子的大小为正，且整除群的阶。"
+  },
+  "ChemPaperLib.Structure.BurnsideOrbits.stabilizer_card_dvd": {
+    "en": "The size of the stabilizer of a site divides the group order.",
+    "zh": "某一位点稳定子的大小整除群的阶。"
+  },
+  "ChemPaperLib.Structure.BurnsideOrbits.burnside_average": {
+    "en": "Burnside's lemma: the average, over the group, of the number of colourings fixed by a group element equals the number of orbits.",
+    "zh": "Burnside 引理：各群元所固定着色数的平均值等于轨道的数目。"
+  },
+  "ChemPaperLib.Structure.BurnsideOrbits.orbitCount_pos": {
+    "en": "The number of substitution patterns is positive.",
+    "zh": "取代模式的数目为正。"
+  },
+  "ChemPaperLib.Structure.BurnsideOrbits.fixedBy_prod": {
+    "en": "The colourings of a product of two site sets fixed by a pair of group elements are exactly the products of the colourings each element fixes.",
+    "zh": "一对群元素在两组位点之积上所固定的着色，恰好是二者各自固定着色的笛卡尔积。"
+  },
+  "ChemPaperLib.Structure.BurnsideOrbits.orbit_prod": {
+    "en": "The orbit of a pair of colourings under the product action is the product of their individual orbits.",
+    "zh": "乘积作用下着色对的轨道等于各自轨道的笛卡尔积。"
+  },
+  "ChemPaperLib.Structure.BurnsideOrbits.card_orbit_prod": {
+    "en": "The size of that product orbit is the product of the two orbit sizes.",
+    "zh": "该乘积轨道的大小等于两个轨道大小之积。"
+  },
+  "ChemPaperLib.Structure.BurnsideOrbits.mem_stabilizer_prod": {
+    "en": "A pair of group elements stabilizes a pair of colourings exactly when each component stabilizes its own colouring.",
+    "zh": "一对群元素稳定一对着色，当且仅当两个分量各自稳定对应的着色。"
+  },
+  "ChemPaperLib.Structure.BurnsideOrbits.fixedPointSum_prod": {
+    "en": "The total number of fixed colourings summed over the product group equals the product of the two totals.",
+    "zh": "在乘积群上求和的固定着色总数等于两个群各自总数之积。"
+  },
+  "ChemPaperLib.Structure.BurnsideOrbits.orbitCount_prod": {
+    "en": "The pattern count of a product of two fragments equals the product of their pattern counts.",
+    "zh": "两个片段整体的模式数等于各自模式数之积。"
+  },
+  "ChemPaperLib.Structure.BurnsideOrbits.twoSitePatterns_card": {
+    "en": "Colouring two sites with two substituent types yields exactly three patterns.",
+    "zh": "用两类取代基着色两个位点，恰好得到三种模式。"
+  },
+  "ChemPaperLib.Structure.BurnsideOrbits.twoSitePatterns_cover": {
+    "en": "Every colouring of the two sites is equivalent under site exchange to one of the three patterns.",
+    "zh": "两个位点的任一种着色，在位点交换下都等价于这三种模式之一。"
+  },
+  "ChemPaperLib.Structure.BurnsideOrbits.twoSitePatterns_antichain": {
+    "en": "Two of the three patterns are equivalent only when they are the same pattern.",
+    "zh": "三种模式中的任意两种等价，只在二者本就是同一模式时成立。"
+  },
+  "ChemPaperLib.PolymerAndSoftMatter.SedimentationEquilibrium.profile_pos": {
+    "en": "The number density of the sedimentation equilibrium profile is positive at every height.",
+    "zh": "沉降平衡密度分布在任意高度处的数密度都为正。"
+  },
+  "ChemPaperLib.PolymerAndSoftMatter.SedimentationEquilibrium.profile_zero": {
+    "en": "At the reference height zero the profile equals the reference density n0.",
+    "zh": "在参考高度零处，密度分布取值等于参考密度 n0。"
+  },
+  "ChemPaperLib.PolymerAndSoftMatter.SedimentationEquilibrium.profile_ratio": {
+    "en": "The ratio of the number densities at two heights is e to the power minus the buoyant energy difference divided by k_B T.",
+    "zh": "两个高度处的密度之比等于 e 的 −Δm g (z₂ − z₁)/(k_B T) 次幂。"
+  },
+  "ChemPaperLib.PolymerAndSoftMatter.SedimentationEquilibrium.profile_at_scaleHeight": {
+    "en": "At one sedimentation scale height the density has dropped to n0 times e to the minus one.",
+    "zh": "在恰好一个沉降高度处，密度降到 n0 乘以 e 的负一次幂。"
+  },
+  "ChemPaperLib.PolymerAndSoftMatter.SedimentationEquilibrium.scaleHeight_pos": {
+    "en": "The sedimentation scale height is positive.",
+    "zh": "沉降高度为正。"
+  },
+  "ChemPaperLib.PolymerAndSoftMatter.SedimentationEquilibrium.scaleHeight_strictAnti_mass": {
+    "en": "The sedimentation scale height decreases strictly with the buoyant mass.",
+    "zh": "沉降高度随浮力质量严格减小。"
+  },
+  "ChemPaperLib.PolymerAndSoftMatter.SedimentationEquilibrium.scaleHeight_strictMono_temp": {
+    "en": "The sedimentation scale height increases strictly with the thermal energy.",
+    "zh": "沉降高度随热动能严格增大。"
+  },
+  "ChemPaperLib.PolymerAndSoftMatter.SedimentationEquilibrium.profile_uniform_of_neutral": {
+    "en": "A particle of zero buoyant mass gives a density independent of height.",
+    "zh": "浮力质量为零的粒子给出的密度与高度无关。"
+  },
+  "ChemPaperLib.PolymerAndSoftMatter.SedimentationEquilibrium.profile_hasDerivAt": {
+    "en": "The derivative of the profile with respect to height is minus the buoyant mass times gravity over the thermal energy, multiplied by the density itself.",
+    "zh": "密度分布对高度的导数等于负的浮力质量乘以重力加速度再除以热动能，再乘以该处的密度。"
+  },
+  "ChemPaperLib.PolymerAndSoftMatter.SedimentationEquilibrium.chemicalPotential_const": {
+    "en": "Along the equilibrium profile the chemical potential is constant, with the value taken at the reference density.",
+    "zh": "沿平衡密度分布，化学势处处相同，其值等于按参考密度取定的那一取值。"
+  },
+  "ChemPaperLib.PolymerAndSoftMatter.SedimentationEquilibrium.driftDiffusion_zero_flux": {
+    "en": "The drift-diffusion flux vanishes exactly when the density gradient equals minus the buoyant mass times gravity over the thermal energy, multiplied by the density.",
+    "zh": "漂移–扩散通量为零，当且仅当密度梯度等于负的浮力质量乘以重力加速度再除以热动能，再乘以密度。"
+  },
+  "ChemPaperLib.PolymerAndSoftMatter.SedimentationEquilibrium.freeEnergy_ge": {
+    "en": "The equilibrium profile has free energy no greater than any other distribution of the same total particle number.",
+    "zh": "在总粒子数相同的情形下，平衡密度分布的自由能不大于任一其他分布。"
+  },
+  "ChemPaperLib.PolymerAndSoftMatter.SedimentationEquilibrium.freeEnergy_eq_iff": {
+    "en": "That minimum is attained only by the equilibrium profile itself.",
+    "zh": "自由能取到该最小值，当且仅当分布就是平衡密度分布本身。"
+  },
+  "ChemPaperLib.PolymerAndSoftMatter.SedimentationEquilibrium.freeEnergy_sub_gibbs": {
+    "en": "At fixed total particle number, the free-energy excess of a distribution over the equilibrium profile equals the thermal energy times the sum of the Gibbs expressions n_i ln(n_i/n_i^eq) minus n_i plus n_i^eq.",
+    "zh": "在总粒子数固定时，任一分布相对平衡密度分布的自由能超出量，等于热动能乘以各项「n_i 乘以 n_i 与平衡值之比的对数，再减去 n_i 加上平衡值」之和。"
+  },
+  "ChemPaperLib.PolymerAndSoftMatter.SedimentationEquilibrium.gibbs_nonneg": {
+    "en": "The Gibbs expression u ln(u over v) minus u plus v is nonnegative.",
+    "zh": "Gibbs 表达式「u 乘以 u 与 v 之比的对数，再减去 u 加上 v」非负。"
+  },
+  "ChemPaperLib.Foundations.ReactionBalancing.isBalancedReaction_iff_mulVec_eq_zero": {
+    "en": "A choice of nonnegative integer coefficients balances the reaction exactly when the signed stoichiometric matrix sends them to zero.",
+    "zh": "一组非负整数系数使反应配平，当且仅当带符号的化学计量矩阵将其映为零。"
+  },
+  "ChemPaperLib.Foundations.ReactionBalancing.exists_nontrivial_balancing_iff": {
+    "en": "A nontrivial integer balancing exists exactly when no real weighting of the elements is strictly positive on every reactant and strictly negative on every product.",
+    "zh": "存在非平凡的整数配平，当且仅当不存在这样的元素实权重：在每个反应物上取严格正值、在每个产物上取严格负值。"
+  },
+  "ChemPaperLib.Foundations.ReactionBalancing.exists_pos_balancing_iff": {
+    "en": "A strictly positive integer balancing exists exactly when no real element weighting is nonnegative on all reactants, nonpositive on all products and nonzero somewhere.",
+    "zh": "存在严格正的整数配平，当且仅当不存在这样的元素实权重：在所有反应物上非负、在所有产物上非正，且至少一处不为零。"
+  },
+  "ChemPaperLib.Foundations.ReactionBalancing.not_exists_pos_balancing_of_weight": {
+    "en": "A real element weighting that is nonnegative on every reactant, nonpositive on every product and nonzero somewhere rules out any strictly positive integer balancing.",
+    "zh": "若存在一个元素实权重，其在所有反应物上非负、在所有产物上非正且至少一处不为零，则不存在严格正的整数配平。"
+  },
+  "ChemPaperLib.Foundations.ReactionBalancing.not_exists_pos_balancing_of_row": {
+    "en": "A single element or charge row that is nonnegative on all reactants, nonpositive on all products and nonzero somewhere already rules out any strictly positive integer balancing.",
+    "zh": "只要有一行元素或电荷，其在所有反应物上非负、在所有产物上非正且至少一处不为零，就不存在严格正的整数配平。"
+  },
+  "ChemPaperLib.Foundations.ReactionBalancing.isSteadyStateFlux_iff_mulVec_eq_zero": {
+    "en": "A set of nonnegative integer reaction rates is a steady-state flux exactly when the stoichiometric matrix sends it to zero.",
+    "zh": "一组非负整数反应速率构成稳态通量，当且仅当化学计量矩阵将其映为零。"
+  },
+  "ChemPaperLib.Foundations.ReactionBalancing.exists_nat_steadyStateFlux_of_real": {
+    "en": "Every nonnegative real steady-state flux yields an integer-valued steady-state flux that is positive on exactly the same reactions.",
+    "zh": "任给一个非负实值稳态通量，都存在一个整数稳态通量，它在且仅在与前者相同的那些反应上为正。"
+  },
+  "ChemPaperLib.Foundations.ReactionBalancing.exists_nontrivial_steadyStateFlux_iff": {
+    "en": "A nontrivial integer steady-state flux exists exactly when no real assignment of potentials to the species increases strictly across every reaction.",
+    "zh": "存在非平凡的整数稳态通量，当且仅当不存在使每个反应上的势差都严格为正的实物种势赋值。"
+  },
+  "ChemPaperLib.Foundations.ReactionBalancing.exists_pos_steadyStateFlux_iff": {
+    "en": "A strictly positive integer steady-state flux exists exactly when no real species potential difference is nonnegative on all reactions and strictly positive on some.",
+    "zh": "存在严格正的整数稳态通量，当且仅当不存在这样的实物种势：其差量在所有反应上非负，且在某个反应上严格为正。"
+  },
+  "ChemPaperLib.Foundations.ReactionBalancing.mem_conservationSubspace_of_pos_steadyStateFlux": {
+    "en": "When a strictly positive steady-state flux exists, any potential that is nondecreasing across all reactions is conserved, that is, it lies in the conservation subspace of the stoichiometric matrix.",
+    "zh": "若存在严格正的稳态通量，则任一在所有反应上都不减的势都是守恒量，即属于化学计量矩阵的守恒子空间。"
+  },
+  "ChemPaperLib.Thermodynamics.LegendreStability.legendreStar_add_ge": {
+    "en": "Fenchel–Young inequality: t times s is at most the Legendre transform of the internal energy at t plus the internal energy at s.",
+    "zh": "Fenchel–Young 不等式：t 与 s 之积不超过内能在 t 处的 Legendre 变换加上内能在 s 处的取值。"
+  },
+  "ChemPaperLib.Thermodynamics.LegendreStability.helmholtzF_eq_neg_legendreStar": {
+    "en": "The Helmholtz free energy is the negative of the Legendre transform of the internal energy in entropy.",
+    "zh": "亥姆霍兹自由能等于内能关于熵的 Legendre 变换的相反数。"
+  },
+  "ChemPaperLib.Thermodynamics.LegendreStability.helmholtzF_concave_in_T": {
+    "en": "The Helmholtz free energy is concave in temperature on the set of temperatures where it is finite.",
+    "zh": "亥姆霍兹自由能作为温度的函数，在其取有限值的温度集合上为凹函数。"
+  },
+  "ChemPaperLib.Thermodynamics.LegendreStability.gibbsG_concave_in_p": {
+    "en": "The Gibbs free energy obtained by minimising in volume is concave in pressure.",
+    "zh": "对体积取极小所得的吉布斯自由能，作为压力的函数为凹函数。"
+  },
+  "ChemPaperLib.Thermodynamics.LegendreStability.helmholtzF_convex_in_Vn": {
+    "en": "Minimising the internal energy in entropy preserves convexity of the resulting free energy in volume and composition.",
+    "zh": "对熵取极小后，所得自由能关于体积与组分的凸性保持不变。"
+  },
+  "ChemPaperLib.Thermodynamics.LegendreStability.biconjugate_eq_of_convex_lsc": {
+    "en": "For a closed convex internal energy, applying the Legendre transform twice recovers the original internal energy.",
+    "zh": "对闭凸的内能连作两次 Legendre 变换，可还原原来的内能。"
+  },
+  "ChemPaperLib.Thermodynamics.LegendreStability.heatCapacity_nonneg": {
+    "en": "The constant-volume heat capacity at a regular temperature is nonnegative.",
+    "zh": "在正常温度处，定容热容非负。"
+  },
+  "ChemPaperLib.Thermodynamics.LegendreStability.pressure_strictAntiOn": {
+    "en": "The isothermal pressure decreases strictly with volume.",
+    "zh": "等温压力随体积严格减小。"
+  },
+  "ChemPaperLib.Thermodynamics.LegendreStability.isothermalCompressibility_pos": {
+    "en": "The isothermal compressibility is positive.",
+    "zh": "等温压缩系数为正。"
+  },
+  "ChemPaperLib.Thermodynamics.LegendreStability.isothermalCompressibility_localInverse": {
+    "en": "Pressure has derivative minus the second volume derivative, and near a state with positive curvature it admits a local inverse volume as a function of pressure whose derivative is minus one over that curvature, so the isothermal compressibility is positive.",
+    "zh": "压力的导数为体积二阶导数的相反数；在曲率为正的状态附近，压力存在局部的反函数体积，其导数为该曲率的负倒数，从而等温压缩系数为正。"
+  },
+  "ChemPaperLib.Thermodynamics.StoichiometryBridge.internal_mulVec_eq_blockFlux": {
+    "en": "Applying the internal stoichiometric matrix to a set of reaction rates gives the internal-species block of the flux.",
+    "zh": "用内部物种的化学计量矩阵乘以反应速率，得到该通量的内部物种分块。"
+  },
+  "ChemPaperLib.Thermodynamics.StoichiometryBridge.fullMatrix_internal_flux_eq_blockFlux": {
+    "en": "The internal-species component of the flux produced by the full open stoichiometric matrix equals the internal block flux.",
+    "zh": "完整开放化学计量矩阵产生的通量，其内部物种分量等于内部物种的分块通量。"
+  },
+  "ChemPaperLib.Thermodynamics.StoichiometryBridge.fullMatrix_reservoir_flux_eq_blockFlux": {
+    "en": "The reservoir-species component of the flux produced by the full open stoichiometric matrix equals the reservoir block flux.",
+    "zh": "完整开放化学计量矩阵产生的通量，其储库物种分量等于储库物种的分块通量。"
+  },
+  "ChemPaperLib.Thermodynamics.StoichiometryBridge.openSystem_full_element_conservation": {
+    "en": "When the element matrix is balanced against the full open stoichiometric matrix, it sends every resulting flux to zero.",
+    "zh": "若元素矩阵与完整开放化学计量矩阵满足元素守恒，则元素矩阵作用在其产生的任一通量上均为零。"
+  },
+  "ChemPaperLib.Thermodynamics.StoichiometryBridge.openSystem_full_element_conservation_on_compatClass": {
+    "en": "Two composition vectors differing by a vector in the stoichiometric subspace have the same element content.",
+    "zh": "两个组成向量之差若属于化学计量子空间，则二者的元素含量相同。"
+  },
+  "ChemPaperLib.Thermodynamics.StoichiometryBridge.internal_conservation_of_closed_reservoir_and_electron": {
+    "en": "When both the reservoir block and the electron row vanish, the internal columns of the element matrix balance every reaction.",
+    "zh": "当储库分块与电子行都为零时，元素矩阵的内部列对每个反应都守恒。"
+  },
+  "ChemPaperLib.Meta.isKernelVerified_proved_standard": {
+    "en": "A metadata entry whose proof status is proved and whose axioms are only the standard ones is kernel-verified.",
+    "zh": "证明状态为已证明且只使用标准公理的元数据条目，标记为内核验证通过。"
+  },
+  "ChemPaperLib.Meta.isKernelVerified_pending_false": {
+    "en": "A metadata entry whose axioms are still pending proof is not kernel-verified.",
+    "zh": "公理仍待证明的元数据条目，不标记为内核验证通过。"
+  }
+}
