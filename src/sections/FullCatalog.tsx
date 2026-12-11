@@ -16,46 +16,60 @@ const LAYER_GROUP: Record<number, string> = {
   4: "applied",
 }
 
-// Three hundred kilobytes of statements that most readers never open, so they
-// live in their own chunk and are fetched the first time a row expands.
-let statementsPromise: Promise<Record<string, TargetStatements>> | null = null
-function loadStatements() {
-  statementsPromise ??= import("../data/statements.json").then(
-    (mod) => mod.default as unknown as Record<string, TargetStatements>,
-  )
-  return statementsPromise
+// The statements are a third of a megabyte most readers never open, and they
+// exist per language. Each file is fetched the first time it is needed and kept
+// so a reader downloads one tongue, not both: an English reader never pulls the
+// Chinese file, and a Chinese reader pulls English only on asking for an
+// original.
+const chunks: Record<"en" | "zh", Promise<Record<string, TargetStatements>> | null> = {
+  en: null,
+  zh: null,
+}
+function loadStatements(which: "en" | "zh") {
+  chunks[which] ??= (
+    which === "zh" ? import("../data/statements.zh.json") : import("../data/statements.en.json")
+  ).then((mod) => mod.default as unknown as Record<string, TargetStatements>)
+  return chunks[which]
 }
 
 function TargetRow({ row }: { row: CatalogRow }) {
   const { lang, t } = useLang()
   const [open, setOpen] = React.useState(false)
   const [entry, setEntry] = React.useState<TargetStatements | null>(null)
+  const [translated, setTranslated] = React.useState(false)
   const [failed, setFailed] = React.useState(false)
   const [original, setOriginal] = React.useState(false)
 
+  // Load the statements in the reader's language, falling back to English when
+  // a target is untranslated or the reader asked for the original. Reloads when
+  // the language or the original toggle changes.
   React.useEffect(() => {
-    if (!open || entry) return
+    if (!open) return
     let alive = true
-    loadStatements()
-      .then((all) => {
-        if (alive) setEntry(all[row.id] ?? null)
-      })
-      .catch(() => {
-        if (alive) setFailed(true)
-      })
+    ;(async () => {
+      if (lang === "zh") {
+        const zh = await loadStatements("zh")
+        const zhEntry = zh[row.id] ?? null
+        if (alive) setTranslated(Boolean(zhEntry))
+        if (zhEntry && !original) {
+          if (alive) setEntry(zhEntry)
+          return
+        }
+      } else if (alive) {
+        setTranslated(false)
+      }
+      const en = await loadStatements("en")
+      if (alive) setEntry(en[row.id] ?? null)
+    })().catch(() => {
+      if (alive) setFailed(true)
+    })
     return () => {
       alive = false
     }
-  }, [open, entry, row.id])
+  }, [open, lang, original, row.id])
 
-  // A target shows its Chinese rendering only when a translation exists and
-  // covers every statement; a partial translation would silently mix languages.
-  const zhStatements = entry?.key_theorems_zh ?? []
-  const translated =
-    lang === "zh" && zhStatements.length > 0 && zhStatements.length === (entry?.key_theorems.length ?? 0)
-  const showZh = translated && !original
-  const statements = entry ? (showZh ? zhStatements : entry.key_theorems) : []
-  const scope = entry ? (showZh && entry.scope_notes_zh ? entry.scope_notes_zh : entry.scope_notes) : ""
+  const statements = entry?.key_theorems ?? []
+  const scope = entry?.scope_notes ?? ""
 
   return (
     <li className={open ? "is-open" : undefined}>

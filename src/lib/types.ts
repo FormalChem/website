@@ -69,14 +69,12 @@ export type CatalogRow = {
 }
 
 /** The statements behind one target, loaded only when a reader opens the row.
- *  The library writes them in English; the `_zh` fields are the site's own
- *  translations and are absent when a target has not been translated yet. */
+ *  Shipped per language: statements.en.json and statements.zh.json carry the
+ *  same shape, with the prose in English and Chinese respectively. */
 export type TargetStatements = {
   key_theorems: string[]
   scope_notes: string
   prerequisites: string[]
-  key_theorems_zh?: string[]
-  scope_notes_zh?: string
 }
 
 export type CatalogDomain = {

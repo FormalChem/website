@@ -206,7 +206,7 @@ def load_translations(base: Path) -> dict:
     return merged
 
 
-def load_domain_catalog(src: Path, translations: dict | None = None) -> tuple[dict, dict]:
+def load_domain_catalog(src: Path, translations: dict | None = None) -> tuple[dict, dict, dict]:
     """Read catalog/domains/<Domain>.yaml when the library ships them.
 
     These files describe the full-chemistry target: modules that are specified
@@ -220,10 +220,11 @@ def load_domain_catalog(src: Path, translations: dict | None = None) -> tuple[di
     base = src / "catalog" / "domains"
     empty = {"available": False, "entries": [], "domains": [], "layers": []}
     if not base.is_dir():
-        return empty, {}
+        return empty, {}, {}
 
     rows = []
-    statements = {}
+    statements_en = {}
+    statements_zh = {}
     sources = {}
     layer_names = {}
     # The layer number and its display name are declared once per file, so the
@@ -265,16 +266,22 @@ def load_domain_catalog(src: Path, translations: dict | None = None) -> tuple[di
                 row["title_zh"] = zh["title"]
             rows.append(row)
 
-            entry = {
+            # The statements split by language so a reader downloads one tongue,
+            # not both. Prerequisites are Lean module paths, identical in either,
+            # so they ride along in both files. The Chinese file holds only the
+            # targets actually translated; a gap there falls back to English.
+            prerequisites = list(item.get("prerequisites") or [])
+            statements_en[entry_id] = {
                 "key_theorems": key_theorems,
                 "scope_notes": item.get("scope_notes", ""),
-                "prerequisites": list(item.get("prerequisites") or []),
+                "prerequisites": prerequisites,
             }
             if zh.get("key_theorems"):
-                entry["key_theorems_zh"] = list(zh["key_theorems"])
-            if zh.get("scope_notes"):
-                entry["scope_notes_zh"] = zh["scope_notes"]
-            statements[entry_id] = entry
+                statements_zh[entry_id] = {
+                    "key_theorems": list(zh["key_theorems"]),
+                    "scope_notes": zh.get("scope_notes", ""),
+                    "prerequisites": prerequisites,
+                }
 
     counts = Counter(r["domain"] for r in rows)
     domains = [
@@ -308,7 +315,7 @@ def load_domain_catalog(src: Path, translations: dict | None = None) -> tuple[di
         "entries": rows,
         "domains": domains,
         "layers": layers,
-    }, statements
+    }, statements_en, statements_zh
 
 
 def board_of(kind: str, status: str) -> str:
@@ -453,11 +460,11 @@ def stats_of(src: Path, entries: list[dict], domains: list[dict]) -> dict:
     }
 
 
-def load_catalog(src: Path, translations: dict | None = None) -> tuple[dict, dict]:
+def load_catalog(src: Path, translations: dict | None = None) -> tuple[dict, dict, dict]:
     data = yaml.safe_load((src / "formalization.yaml").read_text(encoding="utf-8"))
     entries = entry_records(data)
     domains = domain_rows(list(data["domains"]), entries)
-    domain_catalog, statements = load_domain_catalog(src, translations)
+    domain_catalog, statements_en, statements_zh = load_domain_catalog(src, translations)
     return {
         "project": data.get("project", "FormalChem"),
         "library": data.get("core_library", "ChemPaperLib"),
@@ -473,7 +480,7 @@ def load_catalog(src: Path, translations: dict | None = None) -> tuple[dict, dic
         "catalog": domain_catalog,
         "declarations": declaration_index(entries),
         "stats": stats_of(src, entries, domains),
-    }, statements
+    }, statements_en, statements_zh
 
 
 def undisclosed_axioms(src: Path) -> int:
@@ -551,10 +558,9 @@ def main() -> None:
                         help="checkout of the FormalChem library repository")
     parser.add_argument("--out", type=Path, default=BASE / "src" / "data" / "catalog.json",
                         help="output payload (default: src/data/catalog.json)")
-    parser.add_argument("--statements-out", type=Path,
-                        default=BASE / "src" / "data" / "statements.json",
-                        help="per-target statements, loaded on demand "
-                             "(default: src/data/statements.json)")
+    parser.add_argument("--data-dir", type=Path, default=BASE / "src" / "data",
+                        help="output directory for the generated payloads "
+                             "(default: src/data)")
     args = parser.parse_args()
 
     src = args.source.resolve()
@@ -562,7 +568,7 @@ def main() -> None:
         parser.error(f"no formalization.yaml in {src}; pass --source <library checkout>")
 
     translations = load_translations(BASE / "translations")
-    catalog, statements = load_catalog(src, translations)
+    catalog, statements_en, statements_zh = load_catalog(src, translations)
     catalog["conjectures"] = parse_conjectures(src)
     catalog["activity"] = parse_activity(src)
     catalog["source_commit"] = git(src, "rev-parse", "--short", "HEAD")
@@ -574,17 +580,19 @@ def main() -> None:
         path.write_text(text, encoding="utf-8")
         return path.stat().st_size
 
-    target = args.out
-    size = write(target, catalog)
-    stmt_size = write(args.statements_out, statements)
+    data_dir = args.out.parent if args.out else args.data_dir
+    size = write(args.out, catalog)
+    en_size = write(data_dir / "statements.en.json", statements_en)
+    zh_size = write(data_dir / "statements.zh.json", statements_zh)
     s = catalog["stats"]
     print(
-        f"wrote {target} ({size / 1024:.1f} KB)  "
+        f"wrote {args.out} ({size / 1024:.1f} KB)  "
         f"theorems={s['theorems']} entries={s['entries']} "
         f"domains={s['scientific_live']}/{s['scientific_domains']} live, "
         f"conjectures={len(catalog['conjectures'])}"
     )
-    print(f"wrote {args.statements_out} ({stmt_size / 1024:.1f} KB, {len(statements)} targets)")
+    print(f"wrote statements.en.json ({en_size / 1024:.1f} KB, {len(statements_en)} targets)")
+    print(f"wrote statements.zh.json ({zh_size / 1024:.1f} KB, {len(statements_zh)} targets)")
 
 
 if __name__ == "__main__":
