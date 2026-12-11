@@ -1,0 +1,602 @@
+{
+  "ChemPaperLib.AnalyticalChemistry.ConductometricTitration.dilution_correction": {
+    "en": "For any finite set of ionic species with given molar conductivities and amounts in a positive total solution volume, multiplying the measured conductivity by the ratio of total volume to initial volume equals the sum of conductivity-weighted ion amounts divided by the initial volume.",
+    "zh": "对任意有限种离子在正的总溶液体积中的摩尔电导率与物质的量，将实测电导率乘以总体积与初始体积之比，等于各离子电导率加权物质的量之和除以初始体积。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.ConductometricTitration.extent_eq_min_iff": {
+    "en": "In a monoprotic acid-base neutralization, the reaction extent equals the minimum of the acid and base amounts if and only if it does not exceed either reagent inventory and at least one reagent is completely exhausted.",
+    "zh": "在一元酸碱中和反应中，反应进度等于酸与碱物质的量之较小者，当且仅当它不超过任一反应物的总量且至少有一种反应物被完全耗尽。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.ConductometricTitration.stoichiometry_iff": {
+    "en": "Under the conductometric titration model with positive base concentration, the added base moles match the initial acid moles if and only if the added titrant volume equals the equivalence volume.",
+    "zh": "在碱浓度为正的电导滴定模型中，加入的碱物质的量等于初始酸的物质的量，当且仅当加入的滴定剂体积等于等当点体积。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.ConductometricTitration.corrected_before": {
+    "en": "For any nonnegative titrant volume up to the equivalence volume, the dilution-corrected conductometric titration curve coincides with the pre-equivalence extrapolated straight line passing through the endpoint.",
+    "zh": "对任意从零到等当点体积之间的非负滴定剂体积，经稀释校正的电导滴定曲线与过终点的等当点前外推直线完全重合。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.ConductometricTitration.corrected_after": {
+    "en": "For any titrant volume at or beyond the equivalence volume, the dilution-corrected conductometric titration curve coincides with the post-equivalence extrapolated straight line passing through the endpoint.",
+    "zh": "对任意不小于等当点体积的滴定剂体积，经稀释校正的电导滴定曲线与过终点的等当点后外推直线完全重合。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.ConductometricTitration.slope_jump": {
+    "en": "Across the equivalence point of a conductometric titration, the difference between the post-equivalence and pre-equivalence slopes equals the net ionic molar conductivity change per mole of base added—incorporating whether residual acid is dissociated—scaled by base concentration over initial volume.",
+    "zh": "在电导滴定等当点两侧，等当点后斜率与等当点前斜率之差等于每加入一摩尔碱引起的离子摩尔电导率净变化（计入剩余酸是否解离）乘以碱浓度与初始体积之比。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.ConductometricTitration.intersection_iff": {
+    "en": "Whenever the pre-equivalence and post-equivalence slopes of a conductometric titration differ, the two extrapolated straight lines intersect at a titrant volume if and only if that volume is the equivalence volume.",
+    "zh": "只要电导滴定等当点前后的斜率不相等，两条外推直线在某滴定剂体积处相交，当且仅当该体积恰为等当点体积。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.ConductometricTitration.unique_intersection": {
+    "en": "Whenever the pre-equivalence and post-equivalence slopes of a conductometric titration differ, the two extrapolated straight lines intersect at a unique titrant volume.",
+    "zh": "只要电导滴定等当点前后的斜率不相等，两条外推直线存在唯一的交点体积。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.ConductometricTitration.strong_beforeSlope_neg": {
+    "en": "In a strong-acid conductometric titration, if the titrant cation has smaller molar conductivity than the hydrogen ion, then the pre-equivalence slope of the dilution-corrected conductivity is strictly negative.",
+    "zh": "在强酸电导滴定中，若滴定剂阳离子的摩尔电导率小于氢离子，则稀释校正电导率在等当点前的斜率严格为负。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.ConductometricTitration.strong_decreases_before": {
+    "en": "In a strong-acid conductometric titration where the titrant cation has smaller molar conductivity than the hydrogen ion, the dilution-corrected conductivity is strictly decreasing over the closed volume interval from zero to the equivalence volume.",
+    "zh": "在滴定剂阳离子摩尔电导率小于氢离子的强酸电导滴定中，稀释校正电导率在从零到等当点体积的闭区间上严格递减。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.ConductometricTitration.increases_after": {
+    "en": "In a conductometric titration of either a strong or weak acid, if the sum of the titrant cation and hydroxide molar conductivities is positive, then the dilution-corrected conductivity is strictly increasing from the equivalence volume onward.",
+    "zh": "无论强酸还是弱酸的电导滴定，只要滴定剂阳离子与氢氧根离子的摩尔电导率之和为正，稀释校正电导率从等当点体积起便严格递增。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.ConductometricTitration.strong_unique_minimum": {
+    "en": "In a strong-acid conductometric titration where the titrant cation conducts less than the hydrogen ion and the sum of cation and hydroxide molar conductivities is positive, the dilution-corrected conductivity over all nonnegative volumes attains its strict global minimum uniquely at the equivalence volume.",
+    "zh": "在强酸电导滴定中，若滴定剂阳离子摩尔电导率小于氢离子且阳离子与氢氧根离子摩尔电导率之和为正，则稀释校正电导率在所有非负滴定体积上唯一地在等当点体积处取得严格全局最小值。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.ConductometricTitration.weak_increases_before": {
+    "en": "In the straight-line approximation of a weak-acid conductometric titration, if the sum of the conjugate anion and titrant cation molar conductivities is positive, then the dilution-corrected conductivity is strictly increasing from zero up to the equivalence volume.",
+    "zh": "在弱酸电导滴定的直线近似模型中，若共轭阴离子与滴定剂阳离子的摩尔电导率之和为正，则稀释校正电导率在从零到等当点体积的闭区间上严格递增。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.ConductometricTitration.weak_steepens_iff": {
+    "en": "In the straight-line weak-acid conductometric titration model, the post-equivalence line is strictly steeper than the pre-equivalence line if and only if the conjugate anion has smaller molar conductivity than the hydroxide ion.",
+    "zh": "在弱酸电导滴定的直线近似模型中，等当点后直线的斜率严格大于等当点前斜率，当且仅当共轭阴离子的摩尔电导率小于氢氧根离子。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.ConductometricTitration.weak_unique_intersection_iff": {
+    "en": "In the straight-line weak-acid conductometric titration model, the pre-equivalence and post-equivalence extrapolated lines determine a unique intersection volume if and only if the conjugate anion and hydroxide ion have unequal molar conductivities.",
+    "zh": "在弱酸电导滴定的直线近似模型中，等当点前后两条外推直线存在唯一交点体积，当且仅当共轭阴离子与氢氧根离子的摩尔电导率不相等。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.DetectionLimitsFiguresOfMerit.gaussianBlank_upperTail": {
+    "en": "For a Gaussian blank measurement with mean b and positive standard deviation s, the probability that a blank reading exceeds the one-sided cutoff b + s*k equals the standard normal upper-tail probability above k.",
+    "zh": "对均值为 b、标准差 s 为正的高斯空白测量，空白读数超过单侧阈值 b + s*k 的概率等于标准正态分布大于 k 的上尾概率。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.DetectionLimitsFiguresOfMerit.signalToNoise_linear": {
+    "en": "For an affine linear calibration curve f(c) = b + m*c with blank noise standard deviation s, the blank-subtracted signal-to-noise ratio at concentration c equals (m / s) * c.",
+    "zh": "对仿射线性校准曲线 f(c) = b + m*c 及空白噪声标准差 s，浓度 c 处扣除空白后的信噪比等于 (m / s) * c。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.DetectionLimitsFiguresOfMerit.analyticalSensitivity_eq": {
+    "en": "For an affine linear calibration curve f(c) = b + m*c with noise standard deviation s, the analytical sensitivity—defined as the derivative of the signal-to-noise ratio at zero concentration—equals m / s.",
+    "zh": "对仿射线性校准曲线 f(c) = b + m*c 及噪声标准差 s，定义为零浓度处信噪比导数的分析灵敏度等于 m / s。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.DetectionLimitsFiguresOfMerit.criterion_iff": {
+    "en": "For an affine linear calibration with positive slope m and positive noise standard deviation s, the signal-to-noise ratio at concentration c reaches at least a cutoff k if and only if c is at least k * s / m.",
+    "zh": "对斜率 m 为正、噪声标准差 s 为正的仿射线性校准，浓度 c 处的信噪比不小于阈值 k，当且仅当 c 不小于 k * s / m。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.DetectionLimitsFiguresOfMerit.detectionLimit_eq": {
+    "en": "For an affine linear calibration with positive slope m and positive noise standard deviation s, the three-standard-deviation detection limit equals 3 * s / m.",
+    "zh": "对斜率 m 为正、噪声标准差 s 为正的仿射线性校准，三倍标准差检出限等于 3 * s / m。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.DetectionLimitsFiguresOfMerit.quantificationLimit_eq": {
+    "en": "For an affine linear calibration with positive slope m and positive noise standard deviation s, the ten-standard-deviation limit of quantification equals 10 * s / m.",
+    "zh": "对斜率 m 为正、噪声标准差 s 为正的仿射线性校准，十倍标准差定量限等于 10 * s / m。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.DetectionLimitsFiguresOfMerit.quantificationLimit_proportional": {
+    "en": "For an affine linear calibration with positive slope m and positive noise standard deviation s, the ten-sigma limit of quantification equals 10/3 times the three-sigma detection limit.",
+    "zh": "对斜率 m 为正、噪声标准差 s 为正的仿射线性校准，十倍标准差定量限恰好等于三倍标准差检出限的 10/3 倍。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.DetectionLimitsFiguresOfMerit.limit_times_sensitivity": {
+    "en": "For an affine linear calibration with positive slope m and positive noise standard deviation s, multiplying the concentration limit for any signal-to-noise criterion k by the analytical sensitivity recovers k.",
+    "zh": "对斜率 m 为正、噪声标准差 s 为正的仿射线性校准，任意信噪比判据 k 对应的浓度限值与分析灵敏度之积恰好等于 k。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.DetectionLimitsFiguresOfMerit.relativeSD_at_detectionLimit": {
+    "en": "For an affine linear calibration with positive slope m and positive noise standard deviation s, the relative standard deviation of the net signal at the three-sigma detection limit equals 1/3.",
+    "zh": "对斜率 m 为正、噪声标准差 s 为正的仿射线性校准，在三倍标准差检出限处净信号的相对标准差等于 1/3。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.DetectionLimitsFiguresOfMerit.relativeSD_at_quantificationLimit": {
+    "en": "For an affine linear calibration with positive slope m and positive noise standard deviation s, the relative standard deviation of the net signal at the ten-sigma limit of quantification equals 1/10.",
+    "zh": "对斜率 m 为正、噪声标准差 s 为正的仿射线性校准，在十倍标准差定量限处净信号的相对标准差等于 1/10。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.DetectionLimitsFiguresOfMerit.replicateMean_variance": {
+    "en": "For a positive number n of pairwise independent square-integrable blank replicate measurements each having variance s^2, the variance of their replicate mean equals s^2 / n.",
+    "zh": "对正整数 n 个两两独立、平方可积且方差均为 s^2 的空白重复测量，其重复均值的方差等于 s^2 / n。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.DetectionLimitsFiguresOfMerit.replicateMean_sd": {
+    "en": "For a positive number n of pairwise independent square-integrable blank replicate measurements each with variance s^2 (where s is nonnegative), the standard deviation of their replicate mean equals s / sqrt(n).",
+    "zh": "对正整数 n 个两两独立、平方可积且方差均为 s^2（s 非负）的空白重复测量，其重复均值的标准差等于 s / sqrt(n)。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.DetectionLimitsFiguresOfMerit.detectionLimit_replicateMean": {
+    "en": "For an affine linear calibration with positive slope m and a positive number n of pairwise independent square-integrable blank replicates of positive standard deviation s, using the replicate mean reduces the three-sigma detection limit by a factor of sqrt(n).",
+    "zh": "对斜率 m 为正的仿射线性校准及正整数 n 个两两独立、平方可积、标准差 s 为正的空白重复测量，采用重复均值可将三倍标准差检出限降低为原来的 1 / sqrt(n)。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.DetectionLimitsFiguresOfMerit.linearRange_eq_interval": {
+    "en": "For an affine linear calibration with positive slope m and positive noise standard deviation s, the quantifiable linear working range up to a net-signal ceiling equals the closed interval from the ten-sigma limit of quantification to ceiling / m.",
+    "zh": "对斜率 m 为正、噪声标准差 s 为正的仿射线性校准，净信号上限为 ceiling 时的可定量线性工作范围等于从十倍标准差定量限到 ceiling / m 的闭区间。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.DetectionLimitsFiguresOfMerit.linearRange_foldSpan": {
+    "en": "For an affine linear calibration with positive slope m and positive noise standard deviation s, whenever the net-signal ceiling is at least 10 * s, the quantifiable linear range is nonempty and the fold span from the limit of quantification to its upper endpoint equals ceiling / (10 * s).",
+    "zh": "对斜率 m 为正、噪声标准差 s 为正的仿射线性校准，只要净信号上限 ceiling 不小于 10 * s，可定量线性工作范围非空，且其上限与定量限之比等于 ceiling / (10 * s)。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.KineticMethodsOfAnalysis.concentration_eq_exp": {
+    "en": "Under the first-order kinetic model assumptions with constant positive rate constant k, the residual analyte concentration at any time t equals its initial concentration multiplied by exp(-k * t).",
+    "zh": "在速率常数 k 为正常数的一级动力学分析模型假设下，任意时刻 t 的剩余分析物浓度等于初始浓度乘以 exp(-k * t)。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.KineticMethodsOfAnalysis.initialRate_eq": {
+    "en": "Under the first-order kinetic model assumptions, the initial rate of product formation at time zero equals the rate constant k times the initial analyte concentration.",
+    "zh": "在一级动力学分析模型假设下，零时刻的产物生成初速率等于速率常数 k 乘以初始分析物浓度。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.KineticMethodsOfAnalysis.fixedTime_change": {
+    "en": "Under the first-order kinetic model assumptions, the product concentration formed by any time t equals the initial analyte concentration multiplied by the fractional conversion 1 - exp(-k * t).",
+    "zh": "在一级动力学分析模型假设下，任意定时 t 处生成的产物浓度等于初始分析物浓度乘以转化分数 1 - exp(-k * t)。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.KineticMethodsOfAnalysis.fixedTime_slope_bounds": {
+    "en": "For any positive first-order rate constant k and positive measurement time t, the fixed-time fractional conversion 1 - exp(-k * t) lies strictly between 0 and 1.",
+    "zh": "对任意正的一级速率常数 k 与正的测量时间 t，定时转化分数 1 - exp(-k * t) 严格介于 0 与 1 之间。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.KineticMethodsOfAnalysis.fixedTime_detector": {
+    "en": "Under the first-order kinetic model assumptions, a baseline-corrected linear detector with positive gain at any positive fixed time t yields a signal strictly proportional to the initial analyte concentration with positive calibration slope gain * conversion(k, t).",
+    "zh": "在一级动力学分析模型假设下，增益为正的基线校正线性检测器在任意正定时 t 的读数与初始分析物浓度严格成正比，且校准斜率 gain * conversion(k, t) 严格为正。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.KineticMethodsOfAnalysis.fixedTime_underestimates_initialRate": {
+    "en": "For a first-order kinetic reaction with strictly positive initial analyte concentration, the average secant rate over any positive time interval strictly underestimates the initial tangent rate, so the rate bias is strictly positive.",
+    "zh": "对初始分析物浓度严格为正的一级动力学反应，任意正时间间隔上的平均割线速率都严格低估真实初速率，从而速率偏差严格为正。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.KineticMethodsOfAnalysis.rateBias_lt_of_change_lt": {
+    "en": "For a first-order kinetic reaction with positive initial analyte concentration and two positive measurement times s and t, a strictly larger product concentration at time t implies a strictly larger initial-rate underestimation bias at time t than at time s.",
+    "zh": "对初始分析物浓度为正的一级动力学反应及两个正时刻 s 与 t，若时刻 t 的产物生成量严格大于时刻 s，则时刻 t 的初速率低估偏差也严格大于时刻 s。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.KineticMethodsOfAnalysis.rateBias_tendsto_zero": {
+    "en": "Under the first-order kinetic model assumptions, the bias between the initial tangent rate and the fixed-time average rate converges to zero as the positive measurement time approaches zero from above.",
+    "zh": "在一级动力学分析模型假设下，真实初速率与定时平均速率之间的偏差在正测量时间从右侧趋于零时收敛到零。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.KineticMethodsOfAnalysis.variableTime_threshold": {
+    "en": "Under the first-order kinetic model assumptions, any target product concentration p strictly between zero and the initial analyte concentration is reached at a unique positive hitting time T = ln(c(0) / (c(0) - p)) / k.",
+    "zh": "在一级动力学分析模型假设下，任意严格介于零与初始分析物浓度之间的目标产物阈值 p 都在唯一正到达时刻 T = ln(c(0) / (c(0) - p)) / k 处达到。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.KineticMethodsOfAnalysis.variableTime_recover_initial": {
+    "en": "Under the first-order kinetic model assumptions, if the product concentration reaches a threshold p at a positive time t, then the initial analyte concentration is recovered exactly as p divided by the fractional conversion at time t.",
+    "zh": "在一级动力学分析模型假设下，若产物浓度在正时刻 t 达到阈值 p，则初始分析物浓度可精确反算为 p 除以时刻 t 的转化分数。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.KineticMethodsOfAnalysis.mixture_initialRate": {
+    "en": "For a kinetic mixture of two independent first-order analytes, the initial rate of combined product formation at time zero equals the sum of each component's rate constant times its initial concentration.",
+    "zh": "对两种独立一级动力学分析物组成的混合物，零时刻总产物生成的初速率等于两组分各自速率常数与初始浓度乘积之和。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.KineticMethodsOfAnalysis.mixture_fixedTime": {
+    "en": "For a kinetic mixture of two independent first-order analytes, the combined product concentration at any time t equals the sum of each component's fractional conversion times its initial concentration.",
+    "zh": "对两种独立一级动力学分析物组成的混合物，任意时刻 t 的总产物浓度等于两组分各自转化分数与初始浓度乘积之和。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.KineticMethodsOfAnalysis.mixture_determinant_ne_zero": {
+    "en": "For two first-order analytes with positive and distinct rate constants measured at positive times t and 2t, the 2-by-2 fixed-time kinetic calibration determinant is nonzero.",
+    "zh": "对速率常数为正且互不相等的两种一级分析物，在正时刻 t 与 2t 采样所构成的二阶定时动力学校准行列式非零。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.KineticMethodsOfAnalysis.mixture_recover_both": {
+    "en": "For a kinetic mixture of two independent first-order analytes with distinct rate constants, combined product measurements at positive times t and 2t uniquely recover both initial concentrations by linear elimination.",
+    "zh": "对速率常数不同的两种独立一级动力学分析物混合物，在正时刻 t 与 2t 测得的总产物读数可通过线性消元唯一反算出两者的初始浓度。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.KineticMethodsOfAnalysis.mixture_equalRates": {
+    "en": "Two binary first-order kinetic mixtures whose components all share the same rate constant and have the same total initial concentration produce identical combined product trajectories at all times.",
+    "zh": "若两组二元一级动力学混合物的各组分具有相同的速率常数且总初始浓度相等，则两者在所有时刻的总产物曲线完全相同。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.QualityControlCharts.subgroupMean_expectation": {
+    "en": "Under the Gaussian control-chart subgroup assumptions with positive subgroup size n, the expected value of the subgroup mean equals the specified analytical target.",
+    "zh": "在子组样本量 n 为正的高斯质量控制图假设下，子组均值的数学期望等于设定的分析目标值。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.QualityControlCharts.subgroupMean_variance": {
+    "en": "Under the Gaussian control-chart subgroup assumptions with positive subgroup size n and common positive replicate variance v, the variance of the subgroup mean equals v / n.",
+    "zh": "在子组样本量 n 为正、单次重复测量方差 v 为正的高斯质量控制图假设下，子组均值的方差等于 v / n。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.QualityControlCharts.subgroupMean_gaussian": {
+    "en": "Under the Gaussian control-chart subgroup assumptions with target mean and positive replicate variance v across n independent readings, the subgroup mean follows a Gaussian distribution with that target mean and variance v / n.",
+    "zh": "在 n 次独立读数均服从目标均值与正方差 v 的高斯质量控制图假设下，子组均值服从以该目标为均值、v / n 为方差的高斯分布。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.QualityControlCharts.shewhart_control_limits": {
+    "en": "Under the Gaussian control-chart subgroup model, a reading x falls inside the k-sigma Shewhart control band in measurement units if and only if its standardized deviation from the target in standard-error units has absolute value at most k.",
+    "zh": "在高斯子组质量控制图模型下，测量值 x 落入以原始单位表示的 k 倍标准误 Shewhart 控制带内，当且仅当其以子组均值标准误归一化的偏离绝对值不超过 k。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.QualityControlCharts.shewhart_two_sided_rate": {
+    "en": "For any nonnegative Shewhart control cutoff c, the standard normal probability of exceeding c in absolute value equals twice the one-sided upper-tail probability above c.",
+    "zh": "对任意非负 Shewhart 控制阈值 c，标准正态随机变量绝对值超过 c 的双侧越界概率等于大于 c 的单侧上尾概率的两倍。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.QualityControlCharts.three_sigma_false_alarm": {
+    "en": "For a standard normal control-chart statistic, the two-sided three-sigma Shewhart false-alarm probability lies strictly between 0.00265 and 0.00275.",
+    "zh": "对标准正态控制图统计量，双侧三倍标准差 Shewhart 控制限的虚警概率严格介于 0.00265 与 0.00275 之间。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.QualityControlCharts.standardized_subgroup_law": {
+    "en": "Under the Gaussian control-chart subgroup model with target mean and positive replicate variance v over n replicates, subtracting the target from the subgroup mean and dividing by sqrt(v / n) yields a standard normal random variable.",
+    "zh": "在高斯子组质量控制图模型下，将 n 次重复的子组均值减去目标值再除以 sqrt(v / n)，所得标准化统计量服从标准正态分布。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.QualityControlCharts.fixed_side_run_probability": {
+    "en": "For n independent standard normal control-chart points, the in-control probability that all n points fall strictly on the upper side of the centerline equals (1/2)^n.",
+    "zh": "对 n 个相互独立的标准正态控制图点，受控状态下全部 n 个点严格落在中心线上侧的概率等于 (1/2)^n。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.QualityControlCharts.shifted_run_power": {
+    "en": "For a nonzero number n of independent standard normal control-chart points, a persistent positive shift d strictly raises the probability of an n-point upper-side run above the in-control rate (1/2)^n.",
+    "zh": "对正整数 n 个相互独立的标准正态控制图点，持续正向偏移 d 使全部 n 点落在中心线上侧的检出概率严格高于受控基线 (1/2)^n。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.QualityControlCharts.combined_rule_false_alarm": {
+    "en": "For n independent standard normal control-chart points and any positive cutoff c, supplementing a two-sided point-limit rule at index j with an upper-side run rule over the window strictly increases the in-control false-alarm probability.",
+    "zh": "对 n 个独立标准正态控制图点与任意正阈值 c，在同一窗口中将第 j 点的双侧越限报警与全窗口上侧连串规则合并，会严格提高受控状态下的虚警概率。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.QualityControlCharts.cusum_sustained_shift": {
+    "en": "If the first n control-chart observations each equal the target plus a constant shift d, then the signed cumulative sum (CUSUM) through step n equals n * d.",
+    "zh": "若前 n 个质量控制图观测值均等于目标值加上恒定偏移 d，则截至第 n 步的带符号累积和（CUSUM）等于 n * d。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.QualityControlCharts.cusum_detection_time": {
+    "en": "When the first n control-chart observations all carry a constant positive shift d above target, the signed CUSUM strictly exceeds an upper decision interval if and only if n is strictly greater than that interval divided by d.",
+    "zh": "当前 n 个控制图观测值均高于目标值一恒定正偏移 d 时，带符号 CUSUM 严格超过上决策阈值，当且仅当步数 n 严格大于该阈值除以 d。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.QualityControlCharts.cusum_expected_drift": {
+    "en": "For n integrable random control-chart observations whose expectations each equal the target plus a constant shift d, the expected value of the signed CUSUM at step n equals n * d.",
+    "zh": "对 n 个可积的随机质量控制图观测值，若每一观测的期望均为目标值加恒定偏移 d，则第 n 步带符号 CUSUM 的数学期望等于 n * d。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.QualityControlCharts.geometric_average_run_length": {
+    "en": "For independent control-chart alarm trials with constant positive signaling probability p in (0, 1], the geometric average run length—counting the signaling trial and all preceding non-alarms—equals 1 / p.",
+    "zh": "对每次报警概率恒为正值 p（p 在 (0, 1] 内）的独立控制图检验试验，计入报警那次及此前所有未报警次数的几何平均链长等于 1 / p。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.QualityControlCharts.average_run_length_antitone": {
+    "en": "For independent control-chart alarm trials with positive signaling probabilities p <= q in (0, 1], a larger signaling probability q yields a smaller or equal geometric average run length.",
+    "zh": "对独立控制图报警试验中满足 0 < p <= q <= 1 的信号概率，较大的信号概率 q 对应的几何平均链长不超过较小信号概率 p 的平均链长。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.RedoxIndicatorTransition.potential_eq_log_ratio": {
+    "en": "Under positive thermodynamic constants R, T, and F and a positive integer electron count n, the reversible redox indicator potential at any positive Ox/Red activity ratio r equals the formal potential plus (R * T / (n * F)) * ln(r).",
+    "zh": "在热力学常数 R、T、F 均为正且转移电子数 n 为正整数的条件下，氧化还原指示剂在任意正的氧化态/还原态活度比 r 处的可逆电极电位等于条件电位加上 (R * T / (n * F)) * ln(r)。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.RedoxIndicatorTransition.potential_strictMonoOn": {
+    "en": "Under positive thermodynamic constants and positive electron count n, the reversible half-cell potential of a redox indicator is strictly increasing with respect to the positive Ox/Red activity ratio.",
+    "zh": "在热力学常数为正且电子数 n 为正整数时，氧化还原指示剂的可逆半电池电位随正的氧化态/还原态活度比严格单调递增。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.RedoxIndicatorTransition.potential_at_equal_activities": {
+    "en": "When the oxidized and reduced forms of a redox indicator have equal activities (Ox/Red ratio 1), its reversible potential equals the formal potential.",
+    "zh": "当氧化还原指示剂的氧化态与还原态活度相等（活度比为 1）时，其可逆电位等于条件电位。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.RedoxIndicatorTransition.lower_threshold_potential": {
+    "en": "At the lower visual color threshold where the Ox/Red activity ratio is 1/10, the redox indicator potential equals its formal potential minus one Nernst decade shift.",
+    "zh": "在氧化态与还原态活度比为 1/10 的变色下限处，氧化还原指示剂的电位等于条件电位减去一个 Nernst 十倍频电位偏移。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.RedoxIndicatorTransition.upper_threshold_potential": {
+    "en": "At the upper visual color threshold where the Ox/Red activity ratio is 10, the redox indicator potential equals its formal potential plus one Nernst decade shift.",
+    "zh": "在氧化态与还原态活度比为 10 的变色上限处，氧化还原指示剂的电位等于条件电位加上一个 Nernst 十倍频电位偏移。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.RedoxIndicatorTransition.potential_in_band_iff": {
+    "en": "For any positive Ox/Red activity ratio r, the redox indicator potential falls within one Nernst decade shift of the formal potential if and only if r lies in the closed color-transition band from 1/10 to 10.",
+    "zh": "对任意正的氧化态/还原态活度比 r，氧化还原指示剂电位落在条件电位正负一个 Nernst 十倍频偏移之内，当且仅当 r 属于闭变色比值带 [1/10, 10]。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.RedoxIndicatorTransition.transitionRange_eq_interval": {
+    "en": "The set of redox indicator potentials realized across the visible Ox/Red activity ratio band [1/10, 10] equals the closed interval centered at the formal potential with half-width equal to one Nernst decade shift.",
+    "zh": "氧化还原指示剂在可见变色活度比带 [1/10, 10] 上所达到的全部电位集合，等于以条件电位为中心、以一个 Nernst 十倍频偏移为半宽的闭区间。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.RedoxIndicatorTransition.one_electron_transitionRange": {
+    "en": "For a one-electron redox indicator (n = 1), the visible potential transition range is the closed interval from formalPotential - R * T * ln(10) / F to formalPotential + R * T * ln(10) / F.",
+    "zh": "对单电子氧化还原指示剂（n = 1），其可见电位变色范围是以条件电位为中心、半宽为 R * T * ln(10) / F 的闭区间。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.RedoxIndicatorTransition.threshold_midpoint": {
+    "en": "The arithmetic midpoint of the lower (ratio 1/10) and upper (ratio 10) redox indicator threshold potentials equals the formal potential.",
+    "zh": "氧化还原指示剂在活度比 1/10 与 10 两处变色阈电位的算术中点恰等于其条件电位。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.RedoxIndicatorTransition.transitionWidth_eq": {
+    "en": "For an n-electron redox indicator, the potential width between the upper and lower color thresholds equals 2 * R * T * ln(10) / (n * F).",
+    "zh": "对 n 电子氧化还原指示剂，上下变色阈电位之间的变色总宽度等于 2 * R * T * ln(10) / (n * F)。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.RedoxIndicatorTransition.transitionWidth_pos": {
+    "en": "Under positive thermodynamic constants and positive electron count n, the redox indicator's potential transition width is strictly positive.",
+    "zh": "在热力学常数为正且电子数 n 为正整数时，氧化还原指示剂的电位变色宽度严格为正。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.RedoxIndicatorTransition.transitionWidth_inverse_electron_count": {
+    "en": "For an n-electron redox indicator, the potential transition width equals the one-electron transition width divided by the electron count n.",
+    "zh": "n 电子氧化还原指示剂的电位变色宽度等于同条件下单电子指示剂变色宽度除以电子数 n。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.RedoxIndicatorTransition.two_electron_half_width": {
+    "en": "A two-electron redox indicator has exactly half the potential transition width of a one-electron redox indicator under the same temperature and thermodynamic constants.",
+    "zh": "在相同温度与热力学常数下，双电子氧化还原指示剂的电位变色宽度恰好是单电子指示剂的一半。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.RedoxIndicatorTransition.endpoint_overlap_iff": {
+    "en": "For any closed titration potential segment [lo, hi] with lo <= hi near equivalence, the redox indicator's transition range overlaps that segment if and only if hi is at least the lower transition threshold and lo is at most the upper transition threshold.",
+    "zh": "对等当点附近任意满足 lo <= hi 的闭电位段 [lo, hi]，氧化还原指示剂变色范围与该段有交集，当且仅当 hi 不小于变色下限电位且 lo 不大于变色上限电位。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.RedoxIndicatorTransition.endpoint_on_monotone_segment_iff": {
+    "en": "Along a continuous nondecreasing redox titration potential curve on a closed volume interval [a, b] with a <= b, there exists a volume in [a, b] where the indicator is in transition if and only if the potential at b reaches at least the lower transition threshold and the potential at a stays at most the upper transition threshold.",
+    "zh": "沿闭体积区间 [a, b]（a <= b）上连续不减的氧化还原滴定电位曲线，区间内存在使指示剂处于变色状态的体积，当且仅当 b 处电位不小于变色下限电位且 a 处电位不大于变色上限电位。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.MethodValidationStatistics.residualSS_eq": {
+    "en": "For any analytical sample of n >= 1 replicate readings, the residual sum of squares about the sample mean equals the sum of squared readings minus n times the squared sample mean.",
+    "zh": "对任意由 n >= 1 次重复读数组成的分析样本，关于样本均值的残差平方和等于各读数平方之和减去 n 倍样本均值的平方。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.MethodValidationStatistics.mse_eq_bias_sq_add_variance": {
+    "en": "For any square-integrable analytical measurement estimator X and certified reference value c, the mean squared error about c decomposes as the squared bias (E[X] - c)^2 plus the variance of X.",
+    "zh": "对任意平方可积的分析测量估计量 X 与标准参考值 c，关于 c 的均方误差等于偏倚平方 (E[X] - c)^2 与 X 的方差之和。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.MethodValidationStatistics.mse_eq_variance_iff_unbiased": {
+    "en": "For a square-integrable analytical estimator X and certified reference value c, the mean squared error about c equals the variance of X if and only if X is unbiased for c.",
+    "zh": "对平方可积的分析估计量 X 与标准参考值 c，关于 c 的均方误差等于 X 的方差，当且仅当 X 是 c 的无偏估计。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.MethodValidationStatistics.variance_sampleMean": {
+    "en": "For n >= 1 pairwise independent square-integrable method-validation replicates sharing common variance v, the variance of their sample mean equals v / n.",
+    "zh": "对 n >= 1 个两两独立、平方可积且具有共同方差 v 的方法验证重复测量，其样本均值的方差等于 v / n。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.MethodValidationStatistics.sampleVariance_unbiased": {
+    "en": "For k + 1 (with k >= 1) pairwise independent square-integrable replicate measurements sharing common mean m and common variance v, the expectation of the sample variance dividing residual sum of squares by k equals v.",
+    "zh": "对 k + 1（k >= 1）个两两独立、平方可积且具有共同均值 m 与共同方差 v 的重复测量，以自由度 k 除残差平方和得到的样本方差其期望等于 v。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.MethodValidationStatistics.totalVariance_repeatability_betweenLabs": {
+    "en": "When a square-integrable within-laboratory repeatability error R and a between-laboratory random effect L are independent, the variance of their combined error R + L equals the sum of the repeatability variance and the between-laboratory variance.",
+    "zh": "当平方可积的实验室内重复性误差 R 与实验室间随机效应 L 相互独立时，合成误差 R + L 的总方差等于重复性方差与实验室间方差之和。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.MethodValidationStatistics.spikeRecovery_affine": {
+    "en": "For an affine analytical response with arbitrary offset and gain and a positive spike amount, the percent spike recovery computed from the difference between spiked and unspiked responses cancels the offset and equals 100 times the gain.",
+    "zh": "对具有任意截距偏置与增益的仿射分析响应及正加标量，由加标与未加标读数之差计算的加标回收率百分比会消去偏置并等于 100 倍增益。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.MethodValidationStatistics.sampleVariance_scaled_law": {
+    "en": "For a normal sample of k + 1 analytical readings (k >= 1) with mean m and positive standard deviation s, the ratio of the sample variance to s^2 follows the scaled chi-square distribution with k degrees of freedom.",
+    "zh": "对均值为 m、标准差 s 为正的 k + 1（k >= 1）个正态分析样本，样本方差除以 s^2 服从自由度为 k 的缩放卡方分布。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.MethodValidationStatistics.tStatistic_hasLaw": {
+    "en": "For a normal sample of k + 1 analytical readings (k >= 1) centered at the certified value c with positive standard deviation s, the one-sample t-statistic follows Student's t distribution with k degrees of freedom.",
+    "zh": "对以标准值 c 为均值、正数 s 为标准差的 k + 1（k >= 1）个正态分析样本，单样本 t 统计量服从自由度为 k 的 Student t 分布。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.MethodValidationStatistics.t_reject_iff": {
+    "en": "For a sample of k + 1 analytical readings with strictly positive sample variance, the absolute one-sample t-statistic exceeds a cutoff q if and only if the absolute difference between the sample mean and certified value c exceeds q * sqrt(sampleVariance) / sqrt(k + 1).",
+    "zh": "对样本方差严格为正的 k + 1 个分析读数，单样本 t 统计量的绝对值大于阈值 q，当且仅当样本均值与标准值 c 之差的绝对值大于 q * sqrt(sampleVariance) / sqrt(k + 1)。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.MethodValidationStatistics.t_test_size": {
+    "en": "For a normal sample of k + 1 readings (k >= 1) centered at the certified value c with positive standard deviation s, if a nonnegative critical value q has upper-tail probability alpha / 2 under Student's t(k), then the two-sided bias t-test rejects with exact probability alpha.",
+    "zh": "对以标准值 c 为均值、正数 s 为标准差的 k + 1（k >= 1）个正态样本，若非负临界值 q 在自由度 k 的 Student t 分布下的上尾概率为 alpha / 2，则双侧偏倚 t 检验的拒绝概率恰为 alpha。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.MethodValidationStatistics.varianceRatio_hasLaw": {
+    "en": "For two normal method-validation samples of sizes k + 1 and l + 1 (k, l >= 1) sharing a common positive standard deviation s (with possibly distinct means) whose sample variances are independent, the ratio of their sample variances follows Fisher's F(k, l) distribution.",
+    "zh": "对样本量分别为 k + 1 与 l + 1（k, l >= 1）、具有相同正标准差 s（均值可不同）且样本方差相互独立的两个正态方法验证样本，其样本方差之比服从自由度为 (k, l) 的 Fisher F 分布。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.MethodValidationStatistics.f_test_size": {
+    "en": "Under the equal-precision null for two normal samples of sizes k + 1 and l + 1 (k, l >= 1) with independent sample variances, any measurable critical region of probability alpha under Fisher's F(k, l) yields an F-test with exact rejection probability alpha.",
+    "zh": "在两个样本方差独立的 k + 1 与 l + 1（k, l >= 1）正态样本具有相同精密度的原假设下，任意在 Fisher F(k, l) 分布下概率为 alpha 的可测拒绝域都给出检验水平恰为 alpha 的 F 检验。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.MethodValidationStatistics.dixonQ_mem_unitInterval": {
+    "en": "For an ordered analytical sample of at least three readings (k + 3) with strictly positive total range, Dixon's Q outlier statistic at either the lower or upper suspect endpoint lies in the closed interval [0, 1].",
+    "zh": "对至少包含三个读数（k + 3）且总极差严格为正的有序分析样本，无论是下端还是上端可疑离群值，其 Dixon Q 统计量都落在闭区间 [0, 1] 内。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.MethodValidationStatistics.dixon_reject_iff": {
+    "en": "For an analytical sample of at least three readings with strictly positive total range, Dixon's Q statistic at a suspect endpoint strictly exceeds a table cutoff q if and only if the extreme gap strictly exceeds q times the sample range.",
+    "zh": "对至少包含三个读数且总极差严格为正的分析样本，可疑端点的 Dixon Q 统计量严格大于查表阈值 q，当且仅当该端点的极端间距严格大于 q 倍样本极差。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.PhotometricErrorPropagation.absorbance_hasDerivAt": {
+    "en": "At any positive transmittance T, the base-10 photometric absorbance -ln(T) / ln(10) has derivative -1 / (T * ln(10)) with respect to T.",
+    "zh": "在任意正透射比 T 处，以 10 为底的光度吸光度 -ln(T) / ln(10) 关于 T 的导数为 -1 / (T * ln(10))。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.PhotometricErrorPropagation.beer_lambert": {
+    "en": "For positive molar absorptivity ε and positive optical path length b, the product ε * b * concentration(ε, b, T) equals the photometric absorbance at transmittance T.",
+    "zh": "对正的摩尔吸光系数 ε 与正的光程长度 b，乘积 ε * b * concentration(ε, b, T) 等于透射比 T 处的吸光度。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.PhotometricErrorPropagation.concentration_hasDerivAt": {
+    "en": "At any positive transmittance T, the Beer-Lambert concentration as a function of transmittance has derivative -1 / (T * ln(10) * ε * b).",
+    "zh": "在任意正透射比 T 处，由 Beer-Lambert 定律确定的浓度关于透射比 T 的导数为 -1 / (T * ln(10) * ε * b)。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.PhotometricErrorPropagation.differential_relative_error": {
+    "en": "Under the Beer-Lambert model assumptions (positive absorptivity, positive path length, and transmittance T strictly between 0 and 1), the first-order relative concentration error from a transmittance perturbation dT equals |dT| / (T * (-ln T)).",
+    "zh": "在摩尔吸光系数为正、光程为正且透射比 T 严格介于 0 与 1 之间的 Beer-Lambert 模型假设下，透射比扰动 dT 引起的一阶相对浓度误差等于 |dT| / (T * (-ln T))。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.PhotometricErrorPropagation.additive_error": {
+    "en": "For any positive transmittance T and constant additive transmittance noise amplitude σ, the first-order relative concentration error equals σ times the exponent-1 photometric error curve.",
+    "zh": "对任意正透射比 T 与恒定加性透射比噪声幅度 σ，一阶相对浓度误差等于 σ 乘以指数为 1 的光度误差曲线。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.PhotometricErrorPropagation.shot_noise_error": {
+    "en": "For any positive transmittance T and photon shot-noise amplitude σ * sqrt(T), the first-order relative concentration error equals σ times the exponent-1/2 photometric error curve.",
+    "zh": "对任意正透射比 T 与光子散粒噪声幅度 σ * sqrt(T)，一阶相对浓度误差等于 σ 乘以指数为 1/2 的光度误差曲线。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.PhotometricErrorPropagation.depthCurve_hasDerivAt": {
+    "en": "For any nonzero optical depth x and noise-scaling exponent p, the photometric depth error curve exp(p * x) / x has derivative exp(p * x) * (p * x - 1) / x^2.",
+    "zh": "对任意非零光学深度 x 与噪声标度指数 p，光度深度误差曲线 exp(p * x) / x 关于 x 的导数为 exp(p * x) * (p * x - 1) / x^2。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.PhotometricErrorPropagation.errorCurve_hasDerivAt": {
+    "en": "For any transmittance T strictly between 0 and 1 and noise-scaling exponent p, the photometric error curve has derivative (exp(p * (-ln T)) * (p * (-ln T) - 1) / (-ln T)^2) * (-1 / T) with respect to T.",
+    "zh": "对任意严格介于 0 与 1 之间的透射比 T 与噪声标度指数 p，光度误差曲线关于 T 的导数为 (exp(p * (-ln T)) * (p * (-ln T) - 1) / (-ln T)^2) * (-1 / T)。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.PhotometricErrorPropagation.additive_unique_min": {
+    "en": "Under constant additive transmittance noise (p = 1), the photometric error curve on the open interval (0, 1) attains its strict global minimum uniquely at transmittance T = exp(-1).",
+    "zh": "在恒定加性透射比噪声（p = 1）下，开区间 (0, 1) 上的光度误差曲线唯一地在透射比 T = exp(-1) 处取得严格全局最小值。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.PhotometricErrorPropagation.shot_noise_unique_min": {
+    "en": "Under photon shot noise proportional to sqrt(T) (p = 1/2), the photometric error curve on the open interval (0, 1) attains its strict global minimum uniquely at transmittance T = exp(-2).",
+    "zh": "在与 sqrt(T) 成正比的光子散粒噪声（p = 1/2）下，开区间 (0, 1) 上的光度误差曲线唯一地在透射比 T = exp(-2) 处取得严格全局最小值。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.PhotometricErrorPropagation.optimum_absorbances": {
+    "en": "The optimum photometric absorbances at T = exp(-1) (additive noise) and T = exp(-2) (shot noise) equal 1 / ln(10) and 2 / ln(10), agreeing with 0.4343 and 0.8686 to within 0.00005 respectively.",
+    "zh": "加性噪声最佳透射比 T = exp(-1) 与散粒噪声最佳透射比 T = exp(-2) 对应的最佳吸光度分别为 1 / ln(10) 与 2 / ln(10)，分别与 0.4343 和 0.8686 的偏差小于 0.00005。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.PhotometricErrorPropagation.errorCurve_at_zero": {
+    "en": "For any positive noise-scaling exponent p, the photometric error curve diverges to plus infinity as transmittance T approaches 0 from above.",
+    "zh": "对任意正噪声标度指数 p，当透射比 T 从右侧趋于 0 时，光度误差曲线趋向正无穷大。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.PhotometricErrorPropagation.errorCurve_at_one": {
+    "en": "For any real noise-scaling exponent p, the photometric error curve diverges to plus infinity as transmittance T approaches 1 from below.",
+    "zh": "对任意实数噪声标度指数 p，当透射比 T 从左侧趋于 1 时，光度误差曲线趋向正无穷大。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.PhotometricErrorPropagation.multiplicative_error": {
+    "en": "For any positive transmittance T and proportional transmittance noise σ * T, the first-order relative concentration error simplifies to σ / (-ln T).",
+    "zh": "对任意正透射比 T 与比例透射比噪声 σ * T，一阶相对浓度误差化简为 σ / (-ln T)。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.PhotometricErrorPropagation.multiplicative_strictMono": {
+    "en": "For positive proportional transmittance noise amplitude x, the first-order relative concentration error is strictly increasing in transmittance T across (0, 1), favoring smaller transmittance and higher absorbance.",
+    "zh": "对正的比例透射比噪声系数 x，一阶相对浓度误差在开区间 (0, 1) 上随透射比 T 严格递增，因此更低透射比与更高吸光度有利于减小相对误差。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.StandardAdditionAndInternalStandard.signal_increment": {
+    "en": "In linear standard addition with matrix factor α, intrinsic sensitivity k, and blank b, the net signal increment caused by adding a spike equals α * k * spike.",
+    "zh": "在基体因子为 α、固有灵敏度为 k、空白为 b 的线性标准加入法中，加入加标量所引起的信号增量等于 α * k * spike。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.StandardAdditionAndInternalStandard.spikeSlope_eq": {
+    "en": "For any nonzero spike amount in linear standard addition, the calibration slope reconstructed from the unspiked and spiked readings equals the effective sensitivity α * k.",
+    "zh": "在线性标准加入法中，对任意非零加标量，由未加标与加标读数重构出的斜率等于有效灵敏度 α * k。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.StandardAdditionAndInternalStandard.xIntercept_eq": {
+    "en": "In linear standard addition with a nonzero spike and nonzero effective sensitivity α * k, the extrapolated abscissa intercept from the unspiked and spiked readings equals -(native + b / (α * k)).",
+    "zh": "在加标量非零且有效灵敏度 α * k 非零的线性标准加入法中，由未加标与加标读数外推得到的横轴截距等于 -(native + b / (α * k))。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.StandardAdditionAndInternalStandard.signal_zero_iff": {
+    "en": "In linear standard addition with nonzero effective sensitivity α * k, the extrapolated response vanishes at added amount x if and only if x equals -(native + b / (α * k)).",
+    "zh": "在有效灵敏度 α * k 非零的线性标准加入法中，外推响应在加入量 x 处为零，当且仅当 x 等于 -(native + b / (α * k))。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.StandardAdditionAndInternalStandard.blank_free_xIntercept": {
+    "en": "When the blank signal is zero, the spike is nonzero, and the effective sensitivity α * k is nonzero, the extrapolated abscissa intercept of linear standard addition equals the negative of the native analyte amount.",
+    "zh": "当空白信号为零、加标量非零且有效灵敏度 α * k 非零时，线性标准加入法外推得到的横轴截距恰好等于样品中原有分析物量的相反数。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.StandardAdditionAndInternalStandard.matrix_factor_invariance": {
+    "en": "With zero blank, a nonzero spike, and nonzero effective sensitivities α * k and β * k, the extrapolated abscissa intercept of standard addition is invariant when the matrix factor changes from α to β.",
+    "zh": "在空白为零、加标量非零且有效灵敏度 α * k 与 β * k 均非零的条件下，标准加入法外推得到的横轴截距在基体因子由 α 变为 β 时保持不变。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.StandardAdditionAndInternalStandard.amount_bias": {
+    "en": "In linear standard addition with a nonzero spike and nonzero effective sensitivity α * k, the negative abscissa intercept differs from the true native analyte amount by an additive blank bias of b / (α * k).",
+    "zh": "在加标量非零且有效灵敏度 α * k 非零的线性标准加入法中，负横轴截距估计值与真实原有分析物量之间的偏差等于空白引入的 b / (α * k)。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.StandardAdditionAndInternalStandard.nonzero_blank_bias": {
+    "en": "In linear standard addition with a nonzero spike and nonzero effective sensitivity α * k, any nonzero unsubtracted blank b prevents the negative abscissa intercept from equaling the true native analyte amount.",
+    "zh": "在加标量非零且有效灵敏度 α * k 非零的线性标准加入法中，只要未扣除的空白 b 非零，负横轴截距就必然不等于真实原有分析物量。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.StandardAdditionAndInternalStandard.blank_subtraction_recovers_amount": {
+    "en": "In linear standard addition with a nonzero spike and nonzero effective sensitivity α * k, subtracting the blank b from both unspiked and spiked readings causes the negative abscissa intercept to recover the exact native analyte amount.",
+    "zh": "在加标量非零且有效灵敏度 α * k 非零的线性标准加入法中，先从未加标与加标读数中均扣除空白 b 后再取负横轴截距，可精确还原原有分析物量。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.StandardAdditionAndInternalStandard.channel_gain_scaling": {
+    "en": "In internal standardization, multiplying the common run gain g of a blank-corrected detector channel by a factor t scales that channel's signal by t.",
+    "zh": "在内标法中，将经空白校正的检测通道共同运行增益 g 缩放 t 倍，会使该通道的响应信号同步缩放 t 倍。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.StandardAdditionAndInternalStandard.signal_ratio_cancel": {
+    "en": "In internal standardization with any nonzero common run gain g, the ratio of the analyte channel signal to the internal-standard channel signal cancels g and equals (rA * a) / (rIS * s).",
+    "zh": "在内标法中，只要共同运行增益 g 非零，分析物通道与内标通道的信号比会消去 g 并等于 (rA * a) / (rIS * s)。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.StandardAdditionAndInternalStandard.signal_ratio_gain_invariant": {
+    "en": "In internal standardization, the analyte-to-internal-standard channel signal ratio takes the same value for any two nonzero common run gains g and g'.",
+    "zh": "在内标法中，分析物与内标通道的信号比在任意两个非零共同运行增益 g 与 g' 下完全相同。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.StandardAdditionAndInternalStandard.signal_ratio_response_factor": {
+    "en": "In internal standardization with nonzero common run gain g, the analyte-to-internal-standard signal ratio factors as the relative response factor (rA / rIS) multiplied by the amount ratio (a / s).",
+    "zh": "在共同运行增益 g 非零的内标法中，分析物与内标的信号比分解为相对响应因子 (rA / rIS) 与物质的量之比 (a / s) 的乘积。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.StandardAdditionAndInternalStandard.signal_ratio_linear": {
+    "en": "In internal standardization with nonzero common run gain g, scaling the analyte amount a by any factor t scales the analyte-to-internal-standard signal ratio by t.",
+    "zh": "在共同运行增益 g 非零的内标法中，将分析物量 a 缩放任意倍数 t 会使分析物与内标的信号比按同样倍数 t 线性缩放。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.StandardAdditionAndInternalStandard.ratio_recovers_amount": {
+    "en": "In internal standardization with nonzero common run gain g, nonzero intrinsic responses rA and rIS, and nonzero internal-standard amount s, multiplying the channel signal ratio by s and dividing by the relative response factor (rA / rIS) recovers the exact analyte amount a.",
+    "zh": "在共同运行增益 g、两通道固有响应 rA 与 rIS 以及内标量 s 均非零的内标法中，将通道信号比乘以 s 再除以相对响应因子 (rA / rIS) 可精确还原分析物量 a。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.WeightedCalibrationRegression.normalEquations": {
+    "en": "For a regular weighted linear calibration design (positive weights and positive normal determinant), both the weighted sum of residuals and the concentration-weighted sum of residuals vanish at the fitted intercept and slope.",
+    "zh": "对正则加权线性校准设计（各权重为正且正规矩阵行列式为正），在拟合截距与斜率处，加权残差和以及浓度加权残差和均为零。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.WeightedCalibrationRegression.residualSumSquares_decomposition": {
+    "en": "For a regular weighted linear calibration design, the excess weighted residual sum of squares of any candidate line (a, b) above the fitted line equals the sum of two nonnegative squared terms divided by the total weight mass.",
+    "zh": "对正则加权线性校准设计，任意候选直线 (a, b) 相对拟合直线的超额加权残差平方和，可分解为两个非负平方项之和除以总权重质量。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.WeightedCalibrationRegression.unique_global_minimizer": {
+    "en": "For a regular weighted linear calibration design, a candidate pair (a, b) globally minimizes the weighted residual sum of squares if and only if it equals the fitted weighted least-squares intercept and slope.",
+    "zh": "对正则加权线性校准设计，候选参数对 (a, b) 全局最小化加权残差平方和，当且仅当它恰好等于加权最小二乘拟合截距与斜率。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.WeightedCalibrationRegression.contrast_linear": {
+    "en": "For any real contrast coefficients (u, v), the linear combination u * intercept + v * slope of the weighted least-squares calibration fit equals the inner product of the dual estimator weight vector with the response vector y.",
+    "zh": "对任意实对比系数 (u, v)，加权最小二乘校准拟合的线性组合 u * intercept + v * slope 等于对偶估计权重向量与响应向量 y 的内积。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.WeightedCalibrationRegression.unbiasedWeights_iff": {
+    "en": "A linear estimator weight vector c satisfies the two moment constraints of unbiased weights for contrast (u, v) if and only if its inner product with every affine mean vector a + b * x equals u * a + v * b.",
+    "zh": "线性估计权重向量 c 满足对比 (u, v) 的无偏权重矩条件，当且仅当它与任意仿射均值向量 a + b * x 的内积恒等于 u * a + v * b。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.WeightedCalibrationRegression.varianceFactor_exact": {
+    "en": "For a regular weighted linear calibration design, the variance factor of the weighted least-squares estimator for contrast (u, v) equals (second * u^2 - 2 * first * u * v + mass * v^2) divided by the normal determinant.",
+    "zh": "对正则加权线性校准设计，对比 (u, v) 的加权最小二乘估计方差因子等于 (second * u^2 - 2 * first * u * v + mass * v^2) 除以正规行列式。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.WeightedCalibrationRegression.aitken_variance_gap": {
+    "en": "For a regular weighted linear calibration design and any unbiased linear estimator weights c for contrast (u, v), the excess variance factor of c over the weighted least-squares weights equals the variance factor of their coordinatewise difference.",
+    "zh": "对正则加权线性校准设计及对比 (u, v) 的任意无偏线性估计权重 c，c 相对加权最小二乘权重的超额方差因子等于两者逐坐标之差的方差因子。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.WeightedCalibrationRegression.contrast_unbiased": {
+    "en": "Under the heteroscedastic weighted calibration model assumptions, the expected value of u * fitted_intercept + v * fitted_slope equals u * a + v * b for every real contrast (u, v).",
+    "zh": "在异方差加权校准模型假设下，对任意实对比 (u, v)，拟合线性组合 u * fitted_intercept + v * fitted_slope 的数学期望等于 u * a + v * b。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.WeightedCalibrationRegression.contrast_variance": {
+    "en": "Under the heteroscedastic weighted calibration model assumptions, the variance of u * fitted_intercept + v * fitted_slope equals s^2 times (second * u^2 - 2 * first * u * v + mass * v^2) divided by the normal determinant.",
+    "zh": "在异方差加权校准模型假设下，拟合线性组合 u * fitted_intercept + v * fitted_slope 的方差等于 s^2 乘以 (second * u^2 - 2 * first * u * v + mass * v^2) 除以正规行列式。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.WeightedCalibrationRegression.gaussMarkov": {
+    "en": "Under the heteroscedastic weighted calibration model assumptions, the weighted least-squares estimator achieves the smallest possible variance among all unbiased linear estimators for any contrast (u, v), with equality if and only if the estimator weights coincide with the weighted least-squares weights.",
+    "zh": "在异方差加权校准模型假设下，对任意对比 (u, v)，加权最小二乘估计在所有无偏线性估计中方差最小，且取等号当且仅当估计权重与加权最小二乘权重完全一致。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.WeightedCalibrationRegression.strict_improvement_over_ols_iff": {
+    "en": "Under the heteroscedastic weighted calibration model assumptions with a regular unweighted design, weighted least squares has strictly smaller variance than ordinary least squares for contrast (u, v) if and only if their estimator weight vectors differ.",
+    "zh": "在异方差加权校准模型假设且等权设计也正则的条件下，加权最小二乘对对比 (u, v) 的估计方差严格小于普通最小二乘，当且仅当两者的估计权重向量不同。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.WeightedCalibrationRegression.coincides_with_ols_iff_constant": {
+    "en": "On a regular weighted calibration design with at least three distinct concentration levels, weighted least squares yields the same fitted intercept and slope as ordinary least squares for every response vector if and only if all weights are equal to a single constant.",
+    "zh": "在至少包含三个互异浓度水平的正则加权校准设计上，加权最小二乘对所有响应向量都给出与普通最小二乘相同的截距和斜率，当且仅当所有权重等于同一常数。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.WeightedCalibrationRegression.inverseCalibration_derivative": {
+    "en": "At a nonzero calibration slope b, the first-order directional derivative of the inverse-calibrated concentration (z - a) / b along perturbations (dz, da, db) equals (dz - da - ((z - a) / b) * db) / b.",
+    "zh": "在非零校准斜率 b 处，反校准浓度 (z - a) / b 沿响应、截距与斜率扰动 (dz, da, db) 的一阶方向导数为 (dz - da - ((z - a) / b) * db) / b。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.WeightedCalibrationRegression.inverseCalibration_standardError": {
+    "en": "Under the heteroscedastic weighted calibration model with nonzero slope b and an independent square-integrable unknown-sample reading Z of variance s^2 * q, the standard deviation of the first-order propagated inverse-calibrated concentration equals the weighted interpolation standard error evaluated at the squared response distance from the weighted centroid.",
+    "zh": "在斜率 b 非零的异方差加权校准模型下，若独立且平方可积的未知样品读数 Z 具有方差 s^2 * q，则一阶误差传递反校准浓度的标准差等于在响应到加权质心距离平方处求值的加权插值标准误。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.WeightedCalibrationRegression.interpolationSE_strictMono": {
+    "en": "For a regular weighted calibration design with positive noise scale s, nonzero slope b, and nonnegative relative unknown-sample variance q, the inverse-calibration interpolation standard error is strictly increasing in the squared response distance from the weighted centroid on [0, infinity).",
+    "zh": "对噪声尺度 s 为正、斜率 b 非零且未知样品相对方差 q 非负的正则加权校准设计，反校准插值标准误在 [0, infinity) 上随响应到加权质心的距离平方严格单调递增。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.ComplexometricAndRedoxTitration.conditionalFormation_eq": {
+    "en": "In a buffered aqueous EDTA complexometric equilibrium, the conditional formation constant equals the absolute metal-EDTA formation constant multiplied by the active deprotonated fraction of the unbound ligand pool.",
+    "zh": "在缓冲水溶液的 EDTA 配位滴定平衡中，条件稳定常数等于金属-EDTA 绝对稳定常数乘以未配位配体池中完全去质子化活性组分的分数。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.ComplexometricAndRedoxTitration.conditionalFormation_le_absolute": {
+    "en": "In a buffered aqueous EDTA complexometric equilibrium, the conditional formation constant never exceeds the absolute formation constant.",
+    "zh": "在缓冲水溶液的 EDTA 配位滴定平衡中，条件稳定常数总是不超过绝对稳定常数。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.ComplexometricAndRedoxTitration.freeLigand_eq_freeMetal": {
+    "en": "At the equivalence point of an EDTA complexometric titration where analytical total metal equals analytical total ligand, the unbound ligand concentration equals the free metal concentration.",
+    "zh": "在分析总金属浓度等于分析总配体浓度的 EDTA 配位滴定等当点处，未配位配体浓度等于游离金属离子浓度。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.ComplexometricAndRedoxTitration.conversion_massAction": {
+    "en": "At the equivalence point of an EDTA complexometric titration, the product of the conditional formation constant and total metal concentration equals f / (1 - f)^2, where f is the bound metal fraction.",
+    "zh": "在 EDTA 配位滴定等当点处，条件稳定常数与总金属浓度的乘积等于 f / (1 - f)^2，其中 f 为已配位金属的分数。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.ComplexometricAndRedoxTitration.conversionDemand_strictMonoOn": {
+    "en": "The complexometric titration feasibility demand function f / (1 - f)^2 is strictly increasing across the half-open bound-fraction interval [0, 1).",
+    "zh": "配位滴定可行性需求函数 f / (1 - f)^2 在半开配位分数区间 [0, 1) 上严格单调递增。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.ComplexometricAndRedoxTitration.conversion_target_iff": {
+    "en": "At the equivalence point of an EDTA complexometric titration, the bound metal fraction reaches or exceeds a target fraction in [0, 1) if and only if the product of the conditional formation constant and total metal concentration is at least target / (1 - target)^2.",
+    "zh": "在 EDTA 配位滴定等当点处，已配位金属分数达到或超过 [0, 1) 中的目标值 target，当且仅当条件稳定常数与总金属浓度的乘积不小于 target / (1 - target)^2。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.ComplexometricAndRedoxTitration.conversion_999_per_mille": {
+    "en": "At the equivalence point of an EDTA complexometric titration, the bound metal fraction is at least (respectively strictly greater than) 99.9% if and only if the product of the conditional formation constant and total metal concentration is at least (respectively strictly greater than) 999000.",
+    "zh": "在 EDTA 配位滴定等当点处，已配位金属分数不小于（或严格大于）99.9%，当且仅当条件稳定常数与总金属浓度的乘积不小于（或严格大于）999000。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.ComplexometricAndRedoxTitration.equivalence_reciprocal_quotients": {
+    "en": "At equivalence in a symmetric n-electron redox titration mixture, the oxidized-to-reduced concentration ratio of titrant B equals the reciprocal of the oxidized-to-reduced concentration ratio of analyte A.",
+    "zh": "在对称 n 电子氧化还原滴定混合物的等当点处，滴定剂 B 的氧化态与还原态浓度比等于分析物 A 氧化态与还原态浓度比的倒数。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.ComplexometricAndRedoxTitration.equivalence_potential_mean": {
+    "en": "At equivalence in a symmetric n-electron redox titration mixture, the equilibrium potential equals the arithmetic mean of the formal potentials of couples A and B.",
+    "zh": "在对称 n 电子氧化还原滴定混合物的等当点处，平衡电极电位等于电对 A 与电对 B 条件电位的算术平均值。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.ComplexometricAndRedoxTitration.formalSeparation_eq_log_ratio": {
+    "en": "At equivalence in a symmetric n-electron redox titration mixture with natural-log Nernst slope s, the formal potential separation formalB - formalA equals 2 * s * ln(oxA / redA).",
+    "zh": "在自然对数 Nernst 斜率为 s 的对称 n 电子氧化还原滴定等当点处，两电对的条件电位差 formalB - formalA 等于 2 * s * ln(oxA / redA)。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.ComplexometricAndRedoxTitration.redox_ratio_iff_separation": {
+    "en": "At equivalence in a symmetric redox titration with positive Nernst slope s, the oxidized-to-reduced analyte ratio reaches at least a positive threshold r if and only if the formal potential separation formalB - formalA is at least 2 * s * ln(r).",
+    "zh": "在 Nernst 斜率 s 为正的对称氧化还原滴定等当点处，分析物氧化态与还原态浓度比不小于正阈值 r，当且仅当条件电位差 formalB - formalA 不小于 2 * s * ln(r)。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.ComplexometricAndRedoxTitration.redox_conversion_target_iff": {
+    "en": "At equivalence in a symmetric redox titration with positive Nernst slope s, the oxidized fraction of analyte A reaches at least a target f in (0, 1) if and only if the formal potential separation formalB - formalA is at least 2 * s * ln(f / (1 - f)).",
+    "zh": "在 Nernst 斜率 s 为正的对称氧化还原滴定等当点处，分析物 A 的氧化转化分数不小于 (0, 1) 中的目标值 f，当且仅当条件电位差 formalB - formalA 不小于 2 * s * ln(f / (1 - f))。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.ComplexometricAndRedoxTitration.redox_threeDecade_separation": {
+    "en": "At equivalence in a symmetric redox titration with positive Nernst slope s, achieving an oxidized-to-reduced analyte ratio of at least 1000 is equivalent to requiring a formal potential separation of at least six Nernst decades (6 * s * ln 10).",
+    "zh": "在 Nernst 斜率 s 为正的对称氧化还原滴定等当点处，分析物氧化态与还原态浓度比不小于 1000 等价于两电对条件电位差不小于六个 Nernst 十倍频（6 * s * ln 10）。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.ComplexometricAndRedoxTitration.redox_roomTemperature_separation": {
+    "en": "At equivalence in a symmetric redox titration whose Nernst decade slope s * ln(10) lies in [0.0591, 0.0592] V (one electron at 25 degrees C), an analyte conversion ratio of at least 1000 implies formalB - formalA >= 0.3546 V, while formalB - formalA >= 0.3552 V guarantees a ratio of at least 1000.",
+    "zh": "在 Nernst 十倍频斜率 s * ln(10) 位于 [0.0591, 0.0592] V（25 摄氏度单电子）的对称氧化还原滴定等当点处，分析物转化比不小于 1000 推出条件电位差不小于 0.3546 V，而条件电位差不小于 0.3552 V 可保证转化比不小于 1000。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.ComplexometricAndRedoxTitration.endpoint_potential_jump": {
+    "en": "Across two symmetric redox titration equilibrium mixtures bracketing equivalence where the excess partner's analytical total is at least (r + 1) / r times the deficient partner's total (for positive s and r), the equilibrium potential rise across equivalence is bounded below by formalB - formalA - 2 * s * ln(r).",
+    "zh": "对跨越等当点的两个对称氧化还原滴定平衡体系，若两侧过量组分的分析总量均不小于不足组分总量的 (r + 1) / r 倍（s 与 r 为正），则跨越等当点的平衡电位突跃不小于 formalB - formalA - 2 * s * ln(r)。"
+  }
+}

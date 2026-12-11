@@ -1,0 +1,482 @@
+{
+  "ChemPaperLib.ComputationalChemistry.CoupledClusterExponential.cluster_nilpotent": {
+    "en": "If every determinant has excitation grade at most N and the cluster operator T raises grade by at least 1, then T raised to the power N + 1 is zero.",
+    "zh": "若每个行列式的激发阶数至多为 N 且簇算符 T 至少将激发阶数提高 1，则 T 的 N + 1 次幂为零。"
+  },
+  "ChemPaperLib.ComputationalChemistry.CoupledClusterExponential.exponential_terminates": {
+    "en": "When a cluster operator T satisfies T^k = 0, its operator exponential terminates exactly as the finite Taylor sum from order 0 through k - 1.",
+    "zh": "当簇算符 T 满足 T^k = 0 时，其算符指数精确截断为从 0 阶到 k - 1 阶的有限泰勒和。"
+  },
+  "ChemPaperLib.ComputationalChemistry.CoupledClusterExponential.reference_energy": {
+    "en": "Under the single-reference coupled-cluster model assumptions, the similarity-transformed reference energy equals the reference-row matrix element of the physical Hamiltonian acting on the exponential wavefunction.",
+    "zh": "在单参考耦合簇模型假设下，相似变换后的参考能量等于物理哈密顿量作用于指数波函数后的参考行列式矩阵元。"
+  },
+  "ChemPaperLib.ComputationalChemistry.CoupledClusterExponential.doubles_energy_polynomial": {
+    "en": "For a pure doubles cluster operator that raises grade by at least 2 and a Hamiltonian whose reference row vanishes above grade 2, the coupled-cluster energy is affine in the doubles amplitudes, equal to the reference expectation value plus the linear sum over reference-to-determinant couplings.",
+    "zh": "对于至少将激发阶数提高 2 的纯双激发簇算符以及参考行在 2 阶以上均为零的哈密顿量，耦合簇能量关于双激发振幅呈仿射线性，等于参考期望值加上参考态与各行列式耦合项的线性之和。"
+  },
+  "ChemPaperLib.ComputationalChemistry.CoupledClusterExponential.fragment_exponential": {
+    "en": "For two nilpotent fragment cluster operators A and B on independent subsystems, the exponential of their Kronecker sum equals the Kronecker product of their individual exponentials.",
+    "zh": "对独立子系统上的两个幂零片段簇算符 A 与 B，其克罗内克和的指数等于各自指数的克罗内克积。"
+  },
+  "ChemPaperLib.ComputationalChemistry.CoupledClusterExponential.fragment_wavefunction": {
+    "en": "For two nilpotent fragment cluster operators A and B, each coefficient of the combined coupled-cluster exponential state on the tensor-product basis factors as the product of the two fragment wavefunction coefficients.",
+    "zh": "对两个幂零片段簇算符 A 与 B，组合耦合簇指数态在张量积基上的每个系数都分解为两个片段波函数系数的乘积。"
+  },
+  "ChemPaperLib.ComputationalChemistry.CoupledClusterExponential.fragment_similarity": {
+    "en": "For independent fragments with Hamiltonians H and K and nilpotent cluster operators A and B, the similarity transform of the combined Hamiltonian equals the Kronecker sum of the individual fragment similarity transforms.",
+    "zh": "对哈密顿量为 H 与 K、幂零簇算符为 A 与 B 的独立片段，组合哈密顿量的相似变换等于各自片段相似变换的克罗内克和。"
+  },
+  "ChemPaperLib.ComputationalChemistry.CoupledClusterExponential.fragment_energy_additive": {
+    "en": "For two non-interacting fragments with nilpotent cluster operators A and B, the coupled-cluster energy of the composite system equals the exact sum of the two fragment energies, establishing size extensivity.",
+    "zh": "对具有幂零簇算符 A 与 B 的两个无相互作用片段，复合体系的耦合簇能量精确等于两个片段能量之和，从而确立规模广延性。"
+  },
+  "ChemPaperLib.ComputationalChemistry.CoupledClusterExponential.fragment_projected_equations": {
+    "en": "In a composite system of two independent fragments with nilpotent cluster operators, every simultaneous product excitation has zero projected coupled-cluster residual, while every single-fragment excitation carries exactly its own fragment residual.",
+    "zh": "在由两个具有幂零簇算符的独立片段组成的复合体系中，所有同时激发乘积态的投影耦合簇残差自动为零，而单个片段的局域激发恰携带其自身的片段残差。"
+  },
+  "ChemPaperLib.ComputationalChemistry.CoupledClusterExponential.bch_tail_zero": {
+    "en": "If a cluster operator T satisfies T^(n+1) = 0, then every nested commutator of T with any Hamiltonian H of order k strictly greater than 2n vanishes.",
+    "zh": "若簇算符 T 满足 T^(n+1) = 0，则 T 与任意哈密顿量 H 的任意高于 2n 阶的嵌套对易子均为零。"
+  },
+  "ChemPaperLib.ComputationalChemistry.CoupledClusterExponential.bch_exact": {
+    "en": "When a cluster operator T satisfies T^(n+1) = 0, the similarity-transformed Hamiltonian equals the exact finite Baker-Campbell-Hausdorff series of nested commutators up to order 2n.",
+    "zh": "当簇算符 T 满足 T^(n+1) = 0 时，相似变换后的哈密顿量精确等于截断至 2n 阶的有限 Baker-Campbell-Hausdorff 嵌套对易子级数。"
+  },
+  "ChemPaperLib.ComputationalChemistry.CoupledClusterExponential.bch_fourth_order": {
+    "en": "For a nilpotent cluster operator T and a Hamiltonian written as a finite sum of four-factor products whose individual factors have vanishing second nested commutator with T, the Baker-Campbell-Hausdorff expansion terminates exactly at fourth order and all nested commutators of order 5 or higher vanish.",
+    "zh": "对幂零簇算符 T 以及可表为四因子乘积有限和的哈密顿量，若每个因子与 T 的二阶嵌套对易子为零，则 Baker-Campbell-Hausdorff 展开在四阶处精确终止，且所有五阶及以上嵌套对易子均为零。"
+  },
+  "ChemPaperLib.ComputationalChemistry.CoupledClusterExponential.projected_singles_below_spectrum": {
+    "en": "In the explicit Hermitian singles counterexample, both singles residual equations vanish while the omitted double residual is nonzero, and the resulting projected coupled-cluster energy lies strictly below every eigenvalue of the physical Hamiltonian, demonstrating non-variationality.",
+    "zh": "在显式厄米单激发反例中，两个单激发残差方程均为零而被忽略的双激发残差非零，所得投影耦合簇能量严格低于物理哈密顿量的全部特征值，表明该方法不具变分上界性。"
+  },
+  "ChemPaperLib.ComputationalChemistry.CoupledClusterExponential.similarity_nonhermitian": {
+    "en": "For the Hermitian singles counterexample Hamiltonian, the coupled-cluster similarity-transformed Hamiltonian fails to be Hermitian.",
+    "zh": "对上述厄米单激发反例哈密顿量，其耦合簇相似变换后的哈密顿量不再是厄米的。"
+  },
+  "ChemPaperLib.ComputationalChemistry.CoupledClusterExponential.model_exists": {
+    "en": "There exists a four-determinant, two-electron coupled-cluster model with a nonzero disconnected double excitation, strictly negative correlation energy relative to the reference, and a nonzero fourth-order nested commutator attaining the 2n = 4 Baker-Campbell-Hausdorff bound.",
+    "zh": "存在一个四行列式、双电子耦合簇模型，其非连通双激发项非零、相对参考态具有严格负的相关能，且四阶嵌套对易子非零，恰好达到 2n = 4 的 Baker-Campbell-Hausdorff 上界。"
+  },
+  "ChemPaperLib.ComputationalChemistry.KohnShamDensityFunctional.levy_ground": {
+    "en": "For any ground state minimizing internal plus external energy, the Levy constrained-search functional plus external energy bounds every representable density from below by the ground-state energy and attains equality at the ground-state density.",
+    "zh": "对任意使内能与外势能之和最小的基态，Levy 约束搜索泛函加外势能在每个可表示密度处都不低于基态能量，并在基态密度处取等号。"
+  },
+  "ChemPaperLib.ComputationalChemistry.KohnShamDensityFunctional.ks_search_decomposition": {
+    "en": "With the exact exchange-correlation functional on a density fibre whose noninteracting kinetic energies are bounded below, the Kohn-Sham energy of an admissible density matrix is at least the interacting Levy energy plus external energy, exceeding it by exactly the excess kinetic energy above the noninteracting search minimum.",
+    "zh": "在非相互作用动能有下界的同一密度纤维上采用精确交换相关泛函时，任意容许密度矩阵的 Kohn-Sham 能量不低于相互作用 Levy 能量与外势能之和，其差值恰等于该密度矩阵的动能超出非相互作用约束搜索下确界的部分。"
+  },
+  "ChemPaperLib.ComputationalChemistry.KohnShamDensityFunctional.ks_ground_density": {
+    "en": "An admissible one-body density matrix that reproduces an interacting ground-state density and minimizes the noninteracting kinetic energy on that density fibre attains the exact interacting ground-state energy and minimizes the exact Kohn-Sham energy over all interacting-representable trial density matrices.",
+    "zh": "若一个容许单体密度矩阵重现相互作用基态密度并在该密度纤维上使非相互作用动能取极小，则它达到精确相互作用基态能量，并在所有可由相互作用态表示的试探密度矩阵中使精确 Kohn-Sham 能量取全局极小。"
+  },
+  "ChemPaperLib.ComputationalChemistry.KohnShamDensityFunctional.hartree_derivative": {
+    "en": "For a symmetric Hartree interaction matrix W and a differentiable density path r with derivative a at t, the derivative of the Hartree energy at t equals the inner product of the Hartree potential W r(t) with a.",
+    "zh": "对对称 Hartree 相互作用矩阵 W 及在 t 处可微且导数为 a 的密度路径 r，Hartree 能量在 t 处的导数等于 Hartree 势 W r(t) 与 a 的内积。"
+  },
+  "ChemPaperLib.ComputationalChemistry.KohnShamDensityFunctional.effective_potential": {
+    "en": "Along a differentiable path of one-body density matrices with symmetric Hartree kernel and a differentiable exchange-correlation functional with site potential w, the derivative of the Kohn-Sham total energy equals the trace of the self-consistent Kohn-Sham Hamiltonian multiplied by the tangent matrix.",
+    "zh": "在对称 Hartree 核与具有格点势 w 的可微交换相关泛函下，沿可微单体密度矩阵路径的 Kohn-Sham 总能量导数等于自洽 Kohn-Sham 哈密顿量与切矩阵乘积的迹。"
+  },
+  "ChemPaperLib.ComputationalChemistry.KohnShamDensityFunctional.orbital_stationarity": {
+    "en": "If the kinetic, Hartree, and one-body density matrices are symmetric and the density matrix is a local minimum of the Kohn-Sham energy under orthogonal orbital rotations at fixed occupations, then it commutes with the self-consistent Kohn-Sham Hamiltonian.",
+    "zh": "若动能矩阵、Hartree 矩阵与单体密度矩阵均对称，且该密度矩阵在固定占据数下的正交轨道旋转中为 Kohn-Sham 能量的局部极小点，则它与自洽 Kohn-Sham 哈密顿量对易。"
+  },
+  "ChemPaperLib.ComputationalChemistry.KohnShamDensityFunctional.kohn_sham_equations": {
+    "en": "At a local orbital minimum of the Kohn-Sham energy for symmetric kinetic, Hartree, and density matrices, the joint eigenspaces of the density matrix and the self-consistent Kohn-Sham Hamiltonian span the entire orbital space, yielding canonical Kohn-Sham orbitals.",
+    "zh": "在对称动能、Hartree 与密度矩阵条件下，在 Kohn-Sham 能量的局部轨道极小点处，密度矩阵与自洽 Kohn-Sham 哈密顿量的联合特征子空间张成整个轨道空间，从而给出正则 Kohn-Sham 轨道。"
+  },
+  "ChemPaperLib.ComputationalChemistry.KohnShamDensityFunctional.occupation_variation": {
+    "en": "When a frozen orbital is added to a background density matrix with variable occupation n and symmetric Hartree kernel, the derivative of the Kohn-Sham energy with respect to n equals the expectation value of the self-consistent Kohn-Sham Hamiltonian in that orbital.",
+    "zh": "在对称 Hartree 核下，将冻结轨道按可变占据数 n 叠加到背景密度矩阵上时，Kohn-Sham 能量关于 n 的导数等于自洽 Kohn-Sham 哈密顿量在该轨道中的期望值。"
+  },
+  "ChemPaperLib.ComputationalChemistry.KohnShamDensityFunctional.janak": {
+    "en": "By the envelope form of Janak's theorem, if the relaxed energy function E is differentiable at an interior fractional occupation n and touches the frozen-orbital Kohn-Sham trial energy from below at a normalized eigenorbital with eigenvalue epsilon, then the derivative of E at n equals epsilon.",
+    "zh": "根据 Janak 定理的包络形式，若弛豫能量函数 E 在内部非整数占据数 n 处可微，且在特征值为 epsilon 的归一化本征轨道处从下方与冻结轨道 Kohn-Sham 试探能量相切，则 E 在 n 处的导数等于 epsilon。"
+  },
+  "ChemPaperLib.ComputationalChemistry.KohnShamDensityFunctional.fractional_convex_bounds": {
+    "en": "If the fractional-occupation energy E is convex on the unit interval with one-sided endpoint derivatives epsilon_0 at 0 and epsilon_1 at 1, then E(t) lies on or below the chord joining E(0) and E(1) while the endpoint difference E(1) - E(0) lies between epsilon_0 and epsilon_1.",
+    "zh": "若非整数占据能量 E 在单位区间上是凸的且在 0 与 1 处具有单侧导数 epsilon_0 与 epsilon_1，则 E(t) 不高于连接 E(0) 与 E(1) 的弦，且端点差 E(1) - E(0) 介于 epsilon_0 与 epsilon_1 之间。"
+  },
+  "ChemPaperLib.ComputationalChemistry.KohnShamDensityFunctional.ensemble_segment": {
+    "en": "For a pair of adjacent particle-number sectors on the lower convex hull of integer energies, the grand-canonical ensemble ground energy at fractional excess t in the unit interval is exactly the linear interpolation between the two integer sector energies.",
+    "zh": "对整数粒子数能量下凸包上的一对相邻粒子数扇区，在单位区间内分数增量 t 处的系综基态能量精确等于两个整数扇区能量的线性插值。"
+  },
+  "ChemPaperLib.ComputationalChemistry.KohnShamDensityFunctional.homo_ionization": {
+    "en": "Along a Janak frontier branch over an electron-removal segment, the left limit of the frontier orbital energy as the fractional occupation approaches 1 equals minus the ionization energy between the lower and upper integer sectors.",
+    "zh": "沿电子移除区间上的 Janak 前线分支，当分数占据数从左侧趋于 1 时，前线轨道能量的左极限等于高低两整数扇区之间电离能的相反数。"
+  },
+  "ChemPaperLib.ComputationalChemistry.KohnShamDensityFunctional.potential_jump": {
+    "en": "Adding a spatially uniform potential shift Delta to a one-body Kohn-Sham Hamiltonian shifts every eigenvalue epsilon by exactly Delta while preserving the same eigenvector.",
+    "zh": "向单体 Kohn-Sham 哈密顿量加上空间均匀的势能跃变 Delta 会使每个特征值 epsilon 精确平移 Delta，同时保持同一特征向量不变。"
+  },
+  "ChemPaperLib.ComputationalChemistry.KohnShamDensityFunctional.fundamental_gap": {
+    "en": "When left and right Janak frontier branches meet at an integer electron count with a spatially uniform exchange-correlation potential jump Delta acting on the limiting LUMO, the fundamental gap equals LUMO minus HOMO plus Delta and strictly exceeds the Kohn-Sham orbital gap if and only if Delta is positive.",
+    "zh": "当左右两支 Janak 前线分支在整数电子数处汇合且空间均匀的交换相关势跃变 Delta 作用于极限 LUMO 时，基本能隙等于 LUMO 减 HOMO 再加 Delta，且基本能隙严格大于 Kohn-Sham 轨道能隙当且仅当 Delta 为正。"
+  },
+  "ChemPaperLib.ComputationalChemistry.KohnShamDensityFunctional.model_exists": {
+    "en": "There exists a two-site Kohn-Sham model at half occupation where the two sites have distinct kinetic energies and the relaxed energy has derivative 1 at the reference occupation.",
+    "zh": "存在一个半占据的双格点 Kohn-Sham 模型，其两格点具有不同的动能，且弛豫能量在参考占据数处的导数为 1。"
+  },
+  "ChemPaperLib.ComputationalChemistry.AlchemicalFreeEnergy.exp_neg_deltaF": {
+    "en": "At positive inverse temperature beta, the exponential of minus beta times the Helmholtz free-energy difference between Hamiltonians A and B equals the ratio of the partition function of B to that of A.",
+    "zh": "在正逆温度 beta 下，哈密顿量 A 与 B 之间自由能差乘以负 beta 的指数等于 B 与 A 的配分函数之比。"
+  },
+  "ChemPaperLib.ComputationalChemistry.AlchemicalFreeEnergy.perturbation_reweighting": {
+    "en": "At positive inverse temperature beta, the canonical expectation under Hamiltonian A of an observable f weighted by the Boltzmann factor of minus beta times B - A equals the partition-function ratio Z(B)/Z(A) times the canonical expectation of f under B.",
+    "zh": "在正逆温度 beta 下，可观测量 f 乘以负 beta 倍能量差 B - A 的玻尔兹曼因子在哈密顿量 A 下的正则期望，等于配分函数比 Z(B)/Z(A) 乘以 f 在 B 下的正则期望。"
+  },
+  "ChemPaperLib.ComputationalChemistry.AlchemicalFreeEnergy.zwanzig": {
+    "en": "By the Zwanzig free-energy perturbation identity at positive inverse temperature beta, the free-energy difference from A to B equals minus 1/beta times the logarithm of the canonical average under A of exp(-beta*(B - A)).",
+    "zh": "由正逆温度 beta 下的 Zwanzig 自由能微扰恒等式，从 A 到 B 的自由能差等于负 1/beta 乘以 exp(-beta*(B - A)) 在 A 正则系综下平均值的对数。"
+  },
+  "ChemPaperLib.ComputationalChemistry.AlchemicalFreeEnergy.partition_hasDerivAt": {
+    "en": "If each state's energy H(u, i) is differentiable at coupling parameter t with derivative D(t, i), then the canonical partition function Z(beta, H(u)) is differentiable at t with derivative equal to the sum over states of exp(-beta*H(t, i)) times -beta*D(t, i).",
+    "zh": "若每个态的能量 H(u, i) 在耦合参数 t 处可微且导数为 D(t, i)，则正则配分函数 Z(beta, H(u)) 在 t 处可微，其导数等于各态的 exp(-beta*H(t, i)) 乘以 -beta*D(t, i) 之和。"
+  },
+  "ChemPaperLib.ComputationalChemistry.AlchemicalFreeEnergy.freeEnergy_hasDerivAt": {
+    "en": "At positive inverse temperature beta, if every state's energy along a coupling path has derivative D(t, i) at t, then the derivative of the Helmholtz free energy at t equals the canonical expectation of D(t) under H(t).",
+    "zh": "在正逆温度 beta 下，若沿耦合路径每个态的能量在 t 处的导数为 D(t, i)，则亥姆霍兹自由能在 t 处的导数等于 D(t) 在 H(t) 正则系综下的期望。"
+  },
+  "ChemPaperLib.ComputationalChemistry.AlchemicalFreeEnergy.thermodynamic_integration": {
+    "en": "At positive inverse temperature beta, when the coupling-path Hamiltonian is differentiable on the closed unit interval and the canonical expectation of its derivative is integrable, the free-energy difference between endpoints 0 and 1 equals the integral from 0 to 1 of that canonical expectation.",
+    "zh": "在正逆温度 beta 下，当耦合路径哈密顿量在闭单位区间上可微且其导数的正则期望可积时，端点 0 与 1 之间的自由能差等于该正则期望在 0 到 1 上的积分。"
+  },
+  "ChemPaperLib.ComputationalChemistry.AlchemicalFreeEnergy.pathWeight_nonneg": {
+    "en": "Under a discrete alchemical switching protocol with stochastic relaxation kernels, the probability weight of every n-step state history is nonnegative.",
+    "zh": "在带有随机弛豫核的离散炼金术切换协议下，每条 n 步状态历史的路径权重均非负。"
+  },
+  "ChemPaperLib.ComputationalChemistry.AlchemicalFreeEnergy.pathWeight_sum_one": {
+    "en": "For every protocol length n, the path probability weights over all n-step state histories sum to 1.",
+    "zh": "对任意协议步数 n，所有 n 步状态历史的路径概率权重之和等于 1。"
+  },
+  "ChemPaperLib.ComputationalChemistry.AlchemicalFreeEnergy.weighted_endpoint": {
+    "en": "For any protocol length n and terminal observable f, averaging f at the final state weighted by the path probability times exp(-beta*work) over all histories recovers the partition-function ratio Z(H_n)/Z(H_0) times the equilibrium expectation of f under H_n.",
+    "zh": "对任意协议步数 n 与末态可观测量 f，将末态的 f 按路径概率乘以 exp(-beta*work) 在全部历史上求和，精确还原配分函数比 Z(H_n)/Z(H_0) 乘以 f 在末态哈密顿量 H_n 下的平衡期望。"
+  },
+  "ChemPaperLib.ComputationalChemistry.AlchemicalFreeEnergy.jarzynski": {
+    "en": "By the Jarzynski equality for any n-step discrete switching protocol, the path-weighted average of exp(-beta*work) equals exp(-beta*deltaF) for the free-energy difference between the initial and final Hamiltonians.",
+    "zh": "由任意 n 步离散切换协议的 Jarzynski 等式，exp(-beta*work) 按路径概率加权的平均等于初末哈密顿量自由能差对应的 exp(-beta*deltaF)。"
+  },
+  "ChemPaperLib.ComputationalChemistry.AlchemicalFreeEnergy.second_law": {
+    "en": "For any n-step discrete alchemical protocol, the equilibrium free-energy difference between the initial and final Hamiltonians is bounded above by the average protocol work.",
+    "zh": "对任意 n 步离散炼金术协议，初末哈密顿量之间的平衡自由能差不超过该协议的平均功。"
+  },
+  "ChemPaperLib.ComputationalChemistry.AlchemicalFreeEnergy.bennett_acceptance_logistic": {
+    "en": "At the true free-energy difference deltaF with positive inverse temperature beta and positive sample sizes a and b, Bennett's Fermi-function acceptance probability at state i equals b*p_B(i) divided by a*p_A(i) + b*p_B(i) in terms of the two canonical Boltzmann distributions.",
+    "zh": "在正逆温度 beta、正样本量 a 与 b 以及真实自由能差 deltaF 处，状态 i 上的 Bennett 费米接受函数等于两正则玻尔兹曼分布对应的 b*p_B(i) 除以 a*p_A(i) + b*p_B(i)。"
+  },
+  "ChemPaperLib.ComputationalChemistry.AlchemicalFreeEnergy.bennett_unbiased": {
+    "en": "Evaluated at the true free-energy difference deltaF with positive inverse temperature and positive sample sizes a and b, the expected forward accepted count from ensemble A equals the expected reverse accepted count from ensemble B.",
+    "zh": "在正逆温度、正样本量 a 与 b 以及真实自由能差 deltaF 处，系综 A 的期望正向接受计数与系综 B 的期望逆向接受计数相等。"
+  },
+  "ChemPaperLib.ComputationalChemistry.AlchemicalFreeEnergy.bennett_minimum_variance": {
+    "en": "Among all normalized bridge weights between two canonical ensembles at positive inverse temperature and arbitrary positive sample sizes a and b, Bennett's normalized accepted mass sums to 1 and minimizes the leading asymptotic bridge-estimator variance.",
+    "zh": "在正逆温度与任意正样本量 a、b 下的两正则系综之间，所有归一化桥权重中 Bennett 归一化接受质量之和为 1，且使桥估计量的主导渐近方差达到最小。"
+  },
+  "ChemPaperLib.ComputationalChemistry.AlchemicalFreeEnergy.model_exists": {
+    "en": "There exists a two-state canonical alchemical switching protocol with two positive-probability one-step histories that incur strictly different amounts of work.",
+    "zh": "存在一个两态正则炼金术切换协议，具有两条正概率的单步历史且二者所做的功严格不同。"
+  },
+  "ChemPaperLib.ComputationalChemistry.UmbrellaSamplingWHAM.windowPartition_pos": {
+    "en": "At positive inverse temperature beta, the biased partition function of any nonempty hard umbrella window S under energy E and bias potential V is strictly positive.",
+    "zh": "在正逆温度 beta 下，能量 E 与偏置势 V 在任意非空硬伞形窗口 S 上的偏置配分函数严格为正。"
+  },
+  "ChemPaperLib.ComputationalChemistry.UmbrellaSamplingWHAM.windowLaw_sum_one": {
+    "en": "At positive inverse temperature beta, the biased probability distribution supported on any nonempty umbrella window S sums to 1 over all states.",
+    "zh": "在正逆温度 beta 下，支撑在任意非空伞形窗口 S 上的偏置概率分布在全部状态上的总和为 1。"
+  },
+  "ChemPaperLib.ComputationalChemistry.UmbrellaSamplingWHAM.singleWindow_reweight": {
+    "en": "Reweighting a nonempty umbrella window's biased distribution by exp(beta*V(x) - windowOffset) recovers the unbiased Boltzmann weight on every state inside the window and gives zero outside.",
+    "zh": "将非空伞形窗口的偏置分布乘以重加权因子 exp(beta*V(x) - windowOffset)，在窗口内每个状态上精确还原无偏玻尔兹曼权重，在窗口外为零。"
+  },
+  "ChemPaperLib.ComputationalChemistry.UmbrellaSamplingWHAM.singleWindow_pmf": {
+    "en": "For any nonempty reaction-coordinate bin B contained in an umbrella window S at positive inverse temperature beta, the unbiased bin probability is positive and the reweighted potential of mean force of B equals its true unbiased potential of mean force.",
+    "zh": "在正逆温度 beta 下，对包含于伞形窗口 S 内的任意非空反应坐标分箱 B，其无偏分箱概率严格为正，且重加权后的平均力势精确等于真实的无偏平均力势。"
+  },
+  "ChemPaperLib.ComputationalChemistry.UmbrellaSamplingWHAM.objective_convex": {
+    "en": "The joint WHAM negative log-likelihood objective is convex over the entire space of reduced window free energies and log bin masses.",
+    "zh": "关于约化窗口自由能与对数分箱质量的联合 WHAM 负对数似然目标函数在整个参数空间上是凸函数。"
+  },
+  "ChemPaperLib.ComputationalChemistry.UmbrellaSamplingWHAM.objective_directional_derivative": {
+    "en": "At any parameter point p and direction d, the joint WHAM objective has a directional derivative at 0 equal to the explicit score functional score(M, p, d).",
+    "zh": "在任意参数点 p 沿任意方向 d，联合 WHAM 目标函数在 0 处的方向导数等于显式得分泛函 score(M, p, d)。"
+  },
+  "ChemPaperLib.ComputationalChemistry.UmbrellaSamplingWHAM.stationary_iff_balanced": {
+    "en": "A parameter pair is stationary for the joint WHAM objective in every direction if and only if its predicted counts match both the window totals and the pooled bin totals.",
+    "zh": "一对参数在所有方向上均为联合 WHAM 目标函数的驻点，当且仅当其预测计数同时匹配各窗口总数与合并分箱总数。"
+  },
+  "ChemPaperLib.ComputationalChemistry.UmbrellaSamplingWHAM.balanced_iff_wham": {
+    "en": "Matching both window and pooled bin count margins is equivalent to solving the coupled finite WHAM equations.",
+    "zh": "同时满足窗口边际计数与合并分箱边际计数匹配，等价于求解耦合的有限 WHAM 方程组。"
+  },
+  "ChemPaperLib.ComputationalChemistry.UmbrellaSamplingWHAM.wham_iff_mbar": {
+    "en": "A vector of reduced window free energies f extends to a joint WHAM solution with some log bin masses u if and only if f satisfies the self-consistent MBAR-form free-energy fixed-point equations.",
+    "zh": "约化窗口自由能向量 f 能够与某组对数分箱质量 u 共同构成 WHAM 解，当且仅当 f 满足自洽的 MBAR 形式自由能不动点方程组。"
+  },
+  "ChemPaperLib.ComputationalChemistry.UmbrellaSamplingWHAM.objective_gauge": {
+    "en": "Shifting all reduced window free energies and log bin masses by a common additive constant c leaves the joint WHAM objective value unchanged.",
+    "zh": "将所有约化窗口自由能与对数分箱质量同步平移同一加性常数 c，联合 WHAM 目标函数值保持不变。"
+  },
+  "ChemPaperLib.ComputationalChemistry.UmbrellaSamplingWHAM.wham_gauge": {
+    "en": "A parameter pair solves the WHAM equations if and only if its uniform gauge-shifted counterpart by any constant c also solves the WHAM equations.",
+    "zh": "一对参数满足 WHAM 方程组，当且仅当其经任意常数 c 统一规范平移后的参数同样满足 WHAM 方程组。"
+  },
+  "ChemPaperLib.ComputationalChemistry.UmbrellaSamplingWHAM.solutions_agree_on_support": {
+    "en": "Any two solutions of the WHAM equations assign the exact same cell predictor on every window-bin pair with strictly positive bias kernel.",
+    "zh": "WHAM 方程组的任意两个解在每个偏置核严格为正的窗口-分箱对上给出完全相同的单元预测值。"
+  },
+  "ChemPaperLib.ComputationalChemistry.UmbrellaSamplingWHAM.connected_unique_mod_gauge": {
+    "en": "When the umbrella windows form a connected overlap graph, any two solutions of the WHAM equations differ only by a single global additive gauge shift.",
+    "zh": "当伞形窗口构成连通的重叠图时，WHAM 方程组的任意两个解仅相差一个全局加性规范平移。"
+  },
+  "ChemPaperLib.ComputationalChemistry.UmbrellaSamplingWHAM.disconnected_nonidentifiable": {
+    "en": "There exists a disconnected two-window WHAM model with positive margins that admits two distinct WHAM solutions not related by any single global gauge shift.",
+    "zh": "存在一个具有正边际计数的非连通双窗口 WHAM 模型，其拥有两个无法通过单一全局规范平移相互关联的 WHAM 解。"
+  },
+  "ChemPaperLib.ComputationalChemistry.UmbrellaSamplingWHAM.model_exists": {
+    "en": "There exists a connected two-window, two-bin umbrella sampling model with non-constant bias kernel and a WHAM solution having distinct reduced free energies for the two windows.",
+    "zh": "存在一个连通的双窗口双分箱伞形抽样模型，其偏置核非常数，并具有两个窗口约化自由能互不相同的 WHAM 解。"
+  },
+  "ChemPaperLib.ComputationalChemistry.PeriodicBoundaryEwald.mic_nearest": {
+    "en": "In a unit cubic periodic crystal, the minimum-image distance between two points x and y is at most the Euclidean norm of any periodic lattice image of x - y.",
+    "zh": "在单位立方周期晶体中，两点 x 与 y 之间的最小镜像距离不超过 x - y 任意周期晶格镜像的欧几里得范数。"
+  },
+  "ChemPaperLib.ComputationalChemistry.PeriodicBoundaryEwald.mic_triangle": {
+    "en": "The minimum-image distance in the unit cubic periodic cell satisfies the triangle inequality for all triples of points x, y, and z.",
+    "zh": "单位立方周期晶胞中的最小镜像距离对任意三点 x、y、z 均满足三角不等式。"
+  },
+  "ChemPaperLib.ComputationalChemistry.PeriodicBoundaryEwald.mic_periodic": {
+    "en": "Shifting either point x or y by any integer lattice vector leaves their minimum-image distance unchanged.",
+    "zh": "将点 x 或 y 平移任意整数晶格向量，二者的最小镜像距离保持不变。"
+  },
+  "ChemPaperLib.ComputationalChemistry.PeriodicBoundaryEwald.cutoff_unique_iff": {
+    "en": "Every point in the unit cubic periodic cell has at most one lattice image inside the closed interaction ball of radius R if and only if R is strictly less than 1/2.",
+    "zh": "单位立方周期晶胞中任意点在半径为 R 的闭相互作用球内至多有一个晶格镜像，当且仅当 R 严格小于 1/2。"
+  },
+  "ChemPaperLib.ComputationalChemistry.PeriodicBoundaryEwald.lattice_gaussian_summable": {
+    "en": "For any positive decay constant c and any displacement x in three-dimensional space, the lattice Gaussian sum over all integer vectors is summable.",
+    "zh": "对任意正衰减常数 c 与三维空间中的任意位移 x，遍历全部整数晶格向量的高斯晶格级数都是可和的。"
+  },
+  "ChemPaperLib.ComputationalChemistry.PeriodicBoundaryEwald.gaussian_poisson": {
+    "en": "For any positive Ewald splitting parameter a and displacement x, the three-dimensional shifted lattice Gaussian sum equals the reciprocal-space Gaussian sum weighted by a^(-3) and the real phase factor, including the zero mode.",
+    "zh": "对任意正 Ewald 劈裂参数 a 与位移 x，三维平移高斯晶格和等于带权重 a^(-3) 与实相位因子的倒空间高斯级数（含零模）。"
+  },
+  "ChemPaperLib.ComputationalChemistry.PeriodicBoundaryEwald.coulomb_split": {
+    "en": "For any positive separation r and real splitting parameter a, the Gaussian heat integral from 0 to a plus the complementary screened tail equals 1/(2r).",
+    "zh": "对任意正距离 r 与实劈裂参数 a，高斯热核在 0 到 a 上的积分与互补屏蔽尾项之和等于 1/(2r)。"
+  },
+  "ChemPaperLib.ComputationalChemistry.PeriodicBoundaryEwald.real_space_abs_summable": {
+    "en": "For any positive Ewald splitting parameter a and displacement x, the real-space Ewald lattice series is absolutely summable.",
+    "zh": "对任意正 Ewald 劈裂参数 a 与位移 x，实空间 Ewald 晶格级数绝对可和。"
+  },
+  "ChemPaperLib.ComputationalChemistry.PeriodicBoundaryEwald.reciprocal_space_abs_summable": {
+    "en": "For any positive Ewald splitting parameter a and displacement x, the reciprocal-space Ewald mode series is absolutely summable.",
+    "zh": "对任意正 Ewald 劈裂参数 a 与位移 x，倒空间 Ewald 模式级数绝对可和。"
+  },
+  "ChemPaperLib.ComputationalChemistry.PeriodicBoundaryEwald.zero_mode_weight": {
+    "en": "Evaluating the pairwise reciprocal-space charge-weighted phase sum at the zero wavevector yields the square of the total charge in the unit cell.",
+    "zh": "在零波矢处计算成对电荷加权的倒空间相位和，结果等于晶胞总电荷的平方。"
+  },
+  "ChemPaperLib.ComputationalChemistry.PeriodicBoundaryEwald.nonneutral_zero_mode_diverges": {
+    "en": "Whenever the total charge in the unit cell is nonzero, both the uniform zero-mode energy and the total Ewald energy plus the uniform correction diverge to positive infinity as the cutoff parameter approaches zero from above.",
+    "zh": "只要晶胞总电荷非零，随着截断参数从右侧趋于零，均匀零模能量以及加上均匀修正后的总 Ewald 能量均发散至正无穷。"
+  },
+  "ChemPaperLib.ComputationalChemistry.PeriodicBoundaryEwald.neutrality_iff_finite_zero_mode": {
+    "en": "The uniform zero-mode energy has a finite limit as the regularization parameter approaches zero from above if and only if the unit cell is electrically neutral.",
+    "zh": "当正则化参数从右侧趋于零时，均匀零模能量存在有限极限当且仅当晶胞呈电中性。"
+  },
+  "ChemPaperLib.ComputationalChemistry.PeriodicBoundaryEwald.reciprocal_zero_excluded": {
+    "en": "In the conducting-exterior Ewald convention, the reciprocal-space sum over all integer wavevectors equals the sum restricted to nonzero wavevectors.",
+    "zh": "在导电外部边界的 Ewald 约定下，遍历全部整数波矢的倒空间求和等于仅对非零波矢的求和。"
+  },
+  "ChemPaperLib.ComputationalChemistry.PeriodicBoundaryEwald.total_energy_alpha_invariant": {
+    "en": "For an electrically neutral unit cell, the total Ewald electrostatic energy is identical for any two positive splitting parameters a and b.",
+    "zh": "对电中性晶胞，任意两个正劈裂参数 a 与 b 给出的总 Ewald 静电能完全相同。"
+  },
+  "ChemPaperLib.ComputationalChemistry.PeriodicBoundaryEwald.model_exists": {
+    "en": "There exists a two-charge neutral dipole configuration in the unit cubic cell satisfying all periodic Ewald model assumptions.",
+    "zh": "在单位立方晶胞中存在满足全部周期性 Ewald 模型假设的双电荷电中性偶极构型。"
+  },
+  "ChemPaperLib.ComputationalChemistry.ThermostatsAndBarostats.extendedEnergy_conserved": {
+    "en": "Along any Nose-Hoover trajectory in a differentiable potential U, the extended conserved quantity equal to physical-plus-thermostat bath energy plus eta/beta takes the same value at all times s and t.",
+    "zh": "在可微势能 U 的任意 Nose-Hoover 轨线上，物理与热浴能量之和加上 eta/beta 所构成的扩展守恒量在任意时刻 s 与 t 均保持相等。"
+  },
+  "ChemPaperLib.ComputationalChemistry.ThermostatsAndBarostats.phaseDivergence_eq": {
+    "en": "The phase-space divergence of the reduced Nose-Hoover vector field in coordinates (q, p, xi) equals minus the friction variable xi.",
+    "zh": "约化 Nose-Hoover 向量场在坐标 (q, p, xi) 下的相空间散度等于负摩擦变量 -xi。"
+  },
+  "ChemPaperLib.ComputationalChemistry.ThermostatsAndBarostats.weightedLiouville_stationary": {
+    "en": "At any point where the potential U is differentiable, the weighted phase-space current of the extended Gibbs density under the Nose-Hoover flow has zero divergence, satisfying the stationary continuity equation.",
+    "zh": "在势能 U 可微的任意点处，Nose-Hoover 流下扩展 Gibbs 密度的加权相空间流散度为零，满足定态连续性方程。"
+  },
+  "ChemPaperLib.ComputationalChemistry.ThermostatsAndBarostats.physical_marginal": {
+    "en": "Integrating the extended Nose-Hoover Gibbs density over the thermostat friction coordinate xi yields the physical canonical Boltzmann weight times the Gaussian normalization factor sqrt(pi / (beta*Q/2)).",
+    "zh": "将扩展 Nose-Hoover Gibbs 密度对热浴摩擦坐标 xi 积分，得到物理正则玻尔兹曼权重乘以高斯归一化因子 sqrt(pi / (beta*Q/2))。"
+  },
+  "ChemPaperLib.ComputationalChemistry.ThermostatsAndBarostats.ergodic_physical_sampling": {
+    "en": "For an ergodic time step preserving the normalized extended Gibbs probability measure, the Birkhoff orbit averages of any square-integrable physical observable converge in L2 to its canonical expectation.",
+    "zh": "对保持归一化扩展 Gibbs 概率测度的遍历时间步映射，任意平方可积物理可观测量的 Birkhoff 轨道平均在 L2 意义下收敛至其正则期望。"
+  },
+  "ChemPaperLib.ComputationalChemistry.ThermostatsAndBarostats.andersen_maxwell_stationary": {
+    "en": "The Andersen thermostat Poisson momentum-refresh operator preserves the expectation of every integrable observable under any configuration measure paired with the conditional Maxwell Gaussian momentum distribution.",
+    "zh": "Andersen 恒温器的泊松动量刷新算符在任意构型测度与条件 Maxwell 高斯动量分布的乘积测度下，保持每个可积可观测量的期望不变。"
+  },
+  "ChemPaperLib.ComputationalChemistry.ThermostatsAndBarostats.langevin_gibbs_stationary": {
+    "en": "Under the fluctuation-dissipation relation sigma^2 * beta = 2 * gamma for a differentiable potential U, the Kramers-Langevin Fokker-Planck flux divergence vanishes on the canonical Gibbs density.",
+    "zh": "在可微势能 U 与涨落-耗散关系 sigma^2 * beta = 2 * gamma 成立时，Kramers-Langevin Fokker-Planck 方程的流散度在正则 Gibbs 密度处为零。"
+  },
+  "ChemPaperLib.ComputationalChemistry.ThermostatsAndBarostats.npt_mixedMoments": {
+    "en": "In the two-dimensional ideal-particle isothermal-isobaric ensemble at positive inverse temperature beta and pressure P, the mixed moment of V^j * K^k equals (j+1)! * (1/(beta*P))^j * k! * (1/beta)^k.",
+    "zh": "在正逆温度 beta 与正压强 P 下的二维理想粒子等温等压系综中，混合矩 V^j * K^k 的期望等于 (j+1)! * (1/(beta*P))^j * k! * (1/beta)^k。"
+  },
+  "ChemPaperLib.ComputationalChemistry.ThermostatsAndBarostats.npt_volume_response": {
+    "en": "In the isothermal-isobaric ensemble at positive inverse temperature beta and pressure P, the derivative of the mean volume with respect to pressure equals minus beta times the variance of the volume.",
+    "zh": "在正逆温度 beta 与正压强 P 下的等温等压系综中，平均体积关于压强的导数等于负 beta 乘以体积的方差。"
+  },
+  "ChemPaperLib.ComputationalChemistry.ThermostatsAndBarostats.npt_volume_kinetic_covariance": {
+    "en": "In the two-dimensional ideal-particle isothermal-isobaric ensemble at positive beta and P, volume and kinetic energy have zero covariance.",
+    "zh": "在正 beta 与正 P 下的二维理想粒子等温等压系综中，体积与动能的协方差为零。"
+  },
+  "ChemPaperLib.ComputationalChemistry.ThermostatsAndBarostats.npt_mean_kinetic_pressure": {
+    "en": "In the two-dimensional ideal-particle isothermal-isobaric ensemble at positive beta and P, the expectation of the instantaneous kinetic pressure K/V equals the external pressure P.",
+    "zh": "在正 beta 与正 P 下的二维理想粒子等温等压系综中，瞬时动能压强 K/V 的系综期望等于外加压强 P。"
+  },
+  "ChemPaperLib.ComputationalChemistry.ThermostatsAndBarostats.canonical_kinetic_variance": {
+    "en": "For two quadratic momentum degrees of freedom at positive inverse temperature beta, the canonical kinetic energy has mean 1/beta and variance 1/beta^2.",
+    "zh": "对正逆温度 beta 下的两个二次动量自由度，正则动能的均值为 1/beta，方差为 1/beta^2。"
+  },
+  "ChemPaperLib.ComputationalChemistry.ThermostatsAndBarostats.berendsen_kinetic_moments": {
+    "en": "Applying a Berendsen weak-coupling energy rescaling step at positive inverse temperature beta preserves the canonical mean kinetic energy 1/beta while scaling the kinetic energy variance by (1 - coupling)^2.",
+    "zh": "在正逆温度 beta 下施加 Berendsen 弱耦合能量缩放步，保持正则平均动能 1/beta 不变，但将动能方差缩放为原来的 (1 - coupling)^2 倍。"
+  },
+  "ChemPaperLib.ComputationalChemistry.ThermostatsAndBarostats.berendsen_variance_counterexample": {
+    "en": "At unit inverse temperature and coupling 1/2, the Berendsen step matches the canonical mean kinetic energy but reduces the kinetic variance to 1/4, strictly below the canonical variance.",
+    "zh": "在单位逆温度与耦合系数 1/2 下，Berendsen 步与正则平均动能一致，但将动能方差压低至 1/4，严格小于正则方差。"
+  },
+  "ChemPaperLib.ComputationalChemistry.ThermostatsAndBarostats.model_exists": {
+    "en": "There exists a global Nose-Hoover trajectory in the unit harmonic potential with varying friction whose phase-space divergence is nonzero at time 1.",
+    "zh": "存在一条单位简谐势中的全局 Nose-Hoover 轨线，其摩擦变量随时间变化且在时刻 1 处的相空间散度非零。"
+  },
+  "ChemPaperLib.ComputationalChemistry.VariationalQuantumMonteCarlo.bornWeight_normalized": {
+    "en": "For any nonzero finite-dimensional trial state psi, its Born configuration weights are nonnegative everywhere and sum to 1.",
+    "zh": "对任意非零有限维试探态 psi，其 Born 构型权重处处非负且总和等于 1。"
+  },
+  "ChemPaperLib.ComputationalChemistry.VariationalQuantumMonteCarlo.localEnergy_unbiased": {
+    "en": "The Born-weighted expectation of the local energy over all configurations equals the exact Rayleigh quotient of the Hamiltonian H in the trial state psi.",
+    "zh": "局域能量在全部构型上按 Born 权重加权的期望精确等于哈密顿量 H 在试探态 psi 中的 Rayleigh 商。"
+  },
+  "ChemPaperLib.ComputationalChemistry.VariationalQuantumMonteCarlo.sampleMean_unbiased": {
+    "en": "For any positive number m of Monte Carlo walkers whose single-walker marginal laws all equal the Born distribution of psi, the expected sample mean of their local energies equals the Rayleigh quotient of H in psi.",
+    "zh": "对任意正整数 m 个单步边缘分布均为 psi 的 Born 分布的蒙特卡洛游走者，其局域能量样本均值的期望等于 H 在 psi 中的 Rayleigh 商。"
+  },
+  "ChemPaperLib.ComputationalChemistry.VariationalQuantumMonteCarlo.variance_eq_residual": {
+    "en": "When the trial state psi is node-compatible with the Hamiltonian H, the Born-sampled local-energy variance equals the squared norm of the eigenvalue residual H*psi - E*psi divided by the squared norm of psi.",
+    "zh": "当试探态 psi 与哈密顿量 H 节点相容时，Born 抽样下的局域能量方差等于本征值残差 H*psi - E*psi 的范数平方除以 psi 的范数平方。"
+  },
+  "ChemPaperLib.ComputationalChemistry.VariationalQuantumMonteCarlo.zeroVariance_iff_eigenstate": {
+    "en": "For a nonzero trial state psi that is node-compatible with H, the local-energy variance vanishes if and only if psi is an eigenstate of H.",
+    "zh": "对与 H 节点相容的非零试探态 psi，局域能量方差为零当且仅当 psi 是 H 的本征态。"
+  },
+  "ChemPaperLib.ComputationalChemistry.VariationalQuantumMonteCarlo.variance_tendsto_zero": {
+    "en": "If a sequence of trial states converges to a nonzero eigenstate of H, then their sampled local-energy variances converge to zero even if the approximants' zero sets vary along the sequence.",
+    "zh": "若一列试探态收敛到 H 的某个非零本征态，则即使逼近态的零点集沿序列变化，它们的抽样局域能量方差仍收敛到零。"
+  },
+  "ChemPaperLib.ComputationalChemistry.VariationalQuantumMonteCarlo.projectedWeight_ratio": {
+    "en": "Under imaginary-time projection of a Hermitian Hamiltonian H from a state psi with nonzero ground-state overlap, the projected ground coefficient stays nonzero and the squared amplitude ratio of any eigenmode i to the ground state decays exponentially at twice the spectral gap times imaginary time tau.",
+    "zh": "在厄米哈密顿量 H 对与基态有非零重叠的初态 psi 进行虚时投影时，投影基态系数保持非零，且任意本征模 i 与基态的振幅平方比以两倍能隙乘以虚时 tau 的速率指数衰减。"
+  },
+  "ChemPaperLib.ComputationalChemistry.VariationalQuantumMonteCarlo.imaginaryTime_tendsto_ground": {
+    "en": "For any Hermitian Hamiltonian H, initial state psi, and reference energy Eref, rescaling the imaginary-time-propagated state by exp((E_0 - Eref)*tau) converges in norm as tau tends to infinity to the orthogonal projection of psi onto the ground eigenspace.",
+    "zh": "对任意厄米哈密顿量 H、初态 psi 与参考能量 Eref，将虚时演化态乘以缩放因子 exp((E_0 - Eref)*tau) 后，当虚时 tau 趋于无穷时，按范数收敛到 psi 在基态特征子空间上的正交投影。"
+  },
+  "ChemPaperLib.ComputationalChemistry.VariationalQuantumMonteCarlo.groundProjection_eigenstate": {
+    "en": "If an initial state psi has nonzero inner product with at least one ground eigenvector of a Hermitian Hamiltonian H, then its ground-space projection is nonzero and is an exact ground eigenstate of H.",
+    "zh": "若初态 psi 与厄米哈密顿量 H 的至少一个基态特征向量内积非零，则其在基态空间上的投影非零，且为 H 的精确基态本征态。"
+  },
+  "ChemPaperLib.ComputationalChemistry.VariationalQuantumMonteCarlo.fixedNode_minimum_attained": {
+    "en": "Whenever at least one configuration lies outside the forbidden nodal set N, there exists a normalized nodal trial state attaining the fixed-node energy minimum over all states vanishing on N.",
+    "zh": "只要至少存在一个构型位于禁戒节点集 N 之外，就存在一个归一化节点试探态，在所有于 N 上取零的态中达到固定节点能量极小值。"
+  },
+  "ChemPaperLib.ComputationalChemistry.VariationalQuantumMonteCarlo.fixedNodeEnergy_eq_dirichletGround": {
+    "en": "For a Hermitian Hamiltonian H and a nodal set N leaving at least one surviving configuration, the fixed-node variational energy equals the ground-state energy of the Dirichlet submatrix of H restricted to the complement of N.",
+    "zh": "对厄米哈密顿量 H 及至少保留一个非节点构型的节点集 N，固定节点变分能量等于 H 限制在 N 补集上的 Dirichlet 子矩阵的基态能量。"
+  },
+  "ChemPaperLib.ComputationalChemistry.VariationalQuantumMonteCarlo.fixedNode_upper_bound": {
+    "en": "For any Hermitian Hamiltonian H and any nodal set N that does not cover all configurations, the fixed-node energy is an upper bound on the exact ground-state energy of H.",
+    "zh": "对任意厄米哈密顿量 H 与未覆盖全部构型的节点集 N，固定节点能量是 H 精确基态能量的上界。"
+  },
+  "ChemPaperLib.ComputationalChemistry.VariationalQuantumMonteCarlo.fixedNode_eq_iff": {
+    "en": "For a Hermitian Hamiltonian H and a nodal set N with at least one free configuration, the fixed-node energy equals the exact ground-state energy if and only if some normalized ground eigenstate vanishes on N.",
+    "zh": "对厄米哈密顿量 H 与至少含一个自由构型的节点集 N，固定节点能量等于精确基态能量当且仅当存在某个归一化基态本征态在 N 上为零。"
+  },
+  "ChemPaperLib.ComputationalChemistry.VariationalQuantumMonteCarlo.fixedNode_strict": {
+    "en": "If no normalized state vanishing on the nodal set N is a ground eigenstate of the Hermitian Hamiltonian H, then the fixed-node energy is strictly greater than the exact ground-state energy.",
+    "zh": "若在节点集 N 上为零的归一化态中不存在厄米哈密顿量 H 的基态本征态，则固定节点能量严格大于精确基态能量。"
+  },
+  "ChemPaperLib.ComputationalChemistry.VariationalQuantumMonteCarlo.model_exists": {
+    "en": "There exists a three-configuration variational quantum Monte Carlo model with a single trial node at site 0 and local-energy variance equal to 1.",
+    "zh": "存在一个三构型变分量子蒙特卡洛模型，其试探节点恰为格点 0 且局域能量方差等于 1。"
+  },
+  "ChemPaperLib.ComputationalChemistry.TensorNetworkDMRG.schmidtRank_le_bond": {
+    "en": "When a bipartite state coefficient map factors through a virtual bond space of dimension chi as L composed with R, its Schmidt rank (number of nonzero singular values) is at most chi.",
+    "zh": "当二分态系数映射经由维数为 chi 的虚键空间分解为 L 与 R 的复合时，其 Schmidt 秩（非零奇异值个数）至多为 chi。"
+  },
+  "ChemPaperLib.ComputationalChemistry.TensorNetworkDMRG.exact_bond_factorization": {
+    "en": "Every complex linear bipartite coefficient map T admits an exact factorization L composed with R through a bond space whose dimension equals the rank of T, with left block map L isometric.",
+    "zh": "任意复线性二分系数映射 T 都存在经由维数等于 T 之秩的键空间的精确分解 L 复合 R，且左块映射 L 为等距映射。"
+  },
+  "ChemPaperLib.ComputationalChemistry.TensorNetworkDMRG.canonical_forms_equivalent": {
+    "en": "Every bipartite coefficient map T admits both a left-canonical factorization with an isometric left factor and a right-canonical factorization with a coisometric right factor, linked by an invertible linear gauge isomorphism between their minimal bond spaces.",
+    "zh": "任意二分系数映射 T 既存在左因子为等距的左正则分解，也存在右因子为余等距的右正则分解，且二者之间通过极小键空间上的可逆线性规范同构相联系。"
+  },
+  "ChemPaperLib.ComputationalChemistry.TensorNetworkDMRG.gauge_invariance": {
+    "en": "Inserting an invertible linear gauge transformation G and its inverse G^(-1) across a virtual bond leaves the contracted bipartite map L composed with R unchanged.",
+    "zh": "在虚键上插入可逆线性规范变换 G 及其逆 G^(-1) 不改变缩并后的二分映射 L 复合 R。"
+  },
+  "ChemPaperLib.ComputationalChemistry.TensorNetworkDMRG.entropy_le_log_bond": {
+    "en": "For a normalized matrix product state across a cut of bond dimension chi, the bipartite von Neumann entanglement entropy is bounded above by the logarithm of chi.",
+    "zh": "对键维数为 chi 的切分上的归一化矩阵乘积态，其二分 von Neumann 纠缠熵不超过 chi 的自然对数。"
+  },
+  "ChemPaperLib.ComputationalChemistry.TensorNetworkDMRG.truncation_error_eq_discardedWeight": {
+    "en": "Truncating a bipartite coefficient map T to its leading k Schmidt modes incurs a squared Hilbert-Schmidt approximation error equal to the sum of the discarded squared singular values.",
+    "zh": "将二分系数映射 T 截断至前 k 个主导 Schmidt 模所产生的平方 Hilbert-Schmidt 逼近误差恰好等于被丢弃的奇异值平方和。"
+  },
+  "ChemPaperLib.ComputationalChemistry.TensorNetworkDMRG.truncation_rank_le": {
+    "en": "Retaining at most k Schmidt modes of a bipartite coefficient map T produces a truncated map of rank at most k.",
+    "zh": "对二分系数映射 T 保留至多 k 个 Schmidt 模所得到的截断映射，其秩至多为 k。"
+  },
+  "ChemPaperLib.ComputationalChemistry.TensorNetworkDMRG.eckartYoung": {
+    "en": "By the Eckart-Young theorem, for any competing complex linear map B of rank at most k and any orthonormal basis of the domain, the squared Hilbert-Schmidt distance from T to B is at least the discarded Schmidt weight of the rank-k truncation of T.",
+    "zh": "由 Eckart-Young 定理，对任意秩不超过 k 的竞争复线性映射 B 及定义域的任意标准正交基，T 与 B 的平方 Hilbert-Schmidt 距离不小于 T 的 k 秩截断所丢弃的 Schmidt 权重。"
+  },
+  "ChemPaperLib.ComputationalChemistry.TensorNetworkDMRG.exact_recovery_at_schmidtRank": {
+    "en": "If the rank of a bipartite coefficient map T is at most k, then truncating T to k Schmidt modes recovers T exactly.",
+    "zh": "若二分系数映射 T 的秩不超过 k，则将 T 截断至 k 个 Schmidt 模精确还原 T。"
+  },
+  "ChemPaperLib.ComputationalChemistry.TensorNetworkDMRG.chain_cut_rank_le": {
+    "en": "Contracting concatenated lists of chi-by-chi site matrices across an open chain cut between fixed boundary indices a and b produces a bipartite coefficient matrix of rank at most chi.",
+    "zh": "在开链切分处将左右两段的 chi 阶格点矩阵列表拼接并在固定边界指标 a 与 b 之间缩并，所得二分系数矩阵的秩至多为 chi。"
+  },
+  "ChemPaperLib.ComputationalChemistry.TensorNetworkDMRG.entropy_controls_discardedWeight": {
+    "en": "For a normalized matrix product state across a cut, the entanglement entropy bounds from above the product of log(k + 1) and the discarded Schmidt weight of any rank-k truncation.",
+    "zh": "对切分处的归一化矩阵乘积态，其纠缠熵不小于 log(k + 1) 与任意 k 秩截断的丢弃 Schmidt 权重之积。"
+  },
+  "ChemPaperLib.ComputationalChemistry.TensorNetworkDMRG.twoSite_minimizer_exists": {
+    "en": "Given a symmetric Hamiltonian, fixed left and right environments, and a normalized active two-site tensor, there exists an exact two-site DMRG update minimizing the Rayleigh quotient over the embedded active subspace without increasing the energy.",
+    "zh": "给定对称哈密顿量、固定左右环境及归一化活跃双格点张量，存在一个精确双格点 DMRG 更新，在嵌入的活跃子空间上使 Rayleigh 商取极小且不升高能量。"
+  },
+  "ChemPaperLib.ComputationalChemistry.TensorNetworkDMRG.sweep_rayleigh_antitone": {
+    "en": "Along any sequence of exact local variational DMRG updates for a symmetric Hamiltonian, the Rayleigh quotient energy is monotonically nonincreasing at every step.",
+    "zh": "对对称哈密顿量的任意精确局域变分 DMRG 更新序列，每一步的 Rayleigh 商能量均单调不增。"
+  },
+  "ChemPaperLib.ComputationalChemistry.TensorNetworkDMRG.ground_state_representable": {
+    "en": "For any symmetric Hamiltonian on a finite bipartite Hilbert space of dimensions m and n, there exists a normalized global ground state minimizing the Rayleigh quotient that admits an exact isometric bond factorization of bond dimension at most min(m, n).",
+    "zh": "对维数为 m 与 n 的有限二分希尔伯特空间上的任意对称哈密顿量，存在一个使 Rayleigh 商取全局极小的归一化基态，它可表示为键维数不超过 min(m, n) 的精确等距键分解。"
+  },
+  "ChemPaperLib.ComputationalChemistry.TensorNetworkDMRG.model_exists": {
+    "en": "There exists a maximally entangled two-level matrix product state cut of bond dimension 2 whose two Schmidt weights are both equal to 1/2.",
+    "zh": "存在一个键维数为 2 的最大纠缠二能级矩阵乘积态切分，其两个 Schmidt 权重均等于 1/2。"
+  }
+}

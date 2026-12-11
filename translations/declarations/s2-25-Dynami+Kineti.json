@@ -1,0 +1,602 @@
+{
+  "ChemPaperLib.Dynamics.FirstIntegrals.hasDerivAt_along_trajectory": {
+    "en": "Along an integral curve of a planar vector field, the time derivative of a differentiable observable at a point equals the Lie derivative of that observable along the field.",
+    "zh": "沿平面向量场的一条积分曲线，可微观测量在某时刻的时间导数等于该观测量沿向量场的李导数。"
+  },
+  "ChemPaperLib.Dynamics.FirstIntegrals.firstIntegral_constant": {
+    "en": "If a differentiable observable has zero Lie derivative along a trajectory over a convex time interval, then the observable takes the same value at any two times in that interval.",
+    "zh": "若可微观测量在某个凸时间区间上沿一条轨线的李导数恒为零，则该观测量在该区间内任意两个时刻取值相同。"
+  },
+  "ChemPaperLib.Dynamics.FirstIntegrals.trajectory_mapsTo_level": {
+    "en": "When a globally differentiable observable has vanishing Lie derivative everywhere on the plane, any trajectory over a convex time interval remains entirely within the level set passing through any of its points.",
+    "zh": "当全局可微观测量在整个平面上的李导数处处为零时，凸时间区间上的任意轨线都始终停留在过其任一点的等值集内。"
+  },
+  "ChemPaperLib.Dynamics.FirstIntegrals.hamiltonian_lieDerivative_zero": {
+    "en": "For any planar energy function, the Lie derivative of the energy along its canonical Hamiltonian vector field vanishes identically at every point.",
+    "zh": "对任意平面能量函数，能量沿其正则哈密顿向量场的李导数在每一点都恒为零。"
+  },
+  "ChemPaperLib.Dynamics.FirstIntegrals.hamiltonian_energy_conserved": {
+    "en": "Along any trajectory of a differentiable planar Hamiltonian vector field on a convex time interval, the Hamiltonian energy is conserved between any two times in the interval.",
+    "zh": "沿凸时间区间上可微平面哈密顿向量场的任意轨线，哈密顿能量在区间内任意两时刻之间守恒。"
+  },
+  "ChemPaperLib.Dynamics.FirstIntegrals.hamiltonian_energy_at_limit": {
+    "en": "If a trajectory of a differentiable planar Hamiltonian system defined on a convex time interval containing zero converges to a limit point along a nontrivial filter supported on that interval, the energy at the limit point equals the initial energy.",
+    "zh": "若定义在含零凸时间区间上的可微平面哈密顿系统轨线沿支撑在该区间上的非平凡滤子收敛于某极限点，则该极限点处的能量等于初始能量。"
+  },
+  "ChemPaperLib.Dynamics.FirstIntegrals.hamiltonian_strict_extremum_no_attraction_or_repulsion": {
+    "en": "A strict local minimum or maximum of a differentiable planar Hamiltonian energy cannot possess either a forward-attracting or a backward-repelling neighborhood.",
+    "zh": "可微平面哈密顿能量的严格局部极小值或极大值点既不可能有前向吸引邻域，也不可能有后向排斥邻域。"
+  },
+  "ChemPaperLib.Dynamics.FirstIntegrals.oscillator_energy_conserved": {
+    "en": "Every global trajectory of the unit planar harmonic oscillator preserves its quadratic oscillator energy at all pairs of times.",
+    "zh": "单位平面谐振子的每条全局轨线在任意两个时刻都保持其二次振子能量不变。"
+  },
+  "ChemPaperLib.Dynamics.FirstIntegrals.oscillatorCircle_isTrajectory": {
+    "en": "Uniform circular motion of any radius and initial phase is a global trajectory of the unit harmonic oscillator vector field.",
+    "zh": "任意半径和初相的匀速圆周运动都是单位谐振子向量场的全局轨线。"
+  },
+  "ChemPaperLib.Dynamics.FirstIntegrals.oscillator_trajectory_unique": {
+    "en": "Two global trajectories of the unit harmonic oscillator that share the same state at time zero coincide for all time.",
+    "zh": "在零时刻具有相同状态的两条单位谐振子全局轨线在所有时刻完全重合。"
+  },
+  "ChemPaperLib.Dynamics.FirstIntegrals.oscillator_orbit_eq_level": {
+    "en": "The image of every global trajectory of the unit harmonic oscillator coincides exactly with the energy level set of its initial state, including the degenerate zero-energy case.",
+    "zh": "单位谐振子每条全局轨线的值域都恰好等于其初始状态所在的能量等值集，包括零能量的退化情形。"
+  },
+  "ChemPaperLib.Dynamics.FirstIntegrals.massSpring_orbit_eq_level_and_periodic": {
+    "en": "For a mass-spring oscillator with positive mass and positive angular frequency, every global trajectory fills its exact energy level set and is periodic with period 2 pi divided by the angular frequency.",
+    "zh": "对质量和角频率均为正的弹簧振子，每条全局轨线都恰好充满其能量等值集，并以 2 pi 除以角频率为周期。"
+  },
+  "ChemPaperLib.Dynamics.FirstIntegrals.lyapunov_antitone": {
+    "en": "If a trajectory stays inside a region where a differentiable Lyapunov function has nonpositive Lie derivative along the vector field, then the Lyapunov value is nonincreasing in time along the orbit.",
+    "zh": "若一条轨线始终留在可微 Lyapunov 函数沿向量场的李导数非正的区域内，则 Lyapunov 函数值沿该轨线随时间单调不增。"
+  },
+  "ChemPaperLib.Dynamics.FirstIntegrals.lyapunov_periodic_stationary": {
+    "en": "When a differentiable Lyapunov function has strictly negative Lie derivative at every nonequilibrium point of a region, any trajectory in that region with a positive period must have zero velocity at every time.",
+    "zh": "当可微 Lyapunov 函数在区域内每个非平衡点处的李导数都严格为负时，停留在该区域内且具有正周期的任意轨线在每一时刻的速度都必为零。"
+  },
+  "ChemPaperLib.Dynamics.FirstIntegrals.lyapunov_no_nonconstant_periodic": {
+    "en": "In a region where a differentiable Lyapunov function strictly decreases away from equilibria, no nonconstant trajectory can admit a positive period.",
+    "zh": "在可微 Lyapunov 函数于平衡点之外严格递减的区域中，任何非常数轨线都不可能具有正周期。"
+  },
+  "ChemPaperLib.Dynamics.LinearSystems.fundamental_zero": {
+    "en": "Evaluating the matrix exponential of a real square matrix at time zero yields the identity matrix.",
+    "zh": "实方阵的矩阵指数在零时刻取值等于单位矩阵。"
+  },
+  "ChemPaperLib.Dynamics.LinearSystems.fundamental_add": {
+    "en": "For any real square matrix and any two real times, the fundamental matrix at the sum of the times equals the product of the fundamental matrices at the two individual times.",
+    "zh": "对任意实方阵和任意两个实时刻，时间之和处的基本解矩阵等于这两个时刻各自基本解矩阵的乘积。"
+  },
+  "ChemPaperLib.Dynamics.LinearSystems.exponential_isUnit": {
+    "en": "The matrix exponential of every real square matrix is invertible.",
+    "zh": "任意实方阵的矩阵指数都是可逆矩阵。"
+  },
+  "ChemPaperLib.Dynamics.LinearSystems.exponential_inverse": {
+    "en": "The inverse of the matrix exponential of a real square matrix equals the matrix exponential of its negation.",
+    "zh": "实方阵的矩阵指数之逆等于其负矩阵的矩阵指数。"
+  },
+  "ChemPaperLib.Dynamics.LinearSystems.trajectory_hasDerivAt": {
+    "en": "For any real square matrix and initial column vector, the exponential curve solves the homogeneous constant-coefficient linear differential equation at every real time.",
+    "zh": "对任意实方阵和初始列向量，由矩阵指数给出的曲线在每一实时刻都满足齐次常系数线性微分方程。"
+  },
+  "ChemPaperLib.Dynamics.LinearSystems.trajectory_globalForward": {
+    "en": "The matrix-exponential curve starting from any initial vector is a global forward solution of the linear system in the flow framework.",
+    "zh": "从任意初始向量出发的矩阵指数曲线都是流框架下该线性系统的全局前向解。"
+  },
+  "ChemPaperLib.Dynamics.LinearSystems.solution_eq_exponential": {
+    "en": "Every globally differentiable solution of a homogeneous constant-coefficient linear differential equation equals the matrix exponential applied to its initial value at time zero.",
+    "zh": "齐次常系数线性微分方程的每一个全局可微解都等于矩阵指数作用于其零时刻初值。"
+  },
+  "ChemPaperLib.Dynamics.LinearSystems.complexify_exponential": {
+    "en": "Complexifying the real fundamental matrix at any real time yields the same matrix as taking the complex exponential of the complexified generator at that time.",
+    "zh": "将任意实时刻的实基本解矩阵复化，结果与先将生成矩阵复化再取该时刻的复矩阵指数相同。"
+  },
+  "ChemPaperLib.Dynamics.LinearSystems.generalizedEigenvector_trajectory": {
+    "en": "On a generalized eigenvector of order k for an eigenvalue z of a complex matrix, the matrix exponential reduces to exp(t z) times a finite polynomial in t of degree below k applied to the vector.",
+    "zh": "对复矩阵对应特征值 z 的 k 阶广义特征向量，矩阵指数的作用化简为 exp(t z) 乘以一个关于 t 的低于 k 次有限多项式作用于该向量。"
+  },
+  "ChemPaperLib.Dynamics.LinearSystems.eigenvector_trajectory": {
+    "en": "A genuine eigenvector of a complex matrix evolves under the matrix exponential simply by scalar multiplication by exp(t z).",
+    "zh": "复矩阵的普通特征向量在矩阵指数演化下仅按标量因子 exp(t z) 缩放。"
+  },
+  "ChemPaperLib.Dynamics.LinearSystems.segment_eq_exponential": {
+    "en": "Any forward solution segment of a constant-coefficient linear system on a closed interval from 0 to T agrees throughout that interval with the matrix exponential applied to the initial vector.",
+    "zh": "常系数线性系统在闭区间 0 到 T 上的任意前向解段，在该区间上处处与矩阵指数作用于初值向量一致。"
+  },
+  "ChemPaperLib.Dynamics.LinearSystems.lyapunovStable_iff_bounded": {
+    "en": "A real constant-coefficient linear system is Lyapunov stable if and only if the norm of its fundamental matrix remains uniformly bounded over all nonnegative times.",
+    "zh": "实常系数线性系统是 Lyapunov 稳定的，当且仅当其基本解矩阵的范数在所有非负时刻上一致有界。"
+  },
+  "ChemPaperLib.Dynamics.LinearSystems.lyapunovStable_iff_spectrum": {
+    "en": "A real linear system is Lyapunov stable if and only if every eigenvalue of its complexification has nonpositive real part and every purely imaginary eigenvalue is semisimple.",
+    "zh": "实线性系统是 Lyapunov 稳定的，当且仅当其复化矩阵的每个特征值实部均非正，且所有纯虚特征值都是半单的。"
+  },
+  "ChemPaperLib.Dynamics.LinearSystems.unstable_iff_spectrum": {
+    "en": "A real linear system fails to be Lyapunov stable if and only if its complexification has either an eigenvalue with strictly positive real part or a purely imaginary eigenvalue that is not semisimple.",
+    "zh": "实线性系统非 Lyapunov 稳定，当且仅当其复化矩阵存在实部严格为正的特征值，或存在非半单的纯虚特征值。"
+  },
+  "ChemPaperLib.Dynamics.LinearSystems.asymptoticallyStable_iff_spectrum": {
+    "en": "The origin is locally asymptotically stable for a real constant-coefficient linear system if and only if every eigenvalue of its complexification has strictly negative real part.",
+    "zh": "原点对实常系数线性系统局部渐近稳定，当且仅当其复化矩阵的所有特征值实部均严格为负。"
+  },
+  "ChemPaperLib.Dynamics.ScalarFlows.forwardSegment_iff": {
+    "en": "In the one-coordinate scalar flow embedding, being a forward solution segment from z on the interval from 0 to T is equivalent to starting at z and solving the scalar differential equation on that interval.",
+    "zh": "在单坐标标量流嵌入中，从 z 出发在 0 到 T 区间上是前向解段等价于初值为 z 且在该区间上满足标量微分方程。"
+  },
+  "ChemPaperLib.Dynamics.ScalarFlows.trajectories_eqOn_of_meet": {
+    "en": "Two solutions of a continuously differentiable scalar autonomous equation inside a convex domain that agree at a single time in their common time interval coincide throughout that interval.",
+    "zh": "凸定义域内连续可微标量自治方程的两条解，只要在公共时间区间的某一时刻取值相等，就在整个该区间上完全重合。"
+  },
+  "ChemPaperLib.Dynamics.ScalarFlows.trajectories_preserve_order": {
+    "en": "If one solution of a continuously differentiable scalar autonomous flow lies strictly below another at a single time in their common interval, that strict inequality persists at every time in the interval.",
+    "zh": "若连续可微标量自治流的一条解在公共时间区间的某一时刻严格小于另一条解，则该严格大小关系在整个区间的所有时刻都保持不变。"
+  },
+  "ChemPaperLib.Dynamics.ScalarFlows.stationary_of_reaches_zero": {
+    "en": "A trajectory of a continuously differentiable scalar autonomous flow that hits a zero of the vector field at any time remains constant at that equilibrium throughout the time interval.",
+    "zh": "连续可微标量自治流的轨线只要在任一时刻经过向量场的零点，就会在整个时间区间上恒定停留在该平衡点。"
+  },
+  "ChemPaperLib.Dynamics.ScalarFlows.orbit_trichotomy": {
+    "en": "Every trajectory of a continuously differentiable scalar autonomous flow on a time interval is either constant, strictly increasing, or strictly decreasing across the interval.",
+    "zh": "连续可微标量自治流在时间区间上的每条轨线要么恒为常数，要么严格递增，要么严格递减。"
+  },
+  "ChemPaperLib.Dynamics.ScalarFlows.orbit_monotone_or_antitone": {
+    "en": "Every trajectory of a continuously differentiable scalar autonomous flow on a time interval is either weakly nondecreasing or weakly nonincreasing.",
+    "zh": "连续可微标量自治流在时间区间上的每条轨线要么单调不减，要么单调不增。"
+  },
+  "ChemPaperLib.Dynamics.ScalarFlows.stationary_of_return": {
+    "en": "If a trajectory of a continuously differentiable scalar autonomous flow returns to an earlier value at a later time in the interval, then the trajectory is constant on the entire interval.",
+    "zh": "若连续可微标量自治流的轨线在区间内较晚时刻回到先前取过的值，则该轨线在整个区间上恒为常数。"
+  },
+  "ChemPaperLib.Dynamics.ScalarFlows.periodic_trajectory_constant": {
+    "en": "Any global trajectory of a continuously differentiable scalar autonomous flow on a convex domain that admits a positive period must be constant for all time.",
+    "zh": "凸定义域上连续可微标量自治流的任意全局轨线只要具有正周期，就必然在所有时刻恒为常数。"
+  },
+  "ChemPaperLib.Dynamics.ScalarFlows.simple_zero_isolated": {
+    "en": "If a scalar vector field vanishes at a point where its derivative is nonzero, then the field is nonzero at all sufficiently close distinct points.",
+    "zh": "若标量向量场在某点取值为零且该点导数非零，则该向量场在该点充分近的其他各点处均非零。"
+  },
+  "ChemPaperLib.Dynamics.ScalarFlows.local_exponential_estimate": {
+    "en": "Near an equilibrium where a scalar vector field has strictly negative derivative d, every solution starting within a sufficiently small radius decays exponentially toward the equilibrium at rate at least d divided by 2 on any finite forward interval.",
+    "zh": "在标量向量场导数 d 严格为负的平衡点附近，从充分小半径内出发的每条解在任意有限前向区间上都以不慢于 d 除以 2 的指数速率逼近该平衡点。"
+  },
+  "ChemPaperLib.Dynamics.ScalarFlows.lyapunovStable_of_deriv_neg": {
+    "en": "An equilibrium of a scalar autonomous flow at which the vector field has strictly negative derivative is Lyapunov stable.",
+    "zh": "标量自治流中向量场导数严格为负的平衡点是 Lyapunov 稳定的。"
+  },
+  "ChemPaperLib.Dynamics.ScalarFlows.nearby_forward_existence": {
+    "en": "If a scalar vector field is continuous on a neighborhood of an equilibrium and has strictly negative derivative there, then every initial state sufficiently close to the equilibrium admits a global forward solution for all nonnegative time.",
+    "zh": "若标量向量场在平衡点的某邻域上连续且在该平衡点处导数严格为负，则充分靠近该平衡点的每个初态都存在定义在所有非负时刻上的全局前向解。"
+  },
+  "ChemPaperLib.Dynamics.ScalarFlows.asymptoticallyStable_of_deriv_neg": {
+    "en": "An equilibrium of a locally continuous scalar vector field with strictly negative derivative is locally asymptotically stable in the forward-solution sense.",
+    "zh": "局部连续标量向量场中导数严格为负的平衡点在前向解意义下是局部渐近稳定的。"
+  },
+  "ChemPaperLib.Dynamics.ScalarFlows.unstable_of_deriv_pos": {
+    "en": "An equilibrium of a locally continuous scalar vector field with strictly positive derivative fails to be Lyapunov stable.",
+    "zh": "局部连续标量向量场中导数严格为正的平衡点不是 Lyapunov 稳定的。"
+  },
+  "ChemPaperLib.Dynamics.ScalarFlows.asymptoticallyStable_iff_deriv_neg": {
+    "en": "A simple equilibrium of a locally continuous scalar vector field is locally asymptotically stable if and only if the derivative of the vector field at that equilibrium is strictly negative.",
+    "zh": "局部连续标量向量场的简单平衡点局部渐近稳定，当且仅当向量场在该平衡点处的导数严格为负。"
+  },
+  "ChemPaperLib.Dynamics.Gronwall.comparisonSolution_unique": {
+    "en": "On a closed interval from 0 to T, any differentiable trajectory obeying the affine first-order rate law y' = K y + epsilon with initial value delta agrees everywhere with the explicit Gronwall comparison solution.",
+    "zh": "在闭区间 0 到 T 上，满足仿射一阶速率方程 y' = K y + epsilon 且初值为 delta 的任意可微轨线，在该区间上处处与显式 Gronwall 比较解一致。"
+  },
+  "ChemPaperLib.Dynamics.Gronwall.nonautonomous_rate_solution": {
+    "en": "A continuous concentration on 0 to T whose right derivative equals a continuous time-dependent rate coefficient times itself equals its initial value times the exponential of the integral of that coefficient.",
+    "zh": "在 0 到 T 上连续且右导数等于连续时变速率系数乘以自身的浓度函数，处处等于初值乘以该速率系数积分的指数。"
+  },
+  "ChemPaperLib.Dynamics.Gronwall.damped_trajectory_steadyState_bound": {
+    "en": "For a continuous trajectory on 0 to T governed by a constant source epsilon minus a strictly positive damping rate K times itself, the distance to the steady state epsilon over K shrinks at least as fast as exp(-K t).",
+    "zh": "对 0 到 T 上由常数源项 epsilon 减去正阻尼系数 K 乘以自身所驱动的连续轨线，其与稳态 epsilon 除以 K 的距离至少以 exp(-K t) 的速率指数衰减。"
+  },
+  "ChemPaperLib.Dynamics.Gronwall.perturbed_trajectory_error_bound": {
+    "en": "Two continuous trajectories on 0 to T solving affine first-order rate laws with nonnegative linear rate K, source terms differing by nonnegative eta, and initial states within delta stay separated by at most (delta + eta t) exp(K t).",
+    "zh": "在 0 到 T 上满足同一非负线性系数 K、常数源项相差非负量 eta 且初值差不超过 delta 的两条连续仿射一阶轨线，在任意时刻的偏差都不超过 (delta + eta t) exp(K t)。"
+  },
+  "ChemPaperLib.Dynamics.Gronwall.nonautonomous_comparison": {
+    "en": "For two continuous solutions of nonautonomous linear first-order rate equations on 0 to T with ordered continuous rate coefficients and ordered initial values whose upper initial value is nonnegative, the ordering between the solutions is preserved throughout the interval.",
+    "zh": "对 0 到 T 上两条满足非自治线性一阶速率方程的连续解，若连续速率系数处处有序、初值有序且较大初值非负，则两解的大小关系在整个区间上保持不变。"
+  },
+  "ChemPaperLib.Dynamics.Gronwall.integral_gronwall_bound": {
+    "en": "If a continuous function on 0 to T satisfies u(t) at most C plus K times the integral of u from 0 to t with nonnegative C and K, then u(t) is bounded above by C exp(K t) on the entire interval.",
+    "zh": "若 0 到 T 上的连续函数 u 满足 u(t) 不超过非负常数 C 加上非负系数 K 乘以 u 从 0 到 t 的积分，则在整个区间上 u(t) 不超过 C exp(K t)。"
+  },
+  "ChemPaperLib.Dynamics.Gronwall.concentration_integral_affine_bound": {
+    "en": "A continuous concentration on 0 to T bounded by u0 plus the integral of K u + epsilon with positive K and nonnegative epsilon is bounded above by (u0 + epsilon / K) exp(K t) minus epsilon / K.",
+    "zh": "在 0 到 T 上连续且处处不超过 u0 加上 K u + epsilon 积分的浓度函数，在 K 为正且 epsilon 非负时，处处不超过 (u0 + epsilon / K) exp(K t) 减去 epsilon / K。"
+  },
+  "ChemPaperLib.Dynamics.Gronwall.solution_unique": {
+    "en": "Two continuous trajectories in a real normed space solving the same uniformly Lipschitz time-dependent vector field on a closed interval and sharing the same initial state coincide everywhere on that interval.",
+    "zh": "实赋范空间中满足同一一致 Lipschitz 时变向量场且初值相同的两条闭区间连续轨线，在该区间上处处相等。"
+  },
+  "ChemPaperLib.Dynamics.Gronwall.subsolution_le_comparison": {
+    "en": "If a continuous subsolution of a one-sided Lipschitz scalar rate field starts at or below a comparison solution on a closed interval, it remains at or below that comparison solution throughout the interval.",
+    "zh": "若单侧 Lipschitz 标量速率场的一条连续下解在闭区间左端点不大于一条比较解，则它在整个区间上始终不大于该比较解。"
+  },
+  "ChemPaperLib.Dynamics.Gronwall.biharyQuadratic_init": {
+    "en": "The explicit Bihari quadratic comparison solution starts at the prescribed initial concentration c0 at time zero.",
+    "zh": "显式 Bihari 二次比较解在零时刻恰好取给定的初始浓度 c0。"
+  },
+  "ChemPaperLib.Dynamics.Gronwall.biharyQuadratic_hasDerivAt": {
+    "en": "For positive initial concentration c0 and positive quadratic coefficient Cq, the Bihari quadratic comparison function solves the quadratic rate equation u' = Cq u squared at every time strictly before its blow-up time.",
+    "zh": "当初始浓度 c0 和二次系数 Cq 均为正时，Bihari 二次比较函数在严格早于爆破时间的每一时刻都满足二次速率方程 u' = Cq u 平方。"
+  },
+  "ChemPaperLib.Dynamics.Gronwall.biharyQuadratic_pos": {
+    "en": "For positive initial concentration and positive quadratic coefficient, the Bihari quadratic comparison solution remains strictly positive at every nonnegative time strictly before the blow-up time.",
+    "zh": "当初始浓度和二次系数均为正时，Bihari 二次比较解在爆破时间之前的每个非负时刻都严格为正。"
+  },
+  "ChemPaperLib.Dynamics.Gronwall.blowUpTime_pos": {
+    "en": "The blow-up time of the Bihari quadratic comparison solution is strictly positive whenever both the initial concentration and the quadratic rate constant are positive.",
+    "zh": "只要初始浓度和二次速率常数均为正，Bihari 二次比较解的爆破时间就严格为正。"
+  },
+  "ChemPaperLib.Dynamics.Gronwall.biharyQuadratic_comparison_bound": {
+    "en": "A nonnegative continuous concentration starting at or below c0 whose right derivative is bounded above by Cq times its square stays bounded above by the Bihari quadratic comparison solution on any interval ending strictly before the blow-up time.",
+    "zh": "初值不超过 c0 且右导数不超过 Cq 倍自身平方的非负连续浓度函数，在严格早于爆破时间结束的任意区间上都不超过 Bihari 二次比较解。"
+  },
+  "ChemPaperLib.Dynamics.Gronwall.biharyQuadratic_integral_bound": {
+    "en": "A nonnegative continuous concentration bounded on 0 to T by c0 plus Cq times the integral of its square stays bounded above by the Bihari quadratic comparison solution whenever T is strictly below the blow-up time.",
+    "zh": "在 0 到 T 上处处不超过 c0 加上 Cq 倍自身平方积分的非负连续浓度函数，只要 T 严格小于爆破时间，就处处不超过 Bihari 二次比较解。"
+  },
+  "ChemPaperLib.Dynamics.NagumoTangency.exists_forward_solution": {
+    "en": "For a locally Lipschitz vector field on a finite-dimensional inner product space, every initial point admits a local forward solution on some positive time interval.",
+    "zh": "对有限维内积空间上的局部 Lipschitz 向量场，每个初始点都存在定义在某个正时间区间上的局部前向解。"
+  },
+  "ChemPaperLib.Dynamics.NagumoTangency.solution_velocity_mem_tangent": {
+    "en": "The initial right velocity of any curve that remains inside a set over a positive time interval belongs to the positive tangent cone of that set at the starting point.",
+    "zh": "在某个正时间区间内始终停留在集合中的任意曲线，其在起点的初始右速度属于该集合在起点处的正切锥。"
+  },
+  "ChemPaperLib.Dynamics.NagumoTangency.tangent_of_invariant": {
+    "en": "If a set is positively invariant under a locally Lipschitz vector field, then at every point of the set the vector field lies in the positive tangent cone of the set.",
+    "zh": "若集合在局部 Lipschitz 向量场下正不变，则该向量场在集合的每一点都落在该集合于该点处的正切锥内。"
+  },
+  "ChemPaperLib.Dynamics.NagumoTangency.nearest_inner_nonpos": {
+    "en": "If y attains the minimum distance from a query point x to a set S, then the inner product of x minus y with every vector in the positive tangent cone of S at y is nonpositive.",
+    "zh": "若 y 达到查询点 x 到集合 S 的最近距离，则 x 减 y 与 S 在 y 处正切锥中任意向量的内积均非正。"
+  },
+  "ChemPaperLib.Dynamics.NagumoTangency.invariant_of_nearest_inner": {
+    "en": "A closed set is positively invariant under a locally Lipschitz vector field whenever the field has nonpositive inner product with every proximal normal vector pointing from a nearest boundary point to an exterior point.",
+    "zh": "若局部 Lipschitz 向量场在每个最近点处与指向外部查询点的近端法向量的内积均非正，则该闭集在向量场下正不变。"
+  },
+  "ChemPaperLib.Dynamics.NagumoTangency.invariant_iff_boundary_tangent": {
+    "en": "A closed set is positively invariant under a locally Lipschitz vector field if and only if the vector field belongs to the positive tangent cone at every boundary point of the set.",
+    "zh": "闭集在局部 Lipschitz 向量场下正不变，当且仅当向量场在该闭集的每个边界点处都属于其正切锥。"
+  },
+  "ChemPaperLib.Dynamics.NagumoTangency.support_nonpos_of_tangent": {
+    "en": "Whenever a continuous linear functional attains its maximum over a set at a point x, it takes a nonpositive value on every vector in the positive tangent cone of the set at x.",
+    "zh": "当连续线性泛函在集合的某点 x 处取到最大值时，它对该集合在 x 处正切锥中的任意向量取值均非正。"
+  },
+  "ChemPaperLib.Dynamics.NagumoTangency.nearest_supports_convex": {
+    "en": "For a convex set, a nearest point y to a point x maximizes the linear functional given by taking the inner product with x minus y over the set.",
+    "zh": "对凸集而言，集合中距给定点 x 最近的点 y 会在该集合上使与 x 减 y 作内积的线性泛函达到最大。"
+  },
+  "ChemPaperLib.Dynamics.NagumoTangency.invariant_iff_support": {
+    "en": "A closed convex set is positively invariant under a locally Lipschitz vector field if and only if every continuous linear functional attaining its maximum over the set at a point evaluates nonpositively on the vector field there.",
+    "zh": "闭凸集在局部 Lipschitz 向量场下正不变，当且仅当每个在集合某点处取到最大值的连续线性泛函作用于该点向量场的结果均非正。"
+  },
+  "ChemPaperLib.Dynamics.NagumoTangency.linear_invariant_iff_active_support": {
+    "en": "A closed convex set is positively invariant under a bounded linear operator if and only if every continuous linear functional that is bounded above on the set and attains its supremum at a point of the set evaluates nonpositively on the operator applied to that point.",
+    "zh": "闭凸集在有界线性算子下正不变，当且仅当每个在该集合上有上界且于某点取到上确界的连续线性泛函作用于该算子在该点之像的结果均非正。"
+  },
+  "ChemPaperLib.Dynamics.NagumoTangency.active_derivative_nonpos": {
+    "en": "For a region defined by inequality constraints, every vector in the positive tangent cone at a point where a differentiable constraint is active has nonpositive directional derivative along that constraint.",
+    "zh": "对由不等式约束定义的区域，在某个可微约束取等号的点处，正切锥中的任意向量沿该约束的方向导数均非正。"
+  },
+  "ChemPaperLib.Dynamics.NagumoTangency.feasible_ray_of_strict": {
+    "en": "At a feasible point of a finitely constrained region with differentiable constraints, any direction having strictly negative derivative along every active constraint keeps a short forward ray inside the region.",
+    "zh": "在由有限个可微约束定义的区域的可行点处，沿每个活跃约束方向导数均严格为负的方向会保证足够短的前向射线留在区域内。"
+  },
+  "ChemPaperLib.Dynamics.NagumoTangency.tangent_iff_active_derivatives": {
+    "en": "At a feasible point of a finitely constrained differentiable region admitting a common strict descent direction for all active constraints, a vector lies in the positive tangent cone if and only if its derivative along every active constraint is nonpositive.",
+    "zh": "在由有限个可微约束定义的区域的可行点处，若存在使所有活跃约束方向导数同时严格为负的方向，则某向量属于正切锥当且仅当它沿每个活跃约束的导数均非正。"
+  },
+  "ChemPaperLib.Dynamics.NagumoTangency.invariant_iff_active_derivatives": {
+    "en": "Under the Mangasarian-Fromovitz qualification at every boundary point of a finitely constrained differentiable region, the region is positively invariant under a locally Lipschitz vector field if and only if the field has nonpositive derivative along every active constraint.",
+    "zh": "在有限个可微约束定义的区域每个边界点均满足 Mangasarian-Fromovitz 约束规范时，该区域在局部 Lipschitz 向量场下正不变，当且仅当向量场沿每个活跃约束的导数均非正。"
+  },
+  "ChemPaperLib.Dynamics.NagumoTangency.singular_constraint_counterexample": {
+    "en": "The closed convex singleton defined by x squared at most zero has zero orbital derivative under constant unit velocity at every feasible point, yet is not positively invariant because the flow immediately leaves it.",
+    "zh": "由 x 平方不大于零定义的闭凸单点集在常单位速度下的轨道导数于每个可行点处均为零，却不是正不变的，因为流会立刻离开该集合。"
+  },
+  "ChemPaperLib.Kinetics.FirstOrderRateLaws.integrating_factor_constant": {
+    "en": "Multiplying any solution of the first-order decay equation with rate constant k by the integrating factor exp(k t) gives a constant equal to its initial concentration.",
+    "zh": "将速率常数为 k 的一阶衰减方程的任意解乘以积分因子 exp(k t)，所得乘积恒等于初始浓度。"
+  },
+  "ChemPaperLib.Kinetics.FirstOrderRateLaws.integrated_rate_law": {
+    "en": "Every solution of the first-order decay rate law equals its initial concentration multiplied by exp(-k t) at all times.",
+    "zh": "一阶衰减速率方程的每个解在任意时刻都等于初始浓度乘以 exp(-k t)。"
+  },
+  "ChemPaperLib.Kinetics.FirstOrderRateLaws.solution_existsUnique": {
+    "en": "For any rate constant k and initial concentration, the first-order batch decay equation has a unique global differentiable solution.",
+    "zh": "对任意速率常数 k 和初始浓度，一阶间歇衰减方程存在唯一的全局可微解。"
+  },
+  "ChemPaperLib.Kinetics.FirstOrderRateLaws.concentration_after_interval": {
+    "en": "Over any elapsed time interval t starting from any reference time s, a first-order concentration decays by the multiplicative factor exp(-k t).",
+    "zh": "从任意参考时刻 s 起经过时长 t 后，一阶反应浓度按因子 exp(-k t) 衰减。"
+  },
+  "ChemPaperLib.Kinetics.FirstOrderRateLaws.concentration_pos": {
+    "en": "A first-order concentration trajectory with a strictly positive initial value remains strictly positive for all time.",
+    "zh": "初始值严格为正的一阶浓度轨线在所有时刻都保持严格为正。"
+  },
+  "ChemPaperLib.Kinetics.FirstOrderRateLaws.concentration_strictAnti": {
+    "en": "When both the first-order rate constant and the initial concentration are strictly positive, the concentration is strictly decreasing in time.",
+    "zh": "当一阶速率常数和初始浓度均严格为正时，浓度随时间严格递减。"
+  },
+  "ChemPaperLib.Kinetics.FirstOrderRateLaws.concentration_tendsto_zero": {
+    "en": "For a strictly positive first-order rate constant, every solution converges to zero as time tends to positive infinity.",
+    "zh": "对严格为正的一阶速率常数，每条解在时间趋于正无穷时都收敛到零。"
+  },
+  "ChemPaperLib.Kinetics.FirstOrderRateLaws.log_concentration_affine": {
+    "en": "For a strictly positive first-order trajectory, the natural logarithm of concentration decreases linearly in time with slope minus k.",
+    "zh": "对严格为正的一阶浓度轨线，浓度的自然对数随时间呈斜率为负 k 的线性下降。"
+  },
+  "ChemPaperLib.Kinetics.FirstOrderRateLaws.log_concentration_hasDerivAt": {
+    "en": "For a strictly positive first-order trajectory, the time derivative of the natural logarithm of concentration equals minus k at every time.",
+    "zh": "对严格为正的一阶浓度轨线，浓度自然对数在任意时刻的时间导数恒等于负 k。"
+  },
+  "ChemPaperLib.Kinetics.FirstOrderRateLaws.rate_eq_neg_log_secant": {
+    "en": "For a strictly positive first-order trajectory, the rate constant k equals the negative secant slope of the logarithmic concentration between any two distinct sampling times.",
+    "zh": "对严格为正的一阶浓度轨线，速率常数 k 等于任意两个不同采样时刻之间对数浓度割线斜率的相反数。"
+  },
+  "ChemPaperLib.Kinetics.FirstOrderRateLaws.concentration_after_half_life": {
+    "en": "For a strictly positive first-order rate constant k, advancing time by ln 2 divided by k from any starting time halves the concentration.",
+    "zh": "对严格为正的一阶速率常数 k，从任意时刻起经过 ln 2 除以 k 的时间后，浓度恰好减半。"
+  },
+  "ChemPaperLib.Kinetics.FirstOrderRateLaws.half_life_iff": {
+    "en": "For a strictly positive first-order trajectory with positive rate constant k, the concentration drops to half its value at a reference time after delay d if and only if d equals ln 2 divided by k.",
+    "zh": "对速率常数 k 与初值均严格为正的一阶轨线，浓度在参考时刻后经时长 d 降至一半，当且仅当 d 等于 ln 2 除以 k。"
+  },
+  "ChemPaperLib.Kinetics.FirstOrderRateLaws.half_life_independent_of_initial": {
+    "en": "Two strictly positive first-order trajectories sharing the same positive rate constant reach half of their respective initial concentrations at the exact same elapsed time.",
+    "zh": "具有相同正速率常数的两条严格为正的一阶轨线，会在完全相同的耗时下各自降至初始浓度的一半。"
+  },
+  "ChemPaperLib.Kinetics.FirstOrderRateLaws.concentration_after_n_half_lives": {
+    "en": "After n consecutive half-lives of length ln 2 divided by k from any time s, a first-order concentration equals its value at s divided by 2 to the power n.",
+    "zh": "从任意时刻 s 起经过 n 个长度为 ln 2 除以 k 的半衰期后，一阶浓度等于 s 时刻浓度除以 2 的 n 次方。"
+  },
+  "ChemPaperLib.Kinetics.FirstOrderRateLaws.half_life_iff_arrhenius": {
+    "en": "When a first-order batch reaction has a fixed-temperature Arrhenius rate constant with positive pre-exponential factor, a positive concentration halves after delay d if and only if d equals ln 2 divided by that Arrhenius rate.",
+    "zh": "当一阶间歇反应采用指前因子为正的定温 Arrhenius 速率常数时，正浓度在耗时 d 后减半当且仅当 d 等于 ln 2 除以该 Arrhenius 速率。"
+  },
+  "ChemPaperLib.Kinetics.DiffusionControlled.radialCurrent_constant": {
+    "en": "In a steady spherically symmetric exterior diffusion profile outside radius R, the product of radius squared and radial concentration gradient is constant for all radii at least R.",
+    "zh": "在半径 R 之外的定态球对称外域扩散分布中，半径平方与径向浓度梯度的乘积对所有不小于 R 的半径保持恒定。"
+  },
+  "ChemPaperLib.Kinetics.DiffusionControlled.exterior_concentration": {
+    "en": "Integrating the conserved radial current of a steady exterior diffusion profile with positive contact radius R expresses the concentration at radius r as the bulk concentration minus R squared times the surface gradient divided by r.",
+    "zh": "对接触半径 R 为正的定态外域扩散守恒径向流积分，可将半径 r 处的浓度表示为体相浓度减去 R 平方乘以表面梯度再除以 r。"
+  },
+  "ChemPaperLib.Kinetics.DiffusionControlled.exterior_solution_exists": {
+    "en": "For any positive contact radius R and any real constant A, the profile bulk minus A over r together with its radial gradient A over r squared forms a valid steady exterior diffusion solution.",
+    "zh": "对任意正接触半径 R 和任意实常数 A，分布 bulk 减 A 除以 r 及其径向梯度 A 除以 r 平方构成一个有效的定态外域扩散解。"
+  },
+  "ChemPaperLib.Kinetics.DiffusionControlled.absorbing_concentration": {
+    "en": "Under a perfectly absorbing boundary condition where concentration vanishes at positive contact radius R, the steady exterior concentration at radius r equals bulk times one minus R over r.",
+    "zh": "在正接触半径 R 处浓度为零的完全吸收边界条件下，半径 r 处的定态外域浓度等于体相浓度乘以 1 减 R 除以 r。"
+  },
+  "ChemPaperLib.Kinetics.DiffusionControlled.absorbing_flux": {
+    "en": "For a steady exterior diffusion profile with a perfectly absorbing boundary at positive radius R, the inward diffusive flux across any sphere of radius at least R equals 4 pi R D times the bulk concentration.",
+    "zh": "对在正半径 R 处满足完全吸收边界的定态外域扩散分布，穿过任意半径不小于 R 的球面的向内扩散通量恒等于 4 pi R D 乘以体相浓度。"
+  },
+  "ChemPaperLib.Kinetics.DiffusionControlled.smoluchowski_rate": {
+    "en": "For a steady absorbing exterior diffusion profile with positive contact radius R and positive bulk concentration, the Smoluchowski uptake rate constant equals 4 pi R D.",
+    "zh": "对接触半径 R 与体相浓度均为正的定态完全吸收外域扩散分布，Smoluchowski 吸收速率常数等于 4 pi R D。"
+  },
+  "ChemPaperLib.Kinetics.DiffusionControlled.relativeDiffusivity_add": {
+    "en": "For two independent square-integrable diffusing particle coordinates, the coordinate diffusivity of their relative separation equals the sum of their individual coordinate diffusivities.",
+    "zh": "对两个相互独立且平方可积的扩散粒子坐标，其相对位移的坐标扩散系数等于两粒子各自坐标扩散系数之和。"
+  },
+  "ChemPaperLib.Kinetics.DiffusionControlled.stokesEinstein_relativeDiffusivity": {
+    "en": "For two independent identical spheres of positive radius a in a medium of positive viscosity eta obeying the Stokes-Einstein relation, their relative coordinate diffusivity equals kT divided by 3 pi eta a.",
+    "zh": "在正黏度 eta 介质中满足 Stokes-Einstein 关系的两个独立等大球（正半径 a），其相对坐标扩散系数等于 kT 除以 3 pi eta a。"
+  },
+  "ChemPaperLib.Kinetics.DiffusionControlled.equivalentSphere_encounterRate": {
+    "en": "For two independent identical Stokes-Einstein spheres colliding at contact distance 2a under a perfectly absorbing boundary, the Smoluchowski encounter rate constant equals 8 kT divided by 3 eta, independent of particle radius.",
+    "zh": "两个独立等大 Stokes-Einstein 球在接触距离 2a 处满足完全吸收边界时，其 Smoluchowski 遭遇速率常数等于 8 kT 除以 3 eta，与粒子半径无关。"
+  },
+  "ChemPaperLib.Kinetics.DiffusionControlled.radiation_surfaceConcentration": {
+    "en": "Under a partially reactive radiation boundary condition with positive contact radius R, positive diffusivity D, and nonnegative surface reactivity kappa, the steady surface concentration equals bulk times D divided by D plus kappa R.",
+    "zh": "在正接触半径 R、正扩散系数 D 与非负表面反应率 kappa 的辐射边界条件下，定态表面浓度等于体相浓度乘以 D 再除以 D 加 kappa R。"
+  },
+  "ChemPaperLib.Kinetics.DiffusionControlled.collinsKimball_rate": {
+    "en": "Under a radiation boundary condition with positive contact radius R, diffusivity D, and bulk concentration and nonnegative surface reactivity kappa, the Collins-Kimball uptake rate equals 4 pi R D times kappa R divided by D plus kappa R.",
+    "zh": "在接触半径 R、扩散系数 D 与体相浓度均为正且表面反应率 kappa 非负的辐射边界条件下，Collins-Kimball 吸收速率等于 4 pi R D 乘以 kappa R 除以 D 加 kappa R。"
+  },
+  "ChemPaperLib.Kinetics.DiffusionControlled.encounter_captureProbability": {
+    "en": "A steady exterior backward capture probability vanishing at infinity and obeying the reactive radiation boundary condition at contact radius R evaluates at contact to kappa R divided by D plus kappa R.",
+    "zh": "在无穷远处趋零且在接触半径 R 处满足反应辐射边界条件的定态外域后向捕获概率，在接触处的取值等于 kappa R 除以 D 加 kappa R。"
+  },
+  "ChemPaperLib.Kinetics.DiffusionControlled.observedRate_eq_encounterRate_mul_probability": {
+    "en": "For a partially reactive sphere, the contact capture probability lies in the half-open interval from 0 to 1 and the observed uptake rate equals the Smoluchowski encounter rate 4 pi R D multiplied by that capture probability.",
+    "zh": "对部分反应球面，接触捕获概率落在左闭右开区间 0 到 1 内，且观测吸收速率等于 Smoluchowski 遭遇速率 4 pi R D 乘以该捕获概率。"
+  },
+  "ChemPaperLib.Kinetics.DiffusionControlled.reactionControlled_limit": {
+    "en": "As the surface reactivity approaches zero from above, the ratio of the Collins-Kimball uptake rate to the surface-reaction limit 4 pi R squared times reactivity converges to 1.",
+    "zh": "当表面反应率从正侧趋于零时，Collins-Kimball 吸收速率与表面反应极限 4 pi R 平方乘以反应率之比收敛于 1。"
+  },
+  "ChemPaperLib.Kinetics.DiffusionControlled.diffusionControlled_limit": {
+    "en": "As the surface reactivity tends to positive infinity, the Collins-Kimball uptake rate converges to the diffusion-controlled Smoluchowski limit 4 pi R D.",
+    "zh": "当表面反应率趋于正无穷时，Collins-Kimball 吸收速率收敛于扩散控制的 Smoluchowski 极限 4 pi R D。"
+  },
+  "ChemPaperLib.Kinetics.AcidBaseCatalysis.buffer_partition": {
+    "en": "Given a buffer material balance and dissociation equilibrium with nonzero denominator h plus K, the conjugate acid and base concentrations equal the total buffer concentration weighted by h and K over h plus K, respectively.",
+    "zh": "在分母 h 加 K 非零的缓冲液物料衡算与解离平衡下，共轭酸与共轭碱浓度分别等于缓冲总浓度乘以 h 和 K 除以 h 加 K。"
+  },
+  "ChemPaperLib.Kinetics.AcidBaseCatalysis.observedRate_eq_background_add_buffer": {
+    "en": "Dividing the total substrate loss flux by a nonzero substrate concentration expresses the observed pseudo-first-order rate constant as the water, proton, and hydroxide background terms plus the sum of general acid and general base buffer channels.",
+    "zh": "将总底物消耗通量除以非零底物浓度，可将观测伪一阶速率常数表示为水、质子与氢氧根背景项加上各缓冲对一般酸碱催化通道之和。"
+  },
+  "ChemPaperLib.Kinetics.AcidBaseCatalysis.observedRate_eq_weighted_totals": {
+    "en": "At fixed positive proton activity with equilibrated buffers of positive dissociation constants, the observed first-order rate constant splits into the pH-dependent background plus a linear combination of total buffer concentrations weighted by their acid-base partition.",
+    "zh": "在固定正质子活度且各缓冲对具正解离常数并处于平衡时，观测一阶速率常数分解为依赖 pH 的背景项加上按酸碱分配加权的各缓冲总浓度线性组合。"
+  },
+  "ChemPaperLib.Kinetics.AcidBaseCatalysis.bronsted_slope_mem_Icc": {
+    "en": "For nonnegative reactant-like weight u and product-like weight v with positive sum, the Bronsted interpolation slope v divided by u plus v lies in the closed unit interval from 0 to 1.",
+    "zh": "对和为正的非负反应物权重 u 与产物权重 v，Bronsted 插值斜率 v 除以 u 加 v 落在闭单位区间 0 到 1 内。"
+  },
+  "ChemPaperLib.Kinetics.AcidBaseCatalysis.bronsted_log_affine": {
+    "en": "For a homologous catalyst family with positive prefactor and thermodynamic equilibrium constant K from the reaction energy, the Bronsted slope a lies in the unit interval and the log rate equals the reference log rate at zero energy plus a times log K.",
+    "zh": "对指前因子为正且由反应能给出热力学平衡常数 K 的同系催化剂族，Bronsted 斜率 a 落在单位区间内，且对数速率等于零能量参考对数速率加上 a 乘以 log K。"
+  },
+  "ChemPaperLib.Kinetics.AcidBaseCatalysis.intrinsic_log_hasDerivAt": {
+    "en": "For a catalyst family with positive prefactor and nonzero thermal energy scale R T, the logarithm of the intrinsic rate as a function of log K has constant derivative equal to the Bronsted slope a.",
+    "zh": "对指前因子为正且热能尺度 R T 非零的催化剂族，固有速率的自然对数关于 log K 的导数处处恒等于 Bronsted 斜率 a。"
+  },
+  "ChemPaperLib.Kinetics.AcidBaseCatalysis.intrinsic_slope_tendsto_zero_iff": {
+    "en": "For an affine Bronsted catalyst family with positive prefactor and nonzero thermal energy scale, the derivative of the intrinsic log-rate tends to zero at infinity if and only if the Bronsted slope is identically zero.",
+    "zh": "对指前因子为正且热能尺度非零的仿射 Bronsted 催化剂族，固有对数速率的导数在无穷远处趋于零，当且仅当 Bronsted 斜率恒为零。"
+  },
+  "ChemPaperLib.Kinetics.AcidBaseCatalysis.intrinsic_eq_reference_mul_exp": {
+    "en": "In an affine Bronsted catalyst family with positive prefactor and nonzero thermal energy scale, the intrinsic rate at log-equilibrium coordinate x equals the reference rate at zero times exp(a x).",
+    "zh": "在指前因子为正且热能尺度非零的仿射 Bronsted 催化剂族中，对数平衡坐标 x 处的固有速率等于零点参考速率乘以 exp(a x)。"
+  },
+  "ChemPaperLib.Kinetics.AcidBaseCatalysis.leveledRate_of_proton_balance": {
+    "en": "When molecular acid and solvated proton populations obey mass balance and dissociation equilibrium against a positive conjugate-base activity b, their combined catalytic flux equals the total proton inventory times the leveled rate.",
+    "zh": "当分子酸与溶剂化质子布居在正共轭碱活度 b 下满足物料衡算与解离平衡时，二者的总催化通量等于总质子存量乘以拉平速率。"
+  },
+  "ChemPaperLib.Kinetics.AcidBaseCatalysis.molecularChannel_tendsto_zero": {
+    "en": "When the intrinsic molecular rate grows as c exp(a x) with slope a strictly less than 1 at positive conjugate-base activity b, depletion of the molecular acid drives the molecular catalytic channel to zero as acid strength x tends to infinity.",
+    "zh": "在正共轭碱活度 b 下，当固有分子速率按斜率 a 严格小于 1 的 c exp(a x) 增长时，随着酸强度 x 趋于无穷，分子酸耗尽会使分子催化通道趋于零。"
+  },
+  "ChemPaperLib.Kinetics.AcidBaseCatalysis.solvatedChannel_tendsto_specific": {
+    "en": "At fixed positive conjugate-base activity, the solvated-proton catalytic channel converges to the specific acid rate constant p as acid strength tends to positive infinity.",
+    "zh": "在固定正共轭碱活度下，随着酸强度趋于正无穷，溶剂化质子催化通道收敛于特殊酸催化速率常数 p。"
+  },
+  "ChemPaperLib.Kinetics.AcidBaseCatalysis.leveledRate_tendsto_specific": {
+    "en": "When the intrinsic Bronsted slope a is strictly less than 1 at positive conjugate-base activity, the total solvent-leveled rate converges to the specific acid rate constant p as acid strength tends to positive infinity.",
+    "zh": "在正共轭碱活度下，当固有 Bronsted 斜率 a 严格小于 1 时，随着酸强度趋于正无穷，溶剂拉平总速率收敛于特殊酸催化速率常数 p。"
+  },
+  "ChemPaperLib.Kinetics.AcidBaseCatalysis.leveled_logSlope_tendsto_zero": {
+    "en": "For a nonnegative molecular prefactor, intrinsic slope a at most 1, positive specific rate p, and positive conjugate-base activity b, the apparent log-rate slope of the solvent-leveled rate vanishes as acid strength tends to infinity.",
+    "zh": "对非负分子指前因子、不超过 1 的固有斜率 a、正特殊催化速率 p 与正共轭碱活度 b，溶剂拉平速率的表观对数斜率在酸强度趋于无穷时趋于零。"
+  },
+  "ChemPaperLib.Kinetics.AcidBaseCatalysis.unitSlope_tendsto_residual": {
+    "en": "At the upper endpoint where the intrinsic Bronsted slope equals 1 and conjugate-base activity b is positive, the solvent-leveled rate converges to p plus a nonzero residual molecular contribution c times b.",
+    "zh": "在固有 Bronsted 斜率等于 1 且共轭碱活度 b 为正的上端点处，溶剂拉平速率收敛于 p 加上残留分子通道贡献 c 乘以 b。"
+  },
+  "ChemPaperLib.Kinetics.AcidBaseCatalysis.unitSlope_not_specific": {
+    "en": "With unit intrinsic slope and strictly positive c, p, and b, the apparent log-rate slope still tends to zero at infinity even though the leveled rate fails to converge to the specific acid rate p.",
+    "zh": "当固有斜率为 1 且 c、p、b 均严格为正时，表观对数速率斜率在无穷远处仍趋于零，但拉平速率并不收敛到特殊酸催化速率 p。"
+  },
+  "ChemPaperLib.Kinetics.RadicalPolymerization.steadyState_iff_flux_balance": {
+    "en": "A radical concentration r is at steady state for initiation rate ri and bimolecular termination constant kt if and only if ri equals 2 kt r squared.",
+    "zh": "在引发速率 ri 与双分子终止速率常数 kt 下，自由基浓度 r 处于稳态当且仅当 ri 等于 2 kt r 平方。"
+  },
+  "ChemPaperLib.Kinetics.RadicalPolymerization.steadyState_radical_eq_sqrt": {
+    "en": "For a positive termination constant kt, any nonnegative steady-state radical concentration equals the square root of ri divided by 2 kt.",
+    "zh": "当终止速率常数 kt 为正时，任意非负稳态自由基浓度等于 ri 除以 2 kt 的平方根。"
+  },
+  "ChemPaperLib.Kinetics.RadicalPolymerization.existsUnique_steadyState": {
+    "en": "Whenever the initiation rate is nonnegative and the bimolecular termination constant is strictly positive, there exists a unique nonnegative steady-state radical concentration.",
+    "zh": "只要引发速率非负且双分子终止速率常数严格为正，就存在唯一的非负稳态自由基浓度。"
+  },
+  "ChemPaperLib.Kinetics.RadicalPolymerization.steadyState_zero_iff_zero_initiation": {
+    "en": "With a strictly positive termination constant, a steady-state radical concentration vanishes if and only if the initiation rate is zero.",
+    "zh": "当终止速率常数严格为正时，稳态自由基浓度为零当且仅当引发速率为零。"
+  },
+  "ChemPaperLib.Kinetics.RadicalPolymerization.zero_termination_steadyState_iff": {
+    "en": "When the termination rate constant is zero, a radical concentration satisfies the steady-state condition if and only if the initiation rate is also zero.",
+    "zh": "当终止速率常数为零时，自由基浓度满足稳态条件当且仅当引发速率也为零。"
+  },
+  "ChemPaperLib.Kinetics.RadicalPolymerization.steadyState_radical_massAction": {
+    "en": "Under first-order initiator decomposition with nonnegative efficiency f and decomposition constant kd and positive termination constant kt, the nonnegative steady-state radical concentration equals the square root of f kd over kt times the square root of initiator concentration.",
+    "zh": "在非负引发效率 f、非负分解常数 kd 与正终止常数 kt 的一阶引发剂分解下，非负稳态自由基浓度等于 f kd 除以 kt 的平方根乘以引发剂浓度的平方根。"
+  },
+  "ChemPaperLib.Kinetics.RadicalPolymerization.propagation_rate_law": {
+    "en": "Under mass-action steady-state radical kinetics with nonnegative f and kd and positive kt, the propagation rate is first order in monomer concentration and half order in initiator concentration, with prefactor kp times the square root of f kd over kt.",
+    "zh": "在 f 与 kd 非负且 kt 为正的质量作用稳态自由基动力学下，链增长速率对单体浓度为一级、对引发剂浓度为半级，系数为 kp 乘以 f kd 除以 kt 的平方根。"
+  },
+  "ChemPaperLib.Kinetics.RadicalPolymerization.propagation_scales_with_initiator": {
+    "en": "Scaling the initiator concentration by a nonnegative factor a while holding all rate constants and monomer concentration fixed multiplies the steady-state propagation rate by the square root of a.",
+    "zh": "在保持各速率常数与单体浓度不变时，将引发剂浓度按非负因子 a 缩放，稳态链增长速率按 a 的平方根倍缩放。"
+  },
+  "ChemPaperLib.Kinetics.RadicalPolymerization.chainLength_iff_hazard_balance": {
+    "en": "A value n is the kinetic mean chain length if and only if the radical termination hazard 2 kt r multiplied by n equals the propagation hazard kp m.",
+    "zh": "数值 n 是动力学平均链长，当且仅当自由基终止风险率 2 kt r 乘以 n 等于链增长风险率 kp m。"
+  },
+  "ChemPaperLib.Kinetics.RadicalPolymerization.existsUnique_chainLength": {
+    "en": "Whenever both the termination constant kt and the live radical concentration r are strictly positive, there exists a unique kinetic mean chain length.",
+    "zh": "只要终止速率常数 kt 与活性自由基浓度 r 均严格为正，就存在唯一的动力学平均链长。"
+  },
+  "ChemPaperLib.Kinetics.RadicalPolymerization.chainLength_eq_rate_ratio": {
+    "en": "At steady state with a strictly positive initiation rate, the kinetic mean chain length equals the ratio of the propagation rate to the initiation rate.",
+    "zh": "在引发速率严格为正的稳态下，动力学平均链长等于链增长速率与引发速率之比。"
+  },
+  "ChemPaperLib.Kinetics.RadicalPolymerization.chainLength_inverse_sqrt_law": {
+    "en": "For strictly positive f, kd, kt, and initiator concentration i at steady state, the kinetic mean chain length equals kp over 2 times the square root of f kd kt, multiplied by monomer concentration divided by the square root of i.",
+    "zh": "在 f、kd、kt 与引发剂浓度 i 均严格为正的稳态下，动力学平均链长等于 kp 除以 2 倍 f kd kt 平方根，再乘以单体浓度除以 i 的平方根。"
+  },
+  "ChemPaperLib.Kinetics.RadicalPolymerization.chainLength_scales_with_initiator": {
+    "en": "Multiplying the initiator concentration by a strictly positive factor a at steady state divides the kinetic mean chain length by the square root of a.",
+    "zh": "在稳态下将引发剂浓度乘以严格为正的因子 a，动力学平均链长会除以 a 的平方根。"
+  },
+  "ChemPaperLib.Kinetics.RadicalPolymerization.no_finite_chainLength_at_zero_initiation": {
+    "en": "When propagation hazard kp m and termination constant kt are strictly positive, no finite kinetic mean chain length exists at a zero-initiation steady state.",
+    "zh": "当链增长风险率 kp m 与终止常数 kt 均严格为正时，零引发稳态下不存在有限的动力学平均链长。"
+  },
+  "ChemPaperLib.Kinetics.RadicalPolymerization.propagation_arrhenius_coefficient": {
+    "en": "Combining elementary Arrhenius laws for initiation, propagation, and termination at a common temperature yields an effective Arrhenius law for the overall propagation rate coefficient with prefactor Ap times the square root of f Ad over At and activation energy Ep plus half of Ed minus Et.",
+    "zh": "在相同温度下合并引发、增长与终止三步基元 Arrhenius 定律，可得到表观链增长速率系数的等效 Arrhenius 定律，其指前因子为 Ap 乘以 f Ad 除以 At 的平方根，表观活化能为 Ep 加上 Ed 减 Et 的一半。"
+  },
+  "ChemPaperLib.Kinetics.TransitionStateTheory.normalFlux_eq": {
+    "en": "For positive Boltzmann constant kB, temperature T, and particle mass, integrating the positive normal crossing velocity against the canonical momentum weight yields exactly kB T, with the mass canceling out.",
+    "zh": "对正的 Boltzmann 常数 kB、温度 T 与粒子质量，将正向法向穿越速度对正则动量权重积分恰好得到 kB T，质量因子相互抵消。"
+  },
+  "ChemPaperLib.Kinetics.TransitionStateTheory.surfaceRate_eq_partition": {
+    "en": "Under the canonical transition state theory assumptions, applying quasi-equilibrium after evaluating the one-way normal flux expresses the surface crossing rate as transmission coefficient times kB T over Planck's constant times the surface-to-reactant partition ratio.",
+    "zh": "在正则过渡态理论假设下，计算单向法向通量并代入准平衡条件后，表面穿越速率等于透射系数乘以 kB T 除以 Planck 常数再乘以表面与反应物配分函数之比。"
+  },
+  "ChemPaperLib.Kinetics.TransitionStateTheory.partitionRate_unit_condition": {
+    "en": "Under the canonical transition state theory assumptions, the actual surface rate equals the uncorrected ideal partition rate if and only if the transmission coefficient is 1, and is strictly smaller if and only if the transmission coefficient is strictly less than 1.",
+    "zh": "在正则过渡态理论假设下，实际表面速率等于未修正的理想配分速率当且仅当透射系数为 1，严格小于理想速率当且仅当透射系数严格小于 1。"
+  },
+  "ChemPaperLib.Kinetics.TransitionStateTheory.surfaceRate_eq_eyring": {
+    "en": "Under the canonical transition state theory assumptions, the surface crossing rate equals the Eyring rate expression evaluated at the partition-derived activation Gibbs free energy.",
+    "zh": "在正则过渡态理论假设下，表面穿越速率等于以配分函数定义的活化 Gibbs 自由能代入所得的 Eyring 速率表达式。"
+  },
+  "ChemPaperLib.Kinetics.TransitionStateTheory.activationGibbs_decomposition": {
+    "en": "For positive gas constant R and temperature T, whenever the surface-to-reactant partition ratio factors into an entropic exponential exp(S / R) and an enthalpic Boltzmann factor exp(-H / (R T)), the activation Gibbs free energy equals H minus T S.",
+    "zh": "对正气体常数 R 与温度 T，若表面与反应物配分函数之比可分解为熵因子 exp(S / R) 与焓 Boltzmann 因子 exp(-H / (R T)) 之积，则活化 Gibbs 自由能等于 H 减 T S。"
+  },
+  "ChemPaperLib.Kinetics.TransitionStateTheory.eyringPlot_affine_iff": {
+    "en": "At any positive inverse temperature x = 1/T with positive prefactor and gas constant, the Eyring plot ordinate equals the affine expression log(trans kB / h) + S/R - (H/R) x if and only if the activation Gibbs energy at T equals H minus T S.",
+    "zh": "在指前因子、气体常数与逆温度 x = 1/T 均为正时，Eyring 图纵坐标等于仿射式 log(trans kB / h) + S/R - (H/R) x 当且仅当温度 T 处的活化 Gibbs 自由能等于 H 减 T S。"
+  },
+  "ChemPaperLib.Kinetics.TransitionStateTheory.eyringPlot_hasDerivAt": {
+    "en": "At any positive inverse temperature x = 1/T where the temperature derivative of activation Gibbs energy equals minus S, the local slope of the Eyring plot equals minus (G + T S) divided by R, even for curved plots.",
+    "zh": "在活化 Gibbs 自由能对温度的导数等于负 S 的任意正逆温度 x = 1/T 处，即使 Eyring 图弯曲，其局部斜率也恒等于负的 (G + T S) 除以 R。"
+  },
+  "ChemPaperLib.Kinetics.TransitionStateTheory.activationEntropy_from_intercept": {
+    "en": "Subtracting log(trans kB / h) from the vertical intercept of the local tangent to the Eyring plot at inverse temperature x = 1/T and multiplying by R recovers the molar activation entropy S at temperature T.",
+    "zh": "将逆温度 x = 1/T 处 Eyring 图局部切线的纵截距减去 log(trans kB / h) 再乘以 R，即可还原温度 T 处的摩尔活化熵 S。"
+  },
+  "ChemPaperLib.Kinetics.TransitionStateTheory.transmission_entropy_counterexample": {
+    "en": "Setting transmission to exp(-1) with activation entropy 1 produces the exact same Eyring plot across all positive temperatures as unit transmission with activation entropy 0, showing that transmission and entropy are confounded in the plot.",
+    "zh": "将透射系数取为 exp(-1) 且活化熵取为 1，与透射系数取为 1 且活化熵取为 0 在所有正温度下给出完全相同的 Eyring 图，表明图中透射系数与活化熵不可单独分辨。"
+  },
+  "ChemPaperLib.Kinetics.TransitionStateTheory.variableBarrier_nonaffine": {
+    "en": "Even at unit transmission, the temperature-dependent activation Gibbs energy G(T) = -T squared produces a genuinely curved Eyring plot that matches no affine function of inverse temperature across positive temperatures.",
+    "zh": "即使在单位透射系数下，随温度变化的活化 Gibbs 自由能 G(T) = -T 平方也会产生真正弯曲的 Eyring 图，无法在正温度域上由逆温度的任何仿射函数拟合。"
+  },
+  "ChemPaperLib.Kinetics.TransitionStateTheory.apparentActivationEnergy_eq": {
+    "en": "For constant activation enthalpy H, activation entropy S, and positive transmission prefactor, the local Arrhenius apparent activation energy R T squared times d(log k)/dT equals H plus R T.",
+    "zh": "对恒定的活化焓 H、活化熵 S 及正透射指前因子，局部 Arrhenius 表观活化能 R T 平方乘以 d(log k)/dT 恰好等于 H 加 R T。"
+  },
+  "ChemPaperLib.Kinetics.TransitionStateTheory.collisionRate_eq_iff": {
+    "en": "With matching Boltzmann threshold factors where R = N kB and H = N E, the Eyring rate equals the hard-sphere collision rate at partner density n if and only if their temperature-dependent attempt frequencies coincide.",
+    "zh": "在 R = N kB 且 H = N E 使公共 Boltzmann 阈值因子抵消的情形下，Eyring 速率等于伴随分子密度 n 处的硬球碰撞速率，当且仅当两者的温度相关尝试频率相等。"
+  },
+  "ChemPaperLib.Kinetics.TransitionStateTheory.microscopicReversibility": {
+    "en": "For forward and reverse Eyring rates sharing a common dividing surface and positive prefactor, their ratio equals the equilibrium Boltzmann factor exp(-(gB - gA) / (R T)).",
+    "zh": "共享同一分割面与正指前因子的正逆向 Eyring 速率之比，等于平衡 Boltzmann 因子 exp(-(gB - gA) / (R T))。"
+  },
+  "ChemPaperLib.Kinetics.TransitionStateTheory.detailedBalance_iff": {
+    "en": "For positive reactant activity a and shared positive Eyring prefactor across a common saddle, forward and reverse fluxes balance if and only if the activity ratio b over a equals exp(-(gB - gA) / (R T)).",
+    "zh": "在正反应物活度 a 及共享正 Eyring 指前因子的共同鞍点上，正逆反应通量满足细致平衡当且仅当活度比 b 除以 a 等于 exp(-(gB - gA) / (R T))。"
+  },
+  "ChemPaperLib.Kinetics.TransitionStateTheory.modelAssumptions_nonempty": {
+    "en": "The canonical transition state theory assumptions are satisfiable, and in particular admit an explicit model with half transmission whose actual surface rate is 1/2 while its uncorrected ideal partition rate is 1.",
+    "zh": "正则过渡态理论假设是可满足的，特别存在透射系数为 1/2 的显式模型，其实际表面速率为 1/2 而未修正理想配分速率为 1。"
+  }
+}

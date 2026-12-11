@@ -1,0 +1,482 @@
+{
+  "ChemPaperLib.ComputationalChemistry.DistanceGeometryEmbedding.anchoredGram_distances": {
+    "en": "For any point configuration in a real inner product space, the Gram matrix anchored at an origin atom equals the ordinary Gram matrix of the displacement vectors from that origin.",
+    "zh": "对实内积空间中的任意原子构型，以某参考原子为原点构造的锚定 Gram 矩阵等于各原子相对该原点位移向量的普通 Gram 矩阵。"
+  },
+  "ChemPaperLib.ComputationalChemistry.DistanceGeometryEmbedding.squared_distance_from_gram": {
+    "en": "For any distance matrix with zero diagonal, every squared interatomic distance is recovered from the anchored Gram matrix by the polarization identity G(i,i) + G(j,j) - 2*G(i,j).",
+    "zh": "对任意对角元为零的距离矩阵，每对原子距离的平方都可由锚定 Gram 矩阵按极化恒等式 G(i,i) + G(j,j) - 2*G(i,j) 还原。"
+  },
+  "ChemPaperLib.ComputationalChemistry.DistanceGeometryEmbedding.gram_rank_le_three": {
+    "en": "The Gram matrix of any finite set of three-dimensional atomic coordinates has rank at most 3.",
+    "zh": "任意有限组三维原子坐标对应的 Gram 矩阵的秩不超过 3。"
+  },
+  "ChemPaperLib.ComputationalChemistry.DistanceGeometryEmbedding.exists_configuration_of_psd_rank": {
+    "en": "Every positive semidefinite real symmetric matrix of rank at most 3 is realized as the Gram matrix of some three-dimensional atomic configuration.",
+    "zh": "任何秩不超过 3 的实半正定对称矩阵都可以实现为某组三维原子构型的 Gram 矩阵。"
+  },
+  "ChemPaperLib.ComputationalChemistry.DistanceGeometryEmbedding.realizable_iff_gram": {
+    "en": "A nonnegative distance matrix with zero diagonal is realizable in three-dimensional Euclidean space if and only if its Gram matrix anchored at a chosen origin is positive semidefinite and has rank at most 3.",
+    "zh": "一个对角元为零的非负距离矩阵可在三维欧氏空间中实现，当且仅当它以任一选定原子为原点的锚定 Gram 矩阵半正定且秩不超过 3。"
+  },
+  "ChemPaperLib.ComputationalChemistry.DistanceGeometryEmbedding.realizable_iff_all_origins": {
+    "en": "A nonnegative zero-diagonal distance matrix is realizable in three dimensions, including for an empty atom set, if and only if the anchored Gram matrix at every atom origin is positive semidefinite with rank at most 3.",
+    "zh": "一个对角元为零的非负距离矩阵在三维空间中可实现（包括原子集为空的情形），当且仅当以每个原子为原点的锚定 Gram 矩阵都半正定且秩不超过 3。"
+  },
+  "ChemPaperLib.ComputationalChemistry.DistanceGeometryEmbedding.smoothStep_tightens": {
+    "en": "A single pivot step of triangle bound smoothing never relaxes any distance interval: every lower bound stays the same or increases, and every upper bound stays the same or decreases.",
+    "zh": "三角界限平滑的单步枢轴更新绝不会放宽任何距离区间：每个下界保持不变或增大，每个上界保持不变或减小。"
+  },
+  "ChemPaperLib.ComputationalChemistry.DistanceGeometryEmbedding.smoothStep_triangle_bounds": {
+    "en": "After one smoothing step through pivot k, every updated upper bound is at most the sum of the two pivot upper bounds, and every updated lower bound is at least both triangle differences formed through k.",
+    "zh": "经过枢轴 k 的一次平滑更新后，每对原子的更新上界不超过经由 k 的两条上界之和，且更新下界不小于经由 k 构成的两种三角下界差。"
+  },
+  "ChemPaperLib.ComputationalChemistry.DistanceGeometryEmbedding.smoothStep_preserves": {
+    "en": "Any atomic configuration in a pseudometric space whose pairwise distances satisfy the initial bounds remains compatible after a single triangle-smoothing pivot step.",
+    "zh": "伪度量空间中任何满足初始距离界限的原子构型，在经过一次三角平滑枢轴步骤后仍然与新界限相容。"
+  },
+  "ChemPaperLib.ComputationalChemistry.DistanceGeometryEmbedding.smooth_tightens": {
+    "en": "Running bound smoothing over any sequence of pivots monotonically tightens every pairwise distance interval relative to the initial bounds.",
+    "zh": "沿任意枢轴序列执行界限平滑，会使每对原子的距离区间相对初始界限单调收紧。"
+  },
+  "ChemPaperLib.ComputationalChemistry.DistanceGeometryEmbedding.smooth_compatible_iff": {
+    "en": "A configuration in a pseudometric space satisfies the bounds smoothed over any pivot list if and only if it satisfies the original distance bounds.",
+    "zh": "伪度量空间中的原子构型满足经任意枢轴列表平滑后的距离界限，当且仅当它满足原始距离界限。"
+  },
+  "ChemPaperLib.ComputationalChemistry.DistanceGeometryEmbedding.smooth_intervals_nonempty": {
+    "en": "Whenever at least one configuration in a pseudometric space is compatible with the initial bounds, every smoothed distance interval remains nonempty with lower bound at most upper bound.",
+    "zh": "只要伪度量空间中存在至少一个与初始界限相容的构型，平滑后的每对原子距离区间就保持非空，即下界不超过上界。"
+  },
+  "ChemPaperLib.ComputationalChemistry.DistanceGeometryEmbedding.smooth_upper_triangle": {
+    "en": "Given nonnegative initial upper bounds, after smoothing over a pivot list every visited pivot k satisfies the upper-bound triangle inequality across all atom pairs in the final matrix.",
+    "zh": "在初始上界非负的前提下，沿枢轴列表平滑完成后，每个被访问过的枢轴 k 在最终上界矩阵中对所有原子对都满足三角不等式。"
+  },
+  "ChemPaperLib.ComputationalChemistry.DistanceGeometryEmbedding.lower_sum_counterexample": {
+    "en": "Three collinear atoms at distances 1, 1, and 2 exhibit compatible bounds where the sum of two lower bounds is strictly smaller than both the true third distance and its upper bound, showing that lower-bound sums cannot validly tighten upper bounds.",
+    "zh": "距离分别为 1、1、2 的三个共线原子给出相容界限的反例，其中两条下界之和严格小于第三段真实距离及其上界，表明不能用两下界之和去收紧上界。"
+  },
+  "ChemPaperLib.ComputationalChemistry.DistanceGeometryEmbedding.triangle_bounds_do_not_certify_three_dimensions": {
+    "en": "There exists a symmetric nonnegative zero-diagonal distance matrix on five atoms that obeys all triangle inequalities yet cannot be embedded in three-dimensional Euclidean space.",
+    "zh": "存在一个五原子对称非负零对角距离矩阵，它满足全部三角不等式，却无法嵌入三维欧氏空间。"
+  },
+  "ChemPaperLib.ComputationalChemistry.BasisSetSuperpositionError.basisEnergy_ge_groundEnergy": {
+    "en": "For any orbital basis whose trial-state set is nonempty, the variational basis energy is bounded below by the exact ground-state energy of the Hamiltonian.",
+    "zh": "对任意试探态集合非空的轨道基组，其变分基组能量不低于该哈密顿量的精确基态能量。"
+  },
+  "ChemPaperLib.ComputationalChemistry.BasisSetSuperpositionError.basisEnergy_antitone": {
+    "en": "Enlarging an orbital basis with a nonempty trial set monotonically lowers or preserves the variational energy.",
+    "zh": "在试探态集合非空的前提下，扩大轨道基组会使变分能量单调降低或保持不变。"
+  },
+  "ChemPaperLib.ComputationalChemistry.BasisSetSuperpositionError.basisEnergy_lt_iff_trial": {
+    "en": "A basis D gives a strictly lower variational energy than basis B if and only if the trial space of D contains a state whose Rayleigh quotient is strictly below the energy in basis B.",
+    "zh": "基组 D 的变分能量严格低于基组 B，当且仅当基组 D 的试探空间中存在某个态的 Rayleigh 商严格小于基组 B 的能量。"
+  },
+  "ChemPaperLib.ComputationalChemistry.BasisSetSuperpositionError.basisEnergy_eq_groundEnergy_of_eigenstate": {
+    "en": "If the trial space of a basis contains an eigenstate with the exact ground-state eigenvalue, then the variational energy in that basis equals the exact ground-state energy.",
+    "zh": "若某基组的试探空间包含对应精确基态本征值的本征态，则该基组下的变分能量等于精确基态能量。"
+  },
+  "ChemPaperLib.ComputationalChemistry.BasisSetSuperpositionError.counterpoise_shift": {
+    "en": "The Boys-Bernardi counterpoise shift minus the raw interaction energy equals the sum of the energy lowerings of fragment A and fragment B when each is promoted from its monomer basis to the full dimer basis.",
+    "zh": "Boys-Bernardi 均衡校正相互作用能与原始相互作用能之差，等于片段 A 和片段 B 各自从单体基组扩充到完整二聚体基组时的能量降低量之和。"
+  },
+  "ChemPaperLib.ComputationalChemistry.BasisSetSuperpositionError.rawInteraction_le_counterpoise": {
+    "en": "Under the dimer model assumptions, the raw interaction energy is always less than or equal to the counterpoise-corrected interaction energy, reflecting artificial overbinding from basis-set superposition error.",
+    "zh": "在二聚体模型假设下，原始相互作用能总是不大于均衡校正后的相互作用能，体现了基组叠加误差导致的虚假过结合。"
+  },
+  "ChemPaperLib.ComputationalChemistry.BasisSetSuperpositionError.counterpoise_eq_raw_iff": {
+    "en": "Under the dimer model assumptions, the counterpoise-corrected and raw interaction energies coincide if and only if adding the partner's ghost orbitals leaves both fragment energies unchanged.",
+    "zh": "在二聚体模型假设下，均衡校正相互作用能与原始相互作用能相等，当且仅当加入另一片段的虚轨道后两个片段的能量均保持不变。"
+  },
+  "ChemPaperLib.ComputationalChemistry.BasisSetSuperpositionError.counterpoise_residual": {
+    "en": "The error of the counterpoise-corrected interaction energy relative to the exact interaction equals the finite-basis energy defect of the full dimer minus the sum of the full-basis defects of the two fragments.",
+    "zh": "均衡校正相互作用能相对精确相互作用能的残差，等于完整二聚体在全基组下的有限基组误差减去两个片段在全基组下的有限基组误差之和。"
+  },
+  "ChemPaperLib.ComputationalChemistry.BasisSetSuperpositionError.counterpoise_exact_iff": {
+    "en": "The counterpoise-corrected interaction energy equals the exact interaction energy if and only if the dimer's full-basis energy defect cancels the sum of the two fragments' full-basis defects.",
+    "zh": "均衡校正相互作用能等于精确相互作用能，当且仅当二聚体在全基组下的能量缺陷恰好抵消两个片段在全基组下的能量缺陷之和。"
+  },
+  "ChemPaperLib.ComputationalChemistry.BasisSetSuperpositionError.reference_error_decomposition": {
+    "en": "For any chosen intermediate fragment bases A and B, the total counterpoise shift splits into a borrowing error relative to the reference interaction plus the remaining improvement of the fragments up to the full dimer basis.",
+    "zh": "对任意选定的中间片段参考基组 A 和 B，总均衡校正位移分解为相对该参考相互作用能的基组借用误差，加上两片段从参考基组继续扩充到全二聚体基组所得的剩余改进。"
+  },
+  "ChemPaperLib.ComputationalChemistry.BasisSetSuperpositionError.referenceInteraction_bounds": {
+    "en": "For any intermediate fragment bases lying between each monomer basis and the full dimer basis, the reference interaction energy is bracketed between the raw and counterpoise-corrected interaction energies.",
+    "zh": "对介于各单体基组与完整二聚体基组之间的任意中间参考基组，其参考相互作用能都夹在原始相互作用能与均衡校正相互作用能之间。"
+  },
+  "ChemPaperLib.ComputationalChemistry.BasisSetSuperpositionError.correctionError_pos_iff": {
+    "en": "The counterpoise-corrected energy strictly exceeds a reference interaction energy if and only if the full dimer basis provides a trial state with strictly lower Rayleigh quotient than the reference energy for at least one fragment.",
+    "zh": "均衡校正相互作用能严格高于某参考相互作用能，当且仅当完整二聚体基组至少为一个片段提供了 Rayleigh 商严格低于其参考能量的试探态。"
+  },
+  "ChemPaperLib.ComputationalChemistry.BasisSetSuperpositionError.reference_split_nonunique": {
+    "en": "Whenever the raw interaction energy is strictly below the counterpoise energy, choosing monomer versus full-dimer reference bases assigns the entire shift to opposite components, proving that the error decomposition is nonunique.",
+    "zh": "只要原始相互作用能严格低于均衡校正能量，选取单体基组与全二聚体基组作为参考会把全部校正位移归入相反的分量，表明误差拆分并不唯一。"
+  },
+  "ChemPaperLib.ComputationalChemistry.BasisSetSuperpositionError.strict_enlargement_equal_energy": {
+    "en": "There exists a valid finite dimer model in which enlarging a fragment's basis strictly enlarges its trial space while leaving its variational energy unchanged.",
+    "zh": "存在满足假设的有限二聚体模型，其中扩充某片段基组会严格扩大其试探态空间，却使其变分能量保持不变。"
+  },
+  "ChemPaperLib.ComputationalChemistry.BasisSetSuperpositionError.counterpoise_inexact_example": {
+    "en": "There exists a valid finite dimer model whose raw interaction energy equals the exact interaction energy of 0 while the Boys-Bernardi counterpoise correction overcorrects it to 1.",
+    "zh": "存在满足假设的有限二聚体模型，其原始相互作用能与精确相互作用能均为 0，但 Boys-Bernardi 均衡校正将其过度校正为 1。"
+  },
+  "ChemPaperLib.ComputationalChemistry.NudgedElasticBand.harmonic_spring_work": {
+    "en": "For zero-rest-length harmonic springs of stiffnesses kL and kR on adjacent segments of lengths l and r, the longitudinal nudged-elastic-band spring virtual work equals kR*r - kL*l.",
+    "zh": "对相邻段长为 l 和 r、劲度系数为 kL 和 kR 的零原长简谐弹簧，微动弹性带沿切向的弹簧虚功等于 kR*r - kL*l。"
+  },
+  "ChemPaperLib.ComputationalChemistry.NudgedElasticBand.band_force_iff_projection": {
+    "en": "Given a unit path tangent t, a vector satisfies the nudged-elastic-band force law if and only if it equals the normal component of the physical force plus the scalar spring tension (kR*r - kL*l) along t.",
+    "zh": "给定单位路径切向量 t，一个向量满足微动弹性带受力定律，当且仅当它等于物理力的法向分量加上沿 t 方向的标量弹簧张力 (kR*r - kL*l)。"
+  },
+  "ChemPaperLib.ComputationalChemistry.NudgedElasticBand.band_force_components": {
+    "en": "At a fixed geometry with unit tangent t, the nudged-elastic-band force preserves the full normal component of the physical force and has tangent inner product equal to kR*r - kL*l, independent of spring changes in the normal direction.",
+    "zh": "在固定构型与单位切向量 t 下，微动弹性带力完整保留物理力的法向分量，且其沿切向的内积等于 kR*r - kL*l，法向受力不受弹簧系数改变影响。"
+  },
+  "ChemPaperLib.ComputationalChemistry.NudgedElasticBand.band_equilibrium_iff": {
+    "en": "An interior image with unit tangent t is at nudged-elastic-band equilibrium if and only if the normal component of the physical force vanishes and the left and right spring tensions kL*l and kR*r are equal.",
+    "zh": "具有单位切向量 t 的内部镜像处于微动弹性带平衡态，当且仅当物理力的法向分量为零且左右两侧弹簧张力 kL*l 与 kR*r 相等。"
+  },
+  "ChemPaperLib.ComputationalChemistry.NudgedElasticBand.equilibrium_segment_spacing": {
+    "en": "When every interior image of a chain with positive spring constants is at nudged-elastic-band equilibrium, all normal physical forces vanish and each segment length is inversely proportional to its spring stiffness, normalized to the total polygonal length.",
+    "zh": "当正劲度弹簧链中每个内部镜像都处于微动弹性带平衡态时，各镜像的法向物理力均为零，且每段间距按总折线长度归一化后与其弹簧劲度系数成反比。"
+  },
+  "ChemPaperLib.ComputationalChemistry.NudgedElasticBand.normal_energy_derivative": {
+    "en": "At a point where the potential has a gradient, the directional derivative of the potential energy along the normal part of the nudged-elastic-band force equals minus the squared norm of that normal force, ensuring strictly downhill descent whenever it is nonzero.",
+    "zh": "在势能存在梯度处，势能沿微动弹性带力法向分量的方向导数等于该法向力范数平方的相反数，从而只要法向力非零就严格降低能量。"
+  },
+  "ChemPaperLib.ComputationalChemistry.NudgedElasticBand.climbing_force_iff_reflection": {
+    "en": "Given a unit tangent t, a vector satisfies the climbing-image force law if and only if it is obtained by reflecting the physical force across the hyperplane orthogonal to t, inverting its tangent component.",
+    "zh": "给定单位切向量 t，一个向量满足攀爬镜像受力定律，当且仅当它由物理力关于垂直于 t 的超平面反射得到，即反转其切向分量。"
+  },
+  "ChemPaperLib.ComputationalChemistry.NudgedElasticBand.climbing_equilibrium_iff_stationary": {
+    "en": "At a differentiable point of the potential with unit tangent t, the climbing-image force vanishes if and only if the Fréchet derivative of the potential is zero, meaning the point is a stationary point.",
+    "zh": "在势能可微且给定单位切向量 t 的点处，攀爬镜像力为零当且仅当势能的 Fréchet 导数为零，即该点为驻点。"
+  },
+  "ChemPaperLib.ComputationalChemistry.NudgedElasticBand.climbing_image_first_order_saddle": {
+    "en": "A twice continuously differentiable climbing-image equilibrium whose Hessian is strictly negative along the unit tangent and strictly positive on every nonzero vector orthogonal to the tangent is a first-order saddle point.",
+    "zh": "若一个二阶连续可微的攀爬镜像平衡点处，Hessian 沿单位切向量严格为负且在所有与切向量正交的非零向量上严格为正，则该点为一阶鞍点。"
+  },
+  "ChemPaperLib.ComputationalChemistry.NudgedElasticBand.sampled_activation_barrier": {
+    "en": "Along a discrete chain of images, the maximum sampled energy rise above the initial image equals the energy rise at any highest-energy image.",
+    "zh": "沿一条离散镜像链，相对初始镜像的最大采样能量抬升等于任一最高能量镜像处的能量抬升。"
+  },
+  "ChemPaperLib.ComputationalChemistry.NudgedElasticBand.minimax_activation_barrier": {
+    "en": "If a continuous dividing surface separates endpoints a and b with energy everywhere at least the saddle energy, and some connecting path stays at or below that saddle height, then the minimax activation barrier between a and b equals the saddle energy minus the energy at a.",
+    "zh": "若一个连续分割面隔开端点 a 和 b 且其上各点能量均不低于鞍点能量，同时存在一条连接路径处处不超过该鞍点高度，则 a 与 b 之间的极小极大活化能垒恰好等于鞍点能量减去 a 点能量。"
+  },
+  "ChemPaperLib.ComputationalChemistry.NudgedElasticBand.smooth_single_barrier_degenerate": {
+    "en": "A smooth double-well potential on the real line has global minima at -1 and 1 and a unique barrier peak at 0 with zero climbing force, yet its second derivative vanishes at 0 so the peak is not a first-order saddle.",
+    "zh": "实轴上存在一个光滑双势阱，其在 -1 和 1 处取全局极小并在 0 处有唯一攀爬力为零的能垒峰，但 0 处二阶导数为零，因而该峰不是一阶鞍点。"
+  },
+  "ChemPaperLib.ComputationalChemistry.NudgedElasticBand.band_limit_equilibrium": {
+    "en": "Along any sequence of nudged-elastic-band iterates whose unit tangents, physical forces, and segment lengths converge while the band-force residual tends to zero, the limit satisfies both vanishing normal physical force and balanced spring tensions.",
+    "zh": "对任意一列微动弹性带迭代点，若单位切向量、物理力和相邻段长均收敛且弹性带力残差趋于零，则其极限同时满足法向物理力为零与左右弹簧张力平衡。"
+  },
+  "ChemPaperLib.ComputationalChemistry.NudgedElasticBand.discrete_equilibrium_misses_continuous_path": {
+    "en": "A concrete three-image straight nudged elastic band on a curved potential is at exact discrete equilibrium at its midpoint, yet the midpoint of its right linear segment experiences a nonzero normal physical force of 3/4.",
+    "zh": "在弯曲势能面上的一个具体三镜像直线微动弹性带中，中间镜像处于精确离散平衡，但其右半段线性插值中点处的法向物理力仍非零，等于 3/4。"
+  },
+  "ChemPaperLib.ComputationalChemistry.NudgedElasticBand.unequal_springs_change_discrete_polygon": {
+    "en": "With the same endpoints, potential, and horizontal centered secant, unequal positive spring constants yield a bent equilibrium polygon while breaking equilibrium of the original straight band, showing that discrete NEB polygons are not invariant under spring changes.",
+    "zh": "在相同端点、势能面和水平中心割线下，不等的正弹簧劲度会给出弯曲的平衡折线并破坏原直线带的平衡，表明离散微动弹性带折线并非对弹簧系数变化保持不变。"
+  },
+  "ChemPaperLib.ComputationalChemistry.QMMMEnergyPartitioning.additive_partition": {
+    "en": "In additive QM/MM partitioning, the total energy equals the sum of all quantum-region terms, all molecular-mechanics environment terms, and all cross-boundary coupling terms.",
+    "zh": "在加和式 QM/MM 能量划分中，体系总能量等于量子区各项、分子力学环境区各项以及跨界面耦合项之和。"
+  },
+  "ChemPaperLib.ComputationalChemistry.QMMMEnergyPartitioning.coupling_vanishes": {
+    "en": "When every individual cross-boundary coupling term is zero, the total interface coupling energy vanishes.",
+    "zh": "当每一项跨界面耦合能量均为零时，总界面耦合能为零。"
+  },
+  "ChemPaperLib.ComputationalChemistry.QMMMEnergyPartitioning.additive_energy_of_noninteracting": {
+    "en": "When all cross-boundary coupling terms vanish, the additive QM/MM total energy reduces to the sum of the isolated quantum-region and environment energies.",
+    "zh": "当所有跨界面耦合项均为零时，加和式 QM/MM 总能量退化为孤立量子区能量与环境区能量之和。"
+  },
+  "ChemPaperLib.ComputationalChemistry.QMMMEnergyPartitioning.mechanical_embedding_energy": {
+    "en": "Under mechanical embedding, the total QM/MM energy is the expectation value of the isolated quantum Hamiltonian plus the classical force-field sums over the environment and boundary terms.",
+    "zh": "在机械嵌入方案下，QM/MM 总能量等于孤立量子哈密顿量的期望值加上经典力场对环境区项与边界项的求和。"
+  },
+  "ChemPaperLib.ComputationalChemistry.QMMMEnergyPartitioning.mechanical_energy_state_difference": {
+    "en": "Under mechanical embedding at fixed geometry, the energy difference between two quantum states equals their isolated quantum energy difference because the classical environment and boundary terms cancel.",
+    "zh": "在固定几何构型的机械嵌入下，两个量子态之间的总能量差等于它们的孤立量子能量差，因为经典环境项与边界项相互抵消。"
+  },
+  "ChemPaperLib.ComputationalChemistry.QMMMEnergyPartitioning.external_potential_operator": {
+    "en": "Under electrostatic embedding, the embedded quantum Hamiltonian equals the isolated Hamiltonian plus the real diagonal operator formed by the point-charge electrostatic potential summed over all quantum particles.",
+    "zh": "在静电嵌入方案下，嵌入量子哈密顿量等于孤立哈密顿量加上由环境点电荷静电势对全部量子粒子求和构成的实对角算符。"
+  },
+  "ChemPaperLib.ComputationalChemistry.QMMMEnergyPartitioning.embedded_hamiltonian_action": {
+    "en": "Applying the electrostatically embedded Hamiltonian to a quantum state vector adds to each configuration amplitude the product of that amplitude and the configuration's external electrostatic potential.",
+    "zh": "将静电嵌入哈密顿量作用于量子态矢量时，每个组态分量上增加的是该组态外静电势与对应振幅的乘积。"
+  },
+  "ChemPaperLib.ComputationalChemistry.QMMMEnergyPartitioning.embedded_hamiltonian_hermitian": {
+    "en": "Adding the real point-charge electrostatic embedding potential preserves Hermiticity of the quantum Hamiltonian.",
+    "zh": "加入实值的点电荷静电嵌入势后，量子哈密顿量仍保持厄米性。"
+  },
+  "ChemPaperLib.ComputationalChemistry.QMMMEnergyPartitioning.electrostatic_embedding_energy": {
+    "en": "The expectation value of the electrostatically embedded Hamiltonian equals the isolated quantum energy plus the external point-charge potential weighted by the Born probability density of each configuration.",
+    "zh": "静电嵌入哈密顿量的能量期望值等于孤立量子能量加上以各组态 Born 概率密度加权的外部点电荷静电势。"
+  },
+  "ChemPaperLib.ComputationalChemistry.QMMMEnergyPartitioning.subtractive_replaces_quantum_region": {
+    "en": "Evaluating the subtractive ONIOM-style QM/MM energy with the low-level quantum-region slice replaces the low-level quantum-region sum by the high-level quantum sum while retaining the low-level environment and boundary sums.",
+    "zh": "用低精度量子区切片计算减法式 QM/MM 能量时，会以高精度量子区能量之和替换低精度量子区之和，同时保留低精度环境区与边界项之和。"
+  },
+  "ChemPaperLib.ComputationalChemistry.QMMMEnergyPartitioning.scheme_difference": {
+    "en": "When both schemes share the same low-level environment and physical quantum region, the subtractive minus additive QM/MM energy equals the sum over boundary terms of the low-level cross terms minus the additive coupling terms.",
+    "zh": "当两种方案共享相同的低精度环境与物理量子区时，减法式与加和式 QM/MM 能量之差等于边界上低精度交叉项与加和耦合项之差的总和。"
+  },
+  "ChemPaperLib.ComputationalChemistry.QMMMEnergyPartitioning.schemes_equal_iff": {
+    "en": "With a shared low-level environment and physical quantum region, the subtractive and additive QM/MM energies are equal if and only if the summed low-level cross-boundary terms match the summed additive coupling terms.",
+    "zh": "在共享低精度环境与物理量子区的前提下，减法式与加和式 QM/MM 能量相等，当且仅当低精度跨界面项之和等于加和式耦合项之和。"
+  },
+  "ChemPaperLib.ComputationalChemistry.QMMMEnergyPartitioning.schemes_equal_of_matched_terms": {
+    "en": "If every individual boundary coupling term in the additive scheme equals the corresponding low-level cross term, then the subtractive and additive QM/MM energies coincide.",
+    "zh": "若加和式方案中的每一项边界耦合能都等于对应的低精度交叉项，则减法式与加和式 QM/MM 总能量完全一致。"
+  },
+  "ChemPaperLib.ComputationalChemistry.QMMMEnergyPartitioning.whole_system_counterexample": {
+    "en": "There exists a minimal QM/MM partitioning where the subtractive and additive energies disagree because the low-level cross-boundary term differs from the independent additive coupling term.",
+    "zh": "存在一个极简 QM/MM 划分反例，由于低精度跨界面项与独立加和耦合项取值不同，导致减法式与加和式总能量不相等。"
+  },
+  "ChemPaperLib.ComputationalChemistry.QMMMEnergyPartitioning.link_atom_residual": {
+    "en": "When capping link atoms are added to the isolated quantum model, the subtractive minus additive energy equals the sum over link-atom terms of their high-level minus low-level energies even when all physical terms match.",
+    "zh": "向孤立量子模型引入封端连接原子后，即使所有物理项完全匹配，减法式与加和式总能量之差仍等于各连接原子项的高精度能量减去低精度能量之和。"
+  },
+  "ChemPaperLib.ComputationalChemistry.GaussianIntegrals.productCenter_on_segment": {
+    "en": "For two Gaussian primitives with positive exponents a and b centered at A and B, their Gaussian product center lies strictly on the open line segment between A and B.",
+    "zh": "对中心在 A 和 B、指数 a 与 b 均为正的两个 Gauss 原函数，其乘积中心严格位于连接 A 与 B 的开线段上。"
+  },
+  "ChemPaperLib.ComputationalChemistry.GaussianIntegrals.gaussian_product": {
+    "en": "Whenever the sum of exponents a + b is nonzero, the pointwise product of two spherical Gaussians equals a constant pre-exponential pair factor times a single Gaussian of exponent a + b at the product center.",
+    "zh": "只要两指数之和 a + b 非零，两个球形 Gauss 函数的逐点乘积就等于一个指数前配对因子乘以位于乘积中心、指数为 a + b 的单个 Gauss 函数。"
+  },
+  "ChemPaperLib.ComputationalChemistry.GaussianIntegrals.overlap": {
+    "en": "For two s-type spherical Gaussians with positive exponents a and b, their three-dimensional overlap integral equals the pair factor times the total Gaussian mass for exponent a + b.",
+    "zh": "对指数 a 和 b 均为正的两个 s 型球形 Gauss 函数，其三维重叠积分等于配对因子乘以指数为 a + b 的 Gauss 总积分质量。"
+  },
+  "ChemPaperLib.ComputationalChemistry.GaussianIntegrals.boys_zero": {
+    "en": "At argument zero, the m-th order Boys function equals 1 / (2m + 1).",
+    "zh": "在自变量为零处，m 阶 Boys 函数的值等于 1 / (2m + 1)。"
+  },
+  "ChemPaperLib.ComputationalChemistry.GaussianIntegrals.boys_recurrence": {
+    "en": "For every nonnegative integer m and real argument T, the Boys functions satisfy the downward-upward recurrence 2*T*F_(m+1)(T) = (2m + 1)*F_m(T) - exp(-T).",
+    "zh": "对任意非负整数 m 与实数自变量 T，Boys 函数满足递推关系 2*T*F_(m+1)(T) = (2m + 1)*F_m(T) - exp(-T)。"
+  },
+  "ChemPaperLib.ComputationalChemistry.GaussianIntegrals.coulomb_laplace": {
+    "en": "For every positive real number s, the inverse square root 1 / sqrt(s) admits the Gaussian Laplace integral representation (2 / sqrt(pi)) times the integral of exp(-s*u^2) over the positive half-line.",
+    "zh": "对任意正实数 s，其平方根倒数 1 / sqrt(s) 具有 Gauss-Laplace 积分表示，即 2 / sqrt(pi) 乘以 exp(-s*u^2) 在正半轴上的积分。"
+  },
+  "ChemPaperLib.ComputationalChemistry.GaussianIntegrals.nuclear_attraction": {
+    "en": "For two s-type Gaussians with positive exponents and a nucleus of charge Z at C, the nuclear attraction integral evaluates in closed form via the pair factor, 2*pi / (a + b), and the zeroth-order Boys function at (a + b) times the squared distance from C to the product center.",
+    "zh": "对两个正指数 s 型 Gauss 函数及位于 C、电荷为 Z 的原子核，核吸引积分可闭式表示为 -Z、配对因子、2*pi / (a + b) 与零阶 Boys 函数在 (a + b) 乘以 C 到乘积中心距离平方处取值的乘积。"
+  },
+  "ChemPaperLib.ComputationalChemistry.GaussianIntegrals.four_center_eri": {
+    "en": "The four-center two-electron repulsion integral over four s-type Gaussians evaluates in closed form from the two pair factors, the combined Gaussian mass, 2*pi divided by the reduced exponent, and the zeroth-order Boys function of the reduced exponent times the squared separation between the two product centers.",
+    "zh": "四个 s 型 Gauss 函数的四中心双电子排斥积分可闭式表示为两个配对因子、合并指数的 Gauss 质量、2*pi 除以约化指数，以及零阶 Boys 函数在约化指数乘以两乘积中心距离平方处取值的乘积。"
+  },
+  "ChemPaperLib.ComputationalChemistry.GaussianIntegrals.cartesian_nuclear_attraction": {
+    "en": "The nuclear attraction integral for arbitrary Cartesian Gaussian angular momenta is obtained by taking the corresponding mixed partial derivative at zero of the source-shifted s-type nuclear attraction generating function.",
+    "zh": "任意角动量笛卡尔 Gauss 函数的核吸引积分，等于源项平移后的 s 型核吸引生成函数在零点处对应的混合偏导数。"
+  },
+  "ChemPaperLib.ComputationalChemistry.GaussianIntegrals.cartesian_eri": {
+    "en": "The four-center electron repulsion integral for arbitrary Cartesian Gaussian angular momenta equals the corresponding mixed partial derivative at zero of the source-shifted s-type electron repulsion generating function.",
+    "zh": "任意角动量笛卡尔 Gauss 函数的四中心电子排斥积分，等于源项平移后的 s 型电子排斥生成函数在零点处对应的混合偏导数。"
+  },
+  "ChemPaperLib.ComputationalChemistry.GaussianIntegrals.moment_evaluation": {
+    "en": "Each one-dimensional Cartesian Gaussian overlap moment of degrees n and m equals the algebraic axis-pair polynomial evaluation applied to X^n and X^m.",
+    "zh": "任意 n 次与 m 次的一维笛卡尔 Gauss 重叠矩都等于作用于 X^n 与 X^m 的代数轴配对多项式求值。"
+  },
+  "ChemPaperLib.ComputationalChemistry.GaussianIntegrals.cartesian_overlap": {
+    "en": "The product of any two three-dimensional Cartesian Gaussians with positive exponents is integrable, and its overlap integral factors into the product of the three one-dimensional Cartesian moments along each coordinate axis.",
+    "zh": "任意两个正指数三维笛卡尔 Gauss 函数的乘积可积，且其重叠积分可分解为沿三个坐标轴的一维笛卡尔重叠矩之积。"
+  },
+  "ChemPaperLib.ComputationalChemistry.GaussianIntegrals.cartesian_kinetic": {
+    "en": "The kinetic energy matrix element between two Cartesian Gaussians equals -1/2 times the sum over Cartesian axes of the factored one-dimensional axis-pair integrals where the ket polynomial along that axis is differentiated twice by the Gaussian differential operator.",
+    "zh": "两个笛卡尔 Gauss 函数之间的动能矩阵元等于 -1/2 乘以沿三个坐标轴的求和，每项是将右矢在该轴上的多项式经 Gauss 微分算子二次作用后的三维可分离轴配对积分之积。"
+  },
+  "ChemPaperLib.ComputationalChemistry.GaussianIntegrals.boys_derivative": {
+    "en": "The derivative of the m-th order Boys function with respect to its argument T equals minus the (m + 1)-th order Boys function at T.",
+    "zh": "m 阶 Boys 函数对自变量 T 的导数等于 m + 1 阶 Boys 函数在 T 处取值的相反数。"
+  },
+  "ChemPaperLib.ComputationalChemistry.GaussianIntegrals.eri_horizontal_recurrences": {
+    "en": "Cartesian electron repulsion integrals satisfy both the single-electron horizontal recurrence relation transferring one angular momentum quantum between centers 0 and 1 and the two-electron horizontal update transferring one quantum in each electron coordinate simultaneously.",
+    "zh": "笛卡尔电子排斥积分同时满足在中心 0 与 1 之间转移一个角动量量子的单电子水平递推关系，以及在两个电子坐标中各转移一个角动量量子的双电子水平更新公式。"
+  },
+  "ChemPaperLib.ComputationalChemistry.HartreeFockSCF.energy_hasDerivAt": {
+    "en": "Along any differentiable path A(t) of occupied molecular orbital coefficient matrices, the derivative of the restricted Hartree-Fock energy equals 4 times the trace of V^T * F(P) * A(x), where V is the path velocity and F(P) is the Fock matrix.",
+    "zh": "沿任意可微占据分子轨道系数矩阵路径 A(t)，限制性 Hartree-Fock 能量的导数等于 4 倍的 V^T * F(P) * A(x) 的迹，其中 V 为路径速度、F(P) 为 Fock 矩阵。"
+  },
+  "ChemPaperLib.ComputationalChemistry.HartreeFockSCF.roothaanHall_iff_stationary": {
+    "en": "An S-orthonormal occupied orbital matrix C is a stationary point of the restricted Hartree-Fock energy under orthonormality-preserving variations if and only if it satisfies the occupied Roothaan-Hall equation F(P)*C = S*C*(C^T*F(P)*C).",
+    "zh": "一个 S-正交归一的占据轨道矩阵 C 是限制性 Hartree-Fock 能量在保持正交归一变分下的驻点，当且仅当它满足占据 Roothaan-Hall 方程 F(P)*C = S*C*(C^T*F(P)*C)。"
+  },
+  "ChemPaperLib.ComputationalChemistry.HartreeFockSCF.canonical_roothaanHall": {
+    "en": "Any S-orthonormal stationary occupied orbital matrix can be rotated by an orthogonal matrix U preserving both S-orthonormality and the density matrix so that the rotated canonical orbitals satisfy the diagonal Roothaan-Hall eigenvalue equation F(P)*C*U = S*C*U*diag(epsilon).",
+    "zh": "任意 S-正交归一的驻点占据轨道矩阵都可通过保持 S-正交归一性与密度矩阵的正交矩阵 U 旋转，使旋转后的正则轨道满足对角 Roothaan-Hall 本征方程 F(P)*C*U = S*C*U*diag(epsilon)。"
+  },
+  "ChemPaperLib.ComputationalChemistry.HartreeFockSCF.lowdin_orthogonalizes": {
+    "en": "For any positive definite overlap matrix S, its symmetric Löwdin inverse square root is symmetric, invertible, and satisfies X^T * S * X = I.",
+    "zh": "对任意正定重叠矩阵 S，其对称 Löwdin 逆平方根矩阵是对称且可逆的，并满足 X^T * S * X = I。"
+  },
+  "ChemPaperLib.ComputationalChemistry.HartreeFockSCF.lowdin_reduction": {
+    "en": "With a positive definite overlap matrix S and Löwdin transformation C = X*Y, the generalized Roothaan-Hall eigenproblem F*C = S*C*E is equivalent to the ordinary eigenproblem (X^T*F*X)*Y = Y*E.",
+    "zh": "在正定重叠矩阵 S 与 Löwdin 变换 C = X*Y 下，广义 Roothaan-Hall 本征问题 F*C = S*C*E 等价于普通本征问题 (X^T*F*X)*Y = Y*E。"
+  },
+  "ChemPaperLib.ComputationalChemistry.HartreeFockSCF.brillouin_fock_block": {
+    "en": "At a stationary S-orthonormal occupied orbital matrix C, the occupied-virtual Fock matrix block A^T * F(P) * C vanishes for every collection A of virtual orbitals that are S-orthogonal to C.",
+    "zh": "在 S-正交归一的驻点占据轨道矩阵 C 处，对任意与 C 满足 S-正交的虚轨道集合 A，占据-虚轨道 Fock 矩阵块 A^T * F(P) * C 恒为零。"
+  },
+  "ChemPaperLib.ComputationalChemistry.HartreeFockSCF.spin_energy_increment": {
+    "en": "Shifting only the alpha-spin density matrix by D changes the spin-resolved Hartree-Fock energy by the Fock trace tr(F(P)*D) plus half of the Coulomb-minus-exchange self-interaction tr(J(D)*D) - tr(K(D)*D).",
+    "zh": "仅将 alpha 自旋密度矩阵改变 D 时，自旋分辨 Hartree-Fock 能量的精确增量等于 Fock 迹 tr(F(P)*D) 加上库仑减交换自作用项 (tr(J(D)*D) - tr(K(D)*D)) / 2。"
+  },
+  "ChemPaperLib.ComputationalChemistry.HartreeFockSCF.koopmans_frozen_removal": {
+    "en": "Removing one alpha electron from a normalized canonical occupied orbital of eigenvalue epsilon without orbital relaxation changes the Hartree-Fock energy by exactly -epsilon, establishing Koopmans' ionization theorem.",
+    "zh": "在不做轨道弛豫的情况下，从本征值为 epsilon 的归一化正则占据轨道中移走一个 alpha 电子，Hartree-Fock 能量的变化恰好为 -epsilon，即 Koopmans 电离定理。"
+  },
+  "ChemPaperLib.ComputationalChemistry.HartreeFockSCF.brillouin_single_excitation": {
+    "en": "At a stationary closed-shell reference, any symmetric 2-by-2 compressed Hamiltonian whose quadratic expectation matches the alpha-orbital rotation energy between an occupied orbital and an S-orthogonal virtual orbital has zero off-diagonal coupling, proving Brillouin's theorem.",
+    "zh": "在闭壳层驻点参考态处，若一个 2×2 对称压缩哈密顿量的二次期望与占据轨道和 S-正交虚轨道之间的 alpha 轨道旋转能量一致，则其非对角耦合元必为零，从而证明 Brillouin 定理。"
+  },
+  "ChemPaperLib.ComputationalChemistry.HartreeFockSCF.determinant_variational_bound": {
+    "en": "When a restricted Hartree-Fock determinant is represented as a normalized state in a finite configuration-interaction subspace embedded into the exact energy form domain, the exact variational infimum is at most the finite CI ground energy, which in turn is at most the Hartree-Fock energy.",
+    "zh": "当限制性 Hartree-Fock 行列式表示为嵌入精确能量二次型定义域的有限组态相互作用子空间中的归一化态时，精确变分下确界不超过有限 CI 基态能量，后者又不超过 Hartree-Fock 能量。"
+  },
+  "ChemPaperLib.ComputationalChemistry.HartreeFockSCF.energy_second_variation": {
+    "en": "Along a twice differentiable orbital path with velocity U, acceleration W, and linearized density change D = U*C^T + C*U^T, the second derivative of the restricted Hartree-Fock energy at t = 0 equals 4 times the trace of W^T*F*C + U^T*(interaction(D)*C + F*U).",
+    "zh": "沿二阶可微轨道路径，设初速度为 U、加速度为 W 且线性化密度变化为 D = U*C^T + C*U^T，则限制性 Hartree-Fock 能量在 t = 0 处的二阶导数等于 4 倍的 W^T*F*C + U^T*(interaction(D)*C + F*U) 的迹。"
+  },
+  "ChemPaperLib.ComputationalChemistry.HartreeFockSCF.stability_iff_hessian_spectrum": {
+    "en": "Given a local orbital-rotation chart whose directional second derivatives of the Hartree-Fock energy are represented by a Hermitian Hessian matrix H, the energy has nonnegative curvature in every direction if and only if all eigenvalues of H are nonnegative.",
+    "zh": "在某局部轨道旋转坐标系下，若 Hartree-Fock 能量的各方向二阶导数由厄米 Hessian 矩阵 H 表示，则能量沿每个方向的曲率均非负当且仅当 H 的所有本征值均非负。"
+  },
+  "ChemPaperLib.ComputationalChemistry.HartreeFockSCF.model_exists": {
+    "en": "There exists a concrete interacting two-orbital closed-shell Hartree-Fock model with nonidentity overlap, nonzero Coulomb matrix, S-orthonormal occupied and virtual orbitals, exact stationarity, and electronic energy equal to -1.",
+    "zh": "存在一个具体的相互作用双轨道闭壳层 Hartree-Fock 模型，具有非单位重叠矩阵、非零库仑矩阵、S-正交归一的占据与虚轨道、精确驻点性以及等于 -1 的电子能量。"
+  },
+  "ChemPaperLib.ComputationalChemistry.HartreeFockSCF.fock_ne_multiplier_example": {
+    "en": "There exists a two-orbital stationary Hartree-Fock model with a square S-orthonormal coefficient matrix where the atomic-orbital Fock matrix differs numerically from the Euler-Lagrange multiplier matrix C^T * F * C.",
+    "zh": "存在一个具有方阵 S-正交归一系数矩阵的双轨道驻点 Hartree-Fock 模型，其中原子轨道 Fock 矩阵在数值上不同于 Euler-Lagrange 乘子矩阵 C^T * F * C。"
+  },
+  "ChemPaperLib.ComputationalChemistry.HartreeFockSCF.zero_curvature_descent": {
+    "en": "There exists a stationary two-orbital closed-shell Hartree-Fock model with vanishing second-order orbital Hessian along an S-orthonormal rotation path whose energy equals -1 - 4*sin(t)^4, yielding a true fourth-order descent below the stationary energy.",
+    "zh": "存在一个驻点双轨道闭壳层 Hartree-Fock 模型，沿 S-正交归一旋转路径的二阶轨道 Hessian 为零且能量等于 -1 - 4*sin(t)^4，从而呈现真正的四阶能量下降。"
+  },
+  "ChemPaperLib.ComputationalChemistry.ConfigurationInteraction.ground_isLeast_spectrum": {
+    "en": "For any Hermitian configuration-interaction Hamiltonian on a nonempty finite determinant basis, the ground energy is the least element of its real spectrum, including when the ground eigenspace is degenerate.",
+    "zh": "对非空有限行列式基上的任意厄米组态相互作用哈密顿量，其基态能量是其实谱的最小元素，基态简并时亦然。"
+  },
+  "ChemPaperLib.ComputationalChemistry.ConfigurationInteraction.ci_variational_upper_bound": {
+    "en": "For any nonzero trial state vector in the determinant basis of a Hermitian Hamiltonian, its Rayleigh energy is greater than or equal to the exact ground-state energy.",
+    "zh": "对厄米哈密顿量行列式基中的任意非零试探态矢量，其 Rayleigh 能量都不小于精确基态能量。"
+  },
+  "ChemPaperLib.ComputationalChemistry.ConfigurationInteraction.fullCI_ground_attained": {
+    "en": "For any Hermitian Hamiltonian on a nonempty finite determinant basis, there exists a unit-norm eigenstate whose eigenvalue and Rayleigh energy both equal the full-CI ground-state energy.",
+    "zh": "对非空有限行列式基上的任意厄米哈密顿量，都存在一个单位范数本征态，其本征值与 Rayleigh 能量均等于全组态相互作用基态能量。"
+  },
+  "ChemPaperLib.ComputationalChemistry.ConfigurationInteraction.fullCI_rayleigh_minimum": {
+    "en": "The full-CI ground-state energy is the attained minimum of the Rayleigh energy functional over all unit-norm state vectors.",
+    "zh": "全组态相互作用基态能量是 Rayleigh 能量泛函在所有单位范数态矢量上可达的最小值。"
+  },
+  "ChemPaperLib.ComputationalChemistry.ConfigurationInteraction.compression_expectation": {
+    "en": "Evaluating the expectation value of a principal submatrix selected by an embedding f of determinants gives the exact same value as evaluating the full Hamiltonian on the zero-extended state vector.",
+    "zh": "在由行列式嵌入 f 选出的主子矩阵上计算能量期望值，与在零延拓态矢量上计算完整哈密顿量的期望值完全相同。"
+  },
+  "ChemPaperLib.ComputationalChemistry.ConfigurationInteraction.nested_ci_ground_mono": {
+    "en": "Expanding a truncated configuration-interaction determinant subspace to a larger containing basis monotonically lowers or preserves the variational ground-state energy.",
+    "zh": "将截断组态相互作用的行列式子空间扩充到更大的包含基组时，变分基态能量单调降低或保持不变。"
+  },
+  "ChemPaperLib.ComputationalChemistry.ConfigurationInteraction.hum_interlacing": {
+    "en": "Under principal compression of a Hermitian Hamiltonian to a determinant subspace of codimension d, each i-th eigenvalue in decreasing order of the truncated CI matrix is bracketed between the (i + d)-th and i-th eigenvalues of the full Hamiltonian, proving Hylleraas-Undheim-MacDonald interlacing.",
+    "zh": "将厄米哈密顿量主压缩到余维数为 d 的行列式子空间后，截断 CI 矩阵按降序排列的第 i 个本征值夹在完整哈密顿量第 i + d 个与第 i 个本征值之间，即 Hylleraas-Undheim-MacDonald 交错定理。"
+  },
+  "ChemPaperLib.ComputationalChemistry.ConfigurationInteraction.separated_spectrum": {
+    "en": "For two noninteracting fragments represented by Hermitian Hamiltonians A and B, the real spectrum of their Kronecker-sum composite Hamiltonian consists precisely of all pairwise sums of eigenvalues from A and B.",
+    "zh": "对由厄米哈密顿量 A 和 B 描述的两个无相互作用片段，其 Kronecker 和复合哈密顿量的实谱恰好由 A 与 B 的全部成对本征值之和构成。"
+  },
+  "ChemPaperLib.ComputationalChemistry.ConfigurationInteraction.fullCI_size_consistent": {
+    "en": "For two noninteracting fragments on nonempty finite determinant bases, the full-CI ground-state energy of the combined system equals the sum of the two isolated fragment ground-state energies, proving full-CI size consistency.",
+    "zh": "对非空有限行列式基上的两个无相互作用片段，组合体系的全组态相互作用基态能量等于两个孤立片段基态能量之和，从而证明全 CI 的尺度一致性。"
+  },
+  "ChemPaperLib.ComputationalChemistry.ConfigurationInteraction.cisd_basis_iff": {
+    "en": "A product configuration pair of two two-level fragments lies in the CISD determinant basis if and only if the sum of the two fragment excitation ranks is at most 2.",
+    "zh": "两个二能级片段的直积组态对属于 CISD 行列式基，当且仅当两片段的激发阶数之和不超过 2。"
+  },
+  "ChemPaperLib.ComputationalChemistry.ConfigurationInteraction.fragment_ground": {
+    "en": "For any nonnegative intra-fragment coupling parameter g, the single-fragment model Hamiltonian has ground-state energy equal to -g.",
+    "zh": "对任意非负片段内耦合参数 g，单片段模型哈密顿量的基态能量等于 -g。"
+  },
+  "ChemPaperLib.ComputationalChemistry.ConfigurationInteraction.cisd_ground": {
+    "en": "For any nonnegative coupling parameter g, the CISD-truncated Hamiltonian of two noninteracting identical fragments has ground-state energy equal to -sqrt(2) * g.",
+    "zh": "对任意非负耦合参数 g，两个无相互作用相同片段的 CISD 截断哈密顿量的基态能量等于 -sqrt(2) * g。"
+  },
+  "ChemPaperLib.ComputationalChemistry.ConfigurationInteraction.cisd_not_size_consistent": {
+    "en": "For every strictly positive coupling g, the sum of the two isolated fragment ground-state energies is strictly lower than the CISD ground-state energy of the separated dimer, proving that truncated CISD is not size consistent.",
+    "zh": "对任意严格为正的耦合参数 g，两个孤立片段基态能量之和严格低于分离二聚体的 CISD 基态能量，表明截断 CISD 不满足尺度一致性。"
+  },
+  "ChemPaperLib.ComputationalChemistry.ConfigurationInteraction.cisd_zero_coupling_additive": {
+    "en": "At zero intra-fragment coupling, the same CISD truncation of two separated fragments becomes exactly additive.",
+    "zh": "当片段内耦合为零时，同样的两分离片段 CISD 截断能量恰好满足可加性。"
+  },
+  "ChemPaperLib.ComputationalChemistry.ConfigurationInteraction.model_exists": {
+    "en": "There exists a concrete separated-dimer CI model using the CISD selection excluding the quadruple excitation (1,1) whose combined CISD ground energy strictly exceeds the sum of the two fragment ground energies.",
+    "zh": "存在一个具体的分离二聚体 CI 模型，采用排除四重激发 (1,1) 的 CISD 选基，其组合 CISD 基态能量严格高于两个孤立片段基态能量之和。"
+  },
+  "ChemPaperLib.ComputationalChemistry.MollerPlessetPerturbation.firstOrder_hartreeFock": {
+    "en": "Adding the first-order fluctuation correction to the sum of occupied Fock orbital energies removes the double counting of antisymmetrized electron-pair interactions and recovers the Hartree-Fock energy.",
+    "zh": "将一阶涨落微扰校正加到占据 Fock 轨道能量之和上，恰好消去反对称双电子相互作用的重复计数并还原 Hartree-Fock 能量。"
+  },
+  "ChemPaperLib.ComputationalChemistry.MollerPlessetPerturbation.firstOrder_amplitude_iff": {
+    "en": "For any nonzero excitation energy denominator d, the first-order projected Schrödinger equation d*c + v = 0 has a unique solution equal to the MP2 amplitude -v / d.",
+    "zh": "对任意非零激发能分母 d，一阶投影 Schrödinger 方程 d*c + v = 0 有唯一解，恰好等于 MP2 振幅 -v / d。"
+  },
+  "ChemPaperLib.ComputationalChemistry.MollerPlessetPerturbation.secondOrder_energy_formula": {
+    "en": "Eliminating the first-order amplitudes from the reference projection yields the second-order perturbation energy as the sum of -(v_i)^2 / d_i over all excited determinants.",
+    "zh": "从参考态投影中消去一阶振幅后，二阶微扰能量等于所有激发行列式上 -(v_i)^2 / d_i 的总和。"
+  },
+  "ChemPaperLib.ComputationalChemistry.MollerPlessetPerturbation.rayleighSchrodinger_secondOrder": {
+    "en": "With intermediate normalization and nonzero excitation denominators, the second-order Rayleigh-Schrödinger wavefunction and energy expansion satisfy both the reference and excited-block eigenvalue equations up to explicit residuals divisible by t^3.",
+    "zh": "在中间归一化与非零激发分母条件下，二阶 Rayleigh-Schrödinger 波函数与能量展开在参考行与激发块上均满足本征方程，且显式残差都可被 t^3 整除。"
+  },
+  "ChemPaperLib.ComputationalChemistry.MollerPlessetPerturbation.mp2_orbital_pair_sum": {
+    "en": "Because determinants outside the doubly excited manifold have zero reference coupling, the MP2 correlation energy reduces to the sum over increasing occupied and virtual spin-orbital pairs of the squared antisymmetrized integral divided by the occupied-minus-virtual orbital energy difference.",
+    "zh": "由于双激发流形之外的行列式与参考态耦合为零，MP2 相关能化简为对递增占据与虚自旋轨道对的求和，每项为反对称积分平方除以占据轨道能量减去虚轨道能量之差。"
+  },
+  "ChemPaperLib.ComputationalChemistry.MollerPlessetPerturbation.mp2_term_nonpos": {
+    "en": "Every individual second-order MP2 contribution -(v^2) / d with a positive excitation gap d is nonpositive.",
+    "zh": "每个具有正激发能隙 d 的单项二阶 MP2 贡献 -(v^2) / d 都小于或等于零。"
+  },
+  "ChemPaperLib.ComputationalChemistry.MollerPlessetPerturbation.mp2_energy_nonpos": {
+    "en": "When all excitation energy denominators are positive, the total second-order MP2 correlation energy is nonpositive.",
+    "zh": "当所有激发能分母均为正时，总二阶 MP2 相关能小于或等于零。"
+  },
+  "ChemPaperLib.ComputationalChemistry.MollerPlessetPerturbation.mp2_energy_neg_iff": {
+    "en": "Given strictly positive excitation gaps, the second-order MP2 energy correction is strictly negative if and only if at least one excited determinant has nonzero coupling to the reference.",
+    "zh": "在所有激发能隙严格为正的前提下，二阶 MP2 能量校正严格为负，当且仅当至少存在一个激发行列式与参考态的耦合非零。"
+  },
+  "ChemPaperLib.ComputationalChemistry.MollerPlessetPerturbation.mp2_size_additive": {
+    "en": "For two noninteracting fragments in the product determinant basis, the combined MP2 total energy equals the sum of the two individual fragment MP2 total energies, proving MP2 size additivity.",
+    "zh": "对直积行列式基中的两个无相互作用片段，组合体系的 MP2 总能量等于两个独立片段 MP2 总能量之和，从而证明 MP2 的尺度可加性。"
+  },
+  "ChemPaperLib.ComputationalChemistry.MollerPlessetPerturbation.gap_and_coupling_counterexamples": {
+    "en": "A negative excitation gap flips the sign of the MP2 correction to +1, while a positive gap with zero transition coupling yields zero MP2 energy and zero dispersion coefficient C6.",
+    "zh": "负激发能隙会使 MP2 校正符号反转为 +1，而在正能隙下若跃迁耦合为零，则 MP2 能量与色散系数 C6 均为零。"
+  },
+  "ChemPaperLib.ComputationalChemistry.MollerPlessetPerturbation.dispersionC6_pos_iff": {
+    "en": "When all excitation gaps are positive, the leading London dispersion coefficient C6 is strictly positive if and only if at least one transition dipole coupling is nonzero.",
+    "zh": "当所有激发能隙均为正时，主阶 London 色散系数 C6 严格为正，当且仅当至少存在一个非零跃迁偶极耦合。"
+  },
+  "ChemPaperLib.ComputationalChemistry.MollerPlessetPerturbation.dispersion_dipole_energy": {
+    "en": "For two fragments without permanent dipole moments at positive separation R, the reference expectation of the dipole-dipole interaction vanishes and the second-order perturbation energy equals -C6 / R^6 summed over simultaneous fragment excitations.",
+    "zh": "对相距正距离 R 且无永久偶极矩的两个片段，偶极-偶极相互作用的参考态期望为零，二阶微扰能量等于对两片段同时激发求和得到的 -C6 / R^6。"
+  },
+  "ChemPaperLib.ComputationalChemistry.MollerPlessetPerturbation.dispersion_asymptotic": {
+    "en": "If each intermolecular coupling multiplied by R^3 converges to its dipole limit as separation R grows to infinity, then R^6 times the second-order perturbation energy converges to -C6.",
+    "zh": "若每个分子间耦合乘以 R^3 在间距 R 趋于无穷时收敛到其偶极极限，则 R^6 乘以二阶微扰能量收敛于 -C6。"
+  },
+  "ChemPaperLib.ComputationalChemistry.MollerPlessetPerturbation.model_exists": {
+    "en": "There exists a minimal closed-shell spin-pair MP2 model with a unique double excitation of orbital gap 3 and antisymmetrized coupling 2 whose MP2 correlation energy equals -4/3.",
+    "zh": "存在一个极简闭壳层自旋对 MP2 模型，其唯一双激发的轨道能隙为 3、反对称耦合为 2，且对应的 MP2 相关能恰好等于 -4/3。"
+  },
+  "ChemPaperLib.ComputationalChemistry.MollerPlessetPerturbation.mp2_nonvariational": {
+    "en": "In a concrete two-state MP2 model whose exact variational ground-state energy over all normalized complex states is -1, the MP2 correlation energy evaluates to -4/3 < -1, proving that MP2 is not variational.",
+    "zh": "在一个具体的二态 MP2 模型中，所有归一化复态上的精确变分基态能量为 -1，而 MP2 相关能为 -4/3 < -1，从而证明 MP2 不具有变分上界性。"
+  }
+}

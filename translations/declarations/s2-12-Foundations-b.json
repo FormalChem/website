@@ -1,0 +1,422 @@
+{
+  "ChemPaperLib.Foundations.MatrixInversionUpdate.block_ldu": {
+    "en": "When the top-left block A has nonzero determinant, the 2-by-2 block matrix factors into a unit lower-triangular block matrix, a block-diagonal matrix with A and its Schur complement D - C*A^(-1)*B, and a unit upper-triangular block matrix.",
+    "zh": "当左上分块 A 的行列式非零时，二乘二分块矩阵可分解为一个单位下三角分块矩阵、由 A 与 Schur 补 D - C*A^(-1)*B 组成的分块对角矩阵以及一个单位上三角分块矩阵的乘积。"
+  },
+  "ChemPaperLib.Foundations.MatrixInversionUpdate.det_block_top": {
+    "en": "When the top-left block A has nonzero determinant, the determinant of a 2-by-2 block matrix equals the determinant of A times the determinant of the Schur complement D - C*A^(-1)*B.",
+    "zh": "当左上分块 A 的行列式非零时，二乘二分块矩阵的行列式等于 A 的行列式与 Schur 补 D - C*A^(-1)*B 的行列式之积。"
+  },
+  "ChemPaperLib.Foundations.MatrixInversionUpdate.det_block_bottom": {
+    "en": "When the bottom-right block D has nonzero determinant, the determinant of a 2-by-2 block matrix equals the determinant of D times the determinant of the complementary Schur complement A - B*D^(-1)*C.",
+    "zh": "当右下分块 D 的行列式非零时，二乘二分块矩阵的行列式等于 D 的行列式与互补 Schur 补 A - B*D^(-1)*C 的行列式之积。"
+  },
+  "ChemPaperLib.Foundations.MatrixInversionUpdate.block_isUnit_iff": {
+    "en": "Assuming the top-left block A has nonzero determinant, the full 2-by-2 block matrix is invertible if and only if its Schur complement D - C*A^(-1)*B is invertible.",
+    "zh": "在左上分块 A 的行列式非零的前提下，整个二乘二分块矩阵可逆当且仅当其 Schur 补 D - C*A^(-1)*B 可逆。"
+  },
+  "ChemPaperLib.Foundations.MatrixInversionUpdate.inv_block_top": {
+    "en": "When both the top-left block A and its Schur complement S = D - C*A^(-1)*B have nonzero determinants, all four blocks of the inverse of the 2-by-2 block matrix are given explicitly in terms of A^(-1) and S^(-1).",
+    "zh": "当左上分块 A 及其 Schur 补 S = D - C*A^(-1)*B 的行列式均非零时，二乘二分块矩阵逆矩阵的全部四个分块均可由 A^(-1) 与 S^(-1) 显式给出。"
+  },
+  "ChemPaperLib.Foundations.MatrixInversionUpdate.inv_block_bottom": {
+    "en": "When both the bottom-right block D and the complementary Schur complement T = A - B*D^(-1)*C have nonzero determinants, all four blocks of the inverse of the 2-by-2 block matrix are given explicitly in terms of D^(-1) and T^(-1).",
+    "zh": "当右下分块 D 及互补 Schur 补 T = A - B*D^(-1)*C 的行列式均非零时，二乘二分块矩阵逆矩阵的全部四个分块均可由 D^(-1) 与 T^(-1) 显式给出。"
+  },
+  "ChemPaperLib.Foundations.MatrixInversionUpdate.det_lowRank_update": {
+    "en": "For an invertible matrix A and a low-rank update U*V, the determinant of A + U*V equals the determinant of A times the determinant of the capacitance matrix I + V*A^(-1)*U.",
+    "zh": "对可逆矩阵 A 与低秩更新 U*V，矩阵 A + U*V 的行列式等于 A 的行列式乘以电容矩阵 I + V*A^(-1)*U 的行列式。"
+  },
+  "ChemPaperLib.Foundations.MatrixInversionUpdate.woodbury": {
+    "en": "When both A and the capacitance matrix I + V*A^(-1)*U have nonzero determinants, the Woodbury identity expresses the inverse of A + U*V as A^(-1) minus A^(-1)*U*(I + V*A^(-1)*U)^(-1)*V*A^(-1).",
+    "zh": "当 A 与电容矩阵 I + V*A^(-1)*U 的行列式均非零时，Woodbury 恒等式将 A + U*V 的逆表示为 A^(-1) 减去 A^(-1)*U*(I + V*A^(-1)*U)^(-1)*V*A^(-1)。"
+  },
+  "ChemPaperLib.Foundations.MatrixInversionUpdate.rankOne_mulVec": {
+    "en": "Applying a rank-one updated matrix A + u*v^T to a column vector x adds A*x to the vector u scaled by the dot product of v and x.",
+    "zh": "将秩一更新矩阵 A + u*v^T 作用于列向量 x，结果等于 A*x 加上向量 u 乘以标量内积 v·x。"
+  },
+  "ChemPaperLib.Foundations.MatrixInversionUpdate.det_rankOne_update": {
+    "en": "When A has nonzero determinant, the matrix determinant lemma gives the determinant of the rank-one update A + u*v^T as the determinant of A times the scalar factor 1 + v·(A^(-1)*u), even if the updated matrix is singular.",
+    "zh": "当 A 的行列式非零时，矩阵行列式引理给出秩一更新 A + u*v^T 的行列式等于 A 的行列式乘以标量因子 1 + v·(A^(-1)*u)，即使更新后的矩阵奇异也成立。"
+  },
+  "ChemPaperLib.Foundations.MatrixInversionUpdate.det_one_add_rankOne": {
+    "en": "The determinant of the identity matrix perturbed by an outer product u*v^T equals 1 plus the dot product of v and u.",
+    "zh": "单位矩阵加上外积扰动 u*v^T 后的行列式等于 1 加上 v 与 u 的点积。"
+  },
+  "ChemPaperLib.Foundations.MatrixInversionUpdate.rankOne_isUnit_iff": {
+    "en": "When A has nonzero determinant, the rank-one update A + u*v^T is invertible if and only if the Sherman-Morrison denominator 1 + v·(A^(-1)*u) is nonzero.",
+    "zh": "当 A 的行列式非零时，秩一更新 A + u*v^T 可逆当且仅当 Sherman-Morrison 分母 1 + v·(A^(-1)*u) 非零。"
+  },
+  "ChemPaperLib.Foundations.MatrixInversionUpdate.rankOne_kernel_of_zero": {
+    "en": "When A has nonzero determinant and the Sherman-Morrison denominator 1 + v·(A^(-1)*u) vanishes, the vector A^(-1)*u is nonzero and lies in the kernel of A + u*v^T.",
+    "zh": "当 A 的行列式非零且 Sherman-Morrison 分母 1 + v·(A^(-1)*u) 为零时，向量 A^(-1)*u 非零且落在 A + u*v^T 的核空间中。"
+  },
+  "ChemPaperLib.Foundations.MatrixInversionUpdate.sherman_morrison": {
+    "en": "When A has nonzero determinant and 1 + v·(A^(-1)*u) is nonzero, the Sherman-Morrison formula computes the inverse of A + u*v^T by subtracting the outer product of A^(-1)*u and v^T*A^(-1) divided by 1 + v·(A^(-1)*u) from A^(-1).",
+    "zh": "当 A 的行列式非零且 1 + v·(A^(-1)*u) 非零时，Sherman-Morrison 公式通过从 A^(-1) 减去 A^(-1)*u 与 v^T*A^(-1) 的外积除以 1 + v·(A^(-1)*u) 来给出 A + u*v^T 的逆。"
+  },
+  "ChemPaperLib.Foundations.MatrixInversionUpdate.rankOne_solve": {
+    "en": "When A has nonzero determinant and 1 + v·(A^(-1)*u) is nonzero, the linear system solution (A + u*v^T)^(-1)*b equals A^(-1)*b minus the ratio (v·(A^(-1)*b)) / (1 + v·(A^(-1)*u)) times A^(-1)*u.",
+    "zh": "当 A 的行列式非零且 1 + v·(A^(-1)*u) 非零时，线性方程组的解 (A + u*v^T)^(-1)*b 等于 A^(-1)*b 减去比值 (v·(A^(-1)*b)) / (1 + v·(A^(-1)*u)) 乘以 A^(-1)*u。"
+  },
+  "ChemPaperLib.Foundations.MatrixTree.incidence_transpose_mulVec": {
+    "en": "Multiplying the transpose of a graph's oriented incidence matrix by a vertex potential vector x evaluates at each edge e to the potential difference x(tail e) - x(head e).",
+    "zh": "将图的有向关联矩阵的转置乘以顶点势向量 x，在每条边 e 上的分量等于势差 x(tail e) - x(head e)。"
+  },
+  "ChemPaperLib.Foundations.MatrixTree.laplacian_quadratic_form": {
+    "en": "The quadratic form of a graph Laplacian evaluated at a real vertex vector x equals the sum over all edges of the squared endpoint differences (x(tail e) - x(head e))^2.",
+    "zh": "图的拉普拉斯矩阵在实顶点向量 x 处的二次型等于对所有边求和的端点差平方 (x(tail e) - x(head e))^2 之和。"
+  },
+  "ChemPaperLib.Foundations.MatrixTree.laplacian_quadratic_nonneg": {
+    "en": "The quadratic form of the graph Laplacian is nonnegative for every real vertex vector x, establishing positive semidefiniteness.",
+    "zh": "图拉普拉斯矩阵的二次型对任意实顶点向量 x 均非负，表明拉普拉斯矩阵半正定。"
+  },
+  "ChemPaperLib.Foundations.MatrixTree.laplacian_kernel_iff": {
+    "en": "A real vertex vector x lies in the kernel of the graph Laplacian if and only if x takes the same value on the two endpoints of every edge.",
+    "zh": "实顶点向量 x 属于图拉普拉斯矩阵的核空间，当且仅当 x 在每条边的两个端点上取值相等。"
+  },
+  "ChemPaperLib.Foundations.MatrixTree.kernel_finrank": {
+    "en": "The real dimension of the kernel of a graph's Laplacian equals the number of connected components of the graph.",
+    "zh": "图拉普拉斯矩阵核空间的实维数等于该图的连通分量个数。"
+  },
+  "ChemPaperLib.Foundations.MatrixTree.kernel_eq_span_componentIndicators": {
+    "en": "The kernel of a graph's Laplacian is precisely the real linear span of the indicator vectors of its connected components.",
+    "zh": "图拉普拉斯矩阵的核空间恰好是由各连通分量指示向量张成的实线性子空间。"
+  },
+  "ChemPaperLib.Foundations.MatrixTree.incidence_minor_trichotomy": {
+    "en": "Every square submatrix of a graph's oriented incidence matrix with distinct selected rows has determinant equal to 0, 1, or -1, certifying total unimodularity.",
+    "zh": "图的有向关联矩阵中任意选取互异行构成的方子阵，其行列式必为 0、1 或 -1，表明关联矩阵完全幺模。"
+  },
+  "ChemPaperLib.Foundations.MatrixTree.abs_minor_eq_one_iff_spanningTree": {
+    "en": "For a graph on n + 1 vertices with one root row r deleted, the absolute determinant of the n-by-n incidence submatrix indexed by an n-edge subset s equals 1 if and only if s forms a spanning tree.",
+    "zh": "对有 n + 1 个顶点的图删去一个根行 r 后，由 n 条边子集 s 索引的 n 阶关联子阵的行列式绝对值为 1，当且仅当 s 构成一棵生成树。"
+  },
+  "ChemPaperLib.Foundations.MatrixTree.cauchy_binet_gram": {
+    "en": "By the rectangular Cauchy-Binet formula, the determinant of the Gram matrix B*B^T of an n-by-E real matrix equals the sum of squared determinants of all n-by-n column submatrices of B.",
+    "zh": "根据长方矩阵的 Cauchy-Binet 公式，n 乘 E 实矩阵 B 的 Gram 矩阵 B*B^T 的行列式等于 B 的全部 n 阶列子阵行列式平方之和。"
+  },
+  "ChemPaperLib.Foundations.MatrixTree.principal_cofactor_eq_treeCount": {
+    "en": "Deleting any single vertex row and column r from the Laplacian of a graph on n + 1 vertices yields a principal minor whose determinant equals the number of spanning trees of the graph.",
+    "zh": "从 n + 1 个顶点图的拉普拉斯矩阵中删去任意同一顶点 r 对应的行和列，所得主子式的行列式等于该图的生成树总数。"
+  },
+  "ChemPaperLib.Foundations.MatrixTree.cofactor_eq_treeCount": {
+    "en": "Kirchhoff's matrix-tree theorem shows that every signed cofactor (-1)^(i+j) times the (i, j) minor of the Laplacian of a graph on n + 1 vertices equals the graph's spanning-tree count.",
+    "zh": "Kirchhoff 矩阵-树定理表明，n + 1 个顶点图拉普拉斯矩阵的任意带符号代数余子式 (-1)^(i+j) 乘以 (i, j) 余子式都等于该图的生成树数目。"
+  },
+  "ChemPaperLib.Foundations.MatrixTree.charpoly_linear_coeff_minors": {
+    "en": "The linear coefficient of the characteristic polynomial of the Laplacian of a graph on n + 1 vertices equals (-1)^n times the sum of all n + 1 principal cofactors.",
+    "zh": "n + 1 个顶点图拉普拉斯矩阵特征多项式的一次项系数等于 (-1)^n 乘以全部 n + 1 个主余子式之和。"
+  },
+  "ChemPaperLib.Foundations.MatrixTree.charpoly_linear_coeff_treeCount": {
+    "en": "The linear coefficient of the Laplacian characteristic polynomial on n + 1 vertices equals (-1)^n * (n + 1) times the spanning-tree count of the graph.",
+    "zh": "n + 1 个顶点图拉普拉斯矩阵特征多项式的一次项系数等于 (-1)^n * (n + 1) 乘以该图的生成树数目。"
+  },
+  "ChemPaperLib.Foundations.MatrixTree.laplacian_hermitian": {
+    "en": "The Laplacian matrix of any finite undirected graph on n + 1 vertices is symmetric, and hence Hermitian over the real numbers.",
+    "zh": "任意 n + 1 个顶点的有限无向图的拉普拉斯矩阵都是对称的，因而在实数域上是 Hermitian 矩阵。"
+  },
+  "ChemPaperLib.Foundations.MatrixTree.treeCount_eq_eigenvalue_product": {
+    "en": "For a connected graph on n + 1 vertices, the number of spanning trees equals 1 / (n + 1) times the product of all nonzero Laplacian eigenvalues counted with spectral multiplicity.",
+    "zh": "对有 n + 1 个顶点的连通图，其生成树总数等于 1 / (n + 1) 乘以按谱重数计入的全部非零拉普拉斯特征值之积。"
+  },
+  "ChemPaperLib.Foundations.PerronFrobenius.exists_perron": {
+    "en": "Every finite entrywise-nonnegative real square matrix A has a nonnegative real eigenvalue r with a nonnegative probability eigenvector v summing to 1 such that r bounds the modulus of every complex eigenvalue of A.",
+    "zh": "每个有限逐元非负实方阵 A 都存在非负实特征值 r 及分量和为 1 的非负特征向量 v，且 r 不小于 A 的任意复特征值的模。"
+  },
+  "ChemPaperLib.Foundations.PerronFrobenius.irreducible_vector_pos": {
+    "en": "For an irreducible nonnegative matrix A, every nonzero nonnegative eigenvector v is strictly positive in every coordinate.",
+    "zh": "对不可约非负矩阵 A，任何非零非负特征向量 v 的每一个分量都严格为正。"
+  },
+  "ChemPaperLib.Foundations.PerronFrobenius.irreducible_root_pos": {
+    "en": "For a nonzero irreducible nonnegative matrix A, the eigenvalue associated with any nonzero nonnegative eigenvector is strictly positive.",
+    "zh": "对非零不可约非负矩阵 A，任何非零非负特征向量所对应的特征值都严格为正。"
+  },
+  "ChemPaperLib.Foundations.PerronFrobenius.irreducible_eigenspace_finrank": {
+    "en": "For an irreducible nonnegative matrix A, the real eigenspace associated with an eigenvalue admitting a strictly positive eigenvector has geometric multiplicity 1.",
+    "zh": "对不可约非负矩阵 A，拥有严格正特征向量的特征值所对应的实特征子空间维数（几何重数）为 1。"
+  },
+  "ChemPaperLib.Foundations.PerronFrobenius.complexEigenvalue_iff": {
+    "en": "A complex number z satisfies the coordinate complex-eigenvalue predicate for a real matrix A if and only if z belongs to the complex spectrum of the complexification of A.",
+    "zh": "复数 z 满足实矩阵 A 的坐标复特征值谓词，当且仅当 z 属于 A 复化后的复谱。"
+  },
+  "ChemPaperLib.Foundations.PerronFrobenius.exists_spectral_radius": {
+    "en": "Every entrywise-nonnegative real square matrix A possesses a nonnegative eigenvalue r with a nonzero nonnegative eigenvector v such that r equals the spectral radius of the complexified matrix.",
+    "zh": "每个逐元非负实方阵 A 都存在非负特征值 r 与非零非负特征向量 v，且 r 恰好等于该矩阵复化后的谱半径。"
+  },
+  "ChemPaperLib.Foundations.PerronFrobenius.irreducible_left_vector": {
+    "en": "If an irreducible nonnegative matrix A has a strictly positive right eigenvector v for eigenvalue r, then its transpose A^T also has a strictly positive eigenvector u for the same eigenvalue r.",
+    "zh": "若不可约非负矩阵 A 存在对应特征值 r 的严格正右特征向量 v，则其转置 A^T 也存在对应同一特征值 r 的严格正特征向量 u。"
+  },
+  "ChemPaperLib.Foundations.PerronFrobenius.irreducible_rootMultiplicity": {
+    "en": "For an irreducible nonnegative matrix A, any eigenvalue admitting a strictly positive eigenvector is a simple root of the characteristic polynomial, with algebraic multiplicity 1.",
+    "zh": "对不可约非负矩阵 A，任何拥有严格正特征向量的特征值都是特征多项式的单根，其代数重数为 1。"
+  },
+  "ChemPaperLib.Foundations.PerronFrobenius.irreducible_perron": {
+    "en": "Every irreducible nonnegative matrix A has a nonnegative Perron root r (strictly positive if A is nonzero) that dominates all complex eigenvalues, has algebraic and geometric multiplicity 1, and admits strictly positive left and right eigenvectors.",
+    "zh": "每个不可约非负矩阵 A 都存在主导所有复特征值的非负 Perron 根 r（当 A 非零时严格为正），其代数重数与几何重数均为 1，并同时拥有严格正的左、右特征向量。"
+  },
+  "ChemPaperLib.Foundations.PerronFrobenius.primitive_irreducible": {
+    "en": "Every primitive nonnegative matrix is irreducible because a strictly positive power connects every ordered pair of indices.",
+    "zh": "每个本原非负矩阵都是不可约的，因为其某个严格正幂次使任意有序指标对之间均可达。"
+  },
+  "ChemPaperLib.Foundations.PerronFrobenius.primitive_perron": {
+    "en": "Every primitive matrix A has a strictly positive Perron eigenvalue r dominating all complex eigenvalues, together with strictly positive right and left eigenvectors.",
+    "zh": "每个本原矩阵 A 都具有主导所有复特征值的严格正 Perron 特征值 r，以及严格正的右特征向量与左特征向量。"
+  },
+  "ChemPaperLib.Foundations.PerronFrobenius.projector_idempotent": {
+    "en": "Whenever the dot product u·v is nonzero, the normalized rank-one projector built from v and u is idempotent under matrix multiplication.",
+    "zh": "只要点积 u·v 非零，由向量 v 与 u 构造的归一化秩一投影矩阵在矩阵乘法下是幂等的。"
+  },
+  "ChemPaperLib.Foundations.PerronFrobenius.projector_rank": {
+    "en": "The normalized Perron projector built from two strictly positive vectors v and u has matrix rank equal to 1.",
+    "zh": "由两个严格正向量 v 与 u 构造的归一化 Perron 投影矩阵的秩等于 1。"
+  },
+  "ChemPaperLib.Foundations.PerronFrobenius.primitive_powers_tendsto": {
+    "en": "For a primitive matrix A with positive Perron root r and positive right and left eigenvectors v and u, every entry of the normalized power (r^(-1)*A)^k converges as k grows to the corresponding entry of the Perron projector.",
+    "zh": "对具有正 Perron 根 r 及正右、左特征向量 v 与 u 的本原矩阵 A，归一化幂次 (r^(-1)*A)^k 的每个元素在 k 趋于无穷时都收敛到 Perron 投影矩阵的对应元素。"
+  },
+  "ChemPaperLib.Foundations.PerronFrobenius.primitive_spectral_gap": {
+    "en": "For a primitive matrix A with positive Perron root r and positive left and right eigenvectors, every complex eigenvalue z distinct from r has modulus strictly less than r.",
+    "zh": "对具有正 Perron 根 r 及正左、右特征向量的本原矩阵 A，每个不同于 r 的复特征值 z 的模都严格小于 r。"
+  },
+  "ChemPaperLib.Foundations.SchurComplement.block_ldu": {
+    "en": "Whenever the top-left block A is a unit, the 2-by-2 block matrix admits a block LDU factorization with unit triangular outer factors and diagonal blocks A and schur A B C D.",
+    "zh": "只要左上分块 A 可逆（为单位元），二乘二分块矩阵即可做分块 LDU 分解，其外侧因子为单位三角分块矩阵，对角分块为 A 与 schur A B C D。"
+  },
+  "ChemPaperLib.Foundations.SchurComplement.block_det_factorization": {
+    "en": "Whenever the top-left block A is invertible, the determinant of the 2-by-2 block matrix equals the product of the determinants of A and its Schur complement schur A B C D.",
+    "zh": "只要左上分块 A 可逆，二乘二分块矩阵的行列式等于 A 的行列式与其 Schur 补 schur A B C D 的行列式之积。"
+  },
+  "ChemPaperLib.Foundations.SchurComplement.block_isUnit_iff": {
+    "en": "With an invertible top-left pivot block A, a 2-by-2 block matrix is a unit if and only if its Schur complement schur A B C D is a unit.",
+    "zh": "在左上主元分块 A 可逆的条件下，二乘二分块矩阵可逆当且仅当其 Schur 补 schur A B C D 可逆。"
+  },
+  "ChemPaperLib.Foundations.SchurComplement.block_complete_square": {
+    "en": "For an invertible Hermitian block A, the Hermitian quadratic form of the block matrix with off-diagonal blocks B and B^H splits as the A-quadratic form at the shifted vector x + A^(-1)*B*y plus the Schur-complement quadratic form at y.",
+    "zh": "对可逆 Hermitian 分块 A，非对角块为 B 与 B^H 的分块矩阵的 Hermitian 二次型可配平方为平移向量 x + A^(-1)*B*y 处的 A 二次型加上 y 处的 Schur 补二次型。"
+  },
+  "ChemPaperLib.Foundations.SchurComplement.block_posSemidef_iff": {
+    "en": "When the top-left block A is invertible, a 2-by-2 block matrix is positive semidefinite if and only if C equals the conjugate transpose of B, A is positive semidefinite, and the Schur complement schur A B C D is positive semidefinite.",
+    "zh": "当左上分块 A 可逆时，二乘二分块矩阵半正定当且仅当 C 等于 B 的共轭转置、A 半正定且 Schur 补 schur A B C D 半正定。"
+  },
+  "ChemPaperLib.Foundations.SchurComplement.block_posDef_iff": {
+    "en": "When the top-left block A is invertible, a 2-by-2 block matrix is positive definite if and only if C equals the conjugate transpose of B, A is positive definite, and the Schur complement schur A B C D is positive definite.",
+    "zh": "当左上分块 A 可逆时，二乘二分块矩阵正定当且仅当 C 等于 B 的共轭转置、A 正定且 Schur 补 schur A B C D 正定。"
+  },
+  "ChemPaperLib.Foundations.SchurComplement.offDiagonal_counterexample": {
+    "en": "The 2-by-2 real upper unit shear matrix has an invertible positive definite top-left block and positive definite Schur complement yet fails to be positive semidefinite because its off-diagonal blocks are not transposes of each other.",
+    "zh": "二阶实单位上切变矩阵虽然左上分块可逆正定且 Schur 补正定，但由于非对角块互不转置，该分块矩阵并不半正定。"
+  },
+  "ChemPaperLib.Foundations.SchurComplement.borderedPivot_isUnit": {
+    "en": "Whenever the constraint-Jacobian minor P is invertible, the bordered pivot block pairing the Lagrange multipliers with the dependent coordinates is invertible.",
+    "zh": "只要约束雅可比子块 P 可逆，由拉格朗日乘子与从属坐标组成的加边主元分块即可逆。"
+  },
+  "ChemPaperLib.Foundations.SchurComplement.tangentLift_injective": {
+    "en": "The tangent-lift linear map sending free coordinates to constraint-feasible directions is injective because its free-coordinate rows form an identity block.",
+    "zh": "将自由坐标提升为满足约束可行方向的切提升线性映射是单射，因为其自由坐标行构成单位矩阵分块。"
+  },
+  "ChemPaperLib.Foundations.SchurComplement.constraint_iff_tangentLift": {
+    "en": "When the dependent-coordinate Jacobian block P is invertible, a vector v lies in the kernel of the constraint Jacobian [P Q] if and only if v is the tangent lift of its free-coordinate component.",
+    "zh": "当从属坐标雅可比块 P 可逆时，向量 v 属于约束雅可比 [P Q] 的核空间当且仅当 v 是其自由坐标分量的切提升。"
+  },
+  "ChemPaperLib.Foundations.SchurComplement.borderedSchur_eq_pullback": {
+    "en": "When the minor P is invertible, the Schur complement of the bordered Hessian equals the congruence pullback of the primal Hessian along the tangent-lift matrix.",
+    "zh": "当子块 P 可逆时，加边黑塞矩阵的 Schur 补等于原黑塞矩阵沿切提升矩阵拉回的合同矩阵。"
+  },
+  "ChemPaperLib.Foundations.SchurComplement.bordered_det_factorization": {
+    "en": "When the minor P is invertible, the determinant of the full bordered Hessian factors as the determinant of the bordered pivot times the determinant of the pulled-back tangent Hessian.",
+    "zh": "当子块 P 可逆时，完整加边黑塞矩阵的行列式等于加边主元块的行列式乘以拉回到切空间的黑塞矩阵的行列式。"
+  },
+  "ChemPaperLib.Foundations.SchurComplement.tangent_quadratic_eq": {
+    "en": "When P is invertible, evaluating the primal Hessian quadratic form on any lifted tangent vector gives the same value as evaluating the bordered Schur complement quadratic form on the underlying free-coordinate vector y.",
+    "zh": "当 P 可逆时，原黑塞矩阵二次型在任意提升切向量上的取值等于加边 Schur 补二次型在对应自由坐标向量 y 上的取值。"
+  },
+  "ChemPaperLib.Foundations.SchurComplement.constrained_negative_iff": {
+    "en": "For invertible P and symmetric diagonal Hessian blocks E and D, the primal Hessian is strictly negative definite on the kernel of the constraint Jacobian [P Q] if and only if the negation of the bordered Schur complement is positive definite.",
+    "zh": "对可逆的 P 与对称对角黑塞块 E、D，原黑塞矩阵在约束雅可比 [P Q] 的核上严格负定，当且仅当加边 Schur 补取负后正定。"
+  },
+  "ChemPaperLib.Foundations.SchurComplement.constrained_negative_iff_finite": {
+    "en": "For invertible P and symmetric diagonal Hessian blocks E and D, strict negativity of the primal Hessian on the constraint kernel holds if and only if the characteristic polynomial of the bordered Schur complement has a strictly positive constant term and nonnegative coefficients throughout.",
+    "zh": "对可逆的 P 与对称对角黑塞块 E、D，原黑塞矩阵在约束核上严格负定，当且仅当加边 Schur 补特征多项式的常数项严格为正且全部系数非负。"
+  },
+  "ChemPaperLib.Foundations.SeparationAndTangent.exists_projection_normal": {
+    "en": "For a nonempty closed convex set K in a real Euclidean space and any point x, there exists a closest point p in K whose difference x - p defines a supporting normal with separation gap equal to the squared distance from x to p.",
+    "zh": "对实欧氏空间中的非空闭凸集 K 与任意点 x，存在 K 中的最近点 p，使向量 x - p 构成支撑法向，且分离间隙等于 x 到 p 距离的平方。"
+  },
+  "ChemPaperLib.Foundations.SeparationAndTangent.strict_separation_closed_point": {
+    "en": "Any point x outside a closed convex set K is strictly separated from K by a continuous real linear functional L and threshold a, with L nonzero whenever the ambient space is nontrivial.",
+    "zh": "闭凸集 K 外的任意点 x 都可被某个连续实线性泛函 L 与阈值 a 严格分离，且只要所在空间非平凡，L 必非零。"
+  },
+  "ChemPaperLib.Foundations.SeparationAndTangent.mem_iff_all_containing_halfspaces": {
+    "en": "A point x belongs to a closed convex set K if and only if x satisfies every closed linear halfspace inequality that holds throughout K.",
+    "zh": "点 x 属于闭凸集 K，当且仅当 x 满足在 K 上处处成立的每一个闭线性半空间不等式。"
+  },
+  "ChemPaperLib.Foundations.SeparationAndTangent.convex_interior_closure": {
+    "en": "In a finite-dimensional real vector space, taking the closure of a convex set K does not enlarge its topological interior.",
+    "zh": "在有限维实向量空间中，对凸集 K 取闭包不会改变其拓扑内部。"
+  },
+  "ChemPaperLib.Foundations.SeparationAndTangent.supporting_hyperplane_at_frontier": {
+    "en": "At every boundary point x of a convex set K, even when K is nonclosed or has empty interior, there exists a unit-norm continuous linear functional L that attains its maximum over the closure of K at x.",
+    "zh": "在凸集 K 的任意边界点 x 处（即使 K 非闭或内部为空），都存在单位范数的连续实线性泛函 L，使其在 K 的闭包上于 x 处取得最大值。"
+  },
+  "ChemPaperLib.Foundations.SeparationAndTangent.supporting_slope_iff_secant_bounds": {
+    "en": "A real number m is a supporting slope for a function f at x over a domain D if and only if m is at least every left secant slope from D and at most every right secant slope from D.",
+    "zh": "实数 m 是函数 f 在定义域 D 上于点 x 处的支撑斜率，当且仅当 m 不小于所有左侧割线斜率且不大于所有右侧割线斜率。"
+  },
+  "ChemPaperLib.Foundations.SeparationAndTangent.exists_supporting_slope_iff_bounded_secants": {
+    "en": "A convex function f on a convex real domain D admits a supporting slope at x if and only if its left secant slopes from D are bounded above and its right secant slopes from D are bounded below.",
+    "zh": "凸域 D 上的凸函数 f 在点 x 处存在支撑斜率，当且仅当其在 D 上的左割线斜率有上界且右割线斜率有下界。"
+  },
+  "ChemPaperLib.Foundations.SeparationAndTangent.exists_supporting_slope_at_interior": {
+    "en": "Every convex function f on a real domain D admits at least one finite supporting line at every interior point x of D, even if f is not differentiable at x.",
+    "zh": "实域 D 上的凸函数 f 在 D 的每个内点 x 处都至少存在一条有限斜率的支撑直线，即使 f 在 x 处不可微。"
+  },
+  "ChemPaperLib.Foundations.SeparationAndTangent.tangent_line_bounds_and_touches": {
+    "en": "If a convex function f on D has derivative m within D at a point x in D, then the tangent line of slope m through (x, f(x)) lies below the entire graph of f on D and touches it at x.",
+    "zh": "若凸域 D 上的凸函数 f 在点 x 处沿 D 的导数为 m，则过 (x, f(x)) 且斜率为 m 的切线位于 f 整个图像的下方并在 x 处相切。"
+  },
+  "ChemPaperLib.Foundations.SeparationAndTangent.supporting_slope_eq_derivative": {
+    "en": "At an interior point x of D where f is differentiable with derivative d, any supporting slope m of f over D must equal d.",
+    "zh": "在定义域 D 的内点 x 处，若 f 可微且导数为 d，则 f 在 D 上于 x 处的任意支撑斜率 m 必等于 d。"
+  },
+  "ChemPaperLib.Foundations.SeparationAndTangent.supporting_slopes_bound_chord": {
+    "en": "For two ordered points x < y in D with supporting slopes m at x and n at y, the slope of the chord joining (x, f(x)) and (y, f(y)) is sandwiched between m and n.",
+    "zh": "对定义域 D 中满足 x < y 且分别具有支撑斜率 m 与 n 的两点，连接 (x, f(x)) 与 (y, f(y)) 的弦斜率介于 m 与 n 之间。"
+  },
+  "ChemPaperLib.Foundations.SeparationAndTangent.common_tangent_slope_eq_chord": {
+    "en": "If a single slope m supports f at two distinct ordered points x < y in D, then m equals the slope of the coexistence chord between x and y.",
+    "zh": "若同一斜率 m 在定义域 D 中两个不同点 x < y 处同时支撑函数 f，则 m 等于连接 x 与 y 的共存弦斜率。"
+  },
+  "ChemPaperLib.Foundations.SeparationAndTangent.common_tangent_affine_on_mixtures": {
+    "en": "If a supporting line of a convex function f at x also touches the graph at y, then f is affine along the entire segment between x and y, matching the linear mixture energy for every convex combination.",
+    "zh": "若凸函数 f 在 x 处的支撑直线同时在 y 处与图像相切，则 f 在 x 与 y 之间的整条线段上都是仿射的，对任意凸组合都等于两相线性混合能。"
+  },
+  "ChemPaperLib.Foundations.SeparationAndTangent.gibbs_two_phase_common_tangent": {
+    "en": "For two convex phase potentials f on D and g on D' sharing a common tangent slope m and intercept at contact states x and y, that common tangent line bounds every two-phase mixture potential from below and attains equality for mixtures of x and y.",
+    "zh": "对分别定义在 D 与 D' 上的两个凸相势函数 f 与 g，若它们在接触态 x 与 y 处共享相同的切线斜率 m 与截距，则该公切线是所有两相混合势的下界，并在 x 与 y 的混合物上取等。"
+  },
+  "ChemPaperLib.Foundations.SeparationAndTangent.neg_sqrt_endpoint_no_supporting_slope": {
+    "en": "The continuous convex potential -sqrt(z) on the nonnegative half-line has no finite supporting slope at the boundary endpoint z = 0.",
+    "zh": "非负半轴上的连续凸势函数 -sqrt(z) 在边界端点 z = 0 处不存在任何有限斜率的支撑直线。"
+  },
+  "ChemPaperLib.Foundations.DimensionalAnalysis.zero_isDimensionless": {
+    "en": "The zero exponent vector is always dimensionless with respect to any rational dimension matrix D.",
+    "zh": "对任意有理量纲矩阵 D，零指数向量恒为无量纲的。"
+  },
+  "ChemPaperLib.Foundations.DimensionalAnalysis.isDimensionless_iff_mem_span": {
+    "en": "Given a matrix B whose rows span the dimensionless subspace of D, an exponent vector w is dimensionless if and only if w is a rational linear combination of the rows of B.",
+    "zh": "给定行向量张成 D 的无量纲子空间的矩阵 B，指数向量 w 无量纲当且仅当 w 可表示为 B 各行的有理线性组合。"
+  },
+  "ChemPaperLib.Foundations.DimensionalAnalysis.isDimensionless_add": {
+    "en": "The sum of two dimensionless exponent vectors for a dimension matrix D is again dimensionless.",
+    "zh": "对应同一量纲矩阵 D 的两个无量纲指数向量之和仍为无量纲的。"
+  },
+  "ChemPaperLib.Foundations.DimensionalAnalysis.isDimensionless_smul": {
+    "en": "Multiplying a dimensionless exponent vector by any rational scalar c preserves dimensionlessness.",
+    "zh": "用任意有理数 c 数乘一个无量纲指数向量后仍保持无量纲。"
+  },
+  "ChemPaperLib.Foundations.DimensionalAnalysis.rankNullity": {
+    "en": "For a k-by-n rational dimension matrix D, the matrix rank plus the count of independent dimensionless pi groups equals the number of physical quantities n.",
+    "zh": "对 k 乘 n 有理量纲矩阵 D，矩阵的秩加上独立无量纲 pi 群的个数等于物理量总数 n。"
+  },
+  "ChemPaperLib.Foundations.DimensionalAnalysis.piGroupCount_eq": {
+    "en": "The number of independent dimensionless pi groups for a k-by-n dimension matrix D equals n minus the rank of D.",
+    "zh": "k 乘 n 量纲矩阵 D 的独立无量纲 pi 群数目等于物理量数 n 减去 D 的秩。"
+  },
+  "ChemPaperLib.Foundations.DimensionalAnalysis.piGroupCount_eq_of_fullRowRank": {
+    "en": "When a k-by-n dimension matrix D has full row rank k, the number of independent dimensionless groups is n - k.",
+    "zh": "当 k 乘 n 量纲矩阵 D 行满秩（秩为 k）时，独立无量纲群的个数为 n - k。"
+  },
+  "ChemPaperLib.Foundations.DimensionalAnalysis.exists_dimensionlessGroupBasis": {
+    "en": "Every k-by-n dimension matrix D admits a matrix B of n - rank(D) linearly independent dimensionless rows that span the entire dimensionless subspace.",
+    "zh": "每个 k 乘 n 量纲矩阵 D 都存在由 n - rank(D) 个线性无关无量纲行向量组成的矩阵 B，这些行张成整个无量纲子空间。"
+  },
+  "ChemPaperLib.Foundations.DimensionalAnalysis.dimensionless_factors_of_mem": {
+    "en": "Relative to a linearly independent family B spanning the dimensionless subspace of D, every dimensionless exponent vector w has a unique rational coordinate vector over the rows of B.",
+    "zh": "相对于张成 D 的无量纲子空间的线性无关行族 B，每个无量纲指数向量 w 在 B 的各行上都具有唯一的有理坐标向量。"
+  },
+  "ChemPaperLib.Foundations.DimensionalAnalysis.span_rows_groupMatrix_eq": {
+    "en": "Any linearly independent family of n - rank(D) dimensionless exponent vectors spans the entire dimensionless subspace of D.",
+    "zh": "任意由 n - rank(D) 个线性无关无量纲指数向量组成的族都张成 D 的整个无量纲子空间。"
+  },
+  "ChemPaperLib.Foundations.DimensionalAnalysis.rank_groupMatrix_eq": {
+    "en": "The exponent matrix B of a linearly independent family of n - rank(D) dimensionless groups has rank equal to n - rank(D).",
+    "zh": "由 n - rank(D) 个线性无关无量纲群构成的指数矩阵 B 的秩等于 n - rank(D)。"
+  },
+  "ChemPaperLib.Foundations.DimensionalAnalysis.dimensionlessSpace_saturated": {
+    "en": "If a nonzero rational scalar multiple m*w of an exponent vector w lies in the dimensionless subspace of D, then w itself is dimensionless.",
+    "zh": "若指数向量 w 的某个非零有理数倍 m*w 属于 D 的无量纲子空间，则 w 本身也是无量纲的。"
+  },
+  "ChemPaperLib.Foundations.DimensionalAnalysis.lawLogResponse_eq_mulVec": {
+    "en": "The logarithmic response of a monomial physical law with exponent vector w under a base-unit rescaling lam equals the pairing of lam with the net dimension vector D*w.",
+    "zh": "指数向量为 w 的单项式物理定律在基本量纲缩放 lam 下的对数响应，等于 lam 与净量纲向量 D*w 的内积配对。"
+  },
+  "ChemPaperLib.Foundations.DimensionalAnalysis.law_invariant_iff_dimensionless": {
+    "en": "A monomial law with exponent vector w has zero logarithmic response under every base-unit rescaling if and only if w is dimensionless.",
+    "zh": "指数向量为 w 的单项式定律在任意基本量纲缩放下对数响应恒为零，当且仅当 w 是无量纲的。"
+  },
+  "ChemPaperLib.Foundations.DimensionalAnalysis.homogeneousLaw_factors_through_groups": {
+    "en": "Buckingham's pi theorem shows that any dimensionally homogeneous law on exponent space factors as a function of the group coordinates B*x for any maximal independent dimensionless group basis B.",
+    "zh": "Buckingham pi 定理表明，任意量纲齐次定律都可以分解为关于任意极大独立无量纲群基 B 所诱导群坐标 B*x 的函数。"
+  },
+  "ChemPaperLib.Foundations.MotzkinTransposition.free_farkas": {
+    "en": "With unrestricted real unknowns x, the linear inequality system b <= D*x has a solution if and only if every nonnegative vector y in the kernel of D^T satisfies y·b <= 0.",
+    "zh": "在实未知量 x 无符号限制时，线性不等式组 b <= D*x 有解当且仅当 D^T 核中的每个非负向量 y 都满足 y·b <= 0。"
+  },
+  "ChemPaperLib.Foundations.MotzkinTransposition.normalize_strict": {
+    "en": "By positive homogeneity, a mixed linear system A*x > 0, B*x >= 0, C*x = 0 has a solution if and only if it has a solution satisfying A*x >= 1, B*x >= 0, and C*x = 0.",
+    "zh": "由正齐次性可知，混合线性系统 A*x > 0、B*x >= 0、C*x = 0 有解当且仅当存在满足 A*x >= 1、B*x >= 0、C*x = 0 的解。"
+  },
+  "ChemPaperLib.Foundations.MotzkinTransposition.motzkin_transposition": {
+    "en": "Motzkin's transposition theorem states that the homogeneous mixed system A*x > 0, B*x >= 0, C*x = 0 is feasible if and only if no dual certificate (u, v, w) with u >= 0, v >= 0, some u_i > 0, and A^T*u + B^T*v + C^T*w = 0 exists.",
+    "zh": "Motzkin 转置定理表明，齐次混合系统 A*x > 0、B*x >= 0、C*x = 0 可行当且仅当不存在满足 u >= 0、v >= 0、至少一个分量 u_i > 0 且 A^T*u + B^T*v + C^T*w = 0 的对偶证书 (u, v, w)。"
+  },
+  "ChemPaperLib.Foundations.MotzkinTransposition.gordan": {
+    "en": "Gordan's alternative asserts that a real matrix A admits a vector x with A*x strictly positive in every coordinate if and only if no nonzero nonnegative vector u lies in the kernel of A^T.",
+    "zh": "Gordan 择一定理断言，实矩阵 A 存在使 A*x 逐分量严格为正的向量 x，当且仅当 A^T 的核中不存在非零非负向量 u。"
+  },
+  "ChemPaperLib.Foundations.MotzkinTransposition.coordinate_alternative": {
+    "en": "A real matrix A has a nonnegative kernel vector strictly positive at coordinate j if and only if no nonnegative vector in the row space of A is strictly positive at coordinate j.",
+    "zh": "实矩阵 A 存在在分量 j 处严格为正的非负核向量，当且仅当 A 的行空间中不存在在分量 j 处严格为正的非负向量。"
+  },
+  "ChemPaperLib.Foundations.MotzkinTransposition.tucker": {
+    "en": "Tucker's strict complementarity theorem guarantees nonnegative vectors x in the kernel of A and A^T*y in the row space of A that are orthogonal coordinatewise and have strictly positive sum in every coordinate.",
+    "zh": "Tucker 严格互补定理保证存在 A 核中的非负向量 x 与 A 行空间中的非负向量 A^T*y，它们在每个分量上乘积为零且之和严格为正。"
+  },
+  "ChemPaperLib.Foundations.MotzkinTransposition.stiemke": {
+    "en": "Stiemke's alternative proves that a real matrix A has a strictly positive kernel vector if and only if the row space of A contains no nonzero nonnegative vector.",
+    "zh": "Stiemke 择一定理证明，实矩阵 A 存在严格正的核向量当且仅当 A 的行空间不包含任何非零非负向量。"
+  },
+  "ChemPaperLib.Foundations.MotzkinTransposition.positive_flux_iff": {
+    "en": "A stoichiometric matrix S admits a strictly positive steady-state flux v with S*v = 0 if and only if every species potential y producing nonnegative reaction potential differences S^T*y >= 0 satisfies S^T*y = 0.",
+    "zh": "化学计量矩阵 S 允许存在满足 S*v = 0 的严格正稳态通量 v，当且仅当每个使反应势差 S^T*y >= 0 的物种势 y 都满足 S^T*y = 0。"
+  },
+  "ChemPaperLib.Foundations.MotzkinTransposition.positive_conservation_iff": {
+    "en": "A stoichiometric matrix S admits a strictly positive conservation law m with S^T*m = 0 if and only if every flux v with nonnegative net species production S*v >= 0 produces zero net change S*v = 0.",
+    "zh": "化学计量矩阵 S 存在满足 S^T*m = 0 的严格正守恒律 m，当且仅当每个使净物种生成速率 S*v >= 0 的通量 v 都满足净变化 S*v = 0。"
+  },
+  "ChemPaperLib.Foundations.MotzkinTransposition.reversible_coexistence": {
+    "en": "There exists a nonzero 2-by-2 real stoichiometric matrix representing a reversible two-species network that simultaneously admits a strictly positive conservation law and a strictly positive steady flux.",
+    "zh": "存在表示可逆双物种反应网络的非零二阶实化学计量矩阵，它同时允许严格正守恒律与严格正稳态通量共存。"
+  },
+  "ChemPaperLib.Foundations.MotzkinTransposition.modelAssumptions_satisfiable": {
+    "en": "The one-species, one-reaction unit stoichiometric matrix with unit species potential satisfies the nonnegative and strict sign conditions of ModelAssumptions.",
+    "zh": "单物种单反应的单位化学计量矩阵配合单位物种势满足 ModelAssumptions 的非负与严格正符号条件。"
+  },
+  "ChemPaperLib.Foundations.MotzkinTransposition.closed_cone_separation": {
+    "en": "A point b lies outside a closed convex cone C in finite-dimensional real space if and only if some continuous linear functional is nonnegative on C and strictly negative at b.",
+    "zh": "有限维实空间中的点 b 落在闭凸锥 C 之外，当且仅当存在在 C 上非负而在 b 处严格为负的连续线性泛函。"
+  },
+  "ChemPaperLib.Foundations.MotzkinTransposition.cone_separation": {
+    "en": "A vector b fails to lie in the nonnegative column cone of A if and only if some dual vector y satisfies A^T*y >= 0 and y·b < 0.",
+    "zh": "向量 b 不属于矩阵 A 的非负列锥，当且仅当存在对偶向量 y 满足 A^T*y >= 0 且 y·b < 0。"
+  },
+  "ChemPaperLib.Foundations.MotzkinTransposition.relative_interior_iff": {
+    "en": "A vector b belongs to the intrinsic relative interior of the column cone of A if and only if b equals A*x for some strictly positive real coefficient vector x.",
+    "zh": "向量 b 属于矩阵 A 列锥的内蕴相对内部，当且仅当存在严格正实系数向量 x 使得 b = A*x。"
+  },
+  "ChemPaperLib.Foundations.MotzkinTransposition.strict_farkas_relative_interior": {
+    "en": "A vector b lies in the intrinsic relative interior of the column cone of A if and only if every dual vector y with A^T*y >= 0 and y·b <= 0 must vanish on every column of A and satisfy y·b = 0.",
+    "zh": "向量 b 位于矩阵 A 列锥的内蕴相对内部，当且仅当每个满足 A^T*y >= 0 与 y·b <= 0 的对偶向量 y 必满足 A^T*y = 0 且 y·b = 0。"
+  }
+}

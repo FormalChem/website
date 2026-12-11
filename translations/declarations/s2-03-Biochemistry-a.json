@@ -1,0 +1,602 @@
+{
+  "ChemPaperLib.Biochemistry.DegreeOfReductionBalance.oxidation_electrons_eq": {
+    "en": "In any balanced complete-oxidation half-reaction of a five-component composition to carbon dioxide, ammonia, water, protons, and electrons, the released electron count equals 4C + H - 2O - 3N - q.",
+    "zh": "在任意五元组分的完全氧化半反应（生成二氧化碳、氨、水、质子和电子）配平式下，释放的电子数必等于 4C + H - 2O - 3N - q。"
+  },
+  "ChemPaperLib.Biochemistry.DegreeOfReductionBalance.oxidation_electrons_existsUnique": {
+    "en": "Every five-component elemental and charge composition admits a unique electron count compatible with a balanced complete-oxidation half-reaction.",
+    "zh": "任意包含碳、氢、氧、氮与电荷的五元组分都存在唯一的电子数，使其能够配平完全氧化半反应。"
+  },
+  "ChemPaperLib.Biochemistry.DegreeOfReductionBalance.degree_formula": {
+    "en": "The degree of reduction of a composition equals the explicit linear combination 4C + H - 2O - 3N - q of its elemental and signed-charge entries.",
+    "zh": "任一组分的还原度等于其元素与带符号电荷分量的显式线性组合 4C + H - 2O - 3N - q。"
+  },
+  "ChemPaperLib.Biochemistry.DegreeOfReductionBalance.neutral_degree_per_carbon": {
+    "en": "For a neutral organic species normalized to one mole of carbon, the degree of reduction per carbon atom equals 4 + H - 2O - 3N.",
+    "zh": "对按单位碳摩尔归一化的中性有机物种，其每摩尔碳的还原度等于 4 + H - 2O - 3N。"
+  },
+  "ChemPaperLib.Biochemistry.DegreeOfReductionBalance.balanced_reaction_conserves_degree": {
+    "en": "Whenever every reaction in a stoichiometric network balances carbon, hydrogen, oxygen, nitrogen, and charge, any stoichiometrically reachable state change preserves the total degree-of-reduction electron inventory.",
+    "zh": "只要化学计量网络中的每个反应都满足碳、氢、氧、氮与电荷五项平衡，任何化学计量可达的状态变化都守恒总还原度电子库存。"
+  },
+  "ChemPaperLib.Biochemistry.DegreeOfReductionBalance.inorganic_electron_balance": {
+    "en": "For the net inorganic exchange column of carbon dioxide, water, oxygen, and ammonia, the degree of reduction equals four times the oxygen flow.",
+    "zh": "对于二氧化碳、水、氧气与氨构成的净无机物交换列向量，其还原度等于氧气流量的四倍。"
+  },
+  "ChemPaperLib.Biochemistry.DegreeOfReductionBalance.growth_carbon_balance": {
+    "en": "Under the full elemental and charge growth balance, carbon dioxide release equals substrate carbon uptake minus the sum of all organic product carbon yields.",
+    "zh": "在完整的元素与电荷生长平衡条件下，二氧化碳释放量等于底物碳摄取量减去全部有机产物碳产率之和。"
+  },
+  "ChemPaperLib.Biochemistry.DegreeOfReductionBalance.available_electron_balance": {
+    "en": "Under the full growth balance, the available electron equivalents supplied by the organic substrate equal the electron equivalents in all organic products plus four times the oxygen uptake.",
+    "zh": "在完整的生长平衡条件下，有机底物提供的可用电子当量等于全部有机产物携带的电子当量与四倍氧气摄取量之和。"
+  },
+  "ChemPaperLib.Biochemistry.DegreeOfReductionBalance.product_rates_without_acceptor": {
+    "en": "When growth proceeds with zero oxygen uptake, the total electron equivalents carried by all organic products exactly equal those supplied by the organic substrate.",
+    "zh": "当生长过程在零氧气摄取下进行时，全部有机产物携带的总电子当量恰好等于有机底物提供的电子当量。"
+  },
+  "ChemPaperLib.Biochemistry.DegreeOfReductionBalance.respiratory_quotient": {
+    "en": "Under full growth balance with strictly positive oxygen uptake, the respiratory quotient (carbon dioxide released per mole of oxygen consumed) equals four times the net unassimilated carbon divided by the net electron difference between substrate and organic products.",
+    "zh": "在氧气摄取严格为正的完整生长平衡下，呼吸商（二氧化碳释放量与氧气消耗量之比）等于净未同化碳量的四倍除以底物与有机产物之间的净电子当量差。"
+  },
+  "ChemPaperLib.Biochemistry.DegreeOfReductionBalance.complete_oxidation_quotient": {
+    "en": "When an organic substrate is completely oxidized with zero organic product formation and positive oxygen uptake, the respiratory quotient equals 4 divided by the substrate degree of reduction per carbon.",
+    "zh": "当有机底物在无有机产物生成且氧气摄取为正的条件下完全氧化时，其呼吸商等于 4 除以底物的每碳还原度。"
+  },
+  "ChemPaperLib.Biochemistry.DegreeOfReductionBalance.feasible_yields_iff": {
+    "en": "A vector of organic product yields at unit substrate uptake is stoichiometrically feasible with nonnegative gas exchange if and only if all yields are nonnegative, their total carbon yield is at most 1, and their total electron yield does not exceed the substrate degree of reduction.",
+    "zh": "单位底物摄取下的一组有机产物产率在非负气体交换约束下化学计量可行，当且仅当各产率非负、总碳产率不超过 1，且总电子当量不超过底物还原度。"
+  },
+  "ChemPaperLib.Biochemistry.DegreeOfReductionBalance.biomass_yield_le": {
+    "en": "For any feasible yield vector where all organic products have nonnegative degrees of reduction and a target product has strictly positive degree of reduction, that product's carbon yield cannot exceed the ratio of substrate to product degree of reduction.",
+    "zh": "对任意可行产率向量，若所有有机产物还原度均非负且目标产物还原度严格为正，则该产物的碳产率不超过底物还原度与目标产物还原度之比。"
+  },
+  "ChemPaperLib.Biochemistry.DegreeOfReductionBalance.biomass_yield_eq_iff": {
+    "en": "At unit substrate uptake with a target product of positive degree of reduction, its carbon yield attains the electron upper bound if and only if oxygen uptake and all other organic products together consume zero electron equivalents.",
+    "zh": "在单位底物摄取且目标产物还原度为正的生长平衡下，目标产物碳产率达到电子上界当且仅当氧气摄取与其余所有有机产物合计消耗零电子当量。"
+  },
+  "ChemPaperLib.Biochemistry.DegreeOfReductionBalance.maximum_product_yield": {
+    "en": "When substrate and all organic products have nonnegative degrees of reduction and a chosen product has positive degree of reduction, the maximum stoichiometrically feasible yield of that product is the minimum of 1 and the ratio of substrate to product degree of reduction.",
+    "zh": "当底物与所有有机产物还原度均非负且所选产物还原度为正时，该产物在完整平衡约束下的最大可行产率等于 1 与底物、产物还原度之比二者中的较小值。"
+  },
+  "ChemPaperLib.Biochemistry.OsmoticVirial.secondVirial_of_meanForce": {
+    "en": "For two molecular configurations in each radial shell whose canonical Boltzmann probability ratio is determined by their mean-force energy difference at inverse temperature beta, the molecular second virial coefficient equals 2*pi times the radial integral of (1 - exp(-beta * (E_i(r) - E_j(r)))) * r^2 over positive radii.",
+    "zh": "对各径向壳层中由逆温度 beta 下的平均力能差决定正则玻尔兹曼概率比的两个构型，分子第二维里系数等于 2*pi 乘以 (1 - exp(-beta * (E_i(r) - E_j(r)))) * r^2 在正半径上的积分。"
+  },
+  "ChemPaperLib.Biochemistry.OsmoticVirial.secondVirial_split": {
+    "en": "Whenever the radial shell deficit is integrable on positive radii, the molecular second virial coefficient equals 2*pi times the difference between the repulsive and attractive radial contributions.",
+    "zh": "只要径向壳层亏缺在正半径上可积，分子第二维里系数就等于 2*pi 乘以排斥径向贡献与吸引径向贡献之差。"
+  },
+  "ChemPaperLib.Biochemistry.OsmoticVirial.secondVirial_pos_iff": {
+    "en": "For an integrable radial shell deficit, the molecular second virial coefficient is strictly positive if and only if the repulsive radial contribution strictly exceeds the attractive one.",
+    "zh": "对可积的径向壳层亏缺，分子第二维里系数严格为正当且仅当排斥径向贡献严格大于吸引径向贡献。"
+  },
+  "ChemPaperLib.Biochemistry.OsmoticVirial.secondVirial_neg_iff": {
+    "en": "For an integrable radial shell deficit, the molecular second virial coefficient is strictly negative if and only if the attractive radial contribution strictly exceeds the repulsive one.",
+    "zh": "对可积的径向壳层亏缺，分子第二维里系数严格为负当且仅当吸引径向贡献严格大于排斥径向贡献。"
+  },
+  "ChemPaperLib.Biochemistry.OsmoticVirial.theta_iff": {
+    "en": "For an integrable radial shell deficit, the theta condition of zero second virial coefficient holds if and only if the repulsive and attractive radial contributions are exactly equal.",
+    "zh": "对可积的径向壳层亏缺，第二维里系数为零的 theta 条件成立当且仅当排斥径向贡献与吸引径向贡献恰好相等。"
+  },
+  "ChemPaperLib.Biochemistry.OsmoticVirial.hardSphere_secondVirial": {
+    "en": "For hard spheres of nonnegative contact diameter d, the molecular second virial coefficient equals 2*pi*d^3 / 3, which is four times the single-sphere volume.",
+    "zh": "对接触直径 d 非负的硬球模型，分子第二维里系数等于 2*pi*d^3 / 3，即单个球体体积的四倍。"
+  },
+  "ChemPaperLib.Biochemistry.OsmoticVirial.donnan_ion_excess": {
+    "en": "Under electroneutrality and Donnan salt-product equilibrium for nonnegative mobile cation and anion concentrations, the excess mobile ion concentration above twice the reservoir salt molarity equals sqrt((2*s)^2 + q^2) - 2*s.",
+    "zh": "在非负可动阳离子与阴离子满足电中性及 Donnan 盐积平衡的条件下，超出两倍储液盐摩尔浓度的过剩可动离子浓度等于 sqrt((2*s)^2 + q^2) - 2*s。"
+  },
+  "ChemPaperLib.Biochemistry.OsmoticVirial.donnan_mass_coefficient": {
+    "en": "As protein mass concentration approaches zero from above at positive reservoir salt molarity s and molar mass M, the ideal Donnan ionic excess divided by squared concentration converges to z^2 / (4 * s * M^2).",
+    "zh": "在正储液盐摩尔浓度 s 与正摩尔质量 M 下，当蛋白质质量浓度从正侧趋于零时，理想 Donnan 离子过剩量除以浓度平方收敛于 z^2 / (4 * s * M^2)。"
+  },
+  "ChemPaperLib.Biochemistry.OsmoticVirial.osmoticPressure_from_solvent": {
+    "en": "For sufficiently small positive protein mass concentrations, the osmotic pressure derived from the solvent chemical potential equals k_B * T times the activity plus the pair-cluster and pressure-tail terms multiplied by squared activity.",
+    "zh": "对充分小的正蛋白质质量浓度，由溶剂化学势给出的渗透压等于 k_B * T 乘以活度加上对团簇积分与压力高阶尾项之和再乘以活度平方。"
+  },
+  "ChemPaperLib.Biochemistry.OsmoticVirial.osmoticPressure_expansion": {
+    "en": "For sufficiently small positive protein mass concentrations, eliminating the linear activity term via the particle-count equation expresses osmotic pressure as the van 't Hoff ideal term R*T*c/M plus k_B*T times the second virial coefficient and tail difference multiplied by squared activity.",
+    "zh": "对充分小的正蛋白质质量浓度，借助粒子数方程消去活度一次项后，渗透压等于 van 't Hoff 理想项 R*T*c/M 加上 k_B*T 乘以第二维里系数及两高阶尾项之差再乘以活度平方。"
+  },
+  "ChemPaperLib.Biochemistry.OsmoticVirial.reducedPressure_slope": {
+    "en": "In the dilute limit as protein mass concentration tends to zero from above, the slope of the reduced osmotic pressure Pi/(R*T*c) relative to 1/M converges to the experimental mass-scale second virial coefficient.",
+    "zh": "在蛋白质质量浓度从正侧趋于零的稀溶液极限下，约化渗透压 Pi/(R*T*c) 相对 1/M 的斜率收敛于实验质量浓度标度下的第二维里系数。"
+  },
+  "ChemPaperLib.Biochemistry.OsmoticVirial.reducedPressure_dilute": {
+    "en": "In the infinite-dilution limit as protein mass concentration approaches zero from above, the reduced osmotic pressure Pi/(R*T*c) converges to the reciprocal protein molar mass 1/M.",
+    "zh": "在蛋白质质量浓度从正侧趋于零的无限稀释极限下，约化渗透压 Pi/(R*T*c) 收敛于蛋白质摩尔质量的倒数 1/M。"
+  },
+  "ChemPaperLib.Biochemistry.OsmoticVirial.repulsive_pressure_excess": {
+    "en": "When the repulsive radial contribution strictly exceeds the attractive one, the osmotic pressure strictly exceeds the van 't Hoff ideal value R*T*c/M at all sufficiently small positive protein concentrations.",
+    "zh": "当排斥径向贡献严格大于吸引径向贡献时，在所有充分小的正蛋白质浓度下，渗透压严格大于 van 't Hoff 理想值 R*T*c/M。"
+  },
+  "ChemPaperLib.Biochemistry.OsmoticVirial.attractive_pressure_deficit": {
+    "en": "When the attractive radial contribution strictly exceeds the repulsive one, the osmotic pressure falls strictly below the van 't Hoff ideal value R*T*c/M at all sufficiently small positive protein concentrations.",
+    "zh": "当吸引径向贡献严格大于排斥径向贡献时，在所有充分小的正蛋白质浓度下，渗透压严格低于 van 't Hoff 理想值 R*T*c/M。"
+  },
+  "ChemPaperLib.Biochemistry.OsmoticVirial.quadratic_osmotic_stability": {
+    "en": "For the second-order osmotic pressure truncation at any nonnegative concentration c, osmotic stiffness is strictly positive whenever the mass-scale second virial coefficient A is nonnegative, and when A is negative it stays positive if and only if c is strictly below (1/M) / (-2*A).",
+    "zh": "对二阶截断渗透压在任意非负浓度 c 处的渗透刚度而言，当质量标度第二维里系数 A 非负时刚度恒严格为正，而当 A 为负时刚度严格为正当且仅当 c 严格小于 (1/M) / (-2*A)。"
+  },
+  "ChemPaperLib.Biochemistry.ProteinChargeIsoelectricPoint.deprotonated_hendersonHasselbalch": {
+    "en": "For any monoprotic site with model pKa k at solution pH p, the pH satisfies the Henderson-Hasselbalch relation k + log10 of the ratio of deprotonated to protonated site fractions.",
+    "zh": "对任意具有模型 pKa 值 k 的一元质子化位点，溶液 pH 值 p 满足 Henderson-Hasselbalch 关系式，即 k 加上去质子化分数与质子化分数之比的常用对数。"
+  },
+  "ChemPaperLib.Biochemistry.ProteinChargeIsoelectricPoint.deprotonated_eq_sigmoid": {
+    "en": "The deprotonated fraction of an independent monoprotic site with pKa k at pH p equals the logistic sigmoid evaluated at ln(10) * (p - k).",
+    "zh": "模型 pKa 为 k 的独立一元位点在 pH 为 p 时的去质子化分数等于逻辑斯蒂 sigmoid 函数在 ln(10) * (p - k) 处的取值。"
+  },
+  "ChemPaperLib.Biochemistry.ProteinChargeIsoelectricPoint.netCharge_eq_occupancySums": {
+    "en": "The net protein charge at any pH equals the sum of protonated fractions over all basic sites minus the sum of deprotonated fractions over all acidic sites.",
+    "zh": "蛋白质在任意 pH 下的净电荷等于所有碱性位点的质子化分数之和减去所有酸性位点的去质子化分数之和。"
+  },
+  "ChemPaperLib.Biochemistry.ProteinChargeIsoelectricPoint.hasDerivAt_netCharge": {
+    "en": "The net protein charge is differentiable with respect to pH at every point, with derivative equal to minus the differential buffer capacity.",
+    "zh": "蛋白质净电荷在任意 pH 处均可微，其关于 pH 的导数等于微分缓冲容量的相反数。"
+  },
+  "ChemPaperLib.Biochemistry.ProteinChargeIsoelectricPoint.bufferCapacity_eq_neg_deriv": {
+    "en": "At every pH, the protein differential buffer capacity equals the negative pH derivative of its net charge.",
+    "zh": "在任意 pH 处，蛋白质的微分缓冲容量等于其净电荷关于 pH 导数的相反数。"
+  },
+  "ChemPaperLib.Biochemistry.ProteinChargeIsoelectricPoint.bufferCapacity_pos": {
+    "en": "Whenever a protein carries at least one acidic or basic titratable site, its differential buffer capacity is strictly positive at every pH.",
+    "zh": "只要蛋白质至少含有一个酸性或碱性可滴定位点，其微分缓冲容量在任意 pH 处均严格为正。"
+  },
+  "ChemPaperLib.Biochemistry.ProteinChargeIsoelectricPoint.netCharge_strictAnti": {
+    "en": "Whenever a protein has at least one titratable site, its net charge is strictly decreasing as a function of pH.",
+    "zh": "只要蛋白质至少含有一个可滴定位点，其净电荷就是 pH 的严格递减函数。"
+  },
+  "ChemPaperLib.Biochemistry.ProteinChargeIsoelectricPoint.netCharge_tendsto_atBot": {
+    "en": "In the strongly acidic limit as pH tends to negative infinity, the net protein charge converges to the total number of basic sites.",
+    "zh": "在 pH 趋于负无穷的强酸极限下，蛋白质净电荷收敛于碱性位点的总数。"
+  },
+  "ChemPaperLib.Biochemistry.ProteinChargeIsoelectricPoint.netCharge_tendsto_atTop": {
+    "en": "In the strongly alkaline limit as pH tends to positive infinity, the net protein charge converges to minus the total number of acidic sites.",
+    "zh": "在 pH 趋于正无穷的强碱极限下，蛋白质净电荷收敛于酸性位点总数的相反数。"
+  },
+  "ChemPaperLib.Biochemistry.ProteinChargeIsoelectricPoint.existsUnique_isoelectricPoint": {
+    "en": "Any polyampholyte protein having at least one acidic site and at least one basic site possesses a unique isoelectric point where its net charge vanishes.",
+    "zh": "任何至少含有一个酸性位点和一个碱性位点的两性电解质蛋白质都存在唯一的等电点，使净电荷恰好为零。"
+  },
+  "ChemPaperLib.Biochemistry.ProteinChargeIsoelectricPoint.netCharge_pos_below": {
+    "en": "For any protein with at least one titratable site and isoelectric point pI, the net charge is strictly positive at every pH strictly below pI.",
+    "zh": "对至少含有一个可滴定位点且等电点为 pI 的蛋白质，在任意严格低于 pI 的 pH 下净电荷严格为正。"
+  },
+  "ChemPaperLib.Biochemistry.ProteinChargeIsoelectricPoint.netCharge_neg_above": {
+    "en": "For any protein with at least one titratable site and isoelectric point pI, the net charge is strictly negative at every pH strictly above pI.",
+    "zh": "对至少含有一个可滴定位点且等电点为 pI 的蛋白质，在任意严格高于 pI 的 pH 下净电荷严格为负。"
+  },
+  "ChemPaperLib.Biochemistry.ProteinChargeIsoelectricPoint.netCharge_add_basic": {
+    "en": "Appending one additional basic site with pKa k increases the protein net charge at every pH by that site's protonated fraction 1 - deprotonated(k, p).",
+    "zh": "增加一个 pKa 为 k 的碱性位点后，蛋白质在任意 pH 下的净电荷恰好增加该位点的质子化分数 1 - deprotonated(k, p)。"
+  },
+  "ChemPaperLib.Biochemistry.ProteinChargeIsoelectricPoint.isoelectricPoint_lt_add_basic": {
+    "en": "Adding one basic site of any pKa strictly increases the isoelectric point of a protein relative to its original zero-charge pH.",
+    "zh": "向蛋白质中新增一个任意 pKa 的碱性位点都会使其等电点相对原先的零电荷 pH 严格升高。"
+  },
+  "ChemPaperLib.Biochemistry.ProteinChargeIsoelectricPoint.twoSite_isoelectricPoint_iff": {
+    "en": "For a two-site model with one acidic site of pKa a and one basic site of pKa b, the net charge vanishes if and only if pH equals the arithmetic mean (a + b) / 2.",
+    "zh": "对仅含一个 pKa 为 a 的酸性位点与一个 pKa 为 b 的碱性位点的双位点模型，净电荷为零当且仅当 pH 等于二者的算术平均值 (a + b) / 2。"
+  },
+  "ChemPaperLib.Biochemistry.ScatchardAnalysis.isotherm_of_site_balance": {
+    "en": "For a single binding class with positive dissociation constant k and positive free ligand concentration f, site conservation and mass-action balance yield the hyperbolic Langmuir bound amount c * f / (k + f).",
+    "zh": "对解离常数 k 与游离配体浓度 f 均为正的单一结合位点类别，位点守恒与质量作用平衡给出双曲 Langmuir 结合量 c * f / (k + f)。"
+  },
+  "ChemPaperLib.Biochemistry.ScatchardAnalysis.bound_range": {
+    "en": "When binding capacity c, dissociation constant k, and free ligand concentration f are all strictly positive, the bound amount lies strictly between 0 and c.",
+    "zh": "当结合容量 c、解离常数 k 与游离配体浓度 f 均严格为正时，平衡结合量严格介于 0 与 c 之间。"
+  },
+  "ChemPaperLib.Biochemistry.ScatchardAnalysis.scatchard_line": {
+    "en": "For a single independent site class with positive k and f, the bound-over-free ratio equals (c - bound) / k, forming a straight line in Scatchard coordinates.",
+    "zh": "对 k 与 f 均为正的单一独立位点类别，结合态与游离态浓度之比等于 (c - bound) / k，在 Scatchard 坐标中呈一条直线。"
+  },
+  "ChemPaperLib.Biochemistry.ScatchardAnalysis.scatchard_secant_slope": {
+    "en": "Between any two positive free ligand concentrations producing distinct bound amounts in a single site class, the secant slope of the Scatchard plot equals -1/k.",
+    "zh": "在单一结合类别中产生不同结合量的任意两个正游离配体浓度之间，Scatchard 图割线的斜率恒等于 -1/k。"
+  },
+  "ChemPaperLib.Biochemistry.ScatchardAnalysis.scatchard_intercepts": {
+    "en": "For positive dissociation constant k, the extrapolated Scatchard line meets the vertical bound-over-free axis at c/k and crosses the horizontal bound axis exclusively at the total capacity c.",
+    "zh": "对正的解离常数 k，外推 Scatchard 直线在纵轴（结合/游离比）上的截距为 c/k，且仅在横轴总容量 c 处与横轴相交。"
+  },
+  "ChemPaperLib.Biochemistry.ScatchardAnalysis.totalBound_of_site_balances": {
+    "en": "In a mixture of independent site classes each obeying site conservation and mass-action balance at positive free ligand concentration f, summing the class occupancies recovers the additive total bound isotherm.",
+    "zh": "在正游离配体浓度 f 下，若多个独立位点类别各自满足位点守恒与质量作用平衡，则各类占据量之和恰好等于加和总结合等温线。"
+  },
+  "ChemPaperLib.Biochemistry.ScatchardAnalysis.totalBound_over_free": {
+    "en": "At any positive free ligand concentration f, the total bound-over-free ratio for a multi-class mixture equals the sum of c_i / (k_i + f) over all classes.",
+    "zh": "在任意正游离配体浓度 f 下，多类别独立结合体系的总结合/游离比等于各类别 c_i / (k_i + f) 之和。"
+  },
+  "ChemPaperLib.Biochemistry.ScatchardAnalysis.totalBound_strictMonoOn": {
+    "en": "For a nonempty mixture of independent binding classes with strictly positive capacities and dissociation constants, the total bound amount is strictly increasing with free ligand concentration.",
+    "zh": "对结合容量与解离常数均严格为正的非空独立位点混合体系，总结合量随游离配体浓度严格递增。"
+  },
+  "ChemPaperLib.Biochemistry.ScatchardAnalysis.equal_affinities_line": {
+    "en": "When every binding class in a mixture shares the same positive dissociation constant k, the total Scatchard plot collapses to a straight line of slope -1/k and total capacity equal to the sum of individual capacities.",
+    "zh": "当混合体系中所有结合类别具有相同的正的解离常数 k 时，总 Scatchard 图退化为斜率为 -1/k、总容量为各类容量之和的直线。"
+  },
+  "ChemPaperLib.Biochemistry.ScatchardAnalysis.heterogeneous_strict_chord": {
+    "en": "When a mixture of positive-capacity classes contains at least two distinct dissociation constants, every intermediate point on the Scatchard curve lies strictly below the chord joining the two endpoint points in bound coordinates, proving strict upward concavity.",
+    "zh": "当正容量混合结合体系中至少存在两个不同的解离常数时，Scatchard 曲线上任意中间点都严格位于结合量坐标下两端点连线的下方，即曲线严格上凹。"
+  },
+  "ChemPaperLib.Biochemistry.ScatchardAnalysis.cooperative_pair_above_chord": {
+    "en": "For an all-or-none cooperative pair governed by squared free ligand mass action, every interior equilibrium point in Scatchard coordinates lies strictly above the chord connecting two flanking equilibrium points.",
+    "zh": "对遵循游离配体浓度平方质量作用律的全或无协同双位点体系，Scatchard 坐标中的任意内平衡点都严格位于两侧平衡点连线的上方。"
+  },
+  "ChemPaperLib.Biochemistry.ScatchardAnalysis.axis_error_covariance_pos": {
+    "en": "At fixed positive free ligand concentration f, zero-mean bound measurement errors with at least one nonzero entry induce zero-mean vertical axis errors whose sample covariance with the horizontal axis errors is strictly positive.",
+    "zh": "在固定的正游离配体浓度 f 下，至少含一个非零项的零均值结合量测量误差会诱导出零均值纵轴误差，且纵横两轴误差的样本协方差严格为正。"
+  },
+  "ChemPaperLib.Biochemistry.ScatchardAnalysis.paired_residual_score": {
+    "en": "For an equilibrium point on the exact Scatchard line perturbed by symmetric bound errors +e and -e, summing the product of centered predictor and linear residual over both signs yields 2 * e^2 * (1/f + 1/k).",
+    "zh": "对位于精确 Scatchard 直线上的平衡点施加对称结合量误差 +e 与 -e，将中心化自变量与线性残差之积在两种符号上求和恰好等于 2 * e^2 * (1/f + 1/k)。"
+  },
+  "ChemPaperLib.Biochemistry.ScatchardAnalysis.paired_means_on_line": {
+    "en": "For a nonempty finite design of equilibrium points with symmetric paired bound errors, the paired mean of the observed bound values equals the true mean bound amount and the paired mean of the bound-over-free ratios lies on the exact Scatchard line.",
+    "zh": "对由平衡点构成的非空有限实验设计施加对称成对结合量误差后，观测结合量的成对均值等于真实均值，且结合/游离比的成对均值仍精确落在 Scatchard 直线上。"
+  },
+  "ChemPaperLib.Biochemistry.ScatchardAnalysis.paired_ols_slope_bias": {
+    "en": "Under a finite positive free-concentration design with symmetric paired bound errors that are not identically zero, the population ordinary least-squares slope of the Scatchard regression is strictly greater than the true slope -1/k.",
+    "zh": "在正游离配体浓度的有限设计下，只要对称成对结合量误差不全为零，Scatchard 回归的总体普通最小二乘斜率就严格大于真实斜率 -1/k。"
+  },
+  "ChemPaperLib.Biochemistry.ProteinLigandBindingAdair.bindingPolynomial_expansion": {
+    "en": "The Adair binding polynomial for n sites at ligand activity x equals the finite sum from i = 0 to n of beta_i * x^i.",
+    "zh": "具有 n 个结合位点的 Adair 结合多项式在配体活度 x 处等于从 i = 0 到 n 的 beta_i * x^i 有限和。"
+  },
+  "ChemPaperLib.Biochemistry.ProteinLigandBindingAdair.fractionalOccupancy_eq_logDerivative": {
+    "en": "Under the Adair model assumptions at positive ligand activity x, the fractional occupancy equals x divided by n times the derivative of the natural logarithm of the binding polynomial.",
+    "zh": "在 Adair 模型假设与正配体活度 x 下，分数占据率等于 x 除以 n 再乘以结合多项式自然对数关于活度的导数。"
+  },
+  "ChemPaperLib.Biochemistry.ProteinLigandBindingAdair.fractionalOccupancy_mem_Ioo": {
+    "en": "Under the Adair model assumptions at any positive ligand activity x, the fractional occupancy lies strictly between 0 and 1.",
+    "zh": "在 Adair 模型假设与任意正配体活度 x 下，分数占据率严格位于开区间 (0, 1) 内。"
+  },
+  "ChemPaperLib.Biochemistry.ProteinLigandBindingAdair.fractionalOccupancy_deriv_eq_variance": {
+    "en": "Under the Adair model assumptions at positive ligand activity x, the derivative of fractional occupancy with respect to x equals the bound-ligand occupancy variance divided by n * x.",
+    "zh": "在 Adair 模型假设与正配体活度 x 下，分数占据率对活度 x 的导数等于结合配体数的占据方差除以 n * x。"
+  },
+  "ChemPaperLib.Biochemistry.ProteinLigandBindingAdair.fractionalOccupancy_deriv_pos": {
+    "en": "Under the Adair model assumptions at any positive ligand activity x, the derivative of fractional occupancy with respect to ligand activity is strictly positive.",
+    "zh": "在 Adair 模型假设与任意正配体活度 x 下，分数占据率对配体活度的导数严格为正。"
+  },
+  "ChemPaperLib.Biochemistry.ProteinLigandBindingAdair.fractionalOccupancy_strictMonoOn": {
+    "en": "Under the Adair model assumptions, fractional occupancy is strictly increasing over all positive ligand activities.",
+    "zh": "在 Adair 模型假设下，分数占据率在全部正配体活度上严格单调递增。"
+  },
+  "ChemPaperLib.Biochemistry.ProteinLigandBindingAdair.hillCoefficient_eq_variance": {
+    "en": "Under the Adair model assumptions at positive ligand activity x, the local Hill coefficient equals the occupancy variance divided by n times Y * (1 - Y), where Y is the fractional occupancy.",
+    "zh": "在 Adair 模型假设与正配体活度 x 下，局部 Hill 系数等于占据方差除以 n * Y * (1 - Y)，其中 Y 为分数占据率。"
+  },
+  "ChemPaperLib.Biochemistry.ProteinLigandBindingAdair.halfSaturation_hillCoefficient": {
+    "en": "At a positive ligand activity achieving half-saturation (fractional occupancy 1/2), the local Hill coefficient equals four times the occupancy variance divided by the site count n.",
+    "zh": "在达到半饱和（分数占据率为 1/2）的正配体活度处，局部 Hill 系数等于四倍占据方差除以位点数 n。"
+  },
+  "ChemPaperLib.Biochemistry.ProteinLigandBindingAdair.hillCoefficient_le_sites": {
+    "en": "Under the Adair model assumptions at any positive ligand activity, the local Hill coefficient never exceeds the total number of binding sites n.",
+    "zh": "在 Adair 模型假设与任意正配体活度下，局部 Hill 系数绝不超过总结合位点数 n。"
+  },
+  "ChemPaperLib.Biochemistry.ProteinLigandBindingAdair.independent_bindingPolynomial": {
+    "en": "For n independent identical binding sites with association constant K, the Adair binding polynomial factors exactly as (1 + K * x)^n.",
+    "zh": "对 n 个结合常数为 K 的独立等同位点，Adair 结合多项式精确分解为 (1 + K * x)^n。"
+  },
+  "ChemPaperLib.Biochemistry.ProteinLigandBindingAdair.independent_fractionalOccupancy": {
+    "en": "For n >= 1 independent identical sites with positive association constant K at positive activity x, the fractional occupancy reduces to the single-site Langmuir curve K * x / (1 + K * x).",
+    "zh": "对正结合常数 K 的 n >= 1 个独立等同位点，在正活度 x 处分数占据率退化为单一位点 Langmuir 曲线 K * x / (1 + K * x)。"
+  },
+  "ChemPaperLib.Biochemistry.ProteinLigandBindingAdair.independent_hillCoefficient": {
+    "en": "For n >= 1 independent identical binding sites with positive association constant K at any positive activity x, the local Hill coefficient is identically equal to 1.",
+    "zh": "对正结合常数 K 的 n >= 1 个独立等同位点，在任意正活度 x 处的局部 Hill 系数恒等于 1。"
+  },
+  "ChemPaperLib.Biochemistry.ProteinLigandBindingAdair.twoSite_positiveCooperativity_iff": {
+    "en": "For a two-site Adair model with strictly positive first macroscopic constant at any positive activity x, the Hill coefficient exceeds 1 if and only if the second intrinsic association constant exceeds the first.",
+    "zh": "对一阶宏观常数严格为正的双位点 Adair 模型，在任意正活度 x 处 Hill 系数大于 1 当且仅当第二步本征结合常数大于第一步。"
+  },
+  "ChemPaperLib.Biochemistry.ProteinLigandBindingAdair.fourSite_cooperativity_counterexample": {
+    "en": "There exists a valid four-site Adair model that at unit activity reaches half-saturation with a Hill coefficient of 16/11 (above 1) even though its second intrinsic association constant is strictly smaller than its first.",
+    "zh": "存在满足模型假设的四位点 Adair 模型，在单位活度处达到半饱和且 Hill 系数为 16/11（大于 1），尽管其第二步本征结合常数严格小于第一步。"
+  },
+  "ChemPaperLib.Biochemistry.ProteinLigandBindingAdair.increasingIntrinsicConstants_hillCoefficient_gt_one": {
+    "en": "For any Adair model with at least two sites, strictly positive macroscopic constants, and strictly increasing intrinsic stepwise association constants, the local Hill coefficient is strictly greater than 1 at every positive ligand activity.",
+    "zh": "对至少有两个位点、各阶宏观常数严格为正且各步本征结合常数严格递增的任意 Adair 模型，在所有正配体活度下局部 Hill 系数均严格大于 1。"
+  },
+  "ChemPaperLib.Biochemistry.EnergyChargeCoupling.charge_mem_unitInterval": {
+    "en": "For any adenylate pool with nonnegative ATP, ADP, and AMP amounts and strictly positive total pool size, the adenylate energy charge lies in the closed unit interval from 0 to 1.",
+    "zh": "对 ATP、ADP 与 AMP 含量非负且总池量严格为正的任意腺苷酸池，其腺苷酸能荷必落在闭区间 [0, 1] 内。"
+  },
+  "ChemPaperLib.Biochemistry.EnergyChargeCoupling.charge_eq_zero_iff_pure_amp": {
+    "en": "For a nonnegative adenylate pool of positive total size, the energy charge equals 0 if and only if both ATP and ADP vanish (a pure AMP pool).",
+    "zh": "对总池量为正的非负腺苷酸池，能荷等于 0 当且仅当 ATP 与 ADP 均为零（即纯 AMP 池）。"
+  },
+  "ChemPaperLib.Biochemistry.EnergyChargeCoupling.charge_eq_one_iff_pure_atp": {
+    "en": "For a nonnegative adenylate pool of positive total size, the energy charge equals 1 if and only if both ADP and AMP vanish (a pure ATP pool).",
+    "zh": "对总池量为正的非负腺苷酸池，能荷等于 1 当且仅当 ADP 与 AMP 均为零（即纯 ATP 池）。"
+  },
+  "ChemPaperLib.Biochemistry.EnergyChargeCoupling.equilibrium_iff_kinase_quotient": {
+    "en": "When the ADP level is nonzero, an adenylate pool satisfies the adenylate kinase equilibrium condition if and only if the quotient ATP * AMP / ADP^2 equals the equilibrium constant K.",
+    "zh": "当 ADP 含量非零时，腺苷酸池处于腺苷酸激酶平衡当且仅当商值 ATP * AMP / ADP^2 等于平衡常数 K。"
+  },
+  "ChemPaperLib.Biochemistry.EnergyChargeCoupling.fractions_satisfy_composition": {
+    "en": "Normalizing any nonnegative positive-total adenylate pool at adenylate kinase equilibrium K yields a unit-total equilibrium composition at the pool's energy charge.",
+    "zh": "将任意处于腺苷酸激酶平衡 K 的非负正总量腺苷酸池按总量归一化后，所得摩尔分数池构成该能荷下的单位总量平衡组成。"
+  },
+  "ChemPaperLib.Biochemistry.EnergyChargeCoupling.composition_existsUnique": {
+    "en": "For every positive adenylate kinase equilibrium constant K and every target energy charge in the closed unit interval [0, 1], there exists a unique unit-total equilibrium adenylate pool realizing that charge.",
+    "zh": "对任意正的腺苷酸激酶平衡常数 K 以及闭区间 [0, 1] 中的任意目标能荷，都存在唯一的单位总量平衡腺苷酸组成实现该能荷。"
+  },
+  "ChemPaperLib.Biochemistry.EnergyChargeCoupling.fractions_eq_of_charge_eq": {
+    "en": "Any two nonnegative positive-total adenylate pools at the same positive kinase equilibrium constant K that share the same energy charge have identical ATP, ADP, and AMP fractions.",
+    "zh": "在同一正的腺苷酸激酶平衡常数 K 下，任意两个能荷相等的非负正总量腺苷酸池具有完全相同的 ATP、ADP 与 AMP 摩尔分数。"
+  },
+  "ChemPaperLib.Biochemistry.EnergyChargeCoupling.pool_eq_of_conserved_total_and_charge": {
+    "en": "Two nonnegative adenylate pools at the same positive kinase equilibrium constant K that have the same positive total pool size and the same energy charge must be identical component by component.",
+    "zh": "在同一正的腺苷酸激酶平衡常数 K 下，具有相同正总池量与相同能荷的两个非负腺苷酸池在各组分含量上必完全相同。"
+  },
+  "ChemPaperLib.Biochemistry.EnergyChargeCoupling.charge_eq_of_atp_amp_ratio": {
+    "en": "For an adenylate pool at positive kinase equilibrium K with nonnegative ADP and strictly positive AMP, the energy charge is determined explicitly by the ATP-to-AMP ratio via the function chargeFromRatio.",
+    "zh": "对处于正的激酶平衡 K、ADP 非负且 AMP 严格为正的腺苷酸池，其能荷由 ATP 与 AMP 比值通过函数 chargeFromRatio 唯一显式决定。"
+  },
+  "ChemPaperLib.Biochemistry.EnergyChargeCoupling.chargeFromRatio_strictMonoOn": {
+    "en": "For any positive adenylate kinase equilibrium constant K, the equilibrium energy charge expressed as a function of the nonnegative ATP-to-AMP ratio is strictly increasing.",
+    "zh": "对任意正的腺苷酸激酶平衡常数 K，表示为非负 ATP/AMP 比值函数的平衡能荷严格单调递增。"
+  },
+  "ChemPaperLib.Biochemistry.EnergyChargeCoupling.charge_lt_iff_ratio_lt": {
+    "en": "Between any two nonnegative adenylate pools with positive AMP at the same positive kinase equilibrium K, one has strictly lower energy charge than the other if and only if it has a strictly lower ATP-to-AMP ratio, regardless of total pool sizes.",
+    "zh": "在同一正的激酶平衡 K 下，对任意两个 AMP 为正的非负腺苷酸池（无论总池量是否相等），前者能荷严格低于后者当且仅当前者的 ATP/AMP 比值严格低于后者。"
+  },
+  "ChemPaperLib.Biochemistry.EnergyChargeCoupling.pathway_gibbs_eq_sum": {
+    "en": "The local reaction Gibbs free energy change of a composite pathway whose stoichiometry sums individual step stoichiometries equals the sum of the individual step reaction Gibbs free energies.",
+    "zh": "由多个反应步化学计量系数相加构成的复合代谢通路，其局部反应吉布斯自由能变等于各单步反应吉布斯自由能变之和。"
+  },
+  "ChemPaperLib.Biochemistry.EnergyChargeCoupling.pathway_forward_iff": {
+    "en": "A composite pathway is thermodynamically forward-feasible for a positive extent if and only if the sum of its constituent step reaction Gibbs free energies is strictly negative.",
+    "zh": "一条复合代谢通路在正向反应进度上热力学可行，当且仅当其各组成步骤的反应吉布斯自由能变之和严格为负。"
+  },
+  "ChemPaperLib.Biochemistry.EnergyChargeCoupling.atp_hydrolysis_gibbs": {
+    "en": "For positive ATP, ADP, and inorganic phosphate activities, the transformed Gibbs free energy change of ATP hydrolysis equals the standard transformed potential difference plus R*T times the natural logarithm of the mass-action quotient a_ADP * a_Pi / a_ATP.",
+    "zh": "在 ATP、ADP 与无机磷酸活度均为正的条件下，ATP 水解的变换吉布斯自由能变等于标准变换势差加上 R*T 乘以质量作用商 a_ADP * a_Pi / a_ATP 的自然对数。"
+  },
+  "ChemPaperLib.Biochemistry.EnergyChargeCoupling.atp_coupled_forward_iff": {
+    "en": "For the coupled reaction S + ATP -> P + ADP + Pi, the overall chemical potential change splits additively into the substrate-to-product cost and the ATP hydrolysis free energy, making the coupled reaction forward-feasible if and only if the substrate cost is strictly less than the negative ATP hydrolysis free energy.",
+    "zh": "对耦合反应 S + ATP -> P + ADP + Pi，总化学势变化可加和分解为底物至产物代价与 ATP 水解自由能，该耦合反应正向可行当且仅当底物至产物代价严格小于 ATP 水解自由能的相反数。"
+  },
+  "ChemPaperLib.Biochemistry.NucleicAcidMelting.selfComplementary_mass_action": {
+    "en": "For a self-complementary nucleic acid strand at positive total strand concentration C obeying strand conservation and bimolecular association equilibrium, the duplex strand fraction f satisfies f = 2 * C * K * (1 - f)^2.",
+    "zh": "在正总链浓度 C 下，满足链守恒与双分子缔合平衡的自互补核酸单链，其双链态占比 f 满足方程 f = 2 * C * K * (1 - f)^2。"
+  },
+  "ChemPaperLib.Biochemistry.NucleicAcidMelting.nonSelfComplementary_mass_action": {
+    "en": "For an equimolar mixture of two distinct complementary strands at positive total strand concentration C obeying separate strand conservation and heteroduplex mass action, the duplex fraction f satisfies f = 2 * (C / 4) * K * (1 - f)^2.",
+    "zh": "在正总链浓度 C 的等摩尔非自互补双链混合体系中，分别满足各链守恒与异源双链质量作用平衡时，双链态占比 f 满足方程 f = 2 * (C / 4) * K * (1 - f)^2。"
+  },
+  "ChemPaperLib.Biochemistry.NucleicAcidMelting.mass_action_iff_duplexFraction": {
+    "en": "For any positive dimensionless association drive q and strand fraction f at most 1, the quadratic equilibrium equation f = q * (1 - f)^2 holds if and only if f equals the smaller physical root duplexFraction q.",
+    "zh": "对任意正的无量纲缔合驱动量 q 及不超过 1 的双链占比 f，二次平衡方程 f = q * (1 - f)^2 成立当且仅当 f 等于较小的物理解 duplexFraction q。"
+  },
+  "ChemPaperLib.Biochemistry.NucleicAcidMelting.duplexFraction_sigmoid": {
+    "en": "For any positive dimensionless drive q, the physical duplex fraction lies strictly between 0 and 1 and equals the logistic sigmoid of ln((sqrt(1 + 4*q) - 1) / 2).",
+    "zh": "对任意正的无量纲缔合驱动量 q，物理双链占比严格位于 (0, 1) 之间，且等于逻辑斯蒂 sigmoid 函数在 ln((sqrt(1 + 4*q) - 1) / 2) 处的取值。"
+  },
+  "ChemPaperLib.Biochemistry.NucleicAcidMelting.log_association": {
+    "en": "For nonzero gas constant R and nonzero temperature T, the natural logarithm of the duplex association constant obeys the van 't Hoff equation S/R - (H/R) * (1/T).",
+    "zh": "在气体常数 R 与温度 T 均非零的条件下，双链缔合常数的自然对数遵循 van 't Hoff 关系式 S/R - (H/R) * (1/T)。"
+  },
+  "ChemPaperLib.Biochemistry.NucleicAcidMelting.duplexFraction_strictAnti_temperature": {
+    "en": "For an exothermic duplex association (H < 0) with positive R, total strand concentration C, and symmetry factor a, the equilibrium duplex fraction is strictly decreasing over all positive Kelvin temperatures.",
+    "zh": "对放热双链缔合（H < 0）且 R、总链浓度 C 与对称因子 a 均为正的体系，平衡双链占比在全部正开尔文温度上严格单调递减。"
+  },
+  "ChemPaperLib.Biochemistry.NucleicAcidMelting.halfHybridised_iff_reciprocal_temperature": {
+    "en": "For nonzero association enthalpy H and positive R, C, a, and T, the duplex fraction equals 1/2 if and only if the reciprocal temperature satisfies 1/T = S/H + (R/H) * ln(C/a).",
+    "zh": "当缔合焓 H 非零且 R、C、a、T 均为正时，双链占比等于 1/2 当且仅当温度倒数满足 1/T = S/H + (R/H) * ln(C/a)。"
+  },
+  "ChemPaperLib.Biochemistry.NucleicAcidMelting.selfComplementary_melting": {
+    "en": "For an exothermic self-complementary duplex at positive R, C, and T where half the strands are paired at equilibrium, the reciprocal temperature equals S/H + (R/H) * ln(C) and T equals the melting temperature with symmetry factor 1.",
+    "zh": "在放热且 R、C、T 均为正的自互补双链平衡体系中，当一半单链形成双链时，温度倒数等于 S/H + (R/H) * ln(C)，且 T 等于对称因子为 1 的熔解温度。"
+  },
+  "ChemPaperLib.Biochemistry.NucleicAcidMelting.nonSelfComplementary_melting": {
+    "en": "For an exothermic equimolar non-self-complementary duplex at positive R, C, and T where half the strands are paired at equilibrium, the reciprocal temperature equals S/H + (R/H) * ln(C/4) and T equals the melting temperature with symmetry factor 4.",
+    "zh": "在放热且 R、C、T 均为正的等摩尔非自互补双链平衡体系中，当一半单链形成双链时，温度倒数等于 S/H + (R/H) * ln(C/4)，且 T 等于对称因子为 4 的熔解温度。"
+  },
+  "ChemPaperLib.Biochemistry.NucleicAcidMelting.reciprocalMelting_log_slope": {
+    "en": "With positive symmetry factor a, differentiating the reciprocal melting temperature with respect to the natural logarithm of concentration C/a yields the constant slope R/H at every point.",
+    "zh": "在对称因子 a 为正时，熔解温度倒数对浓度比 C/a 的自然对数求导在任意点处均给出常斜率 R/H。"
+  },
+  "ChemPaperLib.Biochemistry.NucleicAcidMelting.meltingTemperature_strictMono_concentration": {
+    "en": "For an exothermic duplex association with positive R and a, the melting temperature is strictly increasing with total strand concentration C across the positive-temperature domain where S + R * ln(C/a) < 0.",
+    "zh": "对放热双链缔合且 R 与 a 为正的体系，在满足 S + R * ln(C/a) < 0 的正温度定义域内，熔解温度随总链浓度 C 严格单调递增。"
+  },
+  "ChemPaperLib.Biochemistry.NucleicAcidMelting.meltingTemperature_strictMono_salt": {
+    "en": "For an exothermic duplex association with a positive monovalent-salt entropy coefficient, the melting temperature is strictly increasing with salt activity I on the positive-temperature domain where the salt-corrected denominator stays negative.",
+    "zh": "对放热双链缔合且单价盐熵校正系数为正的体系，在盐校正后分母保持为负的正温度定义域内，熔解温度随盐活度 I 严格单调递增。"
+  },
+  "ChemPaperLib.Biochemistry.NucleicAcidMelting.nearestNeighbour_gibbs_additive": {
+    "en": "Under the nearest-neighbour duplex model, subtracting T times the summed step entropies from the summed step enthalpies equals the nearest-neighbour sum of the initiation and dinucleotide-step Gibbs free energies h - T*s.",
+    "zh": "在最近邻双链模型下，各步焓变总和减去 T 乘以各步熵变总和，恰好等于起始项与各相邻碱基对步吉布斯自由能 h - T*s 的最近邻总和。"
+  },
+  "ChemPaperLib.Biochemistry.NucleicAcidMelting.transitionWidth_quartiles": {
+    "en": "For an exothermic duplex between the 75-percent and 25-percent hybridised temperatures, the reciprocal-temperature transition width equals R * ln(27) / (-H) and the Kelvin width equals cold * hot times that quantity.",
+    "zh": "对放热双链在杂交度 75% 与 25% 对应的两个温度之间，温度倒数转变宽度等于 R * ln(27) / (-H)，而开尔文温度宽度等于该量与两端温度之积。"
+  },
+  "ChemPaperLib.Biochemistry.NucleicAcidMelting.absorbance_linear_melted": {
+    "en": "Under Beer-Lambert additivity at positive total strand concentration C, the concentration-normalized absorbance is affine in the melted strand fraction starting from duplexExt/2, and when coil extinction exceeds duplexExt/2 it increases strictly with melted fraction and inverts linearly to recover it.",
+    "zh": "在正总链浓度 C 下的 Beer-Lambert 加和律中，浓度归一化吸光度是关于已熔解单链分数的仿射函数（双链基线为 duplexExt/2）；当单链消光系数大于该基线时，吸光度随熔解分数严格递增并可线性反演还原熔解分数。"
+  },
+  "ChemPaperLib.Biochemistry.ProtonMotiveForce.transferEnergy_eq_potential_difference": {
+    "en": "For positive inside and outside ion activities, the molar Gibbs energy of inward ion transfer equals the difference between the ideal inside and outside electrochemical potentials, with any common reference chemical potential canceling out.",
+    "zh": "对正的膜内外离子活度，离子向内跨膜转移的摩尔吉布斯自由能等于膜内与膜外理想电化学势之差，公共参考化学势完全消去。"
+  },
+  "ChemPaperLib.Biochemistry.ProtonMotiveForce.log_ratio_eq_pH_difference": {
+    "en": "For positive inside and outside proton activities, the natural logarithm of their ratio equals -ln(10) times the inside-minus-outside pH difference.",
+    "zh": "对正的膜内外质子活度，二者活度比的自然对数等于 -ln(10) 乘以膜内减膜外的 pH 差。"
+  },
+  "ChemPaperLib.Biochemistry.ProtonMotiveForce.mitchell_equation": {
+    "en": "For positive Faraday constant F and positive inside and outside proton activities, the proton motive force obeys Mitchell's equation: membrane voltage minus (ln(10) * R * T / F) times the inside-minus-outside pH difference.",
+    "zh": "对正的法拉第常数 F 及正的膜内外质子活度，质子动力势满足 Mitchell 方程：膜电位减去 (ln(10) * R * T / F) 乘以膜内减膜外的 pH 差。"
+  },
+  "ChemPaperLib.Biochemistry.ProtonMotiveForce.pH_coefficient_pos": {
+    "en": "Whenever gas constant R, absolute temperature T, and Faraday constant F are all strictly positive, the Mitchell pH-gradient conversion factor ln(10) * R * T / F is strictly positive.",
+    "zh": "只要气体常数 R、绝对温度 T 与法拉第常数 F 均严格为正，Mitchell 方程中的 pH 梯度换算系数 ln(10) * R * T / F 就严格为正。"
+  },
+  "ChemPaperLib.Biochemistry.ProtonMotiveForce.outward_proton_gibbs_energy": {
+    "en": "For positive F and positive inside and outside proton activities, the molar Gibbs free energy of outward proton transfer equals -F times the proton motive force.",
+    "zh": "对正的法拉第常数 F 及正的膜内外质子活度，质子向外跨膜转移的摩尔吉布斯自由能等于 -F 乘以质子动力势。"
+  },
+  "ChemPaperLib.Biochemistry.ProtonMotiveForce.downhill_proton_gibbs_energy": {
+    "en": "For positive Faraday constant F, the lower (downhill) of the inward and outward proton transfer Gibbs energies equals -F times the absolute value of the proton motive force.",
+    "zh": "对正的法拉第常数 F，质子向内与向外跨膜转移吉布斯自由能中的较小者（顺坡方向）等于 -F 乘以质子动力势的绝对值。"
+  },
+  "ChemPaperLib.Biochemistry.ProtonMotiveForce.atp_stoichiometry_iff": {
+    "en": "For positive F and nonzero proton motive force dp, coupling n downhill protons to ATP synthesis yields nonpositive net Gibbs energy if and only if n is at least atpCost / (F * |dp|).",
+    "zh": "在 F 为正且质子动力势 dp 非零的条件下，将 n 个顺坡质子耦合到 ATP 合成使净吉布斯自由能非正，当且仅当 n 不小于 atpCost / (F * |dp|)。"
+  },
+  "ChemPaperLib.Biochemistry.ProtonMotiveForce.atp_stall_iff": {
+    "en": "For positive F and positive proton-to-ATP stoichiometry n, the coupled ATP synthesis Gibbs energy vanishes (reversible stall) if and only if the magnitude of the proton motive force equals atpCost / (n * F).",
+    "zh": "在 F 为正且质子与 ATP 化学计量比 n 为正的条件下，耦合 ATP 合成吉布斯自由能为零（可逆停滞）当且仅当质子动力势的绝对值等于 atpCost / (n * F)。"
+  },
+  "ChemPaperLib.Biochemistry.ProtonMotiveForce.synthesisEnergy_at_zero_pmf": {
+    "en": "When Faraday constant F is positive and the proton motive force vanishes, the coupled ATP synthesis Gibbs energy reduces directly to the uncoupled ATP synthesis cost.",
+    "zh": "当法拉第常数 F 为正且质子动力势为零时，耦合 ATP 合成吉布斯自由能直接退化为未耦合的 ATP 合成代价。"
+  },
+  "ChemPaperLib.Biochemistry.ProtonMotiveForce.phosphate_oxygen_bound": {
+    "en": "Under a steady proton budget allocating protons pumped per oxygen atom to ATP synthesis with stoichiometry n and nonnegative other coupled work, the P/O ratio atp / oxygen is at most perO / n.",
+    "zh": "在稳态质子收支下，若每原子氧泵出的质子分配给化学计量比为 n 的 ATP 合成及非负的其他耦合功，则磷氧比 atp / oxygen 不超过 perO / n。"
+  },
+  "ChemPaperLib.Biochemistry.ProtonMotiveForce.phosphate_oxygen_eq_iff": {
+    "en": "Under a steady proton budget with positive oxygen consumption and positive synthase stoichiometry n, the P/O ratio achieves its upper bound perO / n if and only if no pumped protons are diverted to other work.",
+    "zh": "在耗氧量与合成酶化学计量比 n 均为正的稳态质子收支下，磷氧比达到上界 perO / n 当且仅当没有任何泵出质子分流至其他耦合功。"
+  },
+  "ChemPaperLib.Biochemistry.ProtonMotiveForce.ion_energy_eq_nernst_displacement": {
+    "en": "For a nonzero ion valence z, positive F, and positive inside and outside activities, the inward ion transfer Gibbs energy equals z * F times the displacement of membrane voltage from the ion's Nernst equilibrium potential.",
+    "zh": "对非零离子价数 z、正的法拉第常数 F 及正的膜内外活度，离子向内转移吉布斯自由能等于 z * F 乘以膜电位偏离该离子 Nernst 平衡电位的差值。"
+  },
+  "ChemPaperLib.Biochemistry.ProtonMotiveForce.permeant_ion_equilibrium_iff": {
+    "en": "For a nonzero ion valence z, positive F, and positive inside and outside activities, a permeant ion has zero inward transfer Gibbs energy if and only if the membrane voltage equals its Nernst potential.",
+    "zh": "对非零离子价数 z、正的法拉第常数 F 及正的膜内外活度，可渗透离子的向内转移吉布斯自由能为零当且仅当膜电位等于其 Nernst 电位。"
+  },
+  "ChemPaperLib.Biochemistry.ProtonMotiveForce.uncoupler_equilibrium_iff": {
+    "en": "For positive F and positive inside and outside proton activities, a passive proton conductor reaches zero proton transfer Gibbs energy if and only if the membrane voltage balances the pH gradient at (ln(10) * R * T / F) * (pH_in - pH_out).",
+    "zh": "对正的法拉第常数 F 及正的膜内外质子活度，被动质子载体达到零质子转移吉布斯自由能当且仅当膜电位等于 (ln(10) * R * T / F) * (pH_in - pH_out) 以平衡 pH 梯度。"
+  },
+  "ChemPaperLib.Biochemistry.ProtonMotiveForce.atp_uphill_at_uncoupler_equilibrium": {
+    "en": "At passive proton equilibrium where the proton transfer Gibbs energy vanishes, any positive ATP synthesis cost leaves the coupled synthesis Gibbs energy strictly positive (thermodynamically uphill).",
+    "zh": "在质子转移吉布斯自由能为零的被动质子平衡状态下，任何正的 ATP 合成代价都会使耦合合成吉布斯自由能严格为正（热力学上坡）。"
+  },
+  "ChemPaperLib.Biochemistry.SequenceAlignmentOptimality.dp_origin": {
+    "en": "At the empty prefix pair of both sequences, the dynamic-programming alignment score equals 0 for every boundary state and both global and local modes.",
+    "zh": "在两条序列均为空前缀的原点处，无论处于何种边界状态以及全局或局部模式，动态规划比对得分均为 0。"
+  },
+  "ChemPaperLib.Biochemistry.SequenceAlignmentOptimality.dp_left_boundary": {
+    "en": "Along the left boundary where the second sequence is empty, extending the first prefix by one residue scores the preceding left-gap cell plus the left-gap step score, floored at 0 in local mode.",
+    "zh": "在第二条序列为空的左边界上，将第一条前缀延长一个残基的动态规划得分等于前一个左空位状态单元得分加上左空位步得分，并在局部模式下对 0 取下界。"
+  },
+  "ChemPaperLib.Biochemistry.SequenceAlignmentOptimality.dp_right_boundary": {
+    "en": "Along the right boundary where the first sequence is empty, extending the second prefix by one residue scores the preceding right-gap cell plus the right-gap step score, floored at 0 in local mode.",
+    "zh": "在第一条序列为空的右边界上，将第二条前缀延长一个残基的动态规划得分等于前一个右空位状态单元得分加上右空位步得分，并在局部模式下对 0 取下界。"
+  },
+  "ChemPaperLib.Biochemistry.SequenceAlignmentOptimality.dp_recurrence": {
+    "en": "At any pair of nonempty prefixes and boundary state, the dynamic-programming score equals the maximum of the substitution, left-gap, and right-gap predecessor transitions (each with its matching boundary state), floored at 0 in local mode.",
+    "zh": "在任意非空前缀对与边界状态下，动态规划得分等于替换、左空位与右空位三种前驱转移（各配以对应边界状态）得分的最大值，并在局部模式下对 0 取下界。"
+  },
+  "ChemPaperLib.Biochemistry.SequenceAlignmentOptimality.score_le_dp": {
+    "en": "Over any ordered additive monoid of scores, every valid alignment path ending at prefixes xs and ys in boundary state q has score at most the corresponding dynamic-programming value.",
+    "zh": "在任意有序加法幺半群得分体系下，终止于前缀 xs、ys 且处于边界状态 q 的每一条合法比对路径，其得分都不超过对应的动态规划值。"
+  },
+  "ChemPaperLib.Biochemistry.SequenceAlignmentOptimality.traceback_attains": {
+    "en": "For any prefixes xs, ys, mode m, and boundary state q, the alignment path reconstructed by traceback achieves a score exactly equal to the dynamic-programming table value.",
+    "zh": "对任意前缀 xs、ys、模式 m 及边界状态 q，回溯所构造的比对路径的得分恰好等于动态规划表中的对应取值。"
+  },
+  "ChemPaperLib.Biochemistry.SequenceAlignmentOptimality.needlemanWunsch_optimal": {
+    "en": "Over any ordered additive monoid, the global-mode dynamic-programming value is the greatest achievable score over all valid global alignments of prefixes xs and ys at boundary state q.",
+    "zh": "在任意有序加法幺半群下，全局模式的动态规划值是前缀 xs 与 ys 在边界状态 q 下所有合法全局比对所能达到的最大得分。"
+  },
+  "ChemPaperLib.Biochemistry.SequenceAlignmentOptimality.smithWaterman_endpoint_optimal": {
+    "en": "Over any ordered additive monoid, the local-mode dynamic-programming value is the greatest achievable score over all valid local alignments ending at prefixes xs and ys in boundary state q.",
+    "zh": "在任意有序加法幺半群下，局部模式的动态规划值是终止于前缀 xs 与 ys 且处于边界状态 q 的所有合法局部比对所能达到的最大得分。"
+  },
+  "ChemPaperLib.Biochemistry.SequenceAlignmentOptimality.fragment_score": {
+    "en": "Extracting the contiguous global alignment fragment consumed by any local alignment path preserves its exact score for every boundary state q.",
+    "zh": "从任意局部比对路径中提取出所消耗连续片段的全局比对，在每个边界状态 q 下都保持其精确得分不变。"
+  },
+  "ChemPaperLib.Biochemistry.SequenceAlignmentOptimality.attachOlder_score": {
+    "en": "Embedding a global alignment path onto arbitrary older prefix tails tx and ty yields a local alignment with the exact same score for every boundary state q.",
+    "zh": "将一条全局比对路径附接到任意更早的前缀尾部 tx 与 ty 上所得到的局部比对，在每个边界状态 q 下具有完全相同的得分。"
+  },
+  "ChemPaperLib.Biochemistry.SequenceAlignmentOptimality.localTraceback_attains": {
+    "en": "For any pair of sequences xs and ys, the Smith-Waterman maximum score is actually realized as the global alignment score of some pair of contiguous segments.",
+    "zh": "对任意序列对 xs 与 ys，Smith-Waterman 最大得分确实由某对连续片段的全局比对得分所实现。"
+  },
+  "ChemPaperLib.Biochemistry.SequenceAlignmentOptimality.smithWaterman_optimal": {
+    "en": "Over any ordered additive monoid, the Smith-Waterman score is the greatest value among all global alignment scores of contiguous segment pairs drawn from xs and ys.",
+    "zh": "在任意有序加法幺半群下，Smith-Waterman 得分是取自 xs 与 ys 的所有连续片段对之全局比对得分中的最大值。"
+  },
+  "ChemPaperLib.Biochemistry.SequenceAlignmentOptimality.bellman_decomposition": {
+    "en": "Concatenating a newer global alignment block onto an older alignment tail decomposes the total score additively into the tail score evaluated at the propagated boundary plus the newer block's score.",
+    "zh": "将较新的全局比对块拼接到较早的比对尾部后，总得分可加和分解为在传递后的边界状态下计算的尾部得分与较新块得分之和。"
+  },
+  "ChemPaperLib.Biochemistry.SequenceAlignmentOptimality.editDistance_isLeast": {
+    "en": "For any two sequences xs and ys, the Levenshtein edit distance is the smallest number of single-residue insertions, deletions, and substitutions among all edit scripts transforming xs into ys.",
+    "zh": "对任意两条序列 xs 与 ys，Levenshtein 编辑距离是将 xs 变换为 ys 的所有编辑脚本中单残基插入、删除与替换操作次数的最小值。"
+  },
+  "ChemPaperLib.Biochemistry.SequenceAlignmentOptimality.editDistance_triangle": {
+    "en": "For any three sequences xs, ys, and zs, the Levenshtein edit distance satisfies the triangle inequality editDistance(xs, zs) <= editDistance(xs, ys) + editDistance(ys, zs).",
+    "zh": "对任意三条序列 xs、ys 与 zs，Levenshtein 编辑距离满足三角不等式 editDistance(xs, zs) <= editDistance(xs, ys) + editDistance(ys, zs)。"
+  },
+  "ChemPaperLib.Biochemistry.EnzymeTemperatureOptimum.survival_initial_and_hasDerivAt": {
+    "en": "Under constant first-order thermal inactivation rate d, the active enzyme survival fraction starts at 1 at time 0 and satisfies the exponential decay differential equation with derivative -d times survival.",
+    "zh": "在恒定一级热失活速率 d 下，活性酶存活分数在时刻 0 处等于 1，且在任意时刻 t 满足导数为 -d 乘以存活分数的指数衰减微分方程。"
+  },
+  "ChemPaperLib.Biochemistry.EnzymeTemperatureOptimum.irreversibleActivity_hasDerivAt": {
+    "en": "For positive pre-exponential factors Ac and Ad, gas constant R, and temperature T, the irreversible-inactivation enzyme activity has temperature derivative equal to activity / (R * T^2) times (Ea - t * Ed * kd(T)).",
+    "zh": "在正指前因子 Ac、Ad，正气体常数 R 与正温度 T 下，不可逆热失活模型中的酶活性对温度的导数等于活性除以 (R * T^2) 再乘以 (Ea - t * Ed * kd(T))。"
+  },
+  "ChemPaperLib.Biochemistry.EnzymeTemperatureOptimum.irreversibleOptimum_balance": {
+    "en": "When Ea, Ed, and R are positive and the exposure criterion Ea < t * Ad * Ed holds, the closed-form irreversible temperature optimum is strictly positive and balances catalytic activation against thermal loss via t * Ed * kd(T_opt) = Ea.",
+    "zh": "当 Ea、Ed、R 为正且暴露判据 Ea < t * Ad * Ed 成立时，不可逆模型的闭式最适温度严格为正，并在该温度处满足催化活化与热失活平衡方程 t * Ed * kd(T_opt) = Ea。"
+  },
+  "ChemPaperLib.Biochemistry.EnzymeTemperatureOptimum.irreversibleActivity_bellShaped": {
+    "en": "Under positive kinetic parameters and the exposure criterion Ea < t * Ad * Ed, the irreversible-inactivation enzyme activity curve is bell-shaped around its closed-form optimum, rising strictly before it and falling strictly afterward.",
+    "zh": "在动力学参数为正且满足暴露判据 Ea < t * Ad * Ed 时，不可逆热失活酶活性曲线在其闭式最适温度处呈钟形，即在此之前严格递增、之后严格递减并达到全局最优。"
+  },
+  "ChemPaperLib.Biochemistry.EnzymeTemperatureOptimum.irreversibleActivity_no_peak": {
+    "en": "Under positive kinetic parameters and nonnegative exposure time t satisfying t * Ad * Ed <= Ea, the irreversible-inactivation enzyme activity is strictly increasing over all positive temperatures and admits no finite local maximum.",
+    "zh": "在动力学参数为正且非负暴露时间 t 满足 t * Ad * Ed <= Ea 时，不可逆热失活酶活性在全部正温度上严格单调递增，不存在任何有限局部极大值。"
+  },
+  "ChemPaperLib.Biochemistry.EnzymeTemperatureOptimum.irreversibleActivity_unique_optimum_iff": {
+    "en": "Under positive kinetic parameters and nonnegative exposure time t, the irreversible-inactivation enzyme activity has a unique strict global temperature optimum if and only if Ea < t * Ad * Ed.",
+    "zh": "在动力学参数为正且暴露时间 t 非负的条件下，不可逆热失活酶活性存在唯一严格全局最适温度当且仅当 Ea < t * Ad * Ed。"
+  },
+  "ChemPaperLib.Biochemistry.EnzymeTemperatureOptimum.irreversibleActivity_energy_comparison_counterexamples": {
+    "en": "With Ac, Ad, R, and t all set to 1, choosing activation energies (Ea, Ed) = (2, 1) yields no local maximum at any positive temperature, whereas (Ea, Ed) = (1, 2) yields a unique strict global optimum.",
+    "zh": "当 Ac、Ad、R 与 t 均取 1 时，取活化能 (Ea, Ed) = (2, 1) 在任意正温度处均无局部极大值，而取 (Ea, Ed) = (1, 2) 则存在唯一严格全局最适温度。"
+  },
+  "ChemPaperLib.Biochemistry.EnzymeTemperatureOptimum.irreversibleOptimum_strictAnti_time": {
+    "en": "For positive Ea, Ad, Ed, and R, the closed-form irreversible temperature optimum decreases strictly as exposure duration increases across the peak-existence region Ea < t * Ad * Ed.",
+    "zh": "对正的 Ea、Ad、Ed 与 R，在峰值存在区域 Ea < t * Ad * Ed 内，不可逆模型的闭式最适温度随暴露时长严格单调递减。"
+  },
+  "ChemPaperLib.Biochemistry.EnzymeTemperatureOptimum.irreversibleOptimum_strictAnti_rate": {
+    "en": "For positive Ea, t, Ed, and R, the closed-form irreversible temperature optimum decreases strictly as the inactivation pre-exponential factor Ad increases across the peak-existence region Ea < t * Ad * Ed.",
+    "zh": "对正的 Ea、t、Ed 与 R，在峰值存在区域 Ea < t * Ad * Ed 内，不可逆模型的闭式最适温度随失活指前因子 Ad 的增大而严格单调递减。"
+  },
+  "ChemPaperLib.Biochemistry.EnzymeTemperatureOptimum.linearActivity_hasDerivAt": {
+    "en": "For positive Ac, R, and temperature T, the linear-inactivation enzyme activity has temperature derivative equal to activity / (R * T^2) times (Ea - R * t * k * T^2).",
+    "zh": "在正的 Ac、R 与温度 T 下，线性热失活模型中的酶活性对温度的导数等于活性除以 (R * T^2) 再乘以 (Ea - R * t * k * T^2)。"
+  },
+  "ChemPaperLib.Biochemistry.EnzymeTemperatureOptimum.linearOptimum_balance": {
+    "en": "For positive Ea, R, linear inactivation slope k, and exposure time t, the closed-form linear temperature optimum sqrt(Ea / (R * t * k)) is strictly positive and satisfies R * t * k * T_opt^2 = Ea.",
+    "zh": "对正的 Ea、R、线性失活斜率 k 与暴露时间 t，线性模型的闭式最适温度 sqrt(Ea / (R * t * k)) 严格为正，并满足平衡方程 R * t * k * T_opt^2 = Ea。"
+  },
+  "ChemPaperLib.Biochemistry.EnzymeTemperatureOptimum.linearActivity_bellShaped": {
+    "en": "For positive Ac, Ea, R, k, and t, the linear-inactivation enzyme activity curve is bell-shaped around its closed-form optimum, rising strictly up to it and falling strictly afterward.",
+    "zh": "对正的 Ac、Ea、R、k 与 t，线性热失活酶活性曲线在其闭式最适温度处呈钟形，即此前严格递增、此后严格递减并达到全局最优。"
+  },
+  "ChemPaperLib.Biochemistry.EnzymeTemperatureOptimum.linearActivity_localMax_iff": {
+    "en": "For positive Ac, Ea, R, k, t, and temperature T, T is a local maximum of the linear-inactivation enzyme activity if and only if T equals the closed-form optimum sqrt(Ea / (R * t * k)).",
+    "zh": "对正的 Ac、Ea、R、k、t 与温度 T，T 是线性热失活酶活性的局部极大值点当且仅当 T 等于闭式最适温度 sqrt(Ea / (R * t * k))。"
+  },
+  "ChemPaperLib.Biochemistry.EnzymeTemperatureOptimum.linearOptimum_strictAnti_rate": {
+    "en": "For positive Ea, R, and exposure time t, the closed-form temperature optimum of the linear-inactivation model decreases strictly as the inactivation rate slope k increases over all positive values.",
+    "zh": "对正的 Ea、R 与暴露时间 t，线性热失活模型的闭式最适温度在全部正值上随失活速率斜率 k 的增大而严格单调递减。"
+  },
+  "ChemPaperLib.Biochemistry.EnzymeTemperatureOptimum.linearOptimum_strictAnti_time": {
+    "en": "For positive Ea, R, and linear inactivation slope k, the closed-form temperature optimum of the linear-inactivation model decreases strictly as the exposure time t increases over all positive values.",
+    "zh": "对正的 Ea、R 与线性失活斜率 k，线性热失活模型的闭式最适温度在全部正值上随暴露时间 t 的增大而严格单调递减。"
+  }
+}

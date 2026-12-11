@@ -1,0 +1,362 @@
+{
+  "ChemPaperLib.Composition.PetriNet.enabled_iff_input_le": {
+    "en": "In a finite Petri net, a transition is enabled at a marking if and only if the marking has at least as many tokens at every place as required by the transition's input column.",
+    "zh": "在有限 Petri 网中，一个变迁在给定标识下可发射，当且仅当该标识在每个库所上的托肯数不少于该变迁输入列的要求。"
+  },
+  "ChemPaperLib.Composition.PetriNet.fire_state": {
+    "en": "Firing a single transition in a Petri net updates the signed marking by adding the corresponding column of the net's integer incidence matrix.",
+    "zh": "在 Petri 网中发射单个变迁会使带符号标识加上该网整数关联矩阵的对应列。"
+  },
+  "ChemPaperLib.Composition.PetriNet.fire_deterministic": {
+    "en": "Firing a given transition from a fixed Petri net marking produces a uniquely determined successor marking.",
+    "zh": "在 Petri 网中，从固定标识发射同一变迁所得到的后继标识是唯一确定的。"
+  },
+  "ChemPaperLib.Composition.PetriNet.fire_add": {
+    "en": "If a Petri net transition can fire from one marking to another, then adding any extra token multiset to both markings preserves that firing step.",
+    "zh": "若 Petri 网中的某个变迁可从一个标识发射到另一个标识，则在两个标识上同时加上任意额外的托肯多重集后，该发射步骤依然成立。"
+  },
+  "ChemPaperLib.Composition.PetriNet.fires_append": {
+    "en": "Executing one valid transition sequence from a marking to an intermediate marking followed by a second sequence to a final marking yields an execution of the concatenated sequence.",
+    "zh": "若一个变迁序列可将 Petri 网从初态发射至中间标识，另一个变迁序列可从该中间标识发射至终态，则拼接后的序列可直接从初态发射至终态。"
+  },
+  "ChemPaperLib.Composition.PetriNet.reachable_trans": {
+    "en": "Reachability between markings in a finite Petri net is transitive: if a second marking is reachable from the first and a third from the second, then the third is reachable from the first.",
+    "zh": "有限 Petri 网中标识间的可达性具有传递性：若第二个标识从第一个可达、第三个从第二个可达，则第三个也从第一个可达。"
+  },
+  "ChemPaperLib.Composition.PetriNet.fires_add": {
+    "en": "Any valid firing sequence between two Petri net markings remains executable when the same additional token multiset is added to both the initial and final markings.",
+    "zh": "Petri 网中两个标识之间的任意有效发射序列，在初态和终态同时加上相同的额外托肯多重集后仍然可执行。"
+  },
+  "ChemPaperLib.Composition.PetriNet.reachable_add": {
+    "en": "Petri net reachability is monotonic under token addition: if one marking can reach another, then adding the same extra marking to both preserves reachability.",
+    "zh": "Petri 网的可达性在增加托肯时保持单调：若一个标识可达另一个标识，则在两者上同时加上相同的额外标识后可达性依然成立。"
+  },
+  "ChemPaperLib.Composition.PetriNet.fires_stateEquation": {
+    "en": "Along any executable transition sequence in a Petri net, the final signed marking equals the initial signed marking plus the incidence matrix applied to the sequence's firing-count vector.",
+    "zh": "沿 Petri 网中任意可执行变迁序列，终态带符号标识等于初态带符号标识加上关联矩阵作用于该序列发射计数向量的结果。"
+  },
+  "ChemPaperLib.Composition.PetriNet.reachable_mem_stoichCoset": {
+    "en": "Whenever one Petri net marking is reachable from another, their signed displacement lies in the integer image of the net's incidence matrix.",
+    "zh": "只要 Petri 网中一个标识可从另一个标识到达，两者的带符号位移就落在该网关联矩阵的整数值域中。"
+  },
+  "ChemPaperLib.Composition.PetriNet.pInvariant_conserved": {
+    "en": "Every P-invariant weight vector of a Petri net has the same inner product with any two markings connected by a reachable firing sequence.",
+    "zh": "Petri 网的每个 P-不变量权重向量，在任意两个通过可达发射序列相连的标识上的内积都保持不变。"
+  },
+  "ChemPaperLib.Composition.PetriNet.fires_cycle_iff_tInvariant": {
+    "en": "An executable transition sequence in a Petri net returns to its starting marking if and only if its firing-count vector is a T-invariant of the net.",
+    "zh": "Petri 网中的一个可执行变迁序列能够回到起始标识，当且仅当其发射计数向量是该网的 T-不变量。"
+  },
+  "ChemPaperLib.Composition.PetriNet.reaction_enabled_iff": {
+    "en": "In the Petri net associated with a reaction network, a reaction is enabled at a marking if and only if the marking dominates the stoichiometric vector of the reaction's source complex.",
+    "zh": "在由反应网络构造的 Petri 网中，一条反应在给定标识下可发射，当且仅当该标识逐物种不小于该反应源复合物的化学计量向量。"
+  },
+  "ChemPaperLib.Composition.PetriNet.reaction_incidence_column": {
+    "en": "For each reaction and species in a reaction network, the real cast of the associated Petri net's incidence entry equals the species component of the complex map applied to that reaction's incidence column.",
+    "zh": "对反应网络中的每条反应和每个物种，其对应 Petri 网关联矩阵元素转为实数后，等于复合物映射作用于该反应关联列在该物种上的分量。"
+  },
+  "ChemPaperLib.Composition.PetriNet.reaction_reachable_mem_stoichSubspace": {
+    "en": "For any two markings connected by reachability in the Petri net of a reaction network, their real species-count difference belongs to the network's stoichiometric subspace.",
+    "zh": "在反应网络对应的 Petri 网中，任意两个具有可达关系的标识之实数物种数差值都属于该网络的化学计量子空间。"
+  },
+  "ChemPaperLib.Composition.WiringDiagrams.relabel_id": {
+    "en": "Relabeling the box indices of a parallel wiring diagram by the identity bijection leaves the diagram unchanged.",
+    "zh": "用恒等双射对并联接线图的方框索引重新编号不会改变该接线图。"
+  },
+  "ChemPaperLib.Composition.WiringDiagrams.relabel_comp": {
+    "en": "Relabeling a parallel wiring diagram along two bijections in succession produces the same diagram as relabeling once by their composite bijection.",
+    "zh": "对并联接线图依次按两个双射重新编号，其结果与直接按两者的复合双射重新编号一次完全相同。"
+  },
+  "ChemPaperLib.Composition.WiringDiagrams.substitute_assoc": {
+    "en": "Performing nested box substitutions into a wiring diagram in either association order yields the same diagram up to the canonical reindexing of nested slots.",
+    "zh": "在接线图中以两种不同结合顺序执行嵌套方框替换，所得接线图在嵌套槽位的典范重编号下完全一致。"
+  },
+  "ChemPaperLib.Composition.WiringDiagrams.substitute_unit_left": {
+    "en": "Substituting a wiring diagram into the single box of the outer identity diagram recovers the original diagram up to the left-unit slot reindexing.",
+    "zh": "将一个接线图替换进外层单位接线图的唯一方框中，所得结果在左单位槽位重编号下还原为原接线图。"
+  },
+  "ChemPaperLib.Composition.WiringDiagrams.substitute_unit_right": {
+    "en": "Substituting the identity diagram into a chosen box of a wiring diagram recovers the original diagram up to the right-unit slot reindexing.",
+    "zh": "将单位接线图替换进接线图的指定方框中，所得结果在右单位槽位重编号下还原为原接线图。"
+  },
+  "ChemPaperLib.Composition.WiringDiagrams.substitute_interchange": {
+    "en": "Substituting diagrams into two distinct boxes of a wiring diagram in either order produces the same composite diagram up to the canonical parallel-slot reindexing.",
+    "zh": "按两种不同先后顺序向接线图中两个不同的方框分别替换子图，所得合成接线图在并联槽位的典范重编号下相同。"
+  },
+  "ChemPaperLib.Composition.WiringDiagrams.substitute_relabel": {
+    "en": "Relabeling an outer wiring diagram and an inserted subdiagram before substitution agrees with substituting first and then relabeling the resulting slots by the induced permutation.",
+    "zh": "在替换前先对外层接线图和待插入子图分别重编号，与先执行替换再按诱导置换对结果槽位重编号得到相同的接线图。"
+  },
+  "ChemPaperLib.Composition.WiringDiagrams.eval_identity": {
+    "en": "Evaluating the identity wiring diagram with a relational system assigned to its sole box returns that same relational system.",
+    "zh": "在单位接线图的唯一方框上赋予一个关系系统后对其进行求值，结果就是该关系系统本身。"
+  },
+  "ChemPaperLib.Composition.WiringDiagrams.eval_relabel": {
+    "en": "Relabeling a wiring diagram together with its system assignment along a bijection leaves the evaluated outer relational system unchanged.",
+    "zh": "沿同一双射同时对并联接线图及其方框系统赋值重新编号，不会改变求值得到的外层关系系统。"
+  },
+  "ChemPaperLib.Composition.WiringDiagrams.eval_substitute": {
+    "en": "Evaluating a wiring diagram after substituting a subdiagram into a box with pasted system assignments equals evaluating the outer diagram after updating that box with the subdiagram's evaluated system.",
+    "zh": "将子图替换进某方框并拼接系统赋值后对整体接线图求值，等价于先对子图求值、再将该结果更新到外层对应方框后对外层接线图求值。"
+  },
+  "ChemPaperLib.Composition.WiringDiagrams.shapeFunctor_map_id": {
+    "en": "The shape functor of an assigned wiring diagram maps the identity path at every vertex of the shape category to the identity relation on that vertex's port bank.",
+    "zh": "已赋值接线图的形状函子将形状范畴中每个顶点处的恒等路径映射到该顶点端口组上的恒等关系。"
+  },
+  "ChemPaperLib.Composition.WiringDiagrams.shapeFunctor_map_comp": {
+    "en": "The shape functor of an assigned wiring diagram preserves path composition, sending concatenated paths in the shape category to the relational composition of their images.",
+    "zh": "已赋值接线图的形状函子保持路径复合，将形状范畴中拼接的路径映射到各自像的关系复合。"
+  },
+  "ChemPaperLib.Composition.WiringDiagrams.shapeFunctor_map_edge": {
+    "en": "Evaluating the shape functor of an assigned wiring diagram on a single-edge path recovers the singleton wire relation or assigned box system attached to that edge.",
+    "zh": "已赋值接线图的形状函子作用在单边路径上，恰还原为该边所对应的单导线关系或方框所赋系统。"
+  },
+  "ChemPaperLib.Composition.WiringDiagrams.shapeFunctor_route": {
+    "en": "For any route through a wiring diagram from an outer input port to an outer output port, the shape functor transmits that outer port pair along the route's path if and only if the assigned system at the route's box relates the route's internal input and output ports.",
+    "zh": "对接线图中从外层输入端口到外层输出端口的任意路径路线，形状函子沿该路线传输这对端口，当且仅当该路线所经方框的赋值系统将路线的内部输入端口与内部输出端口关联起来。"
+  },
+  "ChemPaperLib.Composition.WiringDiagrams.eval_iff_shape_route": {
+    "en": "An outer input-output port pair belongs to the evaluated relation of an assigned wiring diagram if and only if there exists a route between those ports along which the shape functor transmits the pair.",
+    "zh": "一对外部输入与输出端口属于已赋值接线图的求值关系，当且仅当两端口之间存在一条路线，使形状函子沿该路线路径传输这对端口。"
+  },
+  "ChemPaperLib.Composition.OpenNetworks.glue_boundary": {
+    "en": "In the pushout gluing of two place sets along injective embeddings of a shared boundary, the left and right images of every boundary port are identified.",
+    "zh": "在将两个库所集沿共享边界的单射嵌入做推出粘合时，每个边界端口在左、右两侧的像被等同为同一元素。"
+  },
+  "ChemPaperLib.Composition.OpenNetworks.glue_universal": {
+    "en": "Any pair of maps from two place sets into a common codomain that agree on all shared boundary ports descends to a unique map out of their glued pushout.",
+    "zh": "从两个库所集映入同一余域的任意一对映射，只要在所有共享边界端口上取值一致，就唯一诱导出从两者粘合推出集出发的映射。"
+  },
+  "ChemPaperLib.Composition.OpenNetworks.glue_left_injective": {
+    "en": "When two place sets are glued along injective embeddings of a shared boundary, the canonical inclusion of the left place set into the glued quotient is injective.",
+    "zh": "当两个库所集沿共享边界的单射嵌入粘合时，左侧库所集进入粘合商集的典范包含映射是单射。"
+  },
+  "ChemPaperLib.Composition.OpenNetworks.glue_right_injective": {
+    "en": "When two place sets are glued along injective embeddings of a shared boundary, the canonical inclusion of the right place set into the glued quotient is injective.",
+    "zh": "当两个库所集沿共享边界的单射嵌入粘合时，右侧库所集进入粘合商集的典范包含映射是单射。"
+  },
+  "ChemPaperLib.Composition.OpenNetworks.compose_stoich": {
+    "en": "In the serial composition of two open reaction networks, both input and output stoichiometric multiplicities of every transition at places coming from its own component are preserved unchanged.",
+    "zh": "在两个开放反应网络的串联复合中，每个变迁在其所属分量库所上的输入与输出化学计量重数均保持不变。"
+  },
+  "ChemPaperLib.Composition.OpenNetworks.tensor_stoich": {
+    "en": "In the parallel tensor product of two open reaction networks, each component's transitions retain their exact input and output stoichiometric multiplicities on that component's places.",
+    "zh": "在两个开放反应网络的并联张量积中，每个分量的变迁在该分量库所上的输入与输出化学计量重数均被精确保留。"
+  },
+  "ChemPaperLib.Composition.OpenNetworks.compose_assoc": {
+    "en": "Serial composition of three open reaction networks is associative up to a boundary-fixing isomorphism whose place and transition maps are the canonical rebracketing equivalences.",
+    "zh": "三个开放反应网络的串联复合满足结合律，存在保持边界不变的同构，其库所映射与变迁映射分别为典范的重括号等价。"
+  },
+  "ChemPaperLib.Composition.OpenNetworks.compose_left_unit": {
+    "en": "Serially composing the identity network on a finite input boundary to the left of an open network is isomorphic to the original network via an isomorphism fixing both boundaries, mapping right-hand places back identically, and dropping the empty left transition set.",
+    "zh": "在有限输入边界上的单位网络与一个开放网络做左串联复合，与原网络通过一个固定两端边界的同构相一致，该同构将右侧库所映回自身并消去空的左侧变迁集。"
+  },
+  "ChemPaperLib.Composition.OpenNetworks.compose_right_unit": {
+    "en": "Serially composing an open network with the identity network on its finite output boundary on the right is isomorphic to the original network via a boundary-fixing isomorphism that maps left-hand places back identically and drops the empty right transition set.",
+    "zh": "一个开放网络与其有限输出边界上的单位网络做右串联复合，与原网络通过一个固定两端边界的同构相一致，该同构将左侧库所映回自身并消去空的右侧变迁集。"
+  },
+  "ChemPaperLib.Composition.OpenNetworks.tensor_assoc": {
+    "en": "Parallel tensor composition of three open reaction networks is associative up to an isomorphism whose boundary, place, and transition maps are all the canonical disjoint-union associators.",
+    "zh": "三个开放反应网络的并联张量复合满足结合律，存在一个同构，其边界、库所与变迁映射均为典范的不交并结合等价。"
+  },
+  "ChemPaperLib.Composition.OpenNetworks.tensor_left_unit": {
+    "en": "Placing the empty open network in parallel on the left of any open reaction network yields an isomorphic network via the canonical empty-sum equivalences on boundaries, places, and transitions.",
+    "zh": "将空开放网络与任意开放反应网络做左并联，所得网络通过边界、库所和变迁上的典范空和等价与原网络同构。"
+  },
+  "ChemPaperLib.Composition.OpenNetworks.tensor_right_unit": {
+    "en": "Placing the empty open network in parallel on the right of any open reaction network yields an isomorphic network via the canonical sum-empty equivalences on boundaries, places, and transitions.",
+    "zh": "将空开放网络与任意开放反应网络做右并联，所得网络通过边界、库所和变迁上的典范和空等价与原网络同构。"
+  },
+  "ChemPaperLib.Composition.OpenNetworks.tensor_braiding": {
+    "en": "There is a unique isomorphism swapping two open reaction networks in a parallel tensor product whose boundary, place, and transition maps are the canonical disjoint-union swaps.",
+    "zh": "在并联张量积中交换两个开放反应网络的次序，存在唯一一个以边界、库所和变迁上的典范不交并交换为分量的同构。"
+  },
+  "ChemPaperLib.Composition.OpenNetworks.braiding_involutive": {
+    "en": "Applying the parallel braiding isomorphism of two open reaction networks twice in succession acts as the identity on both places and transitions.",
+    "zh": "对两个开放反应网络连续施加两次并联编织同构，在库所集和变迁集上均还原为恒等映射。"
+  },
+  "ChemPaperLib.Composition.OpenNetworks.interchange": {
+    "en": "Parallel and serial composition of open reaction networks satisfy the interchange law up to a boundary-fixing isomorphism given by the canonical quotient-distribution map on places and sum-rearrangement map on transitions.",
+    "zh": "开放反应网络的并联复合与串联复合满足交换律，两者之间存在固定边界的同构，其库所映射由典范的商集分配等价给出，变迁映射由典范的四重不交并重排给出。"
+  },
+  "ChemPaperLib.QuantumChemistry.AngularMomentum.spinHalf_cartesian": {
+    "en": "The three spin-1/2 operators built from the Pauli matrices satisfy the cyclic Cartesian angular momentum commutation relations in units where hbar equals 1.",
+    "zh": "由 Pauli 矩阵构造的三个自旋 1/2 算符在约化普朗克常数取 1 的单位下满足循环笛卡尔角动量对易关系。"
+  },
+  "ChemPaperLib.QuantumChemistry.AngularMomentum.projection_raising": {
+    "en": "For any three elements satisfying the Cartesian angular momentum commutators, the commutator of the z-projection with the raising operator equals the raising operator itself.",
+    "zh": "对任意满足笛卡尔角动量对易关系的三个元素，z 分量与升算符的对易子等于升算符本身。"
+  },
+  "ChemPaperLib.QuantumChemistry.AngularMomentum.projection_lowering": {
+    "en": "For any three elements satisfying the Cartesian angular momentum commutators, the commutator of the z-projection with the lowering operator equals the negative of the lowering operator.",
+    "zh": "对任意满足笛卡尔角动量对易关系的三个元素，z 分量与降算符的对易子等于降算符的相反数。"
+  },
+  "ChemPaperLib.QuantumChemistry.AngularMomentum.ladder_commutator": {
+    "en": "In any algebra satisfying the Cartesian angular momentum commutators, the commutator of the raising and lowering operators equals twice the z-projection operator.",
+    "zh": "在满足笛卡尔角动量对易关系的任意代数中，升算符与降算符的对易子等于两倍的 z 分量算符。"
+  },
+  "ChemPaperLib.QuantumChemistry.AngularMomentum.casimir_factorization": {
+    "en": "Under the Cartesian angular momentum commutation relations, the Casimir operator x^2 + y^2 + z^2 factors as the product of the lowering and raising operators plus z^2 + z.",
+    "zh": "在笛卡尔角动量对易关系下，Casimir 算符 x^2 + y^2 + z^2 可分解为降算符与升算符的乘积加上 z^2 + z。"
+  },
+  "ChemPaperLib.QuantumChemistry.AngularMomentum.casimir_raising": {
+    "en": "Under the Cartesian angular momentum commutation relations, the Casimir operator commutes with the raising operator.",
+    "zh": "在笛卡尔角动量对易关系下，Casimir 算符与升算符对易。"
+  },
+  "ChemPaperLib.QuantumChemistry.AngularMomentum.casimir_lowering": {
+    "en": "Under the Cartesian angular momentum commutation relations, the Casimir operator commutes with the lowering operator.",
+    "zh": "在笛卡尔角动量对易关系下，Casimir 算符与降算符对易。"
+  },
+  "ChemPaperLib.QuantumChemistry.AngularMomentum.exists_highest_weight": {
+    "en": "Every finite-dimensional nontrivial complex representation of the Cartesian angular momentum algebra possesses a nonzero highest-weight vector that is an eigenvector of Z and annihilated by the raising operator.",
+    "zh": "笛卡尔角动量代数的任意有限维非平凡复表示都存在一个非零最高权向量，它既是 Z 的特征向量，又被升算符湮灭。"
+  },
+  "ChemPaperLib.QuantumChemistry.AngularMomentum.descendant_weight": {
+    "en": "Applying the lowering operator k times to a Z-eigenvector of weight j in an angular momentum representation yields a vector on which Z acts with weight j - k.",
+    "zh": "在角动量表示中，将降算符连续作用 k 次于权为 j 的 Z 特征向量上，所得向量在 Z 作用下的权为 j - k。"
+  },
+  "ChemPaperLib.QuantumChemistry.AngularMomentum.raising_descendant": {
+    "en": "Applying the raising operator to the (k+1)-th lowered descendant of a highest-weight vector of weight j returns the k-th descendant scaled by (k + 1)(2j - k).",
+    "zh": "将升算符作用于权为 j 的最高权向量的第 k+1 阶下降子向量上，结果为第 k 阶下降子向量乘以系数 (k + 1)(2j - k)。"
+  },
+  "ChemPaperLib.QuantumChemistry.AngularMomentum.quantized_ladder": {
+    "en": "In a finite-dimensional angular momentum representation, any nonzero highest-weight vector has quantized half-integer weight j = n/2 for some natural number n, with its first n+1 lowered rungs nonzero and the (n+1)-th rung vanishing.",
+    "zh": "在有限维角动量表示中，任意非零最高权向量的权都量子化为半整数 j = n/2（n 为自然数），且其前 n+1 个下降阶梯向量非零而第 n+1 次下降后为零。"
+  },
+  "ChemPaperLib.QuantumChemistry.AngularMomentum.casimir_descendant": {
+    "en": "Every lowered descendant of a highest-weight vector of weight j is an eigenvector of the Casimir operator with eigenvalue j(j + 1).",
+    "zh": "权为 j 的最高权向量的每一阶下降子向量都是 Casimir 算符的特征向量，特征值为 j(j + 1)。"
+  },
+  "ChemPaperLib.QuantumChemistry.AngularMomentum.irreducible_ladder_basis": {
+    "en": "Every finite-dimensional nontrivial irreducible complex representation of the angular momentum algebra admits a ladder basis of length n + 1 generated by repeatedly lowering a single highest-weight vector.",
+    "zh": "角动量代数的任意有限维非平凡不可约复表示都存在一个长度为 n + 1 的阶梯基，由单个最高权向量反复施加降算符生成。"
+  },
+  "ChemPaperLib.QuantumChemistry.AngularMomentum.projection_spectrum": {
+    "en": "On a representation equipped with a ladder basis of parameter n, a complex number m is an eigenvalue of the projection operator Z if and only if m equals n/2 - i for some integer i from 0 to n.",
+    "zh": "在带有参数 n 的阶梯基的表示上，复数 m 是投影算符 Z 的特征值，当且仅当存在 0 到 n 之间的整数 i 使 m 等于 n/2 - i。"
+  },
+  "ChemPaperLib.QuantumChemistry.AngularMomentum.casimir_scalar": {
+    "en": "On any angular momentum multiplet admitting a ladder basis of parameter n, the Casimir operator acts as the scalar multiple (n/2)(n/2 + 1) of the identity operator.",
+    "zh": "在具有参数 n 的阶梯基的任意角动量多重态上，Casimir 算符表现为恒等算符的 (n/2)(n/2 + 1) 倍标量算符。"
+  },
+  "ChemPaperLib.QuantumChemistry.SlaterDeterminant.occupation_coefficient_eq_det": {
+    "en": "In the exterior occupation basis induced by a finite orthonormal one-particle basis, each coordinate of a Slater state equals the Slater amplitude evaluated against the corresponding ordered subset of basis orbitals.",
+    "zh": "在由有限标准正交单粒子基诱导的外幂占据基中，Slater 态的每个坐标都等于该态在对应有序基轨道子集上求得的 Slater 振幅。"
+  },
+  "ChemPaperLib.QuantumChemistry.SlaterDeterminant.electron_permutation": {
+    "en": "Permuting the one-particle electron probes of an n-electron Slater amplitude multiplies the amplitude by the sign of the permutation.",
+    "zh": "对 n 电子 Slater 振幅中的单粒子电子探针作置换，会使该振幅乘以该置换的符号。"
+  },
+  "ChemPaperLib.QuantumChemistry.SlaterDeterminant.electron_exchange": {
+    "en": "Swapping two distinct electron slots in a Slater amplitude negates the amplitude.",
+    "zh": "交换 Slater 振幅中两个不同的电子位置会使该振幅取相反数。"
+  },
+  "ChemPaperLib.QuantumChemistry.SlaterDeterminant.repeated_orbitals": {
+    "en": "If two distinct slots of an occupied orbital list contain the same orbital, the corresponding Slater state vanishes identically.",
+    "zh": "若占据轨道列表中有两个不同位置填入相同的轨道，则对应的 Slater 态恒为零。"
+  },
+  "ChemPaperLib.QuantumChemistry.SlaterDeterminant.overlap_eq_det": {
+    "en": "The Hilbert inner product of the occupation vectors of two n-electron Slater states equals the determinant of the matrix of pairwise inner products between their occupied orbitals.",
+    "zh": "两个 n 电子 Slater 态的占据向量在 Hilbert 空间中的内积，等于它们各自占据轨道两两内积所构成矩阵的行列式。"
+  },
+  "ChemPaperLib.QuantumChemistry.SlaterDeterminant.self_overlap_eq_gram_det": {
+    "en": "The squared norm of a Slater state's occupation vector, expressed as its inner product with itself, equals the Gram determinant of its occupied orbitals.",
+    "zh": "Slater 态占据向量的范数平方（即其自身内积）等于其占据轨道的 Gram 行列式。"
+  },
+  "ChemPaperLib.QuantumChemistry.SlaterDeterminant.orthonormal_normalized": {
+    "en": "A Slater state built from an orthonormal family of occupied orbitals has an occupation vector of unit norm.",
+    "zh": "由一组标准正交占据轨道构造的 Slater 态，其占据向量的范数为 1。"
+  },
+  "ChemPaperLib.QuantumChemistry.SlaterDeterminant.zero_iff_dependent": {
+    "en": "A Slater state built from an arbitrary finite family of orbitals vanishes if and only if those orbitals are linearly dependent.",
+    "zh": "由任意有限族轨道构造的 Slater 态为零，当且仅当这些轨道线性相关。"
+  },
+  "ChemPaperLib.QuantumChemistry.SlaterDeterminant.pauli_iff_repeated": {
+    "en": "When occupied orbitals are selected from an orthonormal pool, the resulting Slater state vanishes if and only if at least one orbital is selected more than once.",
+    "zh": "当占据轨道从一组标准正交轨道池中选取时，所得 Slater 态为零当且仅当至少有一个轨道被重复选取。"
+  },
+  "ChemPaperLib.QuantumChemistry.SlaterDeterminant.orbital_transform": {
+    "en": "Replacing the occupied orbitals of a Slater state by linear combinations given by a square matrix scales the Slater state by that matrix's determinant.",
+    "zh": "用方阵对 Slater 态的占据轨道作线性混合，会使该 Slater 态整体乘以该矩阵的行列式。"
+  },
+  "ChemPaperLib.QuantumChemistry.SlaterDeterminant.unitary_phase": {
+    "en": "Mixing the occupied orbitals of a Slater state by a unitary matrix multiplies the state by the matrix's determinant, which is a scalar phase of unit modulus.",
+    "zh": "用酉矩阵混合 Slater 态的占据轨道，只会使该态乘以该矩阵的行列式，而该行列式是一个模为 1 的相位因子。"
+  },
+  "ChemPaperLib.QuantumChemistry.SlaterDeterminant.orthogonal_sign": {
+    "en": "Mixing the occupied orbitals of a real Slater state by a real orthogonal matrix multiplies the state by the matrix's determinant, which is either 1 or -1.",
+    "zh": "用实正交矩阵混合实 Slater 态的占据轨道，会使该态乘以该矩阵的行列式，而该行列式只能取 1 或 -1。"
+  },
+  "ChemPaperLib.QuantumChemistry.SlaterDeterminant.two_electron_exchange_decomposition": {
+    "en": "Every complex-valued two-electron function decomposes uniquely into the sum of a symmetric function and an antisymmetric function under coordinate exchange.",
+    "zh": "任意复值双电子函数都可以唯一地分解为一个关于坐标交换对称的函数与一个反对称函数之和。"
+  },
+  "ChemPaperLib.QuantumChemistry.SlaterDeterminant.antisymmetric_sector_span": {
+    "en": "The Slater states of n orbitals span the entire n-particle exterior power, representing the full n-electron antisymmetric fermionic sector.",
+    "zh": "由 n 个轨道构造的全部 Slater 态张成整个 n 阶外幂空间，即完整的 n 电子反对称费米子扇区。"
+  },
+  "ChemPaperLib.QuantumChemistry.SlaterDeterminant.spin_shell_overfilled": {
+    "en": "Any Slater state of more than two electrons occupying the two-dimensional spin-1/2 space of a single spatial orbital vanishes identically.",
+    "zh": "在单个空间轨道对应的二维自旋 1/2 空间中，由超过两个电子构成的任意 Slater 态恒为零。"
+  },
+  "ChemPaperLib.QuantumChemistry.KramersDegeneracy.partner_orthogonal": {
+    "en": "If a conjugate-linear operator reverses inner products and squares to minus the identity, then every vector is orthogonal to its image under that operator.",
+    "zh": "若一个共轭线性算符反转内积且其平方等于负恒等算符，则每个向量都与其在该算符下的像正交。"
+  },
+  "ChemPaperLib.QuantumChemistry.KramersDegeneracy.partner_energy_iff": {
+    "en": "When a linear Hamiltonian commutes with a conjugate-linear operator T and an eigenstate x of energy z has nonzero image T x, that image lies in the eigenspace of energy w if and only if w equals the complex conjugate of z.",
+    "zh": "当线性哈密顿量与共轭线性算符 T 对易，且能量为 z 的特征态 x 满足 T x 非零时，T x 属于能量 w 的特征子空间当且仅当 w 等于 z 的复共轭。"
+  },
+  "ChemPaperLib.QuantumChemistry.KramersDegeneracy.kramers_partner": {
+    "en": "For a symmetric Hamiltonian commuting with an inner-product-reversing conjugate-linear operator whose square is minus the identity, the image of any eigenstate is an orthogonal eigenstate at the exact same energy.",
+    "zh": "若对称哈密顿量与一个反转内积且平方为负恒等算符的共轭线性算符对易，则任一特征态的像都是处于完全相同能量的正交特征态。"
+  },
+  "ChemPaperLib.QuantumChemistry.KramersDegeneracy.eigenspace_finrank_even": {
+    "en": "On a finite-dimensional complex inner product space, every eigenspace of a symmetric Hamiltonian commuting with a conjugate-linear operator of square minus one has even complex dimension.",
+    "zh": "在有限维复内积空间上，与平方为负一的共轭线性算符对易的对称哈密顿量，其每个特征子空间的复维数都是偶数。"
+  },
+  "ChemPaperLib.QuantumChemistry.KramersDegeneracy.kramers_degeneracy": {
+    "en": "Every eigenvalue of a symmetric Hamiltonian on a finite-dimensional complex inner product space that commutes with a conjugate-linear operator of square minus one has an eigenspace of complex dimension at least 2.",
+    "zh": "有限维复内积空间上与平方为负一的共轭线性算符对易的对称哈密顿量，其每个特征值对应的特征子空间复维数至少为 2。"
+  },
+  "ChemPaperLib.QuantumChemistry.KramersDegeneracy.perturbation_preserves_evenness": {
+    "en": "Adding a symmetric perturbation that commutes with a conjugate-linear time-reversal operator of square minus one to a symmetric time-reversal-invariant Hamiltonian preserves the even dimension of every eigenspace.",
+    "zh": "向与平方为负一的共轭线性时间反演算符对易的对称哈密顿量加上同样对称且与该算符对易的微扰后，每个特征子空间的偶数维数依然保持。"
+  },
+  "ChemPaperLib.QuantumChemistry.KramersDegeneracy.spinReversal_pauli": {
+    "en": "The single-electron spin-reversal operator acts on a spinor by taking complex conjugates of its components and multiplying by i times the second Pauli matrix.",
+    "zh": "单电子自旋反演算符作用于旋量时，等价于先对各分量取复共轭，再左乘虚数单位 i 与第二 Pauli 矩阵之积。"
+  },
+  "ChemPaperLib.QuantumChemistry.KramersDegeneracy.spinReversal_square": {
+    "en": "Applying the single-electron spin-reversal operator twice negates every spinor.",
+    "zh": "对任意单电子旋量连续施加两次自旋反演算符会得到该旋量的相反数。"
+  },
+  "ChemPaperLib.QuantumChemistry.KramersDegeneracy.electron_tensor_square": {
+    "en": "On the n-electron spin tensor product space, applying the composite time-reversal operator twice scales every state by (-1)^n.",
+    "zh": "在 n 电子自旋张量积空间上，连续施加两次复合时间反演算符会使每个态乘以 (-1)^n。"
+  },
+  "ChemPaperLib.QuantumChemistry.KramersDegeneracy.odd_electron_square": {
+    "en": "For an odd number of electrons, applying the composite time-reversal operator twice negates every state in the spin tensor space.",
+    "zh": "对奇数个电子的自旋张量空间，连续施加两次复合时间反演算符会使每个态取相反数。"
+  },
+  "ChemPaperLib.QuantumChemistry.KramersDegeneracy.even_electron_square": {
+    "en": "For an even number of electrons, applying the composite time-reversal operator twice acts as the identity on every state in the spin tensor space.",
+    "zh": "对偶数个电子的自旋张量空间，连续施加两次复合时间反演算符在每个态上都还原为恒等变换。"
+  },
+  "ChemPaperLib.QuantumChemistry.KramersDegeneracy.electron_tensor_antiunitary": {
+    "en": "For every nonnegative electron count n, the composite time-reversal operator on the n-electron spin tensor space is bijective and reverses inner products, making it antiunitary.",
+    "zh": "对任意非负电子数 n，n 电子自旋张量空间上的复合时间反演算符既是双射又反转内积，因而是反酉算符。"
+  },
+  "ChemPaperLib.QuantumChemistry.KramersDegeneracy.two_electron_simple_energy": {
+    "en": "On the two-electron spin tensor space, there exists a symmetric Hamiltonian commuting with the two-electron time-reversal operator whose eigenspace at energy 2 is one-dimensional, showing Kramers degeneracy fails for even electron counts.",
+    "zh": "在双电子自旋张量空间上存在一个与双电子时间反演算符对易的对称哈密顿量，其在能量 2 处的特征子空间为一维，表明偶数电子体系不必然出现 Kramers 简并。"
+  },
+  "ChemPaperLib.QuantumChemistry.KramersDegeneracy.nonreal_simple_energy": {
+    "en": "On a single spin-1/2 space, there exists a non-Hermitian linear operator commuting with spin reversal that has a nonreal eigenvalue i with a one-dimensional eigenspace, showing commutation alone does not force degeneracy without real energies.",
+    "zh": "在单电子自旋 1/2 空间上存在一个与自旋反演对易的非厄米线性算符，它在非实特征值 i 处具有一维特征子空间，表明缺少能量实性时仅靠对易性不足以保证简并。"
+  },
+  "ChemPaperLib.QuantumChemistry.KramersDegeneracy.modelAssumptions_satisfiable": {
+    "en": "The Kramers degeneracy model assumptions are satisfiable on the single-electron spinor space, realized by spin reversal and the identity Hamiltonian.",
+    "zh": "Kramers 简并的模型假设在单电子旋量空间上是可满足的，可由自旋反演算符与恒等哈密顿量具体实现。"
+  }
+}

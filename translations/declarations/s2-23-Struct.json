@@ -1,0 +1,362 @@
+{
+  "ChemPaperLib.Structure.DegreeSequences.degreeSum_eq_twice_edges": {
+    "en": "In any finite simple graph, the sum of all vertex degrees equals twice the number of edges.",
+    "zh": "在任意有限简单图中，所有顶点的度数之和等于边数的两倍。"
+  },
+  "ChemPaperLib.Structure.DegreeSequences.even_oddDegree_count": {
+    "en": "In any finite simple graph, the number of vertices of odd degree is even.",
+    "zh": "在任意有限简单图中，度数为奇数的顶点个数是偶数。"
+  },
+  "ChemPaperLib.Structure.DegreeSequences.graphical_even_sum": {
+    "en": "Every graphical degree sequence on a finite vertex set has an even sum of degrees.",
+    "zh": "有限顶点集上任意可图化的度序列，其度数总和必为偶数。"
+  },
+  "ChemPaperLib.Structure.DegreeSequences.not_graphical_of_odd_sum": {
+    "en": "A degree sequence on a finite vertex set whose total degree sum is odd cannot be realized by any simple graph.",
+    "zh": "若有限顶点集上一个度序列的总度数为奇数，则它不能被任何简单图实现。"
+  },
+  "ChemPaperLib.Structure.DegreeSequences.subset_degree_bound": {
+    "en": "For any vertex subset s of a finite simple graph, the sum of degrees in s is at most |s|(|s| - 1) plus the sum over outside vertices of the smaller of |s| and each vertex's degree.",
+    "zh": "对有限简单图的任意顶点子集 s，s 内顶点度数之和不超过 |s|(|s| - 1) 加上 s 外各顶点的度数与 |s| 中较小者之和。"
+  },
+  "ChemPaperLib.Structure.DegreeSequences.graphical_prefix_bounds": {
+    "en": "Every graphical degree sequence of length n satisfies all Erdos-Gallai prefix degree inequalities.",
+    "zh": "任意长度为 n 的可图化度序列都满足全部 Erdos-Gallai 前缀度数不等式。"
+  },
+  "ChemPaperLib.Structure.DegreeSequences.graphical_of_prefix_bounds": {
+    "en": "A nonincreasing degree sequence of length n with an even sum that satisfies all Erdos-Gallai prefix inequalities is realizable by a simple graph.",
+    "zh": "一个总度数为偶数且满足全部 Erdos-Gallai 前缀不等式的不增度序列，必然可由某个简单图实现。"
+  },
+  "ChemPaperLib.Structure.DegreeSequences.erdos_gallai": {
+    "en": "By the Erdos-Gallai theorem, a nonincreasing degree sequence (including the empty sequence) is graphical if and only if its sum is even and it satisfies every prefix bound.",
+    "zh": "根据 Erdos-Gallai 定理，一个不增度序列（包含空序列）可图化，当且仅当其度数总和为偶数且满足所有前缀界不等式。"
+  },
+  "ChemPaperLib.Structure.DegreeSequences.havel_hakimi": {
+    "en": "By the Havel-Hakimi reduction, prepending degree m to a nonincreasing sequence d of length n yields a graphical sequence if and only if m is at most n, the first m entries of d are positive, and decrementing those m entries leaves a graphical residual sequence.",
+    "zh": "根据 Havel-Hakimi 约简，在长度为 n 的不增序列 d 前添加度数 m 所得序列可图化，当且仅当 m 不超过 n、d 的前 m 项均为正，且将这 m 项各减 1 后得到的剩余序列仍可图化。"
+  },
+  "ChemPaperLib.Structure.DegreeSequences.havel_hakimi_normal_form": {
+    "en": "Whenever prepending m to a nonincreasing sequence d is graphical, there exists a realizing simple graph in which vertex 0 is adjacent precisely to the first m remaining vertices.",
+    "zh": "只要在不增序列 d 前添加 m 所得序列可图化，就存在一个实现它的简单图，其中顶点 0 恰好与其余顶点中的前 m 个相邻。"
+  },
+  "ChemPaperLib.Structure.DegreeSequences.graphical_degree_lt_card": {
+    "en": "In any graphical degree sequence on a finite vertex set, every vertex's degree is strictly less than the total number of vertices.",
+    "zh": "在有限顶点集的任意可图化度序列中，每个顶点的度数都严格小于顶点总数。"
+  },
+  "ChemPaperLib.Structure.DegreeSequences.graphical_relabel": {
+    "en": "Reordering or relabelling a degree sequence along any bijection between finite vertex sets preserves whether it is graphical.",
+    "zh": "沿有限顶点集之间的任意双射对度序列重新编号或重排，不改变其可图化性。"
+  },
+  "ChemPaperLib.Structure.DegreeSequences.molecularGraphical_iff": {
+    "en": "A degree sequence is realizable as a tetravalent molecular skeleton if and only if it is graphical and every vertex degree is at most 4.",
+    "zh": "一个度序列可实现为四价分子骨架，当且仅当它可图化且每个顶点的度数至多为 4。"
+  },
+  "ChemPaperLib.Structure.DegreeSequences.molecular_erdos_gallai": {
+    "en": "A nonincreasing degree sequence is realizable by a tetravalent molecular graph if and only if every degree is at most 4, the degree sum is even, and all Erdos-Gallai prefix bounds hold.",
+    "zh": "一个不增度序列可由四价分子图实现，当且仅当每个度数都不超过 4、度数总和为偶数且满足所有 Erdos-Gallai 前缀界不等式。"
+  },
+  "ChemPaperLib.Structure.DegreeSequences.hydrogenCount_of_realization": {
+    "en": "For any simple graph realizing a degree sequence d, the implied hydrogen count of the tetravalent molecular skeleton equals four times the number of heavy-atom vertices minus the sum of all vertex degrees.",
+    "zh": "对任意实现度序列 d 的简单图，其四价分子骨架隐含的氢原子数等于重原子顶点数的四倍减去所有顶点度数之和。"
+  },
+  "ChemPaperLib.Structure.CayleyPrufer.encode_length": {
+    "en": "The Prufer code list produced by encoding a labelled tree on n vertices (for n at least 2) has length n - 2.",
+    "zh": "对顶点数 n 不小于 2 的带标号树进行编码，所得 Prufer 序列的长度为 n - 2。"
+  },
+  "ChemPaperLib.Structure.CayleyPrufer.degree_eq_count_add_one": {
+    "en": "In a labelled tree on at least two vertices, the degree of any vertex v equals one plus the number of times v appears in the tree's Prufer code.",
+    "zh": "在至少有两个顶点的带标号树中，任意顶点 v 的度数等于 v 在该树 Prufer 编码中出现的次数加 1。"
+  },
+  "ChemPaperLib.Structure.CayleyPrufer.count_eq_degree_sub_one": {
+    "en": "The number of occurrences of a vertex v in the Prufer code of a labelled tree on at least two vertices equals its degree minus 1.",
+    "zh": "在至少有两个顶点的带标号树的 Prufer 编码中，顶点 v 出现的次数等于它的度数减 1。"
+  },
+  "ChemPaperLib.Structure.CayleyPrufer.leaf_iff_absent": {
+    "en": "In a labelled tree on at least two vertices, a vertex is a leaf (degree 1) if and only if it does not appear in the tree's Prufer code.",
+    "zh": "在至少有两个顶点的带标号树中，一个顶点是度数为 1 的叶节点，当且仅当它不出现在该树的 Prufer 编码中。"
+  },
+  "ChemPaperLib.Structure.CayleyPrufer.decode_encode": {
+    "en": "Decoding the Prufer word obtained from any labelled tree on at least two vertices recovers the original tree exactly.",
+    "zh": "对至少有两个顶点的任意带标号树先求 Prufer 编码再解码，会精确还原出原来的树。"
+  },
+  "ChemPaperLib.Structure.CayleyPrufer.encode_decode": {
+    "en": "Encoding the labelled tree decoded from any Prufer word of length n - 2 over n labels (for n at least 2) returns the same word.",
+    "zh": "对 n 个标号上任意长度为 n - 2（n 不小于 2）的 Prufer 词先解码为带标号树再编码，会还原出同一个词。"
+  },
+  "ChemPaperLib.Structure.CayleyPrufer.encode_bijective": {
+    "en": "For n at least 2, Prufer encoding is a bijection from labelled trees on n vertices to length-(n - 2) words over those n labels.",
+    "zh": "当 n 不小于 2 时，Prufer 编码是从 n 顶点带标号树到该 n 个标号上长度为 n - 2 的词的双射。"
+  },
+  "ChemPaperLib.Structure.CayleyPrufer.decode_bijective": {
+    "en": "For n at least 2, Prufer decoding is a bijection from length-(n - 2) words over n labels to labelled trees on n vertices.",
+    "zh": "当 n 不小于 2 时，Prufer 解码是从 n 个标号上长度为 n - 2 的词到 n 顶点带标号树的双射。"
+  },
+  "ChemPaperLib.Structure.CayleyPrufer.cayley_formula": {
+    "en": "By Cayley's formula, the number of labelled trees on n vertices (for n at least 2) is n^(n - 2).",
+    "zh": "根据 Cayley 公式，当 n 不小于 2 时，n 个顶点上的带标号树共有 n^(n - 2) 棵。"
+  },
+  "ChemPaperLib.Structure.CayleyPrufer.degree_decode": {
+    "en": "In the labelled tree decoded from a Prufer word w, the degree of any vertex v equals one plus the number of positions where w takes the value v.",
+    "zh": "在由 Prufer 词 w 解码得到的带标号树中，任意顶点 v 的度数等于 w 中取值为 v 的位置个数加 1。"
+  },
+  "ChemPaperLib.Structure.CayleyPrufer.tree_degree_sum": {
+    "en": "The sum of all vertex degrees in a labelled tree on n vertices equals 2(n - 1).",
+    "zh": "n 个顶点上的带标号树，其所有顶点的度数之和等于 2(n - 1)。"
+  },
+  "ChemPaperLib.Structure.CayleyPrufer.word_multiplicity_count": {
+    "en": "The number of length-k words over n letters in which each letter v occurs exactly m(v) times equals the multinomial coefficient of m when the multiplicities sum to k, and zero otherwise.",
+    "zh": "在 n 个字母上长度为 k 且每个字母 v 恰出现 m(v) 次的词的个数，当各重数之和等于 k 时为 m 的多项式系数，否则为 0。"
+  },
+  "ChemPaperLib.Structure.CayleyPrufer.prescribed_degree_count": {
+    "en": "For positive prescribed degrees d on n vertices (with n at least 2), the number of labelled trees realizing d is the multinomial coefficient of the shifted sequence d(v) - 1 when those shifted values sum to n - 2, and zero otherwise.",
+    "zh": "对 n 个顶点（n 不小于 2）上给定的正度数序列 d，实现该度序列的带标号树个数在各 d(v) - 1 之和等于 n - 2 时等于 d(v) - 1 的多项式系数，否则为 0。"
+  },
+  "ChemPaperLib.Structure.CayleyPrufer.prescribed_degree_factorial": {
+    "en": "When positive prescribed degrees d on n vertices (n at least 2) satisfy that the sum of d(v) - 1 equals n - 2, the number of labelled trees with degree sequence d is (n - 2)! divided by the product of (d(v) - 1)!.",
+    "zh": "当 n 个顶点（n 不小于 2）上的正度数序列 d 满足各 d(v) - 1 之和等于 n - 2 时，具有该度序列的带标号树共有 (n - 2)! 除以各 (d(v) - 1)! 之积。"
+  },
+  "ChemPaperLib.Structure.CayleyPrufer.degree_sequence_realizable": {
+    "en": "A sequence d on n vertices (for n at least 2) is the degree sequence of some labelled tree if and only if every degree is positive and the values d(v) - 1 sum to n - 2.",
+    "zh": "n 个顶点（n 不小于 2）上的序列 d 是某棵带标号树的度序列，当且仅当每个度数均为正且各 d(v) - 1 之和等于 n - 2。"
+  },
+  "ChemPaperLib.Structure.WienerIndex.wienerIndex_unordered": {
+    "en": "Given any linear order on the vertices of a finite simple graph, its Wiener index equals the sum of shortest-path distances over all strictly ordered pairs u < v.",
+    "zh": "在有限简单图的顶点上给定任意线性序后，该图的 Wiener 指标等于所有满足 u < v 的顶点对之间最短路径距离之和。"
+  },
+  "ChemPaperLib.Structure.WienerIndex.twice_wienerIndex": {
+    "en": "Twice the Wiener index of a finite simple graph equals the sum of shortest-path distances over all ordered pairs of vertices.",
+    "zh": "有限简单图 Wiener 指标的两倍等于所有有序顶点对之间最短路径距离之和。"
+  },
+  "ChemPaperLib.Structure.WienerIndex.component_dist": {
+    "en": "For any two vertices in the same connected component of a simple graph, their shortest-path distance inside that component equals their distance in the ambient graph.",
+    "zh": "对简单图同一连通分支中的任意两个顶点，它们在该连通分支子图中的最短路径距离等于在原图中的距离。"
+  },
+  "ChemPaperLib.Structure.WienerIndex.wienerIndex_components": {
+    "en": "The Wiener index of a finite simple graph equals the sum of the Wiener indices of its connected components.",
+    "zh": "有限简单图的 Wiener 指标等于其各个连通分支的 Wiener 指标之和。"
+  },
+  "ChemPaperLib.Structure.WienerIndex.cutSide_partition": {
+    "en": "Deleting an edge (a, b) from a finite tree partitions the vertex set into two complementary sides: the vertices reachable from b are precisely the complement of those reachable from a.",
+    "zh": "从有限树中删去一条边 (a, b) 会把顶点集划分为两个互补部分：从 b 可达的顶点恰好是从 a 可达顶点的补集。"
+  },
+  "ChemPaperLib.Structure.WienerIndex.wienerIndex_edge_cuts": {
+    "en": "By Wiener's edge-cut formula, the Wiener index of a finite tree equals the sum over all edges of the product of the vertex counts on the two sides obtained by removing each edge.",
+    "zh": "根据 Wiener 割边公式，有限树的 Wiener 指标等于遍历所有边时、删去该边所得两侧顶点个数之积的总和。"
+  },
+  "ChemPaperLib.Structure.WienerIndex.cutSide_card_sum": {
+    "en": "Removing any edge from a finite tree splits the vertices into two cut sides whose cardinalities sum to the total number of vertices.",
+    "zh": "从有限树中删去任意一条边，所得两侧连通部分的顶点数之和等于全图顶点总数。"
+  },
+  "ChemPaperLib.Structure.WienerIndex.tree_lower_bound": {
+    "en": "Every finite tree on n vertices has Wiener index at least (n - 1)^2.",
+    "zh": "任意 n 个顶点的有限树，其 Wiener 指标均不小于 (n - 1)^2。"
+  },
+  "ChemPaperLib.Structure.WienerIndex.wienerIndex_star": {
+    "en": "The star graph centered at any vertex r of an n-vertex set has Wiener index equal to (n - 1)^2.",
+    "zh": "以 n 元顶点集中任意顶点 r 为中心的星图，其 Wiener 指标恰好等于 (n - 1)^2。"
+  },
+  "ChemPaperLib.Structure.WienerIndex.tree_transmission_le": {
+    "en": "In a finite tree on n vertices, the total distance from any root vertex r to all vertices is at most n(n - 1)/2.",
+    "zh": "在 n 个顶点的有限树中，从任意根顶点 r 到所有顶点的距离总和不超过 n(n - 1)/2。"
+  },
+  "ChemPaperLib.Structure.WienerIndex.tree_upper_bound": {
+    "en": "Every finite tree on n vertices has Wiener index at most n(n^2 - 1)/6.",
+    "zh": "任意 n 个顶点的有限树，其 Wiener 指标均不超过 n(n^2 - 1)/6。"
+  },
+  "ChemPaperLib.Structure.WienerIndex.path_dist": {
+    "en": "In the path graph on n labelled vertices, the shortest-path distance between vertices i and j equals the absolute difference between their indices.",
+    "zh": "在 n 个顶点的路径图中，顶点 i 与 j 之间的最短路径距离等于它们编号之差的绝对值。"
+  },
+  "ChemPaperLib.Structure.WienerIndex.wienerIndex_path": {
+    "en": "The path graph on n vertices has Wiener index equal to n(n^2 - 1)/6.",
+    "zh": "n 个顶点的路径图，其 Wiener 指标恰好等于 n(n^2 - 1)/6。"
+  },
+  "ChemPaperLib.Structure.WienerIndex.tree_bounds": {
+    "en": "The Wiener index of any finite tree on n vertices lies between (n - 1)^2 and n(n^2 - 1)/6 inclusive.",
+    "zh": "任意 n 个顶点的有限树，其 Wiener 指标都介于 (n - 1)^2 与 n(n^2 - 1)/6 之间（含端点）。"
+  },
+  "ChemPaperLib.Structure.WienerIndex.star_le_tree_le_path": {
+    "en": "Among all trees on n vertices, the star graph minimizes the Wiener index and the path graph maximizes it.",
+    "zh": "在所有 n 个顶点的树中，星图取得 Wiener 指标的最小值，路径图取得最大值。"
+  },
+  "ChemPaperLib.Structure.PolyaEnumeration.weighted_burnside": {
+    "en": "In the weighted Burnside lemma, summing the orbit weight of every fixed point across all group elements equals the group order times the sum of weights over all orbits.",
+    "zh": "在加权 Burnside 引理中，对所有群元素及其不动点的轨道权重求和，等于群的阶乘以所有轨道的权重之和。"
+  },
+  "ChemPaperLib.Structure.PolyaEnumeration.cycleLength_pos": {
+    "en": "Every cycle in the cycle decomposition of a permutation on a finite set has strictly positive length.",
+    "zh": "有限集上任意置换的循环分解中，每个循环的长度都严格为正。"
+  },
+  "ChemPaperLib.Structure.PolyaEnumeration.sum_cycleLengths": {
+    "en": "The lengths of all cycles of a permutation on a finite set sum to the cardinality of the set.",
+    "zh": "有限集上任意置换的全部循环长度之和等于该集合的元素个数。"
+  },
+  "ChemPaperLib.Structure.PolyaEnumeration.colouringWeight_smul": {
+    "en": "Permuting the sites of a colouring by any symmetry group element leaves the multiplicative colouring weight unchanged.",
+    "zh": "用对称群中任意元素置换染色方案的位点后，该染色的乘性权重保持不变。"
+  },
+  "ChemPaperLib.Structure.PolyaEnumeration.fixedColouring_iff": {
+    "en": "A site colouring f is fixed by a group element g if and only if f assigns the same colour to every site x and its image g • x.",
+    "zh": "一个位点染色 f 被群元素 g 固定，当且仅当对任意位点 x，f 给 x 与 g • x 赋予相同的颜色。"
+  },
+  "ChemPaperLib.Structure.PolyaEnumeration.cycleColouring_weight": {
+    "en": "When a colouring assigns a single colour a(q) to every site in each cycle q of a permutation p, its total weight equals the product over all cycles of w(a(q)) raised to the cycle length.",
+    "zh": "当染色方案给置换 p 的每个循环 q 中的所有位点赋予同一颜色 a(q) 时，其总权重等于各循环对应颜色权重 w(a(q)) 的循环长度次幂之积。"
+  },
+  "ChemPaperLib.Structure.PolyaEnumeration.fixedColouring_sum": {
+    "en": "The sum of weights of all colourings fixed by a group element g equals the cycle monomial of the permutation induced by g evaluated at the power sums of the colour weights.",
+    "zh": "被群元素 g 固定的所有染色的权重之和，等于 g 所诱导置换的循环单项式在各颜色权重幂和处的取值。"
+  },
+  "ChemPaperLib.Structure.PolyaEnumeration.polya_enumeration": {
+    "en": "By the Polya enumeration theorem, the sum of weights of all symmetry orbits of site colourings equals the cycle index of the group action evaluated at the power-sum inventory of colour weights.",
+    "zh": "根据 Polya 枚举定理，所有位点染色对称轨道的权重之和，等于该群作用的循环指标多项式在颜色权重幂和清单处的取值。"
+  },
+  "ChemPaperLib.Structure.PolyaEnumeration.cycleMonomial_of_partition": {
+    "en": "If a surjection b on a finite set has fibres matching the cycles of a permutation p, then the cycle monomial of p equals the product over all labels j of s evaluated at the fibre size of j.",
+    "zh": "若有限集上的满射 b 的各纤维恰好与置换 p 的各个循环一致，则 p 的循环单项式等于 s 在各标号 j 对应纤维大小处取值之积。"
+  },
+  "ChemPaperLib.Structure.PolyaEnumeration.cycleMonomial_disjointUnion": {
+    "en": "The cycle monomial of the disjoint union of two permutations equals the product of their individual cycle monomials.",
+    "zh": "两个置换的不交并的循环单项式等于它们各自循环单项式的乘积。"
+  },
+  "ChemPaperLib.Structure.PolyaEnumeration.cycleIndex_disjointUnion": {
+    "en": "The cycle index of the direct product of two groups acting independently on disjoint site sets equals the product of their individual cycle indices.",
+    "zh": "两个群的直积分别独立作用于不交位点集时，其循环指标等于两个群作用各自循环指标的乘积。"
+  },
+  "ChemPaperLib.Structure.PolyaEnumeration.cycleIndex_uniform": {
+    "en": "Evaluating the cycle index of a finite group action with every variable set to the number of available colours yields the total number of distinct colouring orbits.",
+    "zh": "将有限群作用的循环指标中所有变量都替换为可用颜色数，即可得到不同染色轨道的总数。"
+  },
+  "ChemPaperLib.Structure.PolyaEnumeration.cycleIndex_one": {
+    "en": "Evaluating the cycle index of any finite group permutation action at the constant sequence 1 yields 1.",
+    "zh": "任意有限群置换作用的循环指标在常值序列 1 处的取值都等于 1。"
+  },
+  "ChemPaperLib.Structure.PolyaEnumeration.benzene_fixed_pairs": {
+    "en": "Under the six cyclic rotations of a benzene ring, the identity fixes all 15 unordered pairs of distinct sites, the half-turn fixes the 3 opposite pairs, and every other rotation fixes none.",
+    "zh": "在苯环的 6 个循环旋转作用下，恒等旋转固定全部 15 对不同位点，半周旋转固定 3 对对位位点，其余旋转均无不动位点对。"
+  },
+  "ChemPaperLib.Structure.PolyaEnumeration.benzene_disubstitution_orbits": {
+    "en": "Up to cyclic rotations of the six-membered benzene ring, there are exactly 3 positional isomers for two identical substituents (ortho, meta, and para).",
+    "zh": "在六元苯环的循环旋转等价意义下，两个相同取代基恰好有 3 种位置异构体（邻位、间位与对位）。"
+  },
+  "ChemPaperLib.Structure.AutomorphismActions.graphAut_mul": {
+    "en": "The composition of any two automorphisms of a simple graph is again an automorphism of that graph.",
+    "zh": "简单图的任意两个自同构的复合仍是该图的自同构。"
+  },
+  "ChemPaperLib.Structure.AutomorphismActions.mem_edgeSet_map_iff": {
+    "en": "Every graph automorphism preserves the edge set, mapping an unordered vertex pair into the edge set if and only if the original pair is an edge.",
+    "zh": "每个图自同构都保持边集不变，即无序顶点对在自同构下的像是边当且仅当原顶点对是边。"
+  },
+  "ChemPaperLib.Structure.AutomorphismActions.orbit_card_dvd_group": {
+    "en": "For any finite group acting on a finite set, the size of the orbit of any element divides the order of the group.",
+    "zh": "对有限群在有限集上的任意作用，每个元素所在轨道的大小都整除群的阶。"
+  },
+  "ChemPaperLib.Structure.AutomorphismActions.orbit_eq_of_mem": {
+    "en": "If one vertex belongs to the graph-automorphism orbit of another vertex, then the two vertices generate the same orbit.",
+    "zh": "若一个顶点属于另一顶点的图自同构轨道，则这两个顶点具有完全相同的轨道。"
+  },
+  "ChemPaperLib.Structure.AutomorphismActions.finRotate_isAut_C6_and_vertexTransitive": {
+    "en": "Cyclic rotation by one step is an automorphism of the six-membered ring graph C6, and C6 is vertex-transitive under its automorphism group.",
+    "zh": "单步循环旋转是六元环图 C6 的自同构，且 C6 在其自同构群作用下是顶点传递的。"
+  },
+  "ChemPaperLib.Structure.AutomorphismActions.refinedLabel_eq_of_mem_orbit": {
+    "en": "Given an automorphism-invariant vertex labelling of a graph, any automorphism preserves the refined label consisting of each vertex's label paired with its set of neighbour labels.",
+    "zh": "给定图的自同构不变顶点标号，任意图自同构都保持由顶点自身标号与邻域标号集合构成的精细化标号不变。"
+  },
+  "ChemPaperLib.Structure.AutomorphismActions.stabilizerChain_index_product": {
+    "en": "Along a Schreier point-stabilizer chain whose m-th stabilizer is trivial, the order of a finite group equals the product of the successive relative indices between consecutive stabilizers.",
+    "zh": "沿第 m 步稳定子为平凡子群的 Schreier 点稳定子链，有限群的阶等于相邻稳定子之间各相对指标的乘积。"
+  },
+  "ChemPaperLib.Structure.AutomorphismActions.vertexOrbitCount_eq_one_iff_vertexTransitive": {
+    "en": "The automorphism group of a nonempty finite simple graph has exactly one vertex orbit if and only if it acts transitively on the vertices.",
+    "zh": "非空有限简单图的自同构群恰有一个顶点轨道，当且仅当该群在顶点集上传递作用。"
+  },
+  "ChemPaperLib.Structure.AutomorphismActions.edgeOrbitCount_pos": {
+    "en": "For any finite simple graph containing at least one edge, the automorphism group induces a strictly positive number of edge orbits.",
+    "zh": "对至少包含一条边的任意有限简单图，其自同构群在边集上诱导的边轨道数目严格为正。"
+  },
+  "ChemPaperLib.Structure.AutomorphismActions.orbitCount_mul_stabilizerChain_index_product": {
+    "en": "When a base sequence reaches a trivial point stabilizer at step m, the number of orbits multiplied by the product of relative indices along the stabilizer chain equals the total fixed-point sum.",
+    "zh": "当基序列在第 m 步到达平凡点稳定子时，轨道总数乘以稳定子链上各相对指标之积等于群作用的总不动点之和。"
+  },
+  "ChemPaperLib.Structure.AutomorphismActions.C6_automorphism_card_ge_six": {
+    "en": "The automorphism group of the six-membered ring graph C6 has order at least 6.",
+    "zh": "六元环图 C6 的自同构群的阶至少为 6。"
+  },
+  "ChemPaperLib.Structure.AutomorphismActions.C6_vertexStabilizer_card_mul": {
+    "en": "The order of the automorphism group of the six-membered ring C6 equals 6 times the order of the stabilizer of vertex 0.",
+    "zh": "六元环图 C6 的自同构群的阶等于顶点 0 的稳定子群阶数的 6 倍。"
+  },
+  "ChemPaperLib.Structure.AutomorphismActions.C6_automorphism_card_eq_twelve": {
+    "en": "The automorphism group of the six-membered ring graph C6 has exact order 12, matching the dihedral symmetry group of a regular hexagon.",
+    "zh": "六元环图 C6 的自同构群的阶恰好为 12，与正六边形的二面体对称群一致。"
+  },
+  "ChemPaperLib.Structure.AutomorphismActions.C6_edgeOrbit_card_eq_six": {
+    "en": "The automorphism orbit of the base edge of the six-membered ring C6 has cardinality 6, covering all six edges of the ring.",
+    "zh": "六元环图 C6 中基准边的自同构轨道大小恰好为 6，覆盖环上的全部六条边。"
+  },
+  "ChemPaperLib.Structure.AutomorphismActions.edgeOrbit_card_dvd_group_and_le": {
+    "en": "For any edge of a finite simple graph, the size of its automorphism orbit divides the automorphism group order and does not exceed the total number of edges.",
+    "zh": "对有限简单图的任意一条边，其自同构轨道的大小既整除自同构群的阶，也不超过图的总边数。"
+  },
+  "ChemPaperLib.Structure.Planarity.dart_count": {
+    "en": "In any finite simple graph, the number of oriented darts (half-edges) equals twice the number of undirected edges.",
+    "zh": "在任意有限简单图中，有向半边（dart）的个数等于无向边数的两倍。"
+  },
+  "ChemPaperLib.Structure.Planarity.spherical_edge_bound": {
+    "en": "A connected finite simple graph on at least 3 vertices admitting a spherical rotation system has at most 3|V| - 6 edges.",
+    "zh": "至少有 3 个顶点且存在球面旋转系统的有限连通简单图，其边数至多为 3|V| - 6。"
+  },
+  "ChemPaperLib.Structure.Planarity.triangleFree_edge_bound": {
+    "en": "A triangle-free connected finite simple graph on at least 3 vertices admitting a spherical rotation system has at most 2|V| - 4 edges.",
+    "zh": "至少有 3 个顶点、不含三角形且存在球面旋转系统的有限连通简单图，其边数至多为 2|V| - 4。"
+  },
+  "ChemPaperLib.Structure.Planarity.parabola_vertex_clear": {
+    "en": "For any two distinct points on the parabola y = x^2, no point of the parabola lies on the open straight-line chord between them.",
+    "zh": "对抛物线 y = x^2 上任意两个不同点，抛物线上没有任何点落在连接这两点的开弦段内部。"
+  },
+  "ChemPaperLib.Structure.Planarity.parabola_drawing_iff": {
+    "en": "Placing the vertices of a simple graph at distinct points (x(v), x(v)^2) on the parabola yields a crossing-free straight-line drawing if and only if the edge intervals along x are noninterleaving.",
+    "zh": "将简单图的顶点放置在抛物线上的互异点 (x(v), x(v)^2) 处能构成无交叉直线画法，当且仅当各边在坐标 x 上对应的区间互不交错。"
+  },
+  "ChemPaperLib.Structure.Planarity.planar_edge_bound": {
+    "en": "Every finite planar simple graph on at least 3 vertices, whether connected or disconnected, has at most 3|V| - 6 edges.",
+    "zh": "任意至少有 3 个顶点的有限平面简单图（无论是否连通），其边数至多为 3|V| - 6。"
+  },
+  "ChemPaperLib.Structure.Planarity.planar_triangleFree_bound": {
+    "en": "Every triangle-free finite planar simple graph on at least 3 vertices has at most 2|V| - 4 edges.",
+    "zh": "任意至少有 3 个顶点且不含三角形的有限平面简单图，其边数至多为 2|V| - 4。"
+  },
+  "ChemPaperLib.Structure.Planarity.k5_not_planar": {
+    "en": "The complete graph K5 on five vertices is not planar.",
+    "zh": "五个顶点的完全图 K5 不是平面图。"
+  },
+  "ChemPaperLib.Structure.Planarity.k33_not_planar": {
+    "en": "The complete bipartite graph K3,3 on two parts of three vertices is not planar.",
+    "zh": "两侧各三个顶点的完全二部图 K3,3 不是平面图。"
+  },
+  "ChemPaperLib.Structure.Planarity.Subdivision.suppress_spherical": {
+    "en": "Suppressing all degree-2 subdivision vertices of a spherical rotation system on a subdivision H of a connected graph G produces a spherical rotation system on G.",
+    "zh": "对连通图 G 的细分图 H 上的球面旋转系统，压缩全部二度细分顶点后，在 G 上仍得到一个球面旋转系统。"
+  },
+  "ChemPaperLib.Structure.Planarity.Subdivision.planar_suppression": {
+    "en": "If a finite subdivision H of a connected finite graph G is planar, then G itself admits a spherical rotation system.",
+    "zh": "若有限连通图 G 的某个有限细分图 H 是平面图，则 G 自身存在一个球面旋转系统。"
+  },
+  "ChemPaperLib.Structure.Planarity.k5_subdivision_not_planar": {
+    "en": "No finite subdivision of the five-vertex complete graph K5 is planar.",
+    "zh": "五顶点完全图 K5 的任何有限细分图都不是平面图。"
+  },
+  "ChemPaperLib.Structure.Planarity.k33_subdivision_not_planar": {
+    "en": "No finite subdivision of the complete bipartite graph K3,3 is planar.",
+    "zh": "完全二部图 K3,3 的任何有限细分图都不是平面图。"
+  },
+  "ChemPaperLib.Structure.Planarity.fan_straight_line": {
+    "en": "Every finite fan graph on n vertices admits a crossing-free straight-line drawing whose vertices lie along the parabola at the integer spine coordinates.",
+    "zh": "任意 n 顶点的有限扇图都存在无交叉直线画法，其顶点沿抛物线排布在整数脊柱坐标处。"
+  },
+  "ChemPaperLib.Structure.Planarity.model_exists": {
+    "en": "The three-vertex complete graph (triangle) witnesses the planarity model assumptions with a spherical rotation system having 3 edges and 2 facial orbits.",
+    "zh": "三顶点完全图（三角形）满足平面性模型假设，并配备一个具有 3 条边和 2 个面轨道的球面旋转系统。"
+  }
+}

@@ -1,0 +1,482 @@
+{
+  "ChemPaperLib.ComputationalChemistry.MolecularMechanicsForceField.bondLength_rigid": {
+    "en": "Applying any proper 3D rigid-body rotation and translation to a molecular configuration leaves every interatomic pair distance unchanged.",
+    "zh": "对分子构型施加任意三维刚体固有旋转和平移，所有原子对之间的键长均保持不变。"
+  },
+  "ChemPaperLib.ComputationalChemistry.MolecularMechanicsForceField.bondAngle_rigid": {
+    "en": "Applying any proper 3D rigid-body rotation and translation to a molecular configuration leaves every bond bend angle unchanged.",
+    "zh": "对分子构型施加任意三维刚体固有旋转和平移，所有键角均保持不变。"
+  },
+  "ChemPaperLib.ComputationalChemistry.MolecularMechanicsForceField.dihedral_rigid": {
+    "en": "Applying any proper 3D rigid-body rotation and translation to a molecular configuration leaves every signed torsional dihedral angle unchanged.",
+    "zh": "对分子构型施加任意三维刚体固有旋转和平移，所有有向扭转二面角均保持不变。"
+  },
+  "ChemPaperLib.ComputationalChemistry.MolecularMechanicsForceField.potential_rigid": {
+    "en": "The full molecular-mechanics potential energy is invariant under every proper 3D rigid-body rotation and translation of the atomic coordinates.",
+    "zh": "完整的分子力学势能对原子坐标的任意三维刚体固有旋转和平移均保持不变。"
+  },
+  "ChemPaperLib.ComputationalChemistry.MolecularMechanicsForceField.sum_force_eq_zero": {
+    "en": "At any atomic configuration where the molecular-mechanics potential is differentiable, the Cartesian forces on all atoms sum to zero.",
+    "zh": "在分子力学势能可微的任意原子构型处，所有原子所受的笛卡尔合力为零。"
+  },
+  "ChemPaperLib.ComputationalChemistry.MolecularMechanicsForceField.sum_torque_eq_zero": {
+    "en": "At any atomic configuration where the molecular-mechanics potential is differentiable, the sum of position-force cross products (total torque) over all atoms vanishes.",
+    "zh": "在分子力学势能可微的任意原子构型处，所有原子位置与受力叉积之和（总力矩）为零。"
+  },
+  "ChemPaperLib.ComputationalChemistry.MolecularMechanicsForceField.stretchEnergy_nonneg": {
+    "en": "Whenever every bond-stretching force constant is nonnegative, the total bond-stretching energy is nonnegative at every molecular configuration.",
+    "zh": "只要所有键伸缩力常数非负，总键伸缩能在任意分子构型处都非负。"
+  },
+  "ChemPaperLib.ComputationalChemistry.MolecularMechanicsForceField.bendEnergy_nonneg": {
+    "en": "Whenever every angle-bending force constant is nonnegative, the total angle-bending energy is nonnegative at every molecular configuration.",
+    "zh": "只要所有键角弯曲力常数非负，总键角弯曲能在任意分子构型处都非负。"
+  },
+  "ChemPaperLib.ComputationalChemistry.MolecularMechanicsForceField.harmonic_equilibrium_global_min": {
+    "en": "With nonnegative stretching and bending force constants, a configuration at rest geometry has zero combined harmonic stretch-and-bend energy and globally minimizes that sum over all configurations.",
+    "zh": "当键伸缩与键角弯曲力常数均非负时，处于平衡几何构型的分子其谐振伸缩能与弯曲能之和为零，并在所有构型中达到全局最小。"
+  },
+  "ChemPaperLib.ComputationalChemistry.MolecularMechanicsForceField.potential_equilibrium_global_min": {
+    "en": "A configuration at rest geometry globally minimizes the full molecular-mechanics potential whenever the stretch and bend constants are nonnegative and every torsional, van der Waals, and electrostatic term also attains its minimum there.",
+    "zh": "当键伸缩与弯曲力常数非负，且所有扭转、范德华和静电相互作用项均在该处取最小值时，处于平衡几何的构型使完整分子力学势能达到全局最小。"
+  },
+  "ChemPaperLib.ComputationalChemistry.MolecularMechanicsForceField.spanningTree_chord_count": {
+    "en": "For any spanning tree of the molecular graph, adding any non-tree bond edge creates a cycle, and the number of such chord edges equals the molecular graph's cycle rank.",
+    "zh": "对分子图的任意生成树，加入任意一条非树边都会形成环，且此类弦边的数目恰等于分子图的环秩。"
+  },
+  "ChemPaperLib.ComputationalChemistry.MolecularMechanicsForceField.zMatrixSlot_count": {
+    "en": "For a molecule with at least 3 atoms, a full Z-matrix has 3n - 6 internal coordinate slots, and omitting any chosen subset of redundant torsion slots leaves exactly 3n - 6 minus that omitted count.",
+    "zh": "对至少含 3 个原子的分子，完整 Z-矩阵共有 3n - 6 个内坐标槽位，省去任意选定的冗余扭转槽位子集后剩余槽位数恰为 3n - 6 减去省去数目。"
+  },
+  "ChemPaperLib.ComputationalChemistry.MolecularMechanicsForceField.potential_smoothAt": {
+    "en": "At any regular atomic configuration, the molecular-mechanics potential energy is infinitely differentiable.",
+    "zh": "在任意正则原子构型处，分子力学势能函数都是无穷次可微的。"
+  },
+  "ChemPaperLib.ComputationalChemistry.MolecularMechanicsForceField.localMin_force_and_curvature": {
+    "en": "At a twice continuously differentiable local minimum of the molecular-mechanics potential, the force on every atom vanishes and the second directional derivative along every Cartesian displacement is nonnegative.",
+    "zh": "在分子力学势能的二阶连续可微局部极小点处，每个原子所受力均为零，且沿任意笛卡尔位移方向的二阶方向导数均非负。"
+  },
+  "ChemPaperLib.ComputationalChemistry.MolecularMechanicsForceField.localMin_of_minimizing_sequence": {
+    "en": "If a sequence of configurations converges to a point where the potential is continuous and the sequence energies converge to the infimum over a neighborhood of that limit, then the limit is a local minimum of the potential.",
+    "zh": "若一列构型收敛到势能连续的极限点，且序列能量收敛到该点某邻域上的势能下确界，则该极限点是势能的局部极小点。"
+  },
+  "ChemPaperLib.ComputationalChemistry.PopulationAnalysis.population_eq_sum_diagonal": {
+    "en": "The Mulliken electron population assigned to an atom equals the sum of the diagonal entries of the density-overlap product PS over all basis functions centered on that atom.",
+    "zh": "分配给某一原子的 Mulliken 电子布居等于密度矩阵与重叠矩阵之积 PS 在归属于该原子的所有基函数上的对角元之和。"
+  },
+  "ChemPaperLib.ComputationalChemistry.PopulationAnalysis.sum_population_eq_trace": {
+    "en": "Summing the Mulliken atomic populations over all atoms equals the trace of the density-overlap matrix product PS.",
+    "zh": "将所有原子的 Mulliken 布居求和，恰好等于密度与重叠矩阵之积 PS 的迹。"
+  },
+  "ChemPaperLib.ComputationalChemistry.PopulationAnalysis.sum_population_eq_electron_count": {
+    "en": "Whenever the trace of the density-overlap matrix product PS equals the total electron count, the Mulliken atomic populations sum to that exact electron count.",
+    "zh": "只要密度与重叠矩阵之积 PS 的迹等于总电子数，各原子的 Mulliken 布居之和便精确等于该总电子数。"
+  },
+  "ChemPaperLib.ComputationalChemistry.PopulationAnalysis.sum_charge_eq_molecular_charge": {
+    "en": "Whenever the trace of PS equals the electron count, the sum of all Mulliken atomic partial charges equals the total nuclear charge minus the number of electrons.",
+    "zh": "只要 PS 的迹等于电子数，所有原子的 Mulliken 部分电荷之和便等于总核电荷减去电子数。"
+  },
+  "ChemPaperLib.ComputationalChemistry.PopulationAnalysis.population_eq_net_add_overlap": {
+    "en": "Each atom's Mulliken population decomposes into its net diagonal sum of P_ii S_ii over its basis functions plus its off-diagonal overlap terms with all other basis functions.",
+    "zh": "每个原子的 Mulliken 布居可分解为归属基函数上的净对角项 P_ii S_ii 之和，加上与其余所有基函数的非对角重叠贡献。"
+  },
+  "ChemPaperLib.ComputationalChemistry.PopulationAnalysis.population_eq_net_add_half_pair_overlap": {
+    "en": "When both the density matrix P and overlap matrix S are symmetric, an atom's Mulliken population equals its net diagonal population plus half of each symmetrized pair-overlap term involving its basis functions.",
+    "zh": "当密度矩阵 P 与重叠矩阵 S 均对称时，每个原子的 Mulliken 布居等于其净对角布居加上涉及该原子基函数的各对称成对重叠项的一半。"
+  },
+  "ChemPaperLib.ComputationalChemistry.PopulationAnalysis.population_orthonormal_basis": {
+    "en": "In an orthonormal atomic basis where the overlap matrix is the identity, an atom's Mulliken population reduces to the sum of the diagonal density-matrix entries on its basis functions.",
+    "zh": "在重叠矩阵为单位阵的标准正交原子基下，每个原子的 Mulliken 布居简化为其所属基函数上密度矩阵对角元之和。"
+  },
+  "ChemPaperLib.ComputationalChemistry.PopulationAnalysis.orbital_density_trace": {
+    "en": "For k molecular orbitals whose coefficient matrix C satisfies C^T S C = I, the trace of the single-determinant density-overlap product C C^T S equals k.",
+    "zh": "对于满足 C^T S C = I 的 k 条分子轨道，单行列式密度与重叠矩阵之积 C C^T S 的迹等于 k。"
+  },
+  "ChemPaperLib.ComputationalChemistry.PopulationAnalysis.closed_shell_density_trace": {
+    "en": "For k doubly occupied closed-shell orbitals satisfying C^T S C = I, the trace of the closed-shell density-overlap product 2 C C^T S equals 2k.",
+    "zh": "对于满足 C^T S C = I 的 k 条双占据闭壳层轨道，闭壳层密度与重叠矩阵之积 2 C C^T S 的迹等于 2k。"
+  },
+  "ChemPaperLib.ComputationalChemistry.PopulationAnalysis.transformed_density_overlap": {
+    "en": "Under any invertible basis transformation U, the transformed density-overlap product transforms by similarity to U^-1 (P S) U.",
+    "zh": "在任意可逆基变换 U 下，变换后的密度与重叠矩阵之积按相似变换变为 U^-1 (P S) U。"
+  },
+  "ChemPaperLib.ComputationalChemistry.PopulationAnalysis.atomProjector_commutes_of_block_diagonal": {
+    "en": "Any basis transformation matrix with zero entries between basis functions on different atoms commutes with every atomic projector.",
+    "zh": "任何在不同原子基函数之间元素为零的块对角基变换矩阵，都与每个原子投影算符可交换。"
+  },
+  "ChemPaperLib.ComputationalChemistry.PopulationAnalysis.population_invariant_within_atom": {
+    "en": "An invertible block-diagonal basis transformation that mixes basis functions only within each atom leaves every Mulliken atomic population unchanged.",
+    "zh": "仅在各原子内部混合基函数的可逆块对角基变换，保持所有原子的 Mulliken 布居不变。"
+  },
+  "ChemPaperLib.ComputationalChemistry.PopulationAnalysis.charge_invariant_within_atom": {
+    "en": "An invertible block-diagonal basis transformation that mixes basis functions only within each atom leaves every Mulliken atomic partial charge unchanged.",
+    "zh": "仅在各原子内部混合基函数的可逆块对角基变换，保持所有原子的 Mulliken 部分电荷不变。"
+  },
+  "ChemPaperLib.ComputationalChemistry.PopulationAnalysis.mixingRotation_orthogonal": {
+    "en": "The constructed cross-atom mixing rotation is a proper orthogonal matrix of determinant 1 with a nonzero off-diagonal entry coupling distinct atoms.",
+    "zh": "所构造的跨原子混合旋转是一个行列式为 1 的正交矩阵，且具有耦合不同原子的非零非对角元。"
+  },
+  "ChemPaperLib.ComputationalChemistry.PopulationAnalysis.mixingRotation_strictly_changes_charge": {
+    "en": "Applying the cross-atom orthogonal mixing rotation to a localized-orbital density in an orthonormal basis strictly increases the Mulliken charge on atom 0, demonstrating that Mulliken charges depend on interatomic basis choice.",
+    "zh": "将跨原子正交混合旋转作用于标准正交基中的局域轨道密度，会严格增大 0 号原子的 Mulliken 电荷，表明 Mulliken 电荷依赖于跨原子基组选取。"
+  },
+  "ChemPaperLib.ComputationalChemistry.GeometryOptimization.curvature_nonnegative_on_minimum": {
+    "en": "At a stationary point that is a local minimum of the potential energy restricted to a linear subspace, the Hessian quadratic form is nonnegative along every direction in that subspace.",
+    "zh": "在势能限制于某线性子空间上的局部极小驻点处，Hessian 二次型沿该子空间中的任意方向都非负。"
+  },
+  "ChemPaperLib.ComputationalChemistry.GeometryOptimization.minimum_iff_positive_definite_hessian": {
+    "en": "At a nondegenerate stationary geometry in any finite-dimensional coordinate space, being a local minimum is equivalent to having a strictly positive-definite Hessian.",
+    "zh": "在任意有限维坐标空间的非退化驻点几何处，成为局部极小点等价于 Hessian 严格正定。"
+  },
+  "ChemPaperLib.ComputationalChemistry.GeometryOptimization.minimum_iff_positive_eigenvalues": {
+    "en": "In Hessian eigen-coordinates at a nondegenerate stationary geometry, being a local minimum is equivalent to every Hessian eigenvalue being strictly positive.",
+    "zh": "在非退化驻点几何的 Hessian 本征坐标下，成为局部极小点等价于所有 Hessian 本征值严格为正。"
+  },
+  "ChemPaperLib.ComputationalChemistry.GeometryOptimization.index_one_iff_unique_negative": {
+    "en": "In dimension at least two at a nondegenerate stationary geometry, having a unique negative Hessian eigenvalue is equivalent to failing the unrestricted local-minimum test while remaining a local minimum on some codimension-one hyperplane.",
+    "zh": "在维数至少为二的势能面非退化驻点处，恰有一个负 Hessian 本征值等价于该点不是无约束局部极小点但在某个余维一超平面上是局部极小点。"
+  },
+  "ChemPaperLib.ComputationalChemistry.GeometryOptimization.index_one_has_higher_and_lower": {
+    "en": "At a nondegenerate index-one saddle point in dimension at least two, every neighborhood contains geometries with both strictly lower and strictly higher energies.",
+    "zh": "在维数至少为二的非退化一阶鞍点处，其任意邻域内都同时存在能量严格更低和能量严格更高的几何构型。"
+  },
+  "ChemPaperLib.ComputationalChemistry.GeometryOptimization.quartic_degenerate_minimum": {
+    "en": "The one-dimensional quartic potential x^4 attains a strict global minimum at 0 even though both its first and second derivatives vanish there.",
+    "zh": "一维四次势能 x^4 在 0 处取得严格全局极小值，尽管其一阶导数与二阶导数在该点均为零。"
+  },
+  "ChemPaperLib.ComputationalChemistry.GeometryOptimization.bfgs_secant": {
+    "en": "Given a positive-definite Hessian approximation B and a step s with positive curvature pairing y(s) > 0, the BFGS-updated bilinear form satisfies the secant equation mapping s to the gradient difference y.",
+    "zh": "给定正定 Hessian 近似 B 及满足正曲率条件 y(s) > 0 的位移步 s，BFGS 更新后的双线性型满足将 s 映为梯度差 y 的割线方程。"
+  },
+  "ChemPaperLib.ComputationalChemistry.GeometryOptimization.bfgs_symmetric": {
+    "en": "Whenever the current Hessian approximation B is symmetric, its BFGS update remains symmetric.",
+    "zh": "只要当前的 Hessian 近似 B 对称，其 BFGS 更新结果仍保持对称。"
+  },
+  "ChemPaperLib.ComputationalChemistry.GeometryOptimization.bfgs_positive_definite": {
+    "en": "Whenever the current Hessian approximation B is symmetric and positive definite and the secant curvature condition y(s) > 0 holds, the BFGS-updated Hessian approximation remains positive definite.",
+    "zh": "只要当前的 Hessian 近似 B 对称正定且满足割线曲率条件 y(s) > 0，BFGS 更新后的 Hessian 近似仍保持正定。"
+  },
+  "ChemPaperLib.ComputationalChemistry.GeometryOptimization.wolfe_positive_curvature": {
+    "en": "Any line-search step obeying the Wolfe conditions guarantees a strictly positive secant curvature pairing (g1 - g0)(s) > 0 for the BFGS denominator.",
+    "zh": "任意满足 Wolfe 条件的线搜索步都能保证 BFGS 分母所需的割线曲率配对 (g1 - g0)(s) > 0 严格为正。"
+  },
+  "ChemPaperLib.ComputationalChemistry.GeometryOptimization.wolfe_gradient_tends_to_zero": {
+    "en": "For an optimization sequence with energy bounded below, Lipschitz gradients along steps, uniformly bounded descent angles, and Wolfe line-search conditions at every step, the gradient norms converge to zero.",
+    "zh": "若优化迭代序列的能量有下界、沿各步满足梯度 Lipschitz 条件、下降角一致有界且每步满足 Wolfe 条件，则梯度范数序列收敛到零。"
+  },
+  "ChemPaperLib.ComputationalChemistry.GeometryOptimization.cluster_point_stationary": {
+    "en": "If the gradient norms of an optimization sequence tend to zero and the energy is continuously differentiable at a cluster point, then that cluster point has zero gradient.",
+    "zh": "若优化序列的梯度范数趋于零且能量在某个聚点处一阶连续可微，则该聚点必为梯度为零的驻点。"
+  },
+  "ChemPaperLib.ComputationalChemistry.GeometryOptimization.full_newton_quadratic_bound": {
+    "en": "On a convex neighborhood of a stationary point where the Hessian is Lipschitz continuous and its inverse at x is bounded, a full Newton step satisfies a uniform quadratic error bound proportional to the squared distance to the stationary point.",
+    "zh": "在驻点的某凸邻域上，若 Hessian 满足 Lipschitz 连续且其在 x 处的逆算子有界，则全步牛顿迭代满足与到驻点距离平方成正比的一致二次误差界。"
+  },
+  "ChemPaperLib.ComputationalChemistry.GeometryOptimization.wolfe_secant_nonstationary_limit": {
+    "en": "Even on a smooth coercive 3D quadratic energy, a sequence of Wolfe steps driven by symmetric positive-definite Hessian approximations obeying the secant equation can converge to a nonstationary point.",
+    "zh": "即使在光滑强制的三维二次势能上，由满足割线方程的对称正定 Hessian 近似驱动的 Wolfe 步序列仍可能收敛到非驻点。"
+  },
+  "ChemPaperLib.ComputationalChemistry.GeometryOptimization.damped_newton_wolfe_not_quadratic": {
+    "en": "On the unit quadratic u^2 / 2, taking half-Newton steps from any positive starting point satisfies strong Wolfe conditions and preserves the exact Hessian under BFGS while converging only linearly with no quadratic error bound.",
+    "zh": "在单位二次势能 u^2 / 2 上，从任意正初值出发的半步牛顿迭代满足强 Wolfe 条件并在 BFGS 下保持精确 Hessian，但仅以线性速度收敛而不存在二次误差界。"
+  },
+  "ChemPaperLib.ComputationalChemistry.NormalModesThermochemistry.weightedRigid_injective": {
+    "en": "For a nonlinear molecule with positive atomic masses, the mass-weighted rigid-body translation and rotation map from six-dimensional infinitesimal motions into Cartesian space is injective.",
+    "zh": "对原子质量全为正的非线性分子，将六维无穷小刚体平动与转动映入质量加权笛卡尔空间的线性映射是单射。"
+  },
+  "ChemPaperLib.ComputationalChemistry.NormalModesThermochemistry.rigid_rank_six": {
+    "en": "For a nonlinear molecule with positive atomic masses, the subspace of mass-weighted infinitesimal rigid translations and rotations has dimension exactly 6.",
+    "zh": "对原子质量全为正的非线性分子，质量加权无穷小刚体平动与转动子空间的维数恰为 6。"
+  },
+  "ChemPaperLib.ComputationalChemistry.NormalModesThermochemistry.normal_mode_count": {
+    "en": "For a nonlinear molecule of N atoms with positive masses, the orthogonal internal vibrational subspace has dimension exactly 3N - 6.",
+    "zh": "对含 N 个正质量原子的非线性分子，与刚体运动正交的内部振动子空间维数恰为 3N - 6。"
+  },
+  "ChemPaperLib.ComputationalChemistry.NormalModesThermochemistry.weightedHessian_symmetric": {
+    "en": "Whenever the Cartesian force-constant matrix K is symmetric, the corresponding mass-weighted Hessian is also symmetric.",
+    "zh": "只要笛卡尔力常数矩阵 K 对称，相应的质量加权 Hessian 矩阵也保持对称。"
+  },
+  "ChemPaperLib.ComputationalChemistry.NormalModesThermochemistry.weightedHessian_rigid_zero": {
+    "en": "If the Cartesian force-constant matrix annihilates all infinitesimal rigid motions, then the mass-weighted Hessian annihilates every mass-weighted rigid translation and rotation.",
+    "zh": "若笛卡尔力常数矩阵零化所有无穷小刚体运动，则质量加权 Hessian 同样零化所有质量加权刚体平动与转动。"
+  },
+  "ChemPaperLib.ComputationalChemistry.NormalModesThermochemistry.normal_mode_basis": {
+    "en": "For a nonlinear molecule with positive atomic masses and a symmetric rigid-motion-invariant force-constant matrix, the internal space admits an orthonormal basis of 3N - 6 normal-mode eigenvectors of the mass-weighted Hessian.",
+    "zh": "对原子质量全为正且力常数矩阵对称并满足刚体不变性的非线性分子，其内部空间存在一组由 3N - 6 个质量加权 Hessian 本征矢组成的标准正交简正模基。"
+  },
+  "ChemPaperLib.ComputationalChemistry.NormalModesThermochemistry.oscillator_diagonal": {
+    "en": "In the harmonic-oscillator number basis, the oscillator Hamiltonian acts diagonally with energy eigenvalue w * (n + 1/2) on quantum level n.",
+    "zh": "在谐振子数态基下，谐振子哈密顿算符呈对角作用，在第 n 量子能级上的能量本征值为 w * (n + 1/2)。"
+  },
+  "ChemPaperLib.ComputationalChemistry.NormalModesThermochemistry.zero_point_isLeast": {
+    "en": "For a collection of harmonic modes with nonnegative frequencies, the minimum vibrational energy over all quantum-number assignments is the zero-point energy equal to half the sum of the frequencies.",
+    "zh": "对一组频率非负的谐振模，所有量子数组合下的最小振动能即为等于频率之和一半的零点能。"
+  },
+  "ChemPaperLib.ComputationalChemistry.NormalModesThermochemistry.oscillator_summable_iff": {
+    "en": "The Boltzmann partition sum of a single quantum harmonic oscillator converges if and only if the product of inverse temperature and frequency is strictly positive.",
+    "zh": "单个量子谐振子的 Boltzmann 配分函数级数收敛，当且仅当逆温度与频率之积严格为正。"
+  },
+  "ChemPaperLib.ComputationalChemistry.NormalModesThermochemistry.oscillator_hasSum": {
+    "en": "Whenever the product of inverse temperature b and frequency w is strictly positive, the quantum harmonic oscillator partition sum equals exp(-bw/2) / (1 - exp(-bw)).",
+    "zh": "只要逆温度 b 与频率 w 之积严格为正，量子谐振子的配分函数级数之和等于 exp(-bw/2) / (1 - exp(-bw))。"
+  },
+  "ChemPaperLib.ComputationalChemistry.NormalModesThermochemistry.vibrational_hasSum": {
+    "en": "At positive inverse temperature with all mode frequencies strictly positive, the multi-mode harmonic vibrational partition sum converges to the product of the individual mode partition functions.",
+    "zh": "在正逆温度且各振动模频率均严格为正时，多模谐振振动配分函数收敛于各单模配分函数的乘积。"
+  },
+  "ChemPaperLib.ComputationalChemistry.NormalModesThermochemistry.molecular_partition": {
+    "en": "When translational and rotational Boltzmann sums converge and all vibrational frequencies are positive at positive inverse temperature, the total molecular partition sum factors into the product of translational, rotational, vibrational, and electronic partition functions.",
+    "zh": "在正逆温度下，当平动与转动 Boltzmann 级数收敛且所有振动频率为正时，分子总配分函数分解为平动、转动、振动与电子配分函数的乘积。"
+  },
+  "ChemPaperLib.ComputationalChemistry.NormalModesThermochemistry.helmholtz_additive": {
+    "en": "Under positive temperature, convergent translational and rotational sums, and positive vibrational frequencies, the total molecular Helmholtz free energy equals the sum of the translational, rotational, vibrational, and electronic sector free energies.",
+    "zh": "在正温度、平动与转动级数收敛且振动频率全为正的条件下，分子总 Helmholtz 自由能等于平动、转动、振动与电子四个分项自由能之和。"
+  },
+  "ChemPaperLib.ComputationalChemistry.NormalModesThermochemistry.thermalCorrections_additive": {
+    "en": "When translational and rotational Boltzmann weights remain summable in a neighborhood of the inverse temperature and all vibrational frequencies are positive, the molecular thermal corrections equal the sum of the four sector thermal corrections.",
+    "zh": "当平动与转动 Boltzmann 权重在逆温度的某邻域内一致可和且所有振动频率为正时，分子总热化学修正等于四个分项热修正之和。"
+  },
+  "ChemPaperLib.ComputationalChemistry.NormalModesThermochemistry.quartic_minimum_flat_mode": {
+    "en": "The quartic potential x^4 has a strict minimum at 0 with zero second derivative, producing a flat zero-frequency harmonic mode whose Boltzmann partition sum diverges at every inverse temperature.",
+    "zh": "四次势能 x^4 在 0 处具有二阶导数为零的严格极小值，其对应的零频率平坦谐振模在任意逆温度下的 Boltzmann 配分级数都发散。"
+  },
+  "ChemPaperLib.ComputationalChemistry.MetropolisMonteCarlo.acceptance_energy": {
+    "en": "The Metropolis acceptance probability for a proposed move from state i to state j at temperature T equals the minimum of 1 and exp(-(E(j) - E(i)) / T).",
+    "zh": "在温度 T 下，Metropolis 算法从状态 i 提议跃迁到状态 j 的接受概率等于 1 与 exp(-(E(j) - E(i)) / T) 中的较小者。"
+  },
+  "ChemPaperLib.ComputationalChemistry.MetropolisMonteCarlo.acceptance_downhill": {
+    "en": "At any positive temperature T, every proposed move to a state with equal or lower energy is accepted with probability 1.",
+    "zh": "在任意正温度 T 下，凡是提议跃迁到能量不高于当前状态的移动都以概率 1 被接受。"
+  },
+  "ChemPaperLib.ComputationalChemistry.MetropolisMonteCarlo.boltzmann_probability": {
+    "en": "On any nonempty finite configuration space, the Boltzmann distribution at temperature T assigns strictly positive probability to every state and sums to 1.",
+    "zh": "在任意非空有限构型空间上，温度 T 下的 Boltzmann 分布对每个状态赋予严格正概率，且总和为 1。"
+  },
+  "ChemPaperLib.ComputationalChemistry.MetropolisMonteCarlo.transition_stochastic": {
+    "en": "For any row-stochastic proposal matrix Q, the induced Metropolis transition matrix is also row-stochastic.",
+    "zh": "对任意行随机提议矩阵 Q，由其诱导的 Metropolis 转移矩阵同样是行随机矩阵。"
+  },
+  "ChemPaperLib.ComputationalChemistry.MetropolisMonteCarlo.detailed_balance": {
+    "en": "Whenever the proposal matrix Q is symmetric, the Metropolis transition kernel satisfies detailed balance with respect to the Boltzmann distribution.",
+    "zh": "只要提议矩阵 Q 对称，Metropolis 转移核就对 Boltzmann 分布满足细致平衡条件。"
+  },
+  "ChemPaperLib.ComputationalChemistry.MetropolisMonteCarlo.boltzmann_stationary": {
+    "en": "For any symmetric row-stochastic proposal matrix Q, the Boltzmann distribution is a stationary distribution of the Metropolis Markov chain.",
+    "zh": "对任意对称的行随机提议矩阵 Q，Boltzmann 分布都是该 Metropolis 马尔可夫链的平稳分布。"
+  },
+  "ChemPaperLib.ComputationalChemistry.MetropolisMonteCarlo.unique_stationary": {
+    "en": "On a nonempty finite state space with a symmetric row-stochastic proposal matrix whose Metropolis chain is irreducible, the Boltzmann distribution is the unique unit-sum stationary distribution.",
+    "zh": "在非空有限状态空间上，若对称行随机提议矩阵诱导的 Metropolis 链不可约，则 Boltzmann 分布是唯一和为 1 的平稳分布。"
+  },
+  "ChemPaperLib.ComputationalChemistry.MetropolisMonteCarlo.converge_to_boltzmann": {
+    "en": "If a symmetric Metropolis chain on a nonempty finite state space is primitive (some common power has strictly positive entries), then its n-step distribution converges to the Boltzmann distribution from any unit-sum initial distribution.",
+    "zh": "若非空有限状态空间上的对称 Metropolis 链是本原的（存在某次幂所有元素严格为正），则从任意和为 1 的初始分布出发，其 n 步分布都收敛于 Boltzmann 分布。"
+  },
+  "ChemPaperLib.ComputationalChemistry.MetropolisMonteCarlo.independent_mean_variance": {
+    "en": "For n pairwise independent square-integrable observables with common variance v, the variance of their sample mean equals v / n.",
+    "zh": "对 n 个两两独立、平方可积且具有相同方差 v 的观测量，其样本均值的方差等于 v / n。"
+  },
+  "ChemPaperLib.ComputationalChemistry.MetropolisMonteCarlo.independent_standard_error": {
+    "en": "For n pairwise independent square-integrable observables with identical variance, the standard error of their sample mean equals the single-sample standard deviation divided by the square root of n.",
+    "zh": "对 n 个两两独立、平方可积且方差相同的观测量，其样本均值的标准误等于单样本标准差除以根号 n。"
+  },
+  "ChemPaperLib.ComputationalChemistry.MetropolisMonteCarlo.correlated_mean_variance": {
+    "en": "For a stationary correlated sequence of n square-integrable samples with lag covariances c, n times the sample-mean variance equals c(0) plus twice the Cesaro average of the positive-lag covariance partial sums.",
+    "zh": "对具有滞后协方差序列 c 的 n 个平稳相关平方可积样本，样本均值方差的 n 倍等于 c(0) 加上正滞后协方差部分和之 Cesaro 平均的两倍。"
+  },
+  "ChemPaperLib.ComputationalChemistry.MetropolisMonteCarlo.asymptotic_mean_variance": {
+    "en": "If the series of positive-lag covariances converges to s, then n times the sample-mean variance converges to the long-run variance c(0) + 2s.",
+    "zh": "若正滞后协方差级数收敛于 s，则样本均值方差的 n 倍渐近收敛于长期方差 c(0) + 2s。"
+  },
+  "ChemPaperLib.ComputationalChemistry.MetropolisMonteCarlo.effective_sample_fraction": {
+    "en": "Under positive marginal and long-run variances with positive-lag covariance sum s, the effective sample fraction converges to the reciprocal integrated autocorrelation time 1 / (1 + 2s / c(0)).",
+    "zh": "在边际方差与长期方差均为正且正滞后协方差之和为 s 时，有效样本比例渐近收敛于积分自相关时间的倒数 1 / (1 + 2s / c(0))。"
+  },
+  "ChemPaperLib.ComputationalChemistry.MetropolisMonteCarlo.effective_fraction_lt_one_iff": {
+    "en": "With positive marginal variance v and positive long-run variance v + 2s, the asymptotic effective sample fraction is strictly less than 1 if and only if the summed positive-lag covariance s is strictly positive.",
+    "zh": "当边际方差 v 与长期方差 v + 2s 均为正时，渐近有效样本比例严格小于 1 当且仅当正滞后协方差总和 s 严格为正。"
+  },
+  "ChemPaperLib.ComputationalChemistry.MetropolisMonteCarlo.anticorrelated_two_state": {
+    "en": "There exists a strictly positive symmetric two-state Metropolis chain whose sign observable has alternating geometric lag covariances (-1/2)^n and achieves an asymptotic effective sample fraction of 3 draws per step.",
+    "zh": "存在一个转移概率严格为正的对称两态 Metropolis 链，其符号观测量的滞后协方差按 (-1/2)^n 交错衰减，从而使渐近有效样本比例达到每步 3 个等效样本。"
+  },
+  "ChemPaperLib.ComputationalChemistry.KernelMachineLearningPotentials.expansion_evaluation": {
+    "en": "Evaluating a finite kernel expansion with coefficients a at a query point z yields the weighted sum of kernel values between z and the training points.",
+    "zh": "将系数为 a 的有限核展开式在查询点 z 处求值，等于 z 与各训练点之间核函数值的加权和。"
+  },
+  "ChemPaperLib.ComputationalChemistry.KernelMachineLearningPotentials.ridgeMatrix_posDef": {
+    "en": "For any strictly positive ridge regularization parameter r, the regularized kernel matrix K + rI is positive definite.",
+    "zh": "对任意严格为正的岭回归正则化参数 r，正则化核矩阵 K + rI 都是正定矩阵。"
+  },
+  "ChemPaperLib.ComputationalChemistry.KernelMachineLearningPotentials.ridge_coefficients_unique": {
+    "en": "For any training labels y and strictly positive ridge penalty r, the kernel ridge linear system has a unique solution vector of expansion coefficients.",
+    "zh": "对任意训练标签 y 及严格正正则化参数 r，核岭回归线性方程组都存在唯一的展开系数解向量。"
+  },
+  "ChemPaperLib.ComputationalChemistry.KernelMachineLearningPotentials.ridge_excess": {
+    "en": "Perturbing the kernel ridge normal-equation solution by any RKHS function v increases the ridge loss by exactly the sum of squared perturbations on the training points plus r times the squared RKHS norm of v.",
+    "zh": "将核岭回归正规方程的解加上任意 RKHS 函数 v 后，岭损失的增量精确等于 v 在训练点上的平方和加上 r 倍的 v 的 RKHS 范数平方。"
+  },
+  "ChemPaperLib.ComputationalChemistry.KernelMachineLearningPotentials.ridge_representer": {
+    "en": "With strictly positive regularization r, an RKHS function globally minimizes the kernel ridge loss if and only if it equals the finite kernel expansion determined by applying the inverse ridge matrix to the training labels y.",
+    "zh": "当正则化参数 r 严格为正时，一个 RKHS 函数全局最小化核岭回归损失，当且仅当它等于由逆岭矩阵作用于训练标签 y 所给出的有限核展开。"
+  },
+  "ChemPaperLib.ComputationalChemistry.KernelMachineLearningPotentials.ridge_prediction_weights": {
+    "en": "The kernel ridge prediction at a query point z equals the inner product of the training labels y with linear weights obtained by applying the inverse ridge matrix to the query kernel vector.",
+    "zh": "核岭回归在查询点 z 处的预测值，等于逆岭矩阵作用于查询核向量所得线性权重与训练标签 y 的内积。"
+  },
+  "ChemPaperLib.ComputationalChemistry.KernelMachineLearningPotentials.atomicEnergy_invariant": {
+    "en": "Any configuration change that preserves atomic species and atomic environment descriptors up to a permutation leaves the total atom-centered energy invariant for every shared species readout.",
+    "zh": "任何在置换意义下保持原子种类与局部环境描述符不变的构型变换，对任意共享的按元素读出函数都保持总原子中心能量不变。"
+  },
+  "ChemPaperLib.ComputationalChemistry.KernelMachineLearningPotentials.pairSq_rigid": {
+    "en": "Applying any 3D orthogonal transformation and translation to an atomic configuration leaves all squared interatomic distances unchanged.",
+    "zh": "对原子构型施加任意三维正交变换与平移，所有原子对之间的距离平方均保持不变。"
+  },
+  "ChemPaperLib.ComputationalChemistry.KernelMachineLearningPotentials.localEnergy_relabel": {
+    "en": "Permuting atoms while preserving chemical species leaves the local distance-based atom-centered potential energy unchanged.",
+    "zh": "在保持化学元素种类不变的前提下对原子重新编号，基于局部距离通道的原子中心势能保持不变。"
+  },
+  "ChemPaperLib.ComputationalChemistry.KernelMachineLearningPotentials.localEnergy_rigid": {
+    "en": "Applying any 3D orthogonal rotation or reflection and translation leaves the local distance-based atom-centered potential energy unchanged.",
+    "zh": "施加任意三维正交旋转、反射和平移变换，基于局部距离通道的原子中心势能均保持不变。"
+  },
+  "ChemPaperLib.ComputationalChemistry.KernelMachineLearningPotentials.residual_uncorrelated": {
+    "en": "When the linear predictor weights solve the observation-covariance system against the query covariance, the prediction residual has zero covariance with every observed variable.",
+    "zh": "当线性预测权重满足观测协方差矩阵与查询协方差向量的线性方程时，预测残差与每个观测变量的协方差均为零。"
+  },
+  "ChemPaperLib.ComputationalChemistry.KernelMachineLearningPotentials.linear_prediction_variance": {
+    "en": "With a positive-definite observation covariance matrix A and query covariance vector k, the error variance of the optimal linear predictor equals the target variance minus the quadratic form k^T A^-1 k.",
+    "zh": "当观测协方差矩阵 A 正定且查询协方差向量为 k 时，最优线性预测器的误差方差等于目标方差减去二次型 k^T A^-1 k。"
+  },
+  "ChemPaperLib.ComputationalChemistry.KernelMachineLearningPotentials.kernel_best_linear_unbiased": {
+    "en": "For centered square-integrable observations and target with positive-definite observation covariance, the covariance-solve linear predictor is unbiased and strictly minimizes error variance among all linear predictors.",
+    "zh": "对观测协方差矩阵正定的中心化平方可积观测与目标变量，由协方差方程求得的线性预测器是无偏的，并在所有线性预测器中严格最小化预测误差方差。"
+  },
+  "ChemPaperLib.ComputationalChemistry.KernelMachineLearningPotentials.gaussian_posterior": {
+    "en": "Under a centered jointly Gaussian prior with positive-definite observation covariance, the conditional expectation of the target given the observations almost surely equals the linear kernel predictor, and its conditional variance almost surely equals the Schur complement.",
+    "zh": "在观测协方差正定的中心化联合高斯先验下，给定观测时目标的条件期望几乎必然等于线性核预测器，其条件方差几乎必然等于 Schur 补。"
+  },
+  "ChemPaperLib.ComputationalChemistry.KernelMachineLearningPotentials.covariance_only_counterexample": {
+    "en": "There exists a centered three-point distribution where the target is deterministically fixed by the observation (zero conditional variance) yet uncorrelated with it, leaving the best linear predictor with error variance 2.",
+    "zh": "存在一个中心化的三点分布，其中目标完全由观测决定（条件方差为零）却与观测不相关，导致最优线性预测器仍有等于 2 的误差方差。"
+  },
+  "ChemPaperLib.ComputationalChemistry.ImplicitSolvationContinuum.radialField_flux_iff": {
+    "en": "For positive permittivity and radius, Gauss's spherical flux law 4 pi r^2 perm E = q holds if and only if E equals the radial Coulomb electric field of charge q.",
+    "zh": "在介电常数与半径均为正时，球面高斯通量定律 4 pi r^2 perm E = q 成立当且仅当 E 等于电荷 q 的径向库仑电场。"
+  },
+  "ChemPaperLib.ComputationalChemistry.ImplicitSolvationContinuum.radialPotential_eq_coulomb": {
+    "en": "Outside a sphere of positive radius a, integrating the radial electric field from a to infinity recovers the Coulomb surface potential q / (4 pi perm a).",
+    "zh": "在正半径 a 的球体外部，将径向电场从 a 积分到无穷远即可还原球面库仑电势 q / (4 pi perm a)。"
+  },
+  "ChemPaperLib.ComputationalChemistry.ImplicitSolvationContinuum.spherical_reaction_potential": {
+    "en": "The reaction potential at the surface of a charged sphere of positive radius a in a continuum dielectric equals -(1 - 1/dielectric) * q / (4 pi perm a).",
+    "zh": "正半径 a 的带电球体置于连续介质电介质中时，其球面处的反应电势等于 -(1 - 1/dielectric) * q / (4 pi perm a)。"
+  },
+  "ChemPaperLib.ComputationalChemistry.ImplicitSolvationContinuum.born_charging_work": {
+    "en": "Reversibly charging a sphere of positive radius a to charge q in a continuum dielectric yields the Born solvation free energy -(q^2 / (8 pi perm a)) * (1 - 1/dielectric).",
+    "zh": "在连续介质电介质中将正半径 a 的球体可逆充电至电荷 q，所得 Born 溶剂化自由能为 -(q^2 / (8 pi perm a)) * (1 - 1/dielectric)。"
+  },
+  "ChemPaperLib.ComputationalChemistry.ImplicitSolvationContinuum.effectiveDistance_self": {
+    "en": "At zero separation, Still's generalized Born effective distance for two equal positive Born radii a reduces to a.",
+    "zh": "在间距为零时，两个相等正 Born 半径 a 对应的 Still 广义 Born 有效距离退化为 a。"
+  },
+  "ChemPaperLib.ComputationalChemistry.ImplicitSolvationContinuum.gb_charging_work_pair_sum": {
+    "en": "Reversible charging under the generalized Born kernel yields the pair-sum solvation energy -(1 - 1/dielectric) / (8 pi perm) times the double sum of q_i q_j divided by the Still effective distance.",
+    "zh": "在广义 Born 核下进行可逆充电，所得溶剂化能等于 -(1 - 1/dielectric) / (8 pi perm) 乘以 q_i q_j 除以 Still 有效距离的双重求和。"
+  },
+  "ChemPaperLib.ComputationalChemistry.ImplicitSolvationContinuum.gb_single_sphere_exact": {
+    "en": "For a single charged sphere of positive radius a, the generalized Born charging work exactly reproduces the Born spherical solvation energy.",
+    "zh": "对单个正半径 a 的带电球体，广义 Born 模型的充电功精确还原 Born 球体溶剂化能。"
+  },
+  "ChemPaperLib.ComputationalChemistry.ImplicitSolvationContinuum.shell_average_coulomb": {
+    "en": "The spherical-shell average of the 1/r Coulomb kernel over a sphere of radius a centered at distance d > a from the source equals 1/d.",
+    "zh": "在距点源距离 d > a、半径为 a 的球壳上，1/r 库仑核的球壳平均值精确等于 1/d。"
+  },
+  "ChemPaperLib.ComputationalChemistry.ImplicitSolvationContinuum.disjoint_shell_charging_work": {
+    "en": "In a uniform dielectric, the exact electrostatic charging work of two disjoint equal-radius shells separated by d > 2a equals (1 / (4 pi perm)) times the self-energies (q1^2 + q2^2) / (2a) plus the inter-shell Coulomb term q1 q2 / d.",
+    "zh": "在均匀电介质中，间距 d > 2a 的两个不相交等半径带电球壳的精确静电充电功等于 (1 / (4 pi perm)) 乘以自能 (q1^2 + q2^2) / (2a) 与球壳间库仑项 q1 q2 / d 之和。"
+  },
+  "ChemPaperLib.ComputationalChemistry.ImplicitSolvationContinuum.gb_disjoint_shell_exact_iff": {
+    "en": "For two disjoint equal-radius charged shells transferred from vacuum into a uniform dielectric e > 1, the Still generalized Born transfer work matches the exact shell transfer work if and only if at least one shell carries zero charge.",
+    "zh": "对从真空转移到均匀电介质 e > 1 中的两个不相交等半径带电球壳，Still 广义 Born 转移功与精确球壳转移功一致，当且仅当至少有一个球壳电荷为零。"
+  },
+  "ChemPaperLib.ComputationalChemistry.ImplicitSolvationContinuum.gb_disjoint_shell_transfer_error": {
+    "en": "For two disjoint equal-radius shells transferred into a dielectric e > 1, the Still generalized Born transfer error has an explicit formula that is positive for like charges, negative for opposite charges, and tends to zero as the separation grows without bound.",
+    "zh": "对转移到电介质 e > 1 中的两个不相交等半径球壳，Still 广义 Born 转移误差具有显式表达式，同号电荷时为正、异号电荷时为负，且随间距趋于无穷而趋于零。"
+  },
+  "ChemPaperLib.ComputationalChemistry.ImplicitSolvationContinuum.ionicCharge_zero": {
+    "en": "At zero electrostatic potential, the Boltzmann electrolyte ionic charge density equals the bulk sum of species number densities times their ionic charges.",
+    "zh": "在零静电势处，Boltzmann 电解质离子电荷密度等于各离子数密度与其电荷乘积的体相总和。"
+  },
+  "ChemPaperLib.ComputationalChemistry.ImplicitSolvationContinuum.ionicCharge_hasDerivAt_zero": {
+    "en": "The derivative of the Boltzmann electrolyte ionic charge density with respect to electrostatic potential at zero equals -2 beta times the ionic strength.",
+    "zh": "Boltzmann 电解质离子电荷密度在零电势处对静电势的导数等于 -2 beta 乘以离子强度。"
+  },
+  "ChemPaperLib.ComputationalChemistry.ImplicitSolvationContinuum.poissonBoltzmann_linearization": {
+    "en": "For an electroneutral electrolyte and any twice continuously differentiable potential scaled by t, the nonlinear Poisson-Boltzmann operator agrees to first order in t with the linearized Debye-Huckel screened Poisson operator.",
+    "zh": "对电中性电解质及任意按因子 t 缩放的二阶连续可微电势，非线性 Poisson-Boltzmann 算子在 t 的一阶展开下与线性化 Debye-Huckel 屏蔽泊松算子一致。"
+  },
+  "ChemPaperLib.ComputationalChemistry.ImplicitSolvationContinuum.debye_length_iff": {
+    "en": "At positive inverse temperature, permittivity, and ionic strength, the unique positive Debye screening length solving kappa^2 L^2 = 1 is sqrt(perm / (2 beta I)).",
+    "zh": "在逆温度、介电常数与离子强度均为正时，满足 kappa^2 L^2 = 1 的唯一正 Debye 屏蔽长度等于 sqrt(perm / (2 beta I))。"
+  },
+  "ChemPaperLib.ComputationalChemistry.GraphCanonicalization.canonicalString_invariant": {
+    "en": "Isomorphic labeled molecular graphs always produce the same canonical string.",
+    "zh": "同构的带标分子图总是生成相同的规范字符串。"
+  },
+  "ChemPaperLib.ComputationalChemistry.GraphCanonicalization.canonicalString_eq_iff": {
+    "en": "Two labeled molecular graphs have identical canonical strings if and only if they are isomorphic.",
+    "zh": "两个带标分子图具有相同的规范字符串，当且仅当它们同构。"
+  },
+  "ChemPaperLib.ComputationalChemistry.GraphCanonicalization.isomorphism_decision_correct": {
+    "en": "The Boolean molecular-graph isomorphism decision procedure returns true if and only if the two labeled molecules are isomorphic.",
+    "zh": "布尔型分子图同构判定程序返回 true，当且仅当两个带标分子图同构。"
+  },
+  "ChemPaperLib.ComputationalChemistry.GraphCanonicalization.denseColours_correct": {
+    "en": "After k steps of color refinement, entry (i, j) of the dense color matrix is true if and only if atoms i and j remain in the same color class.",
+    "zh": "经过 k 步颜色精化后，稠密颜色矩阵的 (i, j) 项为 true 当且仅当原子 i 与 j 仍处于同一颜色类。"
+  },
+  "ChemPaperLib.ComputationalChemistry.GraphCanonicalization.colours_refine": {
+    "en": "Each step of color refinement produces a relation contained in the previous step, so color classes only split and never merge.",
+    "zh": "每一步颜色精化所得的关系都包含于上一步之中，因此颜色类只会细分而不会合并。"
+  },
+  "ChemPaperLib.ComputationalChemistry.GraphCanonicalization.colours_equivalence": {
+    "en": "At every iteration k, sharing a color under color refinement is an equivalence relation on the atoms of the molecular graph.",
+    "zh": "在任意迭代步 k 下，颜色精化所定义的同色关系都是分子图原子集上的等价关系。"
+  },
+  "ChemPaperLib.ComputationalChemistry.GraphCanonicalization.colours_stabilize": {
+    "en": "On a molecular graph with V atoms, color refinement stabilizes by step |V|^2 and remains unchanged for all subsequent iterations.",
+    "zh": "在含 V 个原子的分子图上，颜色精化至多在第 |V|^2 步趋于稳定，此后所有迭代步均不再变化。"
+  },
+  "ChemPaperLib.ComputationalChemistry.GraphCanonicalization.refinement_polynomial_work": {
+    "en": "Running color refinement to stabilization on an N-atom molecular graph requires an explicit polynomial operation count in N.",
+    "zh": "在含 N 个原子的分子图上运行颜色精化直至稳定，其操作次数由关于 N 的显式多项式给出。"
+  },
+  "ChemPaperLib.ComputationalChemistry.GraphCanonicalization.automorphism_same_colour": {
+    "en": "Every graph automorphism of a labeled molecule maps each atom to an atom in the same color class at every refinement depth k.",
+    "zh": "带标分子图的任意自同构在每一精化深度 k 下都将每个原子映射到同一颜色类中的原子。"
+  },
+  "ChemPaperLib.ComputationalChemistry.GraphCanonicalization.histogram_invariant": {
+    "en": "Isomorphic labeled molecular graphs have matching color-class histograms at every refinement depth k.",
+    "zh": "同构的带标分子图在任意精化深度 k 下都具有一致的颜色类直方图。"
+  },
+  "ChemPaperLib.ComputationalChemistry.GraphCanonicalization.histogram_mismatch_not_isomorphic": {
+    "en": "If two labeled molecular graphs disagree in their color-class histogram at any refinement depth k, then they are not isomorphic.",
+    "zh": "若两个带标分子图在某个精化深度 k 处的颜色类直方图不一致，则它们必然不同构。"
+  },
+  "ChemPaperLib.ComputationalChemistry.GraphCanonicalization.tree_histogram_iff": {
+    "en": "For two labeled molecular graphs whose skeletons are trees, agreement of their stable color histograms on the disjoint union is both necessary and sufficient for isomorphism.",
+    "zh": "对骨架为树的两个带标分子图，其不相交并上的稳定颜色直方图一致是两图同构的充要条件。"
+  },
+  "ChemPaperLib.ComputationalChemistry.GraphCanonicalization.regular_colours_uniform": {
+    "en": "In any uniformly atom- and bond-labeled molecular graph where every atom has the same degree, color refinement leaves all atoms in a single color class at every depth k.",
+    "zh": "在原子标签与键标签均一致且所有原子度数相同的正则分子图中，颜色精化在任意深度 k 下都不会产生分裂，所有原子保持同色。"
+  },
+  "ChemPaperLib.ComputationalChemistry.GraphCanonicalization.stable_colour_strictly_coarser_than_orbits": {
+    "en": "There exists a connected 8-atom molecular graph containing two atoms in the same stable color class even though no graph automorphism maps one to the other.",
+    "zh": "存在一个连通的 8 原子分子图，其中有两个原子属于同一稳定颜色类，但不存在任何自同构将其中一个映到另一个。"
+  },
+  "ChemPaperLib.ComputationalChemistry.GraphCanonicalization.regular_graphs_indistinguishable": {
+    "en": "There exist two non-isomorphic connected 8-atom regular molecular graphs whose joint color histograms agree at every refinement depth k.",
+    "zh": "存在两个不同构的连通 8 原子正则分子图，它们的联合颜色直方图在任意精化深度 k 下都完全一致。"
+  }
+}

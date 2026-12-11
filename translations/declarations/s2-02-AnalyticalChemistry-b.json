@@ -1,0 +1,542 @@
+{
+  "ChemPaperLib.AnalyticalChemistry.IonSelectiveElectrodeSelectivity.nernstPotentialDifference": {
+    "en": "Between two positive equilibrium activities x and y, the reference intercept cancels and the membrane potential difference equals the Nernst factor R*T/(z*F) times ln(x/y).",
+    "zh": "在两个正的平衡活度 x 与 y 之间，参比截距相互抵消，膜电位差等于能斯特因子 R*T/(z*F) 乘以 ln(x/y)。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.IonSelectiveElectrodeSelectivity.nikolskyEisenman": {
+    "en": "Substituting the Nikolsky-Eisenman effective activity into the Nernst membrane balance gives the electrode emf as E0 plus the Nernst factor times the natural logarithm of primary activity a plus the summed interferent contributions k_i * a_i^(z/z_i).",
+    "zh": "将 Nikolsky-Eisenman 有效活度代入能斯特膜电位平衡式，即得电极电动势为 E0 加上能斯特因子乘以主离子活度 a 与各干扰离子贡献 k_i * a_i^(z/z_i) 之和的自然对数。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.IonSelectiveElectrodeSelectivity.apparentActivity_eq": {
+    "en": "When a positive apparent activity and a positive effective activity produce the same electrode potential on the primary-only calibration curve, the two activities are equal.",
+    "zh": "当正的表观活度与正的有效活度在纯主离子校准曲线上给出相同电极电位时，这两个活度相等。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.IonSelectiveElectrodeSelectivity.selectivityCoefficient_equalPotential": {
+    "en": "When a pure primary solution of positive activity a and a pure interferent solution yield the same electrode potential, the selectivity coefficient equals a divided by the interferent activity raised to the charge ratio z / z_j.",
+    "zh": "当活度为正数 a 的纯主离子溶液与纯干扰离子溶液测得相同电极电位时，选择性系数等于 a 除以干扰离子活度的 z / z_j 次幂。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.IonSelectiveElectrodeSelectivity.relativeActivityError_le_iff": {
+    "en": "Under primary-only calibration with positive primary activity a and nonnegative interferent background B, the relative error in apparent activity stays within a given tolerance if and only if B does not exceed tolerance times a.",
+    "zh": "在主离子活度 a 为正且干扰背景 B 非负的纯主离子校准中，表观活度的相对误差不超过给定容限，当且仅当 B 不超过容限乘以 a。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.IonSelectiveElectrodeSelectivity.interferencePotentialError": {
+    "en": "For positive primary activity a and background B with a + B > 0, the signed potential bias induced by the background equals the Nernst factor times ln(1 + B/a).",
+    "zh": "对正主离子活度 a 与满足 a + B > 0 的干扰背景 B，背景引起的带符号电位偏差等于能斯特因子乘以 ln(1 + B/a)。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.IonSelectiveElectrodeSelectivity.potentialError_le_iff": {
+    "en": "For positive primary activity a and nonnegative background B, the magnitude of the interference potential error is at most t times the magnitude of the Nernst factor if and only if B is at most (exp(t) - 1) * a.",
+    "zh": "对正主离子活度 a 与非负干扰背景 B，干扰电位误差的绝对值不超过能斯特因子绝对值的 t 倍，当且仅当 B 不超过 (exp(t) - 1) * a。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.IonSelectiveElectrodeSelectivity.backgroundPlateau": {
+    "en": "For a strictly positive interfering background B, the electrode potential approaches the background plateau potential(B) as the primary activity tends to zero from above.",
+    "zh": "对严格为正的干扰背景 B，当主离子活度从正侧趋于零时，电极电位趋近于背景平台电位 potential(B)。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.IonSelectiveElectrodeSelectivity.highActivityAsymptote": {
+    "en": "For any nonnegative interfering background B, the difference between the mixed-solution potential and the primary-only potential vanishes as the primary activity grows without bound.",
+    "zh": "对任意非负干扰背景 B，当主离子活度趋于无穷大时，混合溶液电位与纯主离子电位之差趋于零。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.IonSelectiveElectrodeSelectivity.detectionLimit_iff": {
+    "en": "For positive primary activity a and strictly positive total interferent contribution, the extrapolated primary-only line intersects the background plateau if and only if a equals the summed interferent contribution.",
+    "zh": "对正主离子活度 a 与严格为正的总干扰贡献，外推纯主离子校准线与背景平台相交，当且仅当 a 等于所有干扰离子贡献之和。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.IonSelectiveElectrodeSelectivity.decadeSlope": {
+    "en": "Multiplying a positive primary activity by ten shifts the ideal electrode potential by the Nernst factor times ln(10).",
+    "zh": "将正的主离子活度增大为原来的十倍时，理想电极电位变化量等于能斯特因子乘以 ln(10)。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.IonSelectiveElectrodeSelectivity.roomTemperatureSlope": {
+    "en": "With exact SI constants at 298.15 K, the signed Nernstian decade slope in millivolts per decade lies within 0.005 / |z| of 59.16 / z.",
+    "zh": "在 298.15 K 与精确国际单位制常数下，以毫伏每十倍活度计的带符号能斯特斜率与 59.16 / z 之差的绝对值小于 0.005 / |z|。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.IonSelectiveElectrodeSelectivity.subNernstianSlope": {
+    "en": "A membrane whose voltage response scales the ideal potential change by a gain strictly between 0 and 1 has a decade slope scaled by that gain and strictly smaller in magnitude than the ideal Nernstian slope.",
+    "zh": "若离子选择性膜的电压响应仅传递理想电位变化的严格介于 0 与 1 之间的增益倍，则其十倍活度斜率按该增益缩放，且斜率绝对值严格小于理想能斯特斜率。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.IonSelectiveElectrodeSelectivity.mixedDecadeSlope": {
+    "en": "At positive primary activity a and nonnegative fixed background B, the local potential slope per base-ten decade of primary activity equals the ideal decade slope multiplied by a / (a + B).",
+    "zh": "在正主离子活度 a 与非负固定背景 B 处，电位对主离子常用对数活度的局部斜率等于理想十倍活度斜率乘以 a / (a + B)。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.IonSelectiveElectrodeSelectivity.firstOrderInterference": {
+    "en": "At positive primary activity a, the derivative of the interference potential shift with respect to the relative interferent load q at q = 0 equals the Nernst factor R*T/(z*F).",
+    "zh": "在正主离子活度 a 处，干扰电位偏差关于相对干扰负荷 q 在 q = 0 处的导数等于能斯特因子 R*T/(z*F)。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.SolventExtractionDistribution.aqueous_concentration": {
+    "en": "At two-phase extraction equilibrium under the solvent-extraction model assumptions, the equilibrium aqueous concentration equals the total solute loading divided by aq + K * org.",
+    "zh": "在溶剂萃取模型假设下的两相平衡状态中，平衡水相浓度等于总溶质投料量除以 aq + K * org。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.SolventExtractionDistribution.distribution_ratio_independent_of_loading": {
+    "en": "For any strictly positive solute loading at two-phase equilibrium, the observed organic-to-aqueous concentration ratio equals the constant partition coefficient K.",
+    "zh": "在两相平衡下，对任意严格为正的溶质投料量，观测到的有机相与水相浓度之比恒等于分配系数 K。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.SolventExtractionDistribution.single_extracted_fraction": {
+    "en": "For any positive solute loading at equilibrium, the fraction of total solute transferred into the organic phase equals the single-stage extracted fraction determined by K and the two phase volumes.",
+    "zh": "在平衡状态下，对任意正溶质投料量，进入有机相的溶质份额等于由分配系数 K 与两相体积决定的单级萃取率。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.SolventExtractionDistribution.single_remaining_fraction": {
+    "en": "For any positive solute loading at equilibrium, the fraction of total solute left in the aqueous phase equals the single-stage remaining fraction determined by K and the two phase volumes.",
+    "zh": "在平衡状态下，对任意正溶质投料量，残留在水相中的溶质份额等于由分配系数 K 与两相体积决定的单级残留率。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.SolventExtractionDistribution.fractions_sum_to_one": {
+    "en": "Under the solvent-extraction model assumptions, the single-stage aqueous remaining fraction and organic extracted fraction sum to one.",
+    "zh": "在溶剂萃取模型假设下，单级水相残留率与单级有机相萃取率之和等于 1。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.SolventExtractionDistribution.extracted_fraction_bounds": {
+    "en": "Under the solvent-extraction model assumptions, the single-stage extracted fraction lies strictly between zero and one.",
+    "zh": "在溶剂萃取模型假设下，单级萃取率严格介于 0 与 1 之间。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.SolventExtractionDistribution.successive_extractions": {
+    "en": "In repeated batch extractions where each stage equilibrates the preceding aqueous residue with fresh organic solvent, the solute remaining after n stages equals the initial loading times the n-th power of the single-stage remaining fraction.",
+    "zh": "在每次用新鲜有机溶剂萃取上一级水相残留液的连续分批萃取中，经过 n 级后剩余的溶质量等于初始投料量乘以单级残留率的 n 次方。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.SolventExtractionDistribution.successive_extractions_strict": {
+    "en": "For n at least two, dividing a fixed total organic solvent volume into n equal successive extractions leaves a strictly smaller aqueous fraction than a single extraction with the combined volume n * org.",
+    "zh": "当萃取级数 n 不少于 2 时，将总有机相体积均分为 n 次连续萃取所残留的水相份额严格小于一次使用总体积 n * org 萃取的残留份额。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.SolventExtractionDistribution.acid_distribution_from_equilibrium": {
+    "en": "When a weak monoprotic acid equilibrates in water with dissociation constant Ka and only the neutral form partitions into the organic phase with constant K, the total organic-to-aqueous concentration ratio equals the weak-acid distribution ratio at that pH.",
+    "zh": "当一元弱酸以解离常数 Ka 在水相中达到平衡且仅有中性分子以常数 K 分配到有机相时，有机相浓度与水相总分析浓度之比等于该 pH 下的弱酸分配比。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.SolventExtractionDistribution.acid_distribution_pH_formula": {
+    "en": "For positive dissociation constant Ka and any real pH, the weak-acid distribution ratio equals K divided by 1 + 10^(pH - pKa).",
+    "zh": "对正的解离常数 Ka 与任意 pH，弱酸分配比等于 K 除以 1 + 10^(pH - pKa)。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.SolventExtractionDistribution.strictAnti_acid_distribution": {
+    "en": "For positive partition coefficient K and dissociation constant Ka, the weak-acid distribution ratio is a strictly decreasing function of pH.",
+    "zh": "当分配系数 K 与解离常数 Ka 均为正时，弱酸分配比是关于 pH 的严格递减函数。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.SolventExtractionDistribution.craig_binomial_formula": {
+    "en": "After r Craig countercurrent transfers with single-stage transfer fraction p, the solute fraction in tube k equals the binomial term C(r, k) * p^k * (1 - p)^(r - k).",
+    "zh": "在单级转移份额为 p 的 Craig 逆流分配中，经过 r 次转移后第 k 号管中的溶质份额等于二项分布项 C(r, k) * p^k * (1 - p)^(r - k)。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.SolventExtractionDistribution.craig_tube_probability": {
+    "en": "For a transfer probability p in the closed unit interval, the probability mass assigned to k by the binomial law with parameters r and p equals the Craig solute fraction in tube k after r transfers.",
+    "zh": "对单位闭区间内的转移概率 p，参数为 r 与 p 的二项分布在点 k 处的概率质量等于 r 次 Craig 转移后第 k 号管的溶质份额。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.SolventExtractionDistribution.craig_mass_conserved": {
+    "en": "For any transfer fraction p and transfer count r, the Craig solute fractions summed over tubes 0 through r equal one.",
+    "zh": "对任意转移份额 p 与转移次数 r，从第 0 号管到第 r 号管的 Craig 溶质份额总和恒等于 1。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.SolventExtractionDistribution.craig_gaussian_limit": {
+    "en": "Under the solvent-extraction model assumptions, the Craig tube-index distribution centered at r*p and scaled by sqrt(r * p * (1 - p)) converges in distribution to the standard normal law as the number of transfers r grows without bound.",
+    "zh": "在溶剂萃取模型假设下，将 Craig 管号分布以 r*p 为中心并按 sqrt(r * p * (1 - p)) 标准化后，随着转移次数 r 趋于无穷大，其依分布收敛到标准正态分布。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.IsotopeDilutionMassSpectrometry.isotope_inventory": {
+    "en": "Given total analyte amount n and nonnegative isotope ratio r with p + q = n and p = r*q, the denominator and numerator isotope amounts are uniquely determined as n / (1 + r) and r * n / (1 + r).",
+    "zh": "给定总分析物量 n、非负同位素比 r 以及 p + q = n 与 p = r*q，分母与分子同位素的物质量唯一确定为 n / (1 + r) 与 r * n / (1 + r)。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.IsotopeDilutionMassSpectrometry.blendRatio_between": {
+    "en": "Mixing positive amounts of a sample with ratio x > 0 and an enriched spike with ratio y > x produces a blend isotope ratio strictly between x and y.",
+    "zh": "将正量且同位素比为 x > 0 的样品与正量且同位素比为 y > x 的稀释剂混合后，所得混合同位素比严格介于 x 与 y 之间。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.IsotopeDilutionMassSpectrometry.isotope_dilution_equation": {
+    "en": "For positive sample and spike amounts with 0 < x < y, applying the inverse isotope-dilution formula to the resulting blend ratio recovers the original sample amount a exactly.",
+    "zh": "对满足 0 < x < y 的正量样品与稀释剂，将混合同位素比代入同位素稀释反演公式可精确还原原始样品量 a。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.IsotopeDilutionMassSpectrometry.recovered_ratio": {
+    "en": "Multiplying both isotope quantities by any common positive recovery or response factor k leaves their ratio unchanged.",
+    "zh": "将两个同位素的量同时乘以任意正的共同回收率或响应因子 k，其同位素比保持不变。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.IsotopeDilutionMassSpectrometry.recovered_sampleAmount": {
+    "en": "Scaling both homogenized blend isotope inventories by a common positive recovery factor k does not alter the sample amount reconstructed by the isotope-dilution equation.",
+    "zh": "将完全均一化混合体系中两种同位素的量同乘任意正回收因子 k 后，同位素稀释公式反演出的样品量仍精确等于原样品量 a。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.IsotopeDilutionMassSpectrometry.sampleAmount_hasDerivAt": {
+    "en": "At any measured blend ratio r strictly greater than the sample ratio x, the derivative of the reconstructed sample amount with respect to r equals -(b * ((1 + x) / (1 + y)) * (y - x)) / (r - x)^2.",
+    "zh": "在严格大于样品同位素比 x 的任意实测混合比 r 处，反演样品量关于 r 的导数等于 -(b * ((1 + x) / (1 + y)) * (y - x)) / (r - x)^2。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.IsotopeDilutionMassSpectrometry.relative_sensitivity_eq_amplification": {
+    "en": "For positive spike amount b and 0 < x < r < y, the absolute relative sensitivity of the reconstructed sample amount to the blend ratio r equals the error-amplification factor.",
+    "zh": "对正稀释剂量 b 与 0 < x < r < y，反演样品量关于混合同位素比 r 的绝对相对灵敏度等于误差放大因子。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.IsotopeDilutionMassSpectrometry.amplification_hasDerivAt": {
+    "en": "For any blend ratio r strictly between x and y, the derivative of the error-amplification factor with respect to r equals (y - x) * (r^2 - x*y) / ((r - x) * (y - r))^2.",
+    "zh": "对严格介于 x 与 y 之间的任意混合同位素比 r，误差放大因子关于 r 的导数等于 (y - x) * (r^2 - x*y) / ((r - x) * (y - r))^2。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.IsotopeDilutionMassSpectrometry.amplification_stationary_iff": {
+    "en": "For positive sample ratio x and blend ratio r strictly between x and y, the derivative of the error-amplification factor vanishes if and only if r equals the geometric mean sqrt(x * y).",
+    "zh": "对正样品同位素比 x 及严格介于 x 与 y 之间的混合比 r，误差放大因子的导数为零当且仅当 r 等于几何平均数 sqrt(x * y)。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.IsotopeDilutionMassSpectrometry.optimum_attainable": {
+    "en": "For 0 < x < y, the geometric mean sqrt(x * y) lies strictly between x and y and is attainable as the blend ratio for any positive spike amount by choosing an appropriate positive sample amount.",
+    "zh": "对 0 < x < y，几何平均数 sqrt(x * y) 严格位于 x 与 y 之间，且对任意正稀释剂量都存在正样品量使混合同位素比恰等于该几何平均数。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.IsotopeDilutionMassSpectrometry.optimum_strict_minimum": {
+    "en": "For any fixed positive relative blend-ratio uncertainty u and 0 < x < r < y, every admissible blend ratio different from sqrt(x * y) yields a strictly larger propagated relative measurement error.",
+    "zh": "对任意固定正值相对混合比不确定度 u 与 0 < x < r < y，任何不同于 sqrt(x * y) 的可行混合同位素比都会导致严格更大的传递相对测量误差。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.IsotopeDilutionMassSpectrometry.sampleAmount_relative_differential": {
+    "en": "For 0 < x < r < y, the first-order relative differential of the reconstructed sample amount under simultaneous relative perturbations of b, x, y, and r has directional coefficients 1, the sample-ratio sensitivity, the spike-ratio sensitivity, and minus the amplification factor.",
+    "zh": "对 0 < x < r < y，反演样品量在 b、x、y、r 同步相对微扰下的一阶相对微分的四个方向系数分别为 1、样品比灵敏度、稀释剂比灵敏度以及负的误差放大因子。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.IsotopeDilutionMassSpectrometry.relative_variance_budget": {
+    "en": "For positive spike amount b, 0 < x < r < y, and uncorrelated relative input uncertainties, the first-order propagated relative variance of the sample amount is the sum of squared uncertainties weighted by 1, the sample-ratio sensitivity, the spike-ratio sensitivity, and the amplification factor.",
+    "zh": "对正稀释剂量 b、0 < x < r < y 及彼此不相关的相对输入不确定度，样品量的一阶传递相对方差等于各输入相对不确定度分别按 1、样品比灵敏度、稀释剂比灵敏度与误差放大因子加权后的平方和。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.IsotopeDilutionMassSpectrometry.blend_sensitivity_dominates": {
+    "en": "Throughout the physical interval 0 < x < r < y, the blend-ratio amplification factor strictly exceeds one as well as both the sample-ratio sensitivity and the spike-ratio sensitivity.",
+    "zh": "在整个物理区间 0 < x < r < y 内，混合同位素比的误差放大因子严格大于 1，也严格大于样品比灵敏度与稀释剂比灵敏度。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.IsotopeDilutionMassSpectrometry.blend_variance_dominates": {
+    "en": "Whenever the nonnegative relative uncertainties of spike amount, sample ratio, and spike ratio do not exceed the positive blend-ratio uncertainty, the blend-ratio variance contribution strictly exceeds each of the other three terms.",
+    "zh": "当稀释剂量、样品比与稀释剂比的非负相对标准不确定度均不超过正的混合比不确定度时，混合比对应的方差贡献项严格大于其余三项中的每一项。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.SignalAveragingAndFiltering.filtered_expectation": {
+    "en": "Under the additive centered-noise model, the expectation of a linear filter applied to a deterministic signal plus noise equals the weighted sum of the signal entries.",
+    "zh": "在加性零均值噪声模型下，线性滤波器作用于确定性信号加噪声后的期望等于滤波器权重与信号分量的加权和。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.SignalAveragingAndFiltering.filtered_variance": {
+    "en": "Under the independent additive noise model with common standard deviation sigma, the variance of a linear filter output equals sigma^2 multiplied by the squared Euclidean norm of the filter weights.",
+    "zh": "在具有共同标准差 sigma 的独立加性噪声模型下，线性滤波输出的方差等于 sigma^2 乘以滤波权重向量的能量（欧氏范数平方）。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.SignalAveragingAndFiltering.normalized_filter_preserves_dc": {
+    "en": "Under the centered-noise model, any linear filter whose weights sum to one preserves a constant signal c in expectation.",
+    "zh": "在零均值噪声模型下，任意权重之和为 1 的线性滤波器在期望上都无偏保持常数信号 c。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.SignalAveragingAndFiltering.ensemble_mean": {
+    "en": "Under the centered-noise model, applying an n-point equal-weight boxcar average to a constant signal c yields an expected value equal to c.",
+    "zh": "在零均值噪声模型下，对常数信号 c 进行 n 点等权盒式集合平均的期望等于 c。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.SignalAveragingAndFiltering.boxcar_variance": {
+    "en": "Under the independent noise model, an n-point equal-weight boxcar filter reduces the output variance to sigma^2 / n.",
+    "zh": "在独立噪声模型下，n 点等权盒式滤波器将输出噪声方差降低为 sigma^2 / n。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.SignalAveragingAndFiltering.ensemble_standard_deviation": {
+    "en": "For a constant signal averaged over n independent replicate scans, the output noise standard deviation equals sigma / sqrt(n).",
+    "zh": "对常数信号进行 n 次独立重复扫描平均后，输出噪声标准差等于 sigma / sqrt(n)。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.SignalAveragingAndFiltering.ensemble_snr_gain": {
+    "en": "Averaging a constant signal c over n independent replicate scans multiplies the single-scan signal-to-noise ratio |c| / sigma by sqrt(n).",
+    "zh": "将常数信号 c 在 n 次独立重复扫描上求平均，可使信噪比相对单次扫描的 |c| / sigma 提高 sqrt(n) 倍。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.SignalAveragingAndFiltering.normalized_energy_lower_bound": {
+    "en": "For any positive window length n, every real filter weight vector whose components sum to one has weight energy at least 1 / n.",
+    "zh": "对任意正窗口长度 n，任何分量之和为 1 的实权重向量的权重能量都不小于 1 / n。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.SignalAveragingAndFiltering.boxcar_minimizes_variance": {
+    "en": "Among all linear filters whose weights sum to one, the equal-weight boxcar filter attains the minimum output variance under the independent noise model.",
+    "zh": "在所有权重之和为 1 的线性滤波器中，等权盒式滤波器在独立噪声模型下使输出方差达到最小。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.SignalAveragingAndFiltering.polynomial_filter_unbiased": {
+    "en": "A linear filter whose weights match the discrete moments of sample positions x through degree d at a target point t reproduces the value of every polynomial signal of degree at most d at t in expectation.",
+    "zh": "若线性滤波器的权重在目标点 t 处匹配采样坐标 x 直到 d 阶的离散矩，则它在期望上精确还原任意次数不超过 d 的多项式信号在 t 处的值。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.SignalAveragingAndFiltering.matched_filter_snr": {
+    "en": "Under the flat-spectrum independent noise model, convolving with the matched filter for signal s yields a signal-to-noise ratio equal to sqrt(energy(s)) / sigma.",
+    "zh": "在白噪声独立模型下，对信号 s 使用匹配滤波器卷积后得到的信噪比等于 sqrt(energy(s)) / sigma。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.SignalAveragingAndFiltering.matched_filter_optimal": {
+    "en": "Among all linear convolution kernels on the window, the matched filter for signal s achieves the maximum output signal-to-noise ratio under the independent white-noise model.",
+    "zh": "在同窗口长度的所有线性卷积核中，信号 s 的匹配滤波器在独立白噪声模型下达到最大输出信噪比。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.SignalAveragingAndFiltering.smoothedLine_shape": {
+    "en": "For positive intrinsic half-width g and smoothing parameter a, the smoothed spectral line is even and strictly decreases on nonnegative detunings, identifying a unique maximum at zero.",
+    "zh": "对正的本征半宽 g 与正平滑参数 a，平滑后的谱线是偶函数且在非负失谐上严格递减，从而在零点处具有唯一峰顶。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.SignalAveragingAndFiltering.smoothedLine_half_max": {
+    "en": "For positive intrinsic half-width g and smoothing parameter a, the smoothed spectral line equals half its peak height if and only if |x| = sqrt(g^2 + a^2).",
+    "zh": "对正的本征半宽 g 与正平滑参数 a，平滑谱线达到峰高一半当且仅当 |x| = sqrt(g^2 + a^2)。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.SignalAveragingAndFiltering.lorentzian_resolution_loss": {
+    "en": "Smoothing a Lorentzian line of positive half-width g with positive parameter a increases its full width at half maximum from 2*g to 2*sqrt(g^2 + a^2) and strictly reduces its resolving power at any positive line center by the factor g / sqrt(g^2 + a^2).",
+    "zh": "用正参数 a 平滑半宽为 g > 0 的洛伦兹谱线，会使其半高全宽从 2*g 展宽至 2*sqrt(g^2 + a^2)，并在任意正谱线中心处将分辨本领严格缩小为原来的 g / sqrt(g^2 + a^2) 倍。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.CoulometricAnalysis.faraday_amount_iff": {
+    "en": "For positive electron number z and Faraday constant F, the apparent analyte amount inferred from charge Q equals n if and only if Q equals the Faraday charge z * F * n.",
+    "zh": "对正电子转移数 z 与正法拉第常数 F，由电量 Q 推算的表观分析物量等于 n 当且仅当 Q 等于法拉第电量 z * F * n。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.CoulometricAnalysis.charge_constant": {
+    "en": "Integrating a constant current I over an electrolysis duration T gives a total transferred charge equal to I * T.",
+    "zh": "将恒定电流 I 在电解时间 T 上积分所得的总转移电量等于 I * T。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.CoulometricAnalysis.constantCurrent_completion_iff": {
+    "en": "At a strictly positive constant current I, electrolysis transfers the Faraday charge z * F * n at time T if and only if T equals z * F * n / I.",
+    "zh": "在严格为正的恒定电流 I 下，电解在时刻 T 达到法拉第电量 z * F * n 当且仅当 T 等于 z * F * n / I。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.CoulometricAnalysis.completionTime_strictAnti": {
+    "en": "For positive z, F, and analyte amount n, the constant-current electrolysis completion time z * F * n / I is strictly decreasing on positive currents I.",
+    "zh": "对正的 z、F 与分析物量 n，恒电流电解完成时间 z * F * n / I 在正电流区间上严格递减。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.CoulometricAnalysis.potentiostatic_charge": {
+    "en": "Under an exponentially decaying potentiostatic current with initial value I0 and positive decay rate r, the cumulative charge passed by time T equals (I0 / r) * (1 - exp(-r * T)).",
+    "zh": "对初始电流为 I0、正衰减速率为 r 的指数衰减恒电位电流，截至时刻 T 累计通过的电量等于 (I0 / r) * (1 - exp(-r * T))。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.CoulometricAnalysis.potentiostatic_charge_limit": {
+    "en": "Under an exponentially decaying potentiostatic current with initial value I0 and positive decay rate r, the cumulative charge converges to I0 / r as electrolysis time tends to infinity.",
+    "zh": "对初始电流为 I0、正衰减速率为 r 的指数衰减恒电位电流，随着电解时间趋于无穷大，累计电量收敛于 I0 / r。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.CoulometricAnalysis.potentiostatic_amount_limit": {
+    "en": "Under an exponentially decaying potentiostatic current with initial value I0 and positive decay rate r, the apparent analyte amount converges to (I0 / r) / (z * F) as time tends to infinity.",
+    "zh": "对初始电流为 I0、正衰减速率为 r 的指数衰减恒电位电流，随着电解时间趋于无穷大，表观分析物量收敛于 (I0 / r) / (z * F)。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.CoulometricAnalysis.charge_add": {
+    "en": "When both the analyte current and a background current are interval-integrable from 0 to T, the charge of their sum equals the sum of their individual charges.",
+    "zh": "当分析物电流与背景电流在 0 到 T 上均区间可积时，合电流通过的总电量等于二者各自电量之和。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.CoulometricAnalysis.currentEfficiency_eq_one_iff": {
+    "en": "For strictly positive total charge Q, the current efficiency equals one if and only if the target analyte charge equals Q.",
+    "zh": "对严格为正的总电量 Q，电流效率等于 1 当且仅当目标分析物电量等于 Q。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.CoulometricAnalysis.absolute_amount_iff_unitEfficiency": {
+    "en": "For positive z, F, and total charge Q, the apparent analyte amount equals the true amount n if and only if the current efficiency for the Faraday charge z * F * n is one.",
+    "zh": "对正的 z、F 与总电量 Q，表观分析物量等于真实量 n 当且仅当对应法拉第电量 z * F * n 的电流效率等于 1。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.CoulometricAnalysis.apparentElectronNumber_eq_div_efficiency": {
+    "en": "For positive z, F, and n, the apparent electron number calculated from total charge Q equals z divided by the current efficiency.",
+    "zh": "对正的 z、F 与 n，由总电量 Q 算得的表观电子转移数等于真实电子数 z 除以电流效率。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.CoulometricAnalysis.apparentElectronNumber_gt_of_efficiency_lt_one": {
+    "en": "For positive F, n, and Q, whenever the current efficiency is strictly less than one, the apparent electron number strictly exceeds the true electron number z.",
+    "zh": "对正的 F、n 与 Q，只要电流效率严格小于 1，表观电子转移数就严格大于真实电子数 z。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.CoulometricAnalysis.apparentAmount_gt_of_efficiency_lt_one": {
+    "en": "For positive z, F, and Q, whenever the current efficiency is strictly less than one, the apparent analyte amount strictly exceeds the true amount n.",
+    "zh": "对正的 z、F 与 Q，只要电流效率严格小于 1，表观分析物量就严格大于真实量 n。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.CoulometricAnalysis.amount_bias_eq_background": {
+    "en": "When integrable analyte and background currents act together and the analyte charge equals z * F * n, the bias in the apparent analyte amount equals the background charge divided by z * F.",
+    "zh": "当可积的分析物电流与背景电流共同作用且分析物电量恰等于 z * F * n 时，表观分析物量的偏差等于背景电量除以 z * F。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.CoulometricAnalysis.positive_background_bias": {
+    "en": "If a continuous nonnegative background current is strictly positive somewhere on a positive electrolysis interval while the analyte charge equals z * F * n, then the apparent analyte amount strictly overestimates n.",
+    "zh": "若在正长度电解区间上连续非负的背景电流至少在一点严格为正，且分析物电量等于 z * F * n，则表观分析物量严格高估真实量 n。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.PolyproticSpeciationAndTitration.alpha_pos": {
+    "en": "For positive stepwise dissociation constants and positive hydrogen-ion concentration h, every polyprotic species fraction alpha_i for 0 <= i <= n is strictly positive.",
+    "zh": "对正的逐级解离常数与正氢离子浓度 h，多元酸在 0 <= i <= n 范围内的每个物种分布分数 alpha_i 都严格为正。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.PolyproticSpeciationAndTitration.sum_alpha": {
+    "en": "For positive stepwise dissociation constants and positive hydrogen-ion concentration h, the polyprotic species fractions alpha_i summed from 0 to n equal one.",
+    "zh": "对正的逐级解离常数与正氢离子浓度 h，多元酸从 0 到 n 的所有物种分布分数 alpha_i 之和等于 1。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.PolyproticSpeciationAndTitration.equilibrium_iff": {
+    "en": "For positive stepwise dissociation constants and positive h, a concentration vector satisfies the stepwise polyprotic equilibria and total mass balance if and only if each species concentration equals Ca * alpha_i(h).",
+    "zh": "对正的逐级解离常数与正氢离子浓度 h，浓度向量满足多元酸逐级平衡与总物料平衡当且仅当每个物种浓度等于 Ca * alpha_i(h)。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.PolyproticSpeciationAndTitration.adjacent_crossover": {
+    "en": "For positive stepwise dissociation constants and positive h, two adjacent protonation fractions alpha_(i+1) and alpha_i are equal if and only if h equals the step dissociation constant K_i.",
+    "zh": "对正的逐级解离常数与正氢离子浓度 h，相邻两级质子化物种的分布分数 alpha_(i+1) 与 alpha_i 相等当且仅当 h 等于该步解离常数 K_i。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.PolyproticSpeciationAndTitration.mean_hasDerivAt": {
+    "en": "For positive stepwise dissociation constants and positive h, the derivative of the mean bound-proton count with respect to h equals the bound-proton variance divided by h.",
+    "zh": "对正的逐级解离常数与正氢离子浓度 h，平均结合质子数关于 h 的导数等于结合质子数方差除以 h。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.PolyproticSpeciationAndTitration.variance_pos": {
+    "en": "Under the polyprotic model assumptions, the variance of the bound-proton count is strictly positive at every positive hydrogen-ion concentration h.",
+    "zh": "在多元酸模型假设下，结合质子数的方差在任意正氢离子浓度 h 处都严格为正。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.PolyproticSpeciationAndTitration.mean_strictMonoOn": {
+    "en": "Under the polyprotic model assumptions, the mean bound-proton count is strictly increasing on positive hydrogen-ion concentrations h.",
+    "zh": "在多元酸模型假设下，平均结合质子数在正氢离子浓度区间上严格递增。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.PolyproticSpeciationAndTitration.terminal_fractions_monotone": {
+    "en": "Under the polyprotic model assumptions, the bare-anion fraction alpha_0 is strictly decreasing and the neutral-acid fraction alpha_n is strictly increasing on positive hydrogen-ion concentrations h.",
+    "zh": "在多元酸模型假设下，完全解离阴离子分数 alpha_0 在正氢离子浓度上严格递减，而完全质子化中性酸分数 alpha_n 严格递增。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.PolyproticSpeciationAndTitration.intermediate_fraction_unimodal": {
+    "en": "Under the polyprotic model assumptions, every intermediate species fraction with 0 < i < n attains a unique peak at the unique positive h where the mean bound-proton count equals i, strictly increasing before that point and strictly decreasing after it.",
+    "zh": "在多元酸模型假设下，每个满足 0 < i < n 的中间物种分布分数都在平均结合质子数恰等于 i 的唯一正氢离子浓度处达到唯一峰值，且在该点之前严格递增、之后严格递减。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.PolyproticSpeciationAndTitration.mean_log_h_hasDerivAt": {
+    "en": "Under the polyprotic model assumptions, the derivative of the mean bound-proton count with respect to the natural logarithm of hydrogen-ion concentration equals the bound-proton variance.",
+    "zh": "在多元酸模型假设下，平均结合质子数关于氢离子浓度自然对数的导数等于结合质子数的方差。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.PolyproticSpeciationAndTitration.chargeBalance_existsUnique": {
+    "en": "Under the polyprotic model assumptions, for every real net strong-base concentration Cb there exists a unique positive hydrogen-ion concentration h satisfying charge balance.",
+    "zh": "在多元酸模型假设下，对任意实数净强碱浓度 Cb，都存在唯一的正氢离子浓度 h 满足电荷平衡。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.PolyproticSpeciationAndTitration.titrationPH_strictMono": {
+    "en": "Under the polyprotic model assumptions, the equilibrium titration pH is a strictly increasing function of the net strong-base concentration.",
+    "zh": "在多元酸模型假设下，平衡滴定 pH 是关于净强碱浓度的严格递增函数。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.PolyproticSpeciationAndTitration.bufferCapacity_hasDerivAt_pos": {
+    "en": "Under the polyprotic model assumptions, the derivative of required base concentration with respect to pH equals the full buffer capacity, which is strictly positive at every pH.",
+    "zh": "在多元酸模型假设下，所需强碱浓度关于 pH 的导数等于总缓冲容量，且该缓冲容量在任意 pH 处严格为正。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.PolyproticSpeciationAndTitration.modelAssumptions_satisfiable": {
+    "en": "For every positive number of acidic protons n, there exist dissociation constants K, acid concentration Ca, and water ion product Kw satisfying the polyprotic speciation and titration model assumptions.",
+    "zh": "对任意正质子数 n，都存在满足多元酸物种分布与滴定模型假设的解离常数 K、总酸浓度 Ca 与水的离子积 Kw。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.PolyproticSpeciationAndTitration.separated_diprotic_counterexample": {
+    "en": "There exists an explicit diprotic acid with dissociation constants separated by four pKa units (10^-3 and 10^-7) that satisfies charge balance at h = Ka2 while having a strictly positive derivative of buffer capacity with respect to h, showing that four-unit pKa separation alone does not guarantee a capacity maximum or titration inflection there.",
+    "zh": "存在一个两级解离常数相差 4 个 pKa 单位（10^-3 与 10^-7）的显式二元酸反例，在 h = Ka2 处满足电荷平衡但缓冲容量关于 h 的导数严格为正，表明仅靠 4 个单位的 pKa 间隔并不能保证该处出现缓冲容量极大值或滴定拐点。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.IsotopePatternMassSpectrometry.convolution_coeff": {
+    "en": "The k-th coefficient of the convolution of two isotope-envelope polynomials P and Q equals the antidiagonal sum of P.coeff a * Q.coeff b over all nonnegative integer pairs summing to k.",
+    "zh": "两个同位素峰型多项式 P 与 Q 卷积后的第 k 项系数，等于所有满足 a + b = k 的非负整数对上 P.coeff a * Q.coeff b 的反对角线之和。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.IsotopePatternMassSpectrometry.convolution_closed": {
+    "en": "Convolving two valid normalized isotope-envelope polynomials produces another valid normalized isotope-envelope polynomial.",
+    "zh": "两个有效的归一化同位素峰型多项式做卷积后仍得到一个有效的归一化同位素峰型多项式。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.IsotopePatternMassSpectrometry.convolution_assoc_comm": {
+    "en": "Convolution of isotope-envelope polynomials is both associative and commutative.",
+    "zh": "同位素峰型多项式的卷积同时满足结合律与交换律。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.IsotopePatternMassSpectrometry.molecular_envelope_normalized": {
+    "en": "The product of any list of valid elemental isotope-envelope polynomials is a valid molecular isotope envelope whose coefficients over its support sum to one.",
+    "zh": "任意一列有效元素同位素峰型多项式的乘积仍是有效的分子同位素峰型，且其支撑集上的系数之和等于 1。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.IsotopePatternMassSpectrometry.moments_eq_mass_sums": {
+    "en": "For any valid isotope-envelope polynomial P, its derivative-based mean mass and mass variance equal the coefficient-weighted first moment and central second moment over its mass indices.",
+    "zh": "对任意有效的同位素峰型多项式 P，用导数定义的平均质量与质量方差分别等于其质量下标上按系数加权的一阶矩与中心二阶矩。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.IsotopePatternMassSpectrometry.molecular_moments_add": {
+    "en": "For any list of valid elemental isotope-envelope polynomials, the mean mass and mass variance of the molecular product envelope equal the sums of the individual elemental mean masses and mass variances.",
+    "zh": "对任意一列有效的元素同位素峰型多项式，分子乘积峰型的平均质量与质量方差分别等于各元素峰型平均质量之和与质量方差之和。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.IsotopePatternMassSpectrometry.binary_peak_formula": {
+    "en": "In a binary-isotope envelope of n atoms with heavy-isotope fraction p, the k-th peak intensity equals p^k * (1 - p)^(n - k) * C(n, k).",
+    "zh": "在含 n 个原子、重同位素丰度为 p 的二元同位素峰型中，第 k 个峰的系数等于 p^k * (1 - p)^(n - k) * C(n, k)。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.IsotopePatternMassSpectrometry.binary_peak_ratio": {
+    "en": "For a binary-isotope envelope of n atoms with 0 < p < 1, the first heavy satellite divided by the all-light peak equals n * p / (1 - p), so multiplying by (1 - p) / p recovers the atom count n.",
+    "zh": "对含 n 个原子且 0 < p < 1 的二元同位素峰型，第一伴峰与全轻同位素峰的强度之比等于 n * p / (1 - p)，乘以 (1 - p) / p 即可还原原子数 n。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.IsotopePatternMassSpectrometry.binary_mass_spacing": {
+    "en": "Expanding a binary-isotope envelope by a positive integer mass gap d moves the first satellite peak to index d, keeps the all-light peak at index 0, and sets all intermediate coefficients between 0 and d to zero.",
+    "zh": "将二元同位素峰型按正整数质量间隔 d 展开后，第一伴峰移至下标 d，全轻峰留在下标 0，且 0 与 d 之间的所有中间系数均为零。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.IsotopePatternMassSpectrometry.binary_adjacent_peaks": {
+    "en": "For a binary-isotope envelope of n atoms with 0 < p < 1 and k < n, peak k is at most peak k + 1 if and only if k + 1 <= (n + 1) * p, and peak k + 1 is at most peak k if and only if (n + 1) * p <= k + 1.",
+    "zh": "对含 n 个原子、0 < p < 1 且 k < n 的二元同位素峰型，第 k 峰不超过第 k + 1 峰当且仅当 k + 1 <= (n + 1) * p，反向不等式成立当且仅当 (n + 1) * p <= k + 1。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.IsotopePatternMassSpectrometry.binary_mode_iff": {
+    "en": "For a binary-isotope envelope of n atoms with 0 < p < 1, mass index k is a global mode if and only if k <= (n + 1) * p <= k + 1.",
+    "zh": "对含 n 个原子且 0 < p < 1 的二元同位素峰型，质量下标 k 是全局最高峰当且仅当 k <= (n + 1) * p <= k + 1。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.IsotopePatternMassSpectrometry.monoisotopic_base_peak_iff": {
+    "en": "For a binary-isotope envelope of n atoms with 0 < p < 1, the all-light monoisotopic peak at index 0 is a global base peak if and only if (n + 1) * p <= 1.",
+    "zh": "对含 n 个原子且 0 < p < 1 的二元同位素峰型，下标 0 处的全轻单同位素峰是全局基峰当且仅当 (n + 1) * p <= 1。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.IsotopePatternMassSpectrometry.relative_light_peak_exponential_bound": {
+    "en": "When a binary-isotope envelope of n atoms (0 < p < 1) is convolved with any valid background envelope having a positive all-light peak, the ratio of the all-light peak to the mode is at most 2 * r^n with r = (1 - p) / (1 - p + p/2) strictly between 0 and 1.",
+    "zh": "将含 n 个原子且 0 < p < 1 的二元同位素峰型与任意全轻峰为正的有效背景峰型卷积后，全轻峰与主峰之比不超过 2 * r^n，其中 r = (1 - p) / (1 - p + p/2) 严格介于 0 与 1 之间。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.IsotopePatternMassSpectrometry.relative_light_peak_plateau": {
+    "en": "At heavy-isotope fraction p = 1/4, the all-light peak stays maximal at both n = 1 and n = 2 before losing to index 1 at n = 4 with peak ratio 3/4, refuting strict monotone decrease or an exact geometric law.",
+    "zh": "当重同位素丰度 p = 1/4 时，全轻峰在 n = 1 与 n = 2 处均保持为最高峰，直到 n = 4 处才以 3/4 的比值低于下标 1 峰，从而否定了相对全轻峰强度的严格单调递减或精确几何衰减假设。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.IsotopePatternMassSpectrometry.modelAssumptions_satisfiable": {
+    "en": "The isotope-pattern mass spectrometry model assumptions are satisfiable.",
+    "zh": "质谱同位素峰型模型的假设集是可满足的。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.FourierTransformInstrumentation.fellgett_detector_snr": {
+    "en": "For a detector-noise-limited N-channel multiplex scan with positive read variance v, the decoded noise power per channel drops to v / N and the signal-to-noise ratio improves by a factor of sqrt(N) over single-channel scanning.",
+    "zh": "在探测噪声主导且单次读出方差为正数 v 的 N 通道多路复用扫描中，解码后的单通道噪声功率降为 v / N，信噪比相比单通道扫描提高 sqrt(N) 倍。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.FourierTransformInstrumentation.shot_noise_equal_flux": {
+    "en": "When equal per-channel photon shot variance v accumulates across all N channels in each multiplex dwell (read variance N * v), the decoded noise power per channel remains v and the signal-to-noise ratio equals the single-channel value.",
+    "zh": "当各通道相等的光子散粒噪声方差 v 在每次多路复用采样中跨 N 个通道累加（总读出方差为 N * v）时，解码后的单通道噪声功率仍为 v，信噪比与单通道扫描相同。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.FourierTransformInstrumentation.boxLine_eq_sinc": {
+    "en": "For positive acquisition length L, the boxcar-windowed instrumental line shape at detuning w equals sinc(L * w).",
+    "zh": "对正的采样或光程长度 L，矩形窗对应的仪器线型在失谐 w 处等于 sinc(L * w)。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.FourierTransformInstrumentation.boxLine_first_null": {
+    "en": "For positive acquisition length L, the boxcar instrumental line shape reaches its first zero at w = pi / L and remains strictly positive for all detunings with |w| < pi / L.",
+    "zh": "对正长度 L，矩形窗仪器线型在 w = pi / L 处达到第一个零点，并在所有满足 |w| < pi / L 的失谐处严格为正。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.FourierTransformInstrumentation.tentLine_eq_sinc_sq": {
+    "en": "For positive acquisition length L, the triangularly apodized instrumental line shape at detuning w equals sinc(L * w / 2)^2.",
+    "zh": "对正长度 L，三角切趾窗对应的仪器线型在失谐 w 处等于 sinc(L * w / 2)^2。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.FourierTransformInstrumentation.apodization_resolution_sidelobes": {
+    "en": "Triangular apodization doubles the first-null distance from pi / L to 2 * pi / L while tightening the far-sidelobe envelope from 1 / |L * w| to (2 / |L * w|)^2, which is strictly smaller whenever |L * w| > 4.",
+    "zh": "三角切趾使仪器线型的第一零点距离从 pi / L 加倍至 2 * pi / L，同时将远旁瓣包络从 1 / |L * w| 压低至 (2 / |L * w|)^2，且当 |L * w| > 4 时严格更小。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.FourierTransformInstrumentation.window_dft_convolution": {
+    "en": "Multiplying an N-point interferogram by a window function yields the cyclic convolution of the two unnormalized discrete Fourier transforms scaled by 1 / N.",
+    "zh": "将 N 点干涉图乘以窗函数后，其未归一化离散傅里叶变换等于两个未归一化离散傅里叶变换的循环卷积再乘以 1 / N。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.FourierTransformInstrumentation.exponential_line_half_width": {
+    "en": "For positive total decay rate a + b, the exponentially apodized Lorentzian line shape equals (a + b) / ((a + b)^2 + w^2) and attains half its peak height precisely at |w| = a + b.",
+    "zh": "对正的总衰减率 a + b，指数切趾后的洛伦兹线型等于 (a + b) / ((a + b)^2 + w^2)，且恰在 |w| = a + b 处达到峰高的一半。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.FourierTransformInstrumentation.exponential_snr_counterexample": {
+    "en": "Under exponential apodization with positive intrinsic decay a and taper rate b, squared SNR equals 2 * b / (a + b)^2 and is uniquely maximized at b = a, while at a = 1 increasing b from 1 to 3 doubles the half-width from 2 to 4 and strictly lowers squared SNR.",
+    "zh": "在正本征衰减率 a 与正指数切趾率 b 下，平方信噪比等于 2 * b / (a + b)^2 并在 b = a 处取得唯一最大值，而在 a = 1 时将 b 从 1 增至 3 会使半宽从 2 加倍至 4 并严格降低平方信噪比。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.FourierTransformInstrumentation.nyquist_band_reconstruction": {
+    "en": "For any square-integrable spectral density F on a band of positive width T, uniform time samples at spacing 1 / T reconstruct F in L2 via the Fourier series sum.",
+    "zh": "对正带宽 T 上任意平方可积谱密度 F，以 1 / T 为间隔的均匀时域采样可通过傅里叶级数在 L2 意义下精确重构 F。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.FourierTransformInstrumentation.sampled_cosine_alias_iff": {
+    "en": "On a uniform sampling grid of positive spacing d, two real cosine tones at frequencies f and g agree at every sample point if and only if g equals m / d + f or m / d - f for some integer m.",
+    "zh": "在正采样间隔 d 的均匀网格上，频率为 f 与 g 的两个实余弦信号在所有采样点上取值相同，当且仅当存在整数 m 使 g 等于 m / d + f 或 m / d - f。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.FourierTransformInstrumentation.nyquist_endpoint_counterexample": {
+    "en": "A sine wave at the exact Nyquist band-edge frequency 1 / (2 * d) vanishes at every uniform sample point n * d while equaling 1 halfway between the first two samples at d / 2.",
+    "zh": "频率恰位于奈奎斯特带边 1 / (2 * d) 的正弦波在所有均匀采样点 n * d 处均为零，但在前两个采样点中点 d / 2 处取值等于 1。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.FourierTransformInstrumentation.dft_bin_spacing": {
+    "en": "For positive sampling spacing d and record length N, consecutive discrete Fourier transform frequency bins are spaced by 1 / (N * d) and evaluating the continuous record spectrum at bin k recovers the standard unnormalized N-point DFT.",
+    "zh": "对正采样间隔 d 与记录长度 N，相邻离散傅里叶变换频点间隔为 1 / (N * d)，且连续记录谱在第 k 个频点处的取值等于标准的未归一化 N 点离散傅里叶变换。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.FourierTransformInstrumentation.zero_fill_preserves_response": {
+    "en": "Appending extra zero samples to an n-point record preserves the continuous-frequency record spectrum identically at every real frequency f.",
+    "zh": "在 n 点采样记录末尾补零不会改变任何实频率 f 处的连续频率记录谱响应。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.FourierTransformInstrumentation.modelAssumptions_nonempty": {
+    "en": "The Fourier-transform instrumentation model assumptions are satisfiable.",
+    "zh": "傅里叶变换仪器模型的假设集是可满足的。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.PrincipalComponentCalibration.loadings_orthonormal": {
+    "en": "The principal-component loading vectors of any design operator X form an orthonormal family in the channel space.",
+    "zh": "任意设计算子 X 的主成分载荷向量在光谱通道空间中构成标准正交族。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.PrincipalComponentCalibration.scores_inner": {
+    "en": "The inner product of principal-component score vectors i and j equals the j-th scatter eigenvalue when i = j and zero otherwise.",
+    "zh": "第 i 个与第 j 个主成分得分向量的内积在 i = j 时等于第 j 个散布特征值，否则为零。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.PrincipalComponentCalibration.first_component_maximises": {
+    "en": "For a design operator with at least one spectral channel, the first principal-component loading maximizes the squared projected norm ||X x||^2 over all unit vectors x, achieving the largest scatter eigenvalue.",
+    "zh": "对至少包含一个通道的设计算子，第一主成分载荷在所有单位向量 x 中使投影范数平方 ||X x||^2 达到最大，其最大值等于最大散布特征值。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.PrincipalComponentCalibration.scatter_trace_eq_sum": {
+    "en": "For any m-by-n real design matrix A, the trace of the scatter matrix A^T * A equals the sum of all n scatter eigenvalues.",
+    "zh": "对任意 m 行 n 列实设计矩阵 A，散布矩阵 A^T * A 的迹等于全部 n 个散布特征值之和。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.PrincipalComponentCalibration.positive_components_iff_rank": {
+    "en": "For a design operator X, the i-th scatter eigenvalue is strictly positive if and only if i is strictly less than the rank of X.",
+    "zh": "对设计算子 X，第 i 个散布特征值严格为正当且仅当 i 严格小于 X 的秩。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.PrincipalComponentCalibration.truncated_rank_le": {
+    "en": "Retaining the first k principal components of a design operator X yields a truncated operator of rank at most k.",
+    "zh": "保留设计算子 X 的前 k 个主成分所得到的截断算子的秩不超过 k。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.PrincipalComponentCalibration.spectral_best_approximation": {
+    "en": "The rank-k principal-component truncation of X has spectral-norm error equal to the k-th singular value of X and achieves the minimum spectral-norm error among all operators Y of rank at most k.",
+    "zh": "设计算子 X 的 k 阶主成分截断的谱范数逼近误差等于 X 的第 k 个奇异值，且在所有秩不超过 k 的算子 Y 中使谱范数误差最小。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.PrincipalComponentCalibration.truncated_frobenius_error": {
+    "en": "The squared Frobenius-norm error between a design operator X and its rank-k principal-component truncation equals the sum of the discarded scatter eigenvalues.",
+    "zh": "设计算子 X 与其 k 阶主成分截断之间的弗罗贝尼乌斯范数平方误差等于被舍弃的散布特征值之和。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.PrincipalComponentCalibration.frobenius_best_approximation": {
+    "en": "Among all operators Y of rank at most k, the rank-k principal-component truncation of X minimizes the squared Frobenius-norm approximation error.",
+    "zh": "在所有秩不超过 k 的算子 Y 中，设计算子 X 的 k 阶主成分截断使弗罗贝尼乌斯范数平方逼近误差达到最小。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.PrincipalComponentCalibration.pcr_coefficient_moments": {
+    "en": "In principal-component regression keeping k components up to the rank of X, each retained loading coordinate is unbiased with variance sigma^2 divided by its scatter eigenvalue, while each omitted coordinate has mean zero and variance zero.",
+    "zh": "在保留不超过 X 的秩的 k 个主成分的主成分回归中，每个保留载荷方向上的系数估计无偏且方差为 sigma^2 除以对应散布特征值，而被舍弃方向上的均值与方差均为零。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.PrincipalComponentCalibration.pcr_bias_variance": {
+    "en": "In principal-component regression keeping k components up to the rank of X, the total coefficient mean squared error decomposes into the retained-component variance sum sigma^2 / lambda_i plus the omitted-component squared bias sum.",
+    "zh": "在保留不超过 X 的秩的 k 个主成分的主成分回归中，系数空间的总均方误差分解为保留主成分的方差项 sigma^2 / lambda_i 之和加上被舍弃主成分的偏差平方之和。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.PrincipalComponentCalibration.pcr_one_component_tradeoff": {
+    "en": "For any identifiable principal component i, dropping it strictly reduces coefficient mean squared error if and only if its squared true loading coordinate is strictly smaller than sigma^2 / lambda_i, while restoring it adds variance sigma^2 / lambda_i (strictly positive iff sigma != 0).",
+    "zh": "对任意可识别主成分 i，舍弃该成分严格降低系数均方误差当且仅当其真实载荷坐标的平方严格小于 sigma^2 / lambda_i，而恢复该成分会增加方差 sigma^2 / lambda_i（当且仅当 sigma != 0 时严格为正）。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.PrincipalComponentCalibration.calibration_dimensions": {
+    "en": "The sample-covariance denominator m - 1 is positive if and only if m > 1, a unit loading exists if and only if channel count n > 0, the centered 1-by-1 zero matrix has zero denominator, and zero channels admit no unit loading.",
+    "zh": "样本协方差分母 m - 1 为正当且仅当观测数 m > 1，单位载荷向量存在当且仅当通道数 n > 0，中心化的 1×1 零矩阵分母为零，且零通道空间不存在单位载荷向量。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.PrincipalComponentCalibration.sample_variance_maximised": {
+    "en": "For a design matrix with m > 1 observations and at least one channel, the first principal-component loading maximizes the sample-covariance quadratic form over all unit vectors, achieving the top scatter eigenvalue divided by m - 1.",
+    "zh": "对具有 m > 1 个观测且至少一个通道的设计矩阵，第一主成分载荷在所有单位向量中使样本协方差二次型达到最大，最大值等于最大散布特征值除以 m - 1。"
+  },
+  "ChemPaperLib.AnalyticalChemistry.PrincipalComponentCalibration.modelAssumptions_satisfiable": {
+    "en": "The principal-component calibration model assumptions are satisfiable.",
+    "zh": "主成分校准模型的假设集是可满足的。"
+  }
+}

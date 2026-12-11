@@ -1,0 +1,362 @@
+{
+  "ChemPaperLib.MaterialsAndSolidState.DulongPetit.classicalMolarEnergy_gasConstant": {
+    "en": "For any positive temperature T, the classical molar energy of a harmonic crystal equals 3*R*T, where R is the molar gas constant.",
+    "zh": "对任意正温度 T，经典谐振晶体的摩尔内能等于 3*R*T，其中 R 为摩尔气体常数。"
+  },
+  "ChemPaperLib.MaterialsAndSolidState.DulongPetit.dulongPetit_molar_heat_capacity": {
+    "en": "At any positive temperature T, the temperature derivative of the classical molar energy of a harmonic crystal equals 3*R, establishing the Dulong-Petit molar heat capacity law.",
+    "zh": "在任意正温度 T 处，经典谐振晶体摩尔内能对温度的导数等于 3*R，从而确立杜隆-珀蒂摩尔热容定律。"
+  },
+  "ChemPaperLib.MaterialsAndSolidState.DulongPetit.modePartition_eq_tsum": {
+    "en": "For any positive dimensionless ratio x = theta/T, the closed-form partition function of a single quantum harmonic mode equals the infinite geometric series of exp(-(n + 1/2)*x) over all nonnegative integers n.",
+    "zh": "对任意正的无量纲比值 x = theta/T，单个量子谐振模式的闭式配分函数等于 exp(-(n + 1/2)*x) 对所有非负整数 n 求和的无穷几何级数。"
+  },
+  "ChemPaperLib.MaterialsAndSolidState.DulongPetit.modeMeanEnergy_eq_neg_deriv_log_partition": {
+    "en": "For positive characteristic temperature theta and positive temperature T, the mean energy of a quantum harmonic mode equals minus k_B*theta times the derivative of the logarithm of its partition function evaluated at theta/T.",
+    "zh": "对正的特征温度 theta 与正温度 T，单个量子谐振模式的平均能量等于 -k_B*theta 乘以其配分函数对数在 theta/T 处的导数。"
+  },
+  "ChemPaperLib.MaterialsAndSolidState.DulongPetit.hasDerivAt_modeMeanEnergy": {
+    "en": "For positive characteristic temperature theta and positive temperature T, the single-mode quantum heat capacity is the temperature derivative of the mode's mean energy at T.",
+    "zh": "对正的特征温度 theta 与正温度 T，单模式量子热容恰为该模式平均能量在 T 处对温度的导数。"
+  },
+  "ChemPaperLib.MaterialsAndSolidState.DulongPetit.einsteinFactor_lt_one": {
+    "en": "For every positive argument x, the dimensionless Einstein heat-capacity factor is strictly less than 1.",
+    "zh": "对任意正自变量 x，无量纲爱因斯坦热容因子严格小于 1。"
+  },
+  "ChemPaperLib.MaterialsAndSolidState.DulongPetit.molarEinstein_lt_dulongPetit": {
+    "en": "For any positive characteristic temperature theta and positive temperature T, the molar Einstein heat capacity of a harmonic crystal remains strictly below the Dulong-Petit value 3*R.",
+    "zh": "对任意正的特征温度 theta 与正温度 T，谐振晶体的摩尔爱因斯坦热容严格低于杜隆-珀蒂值 3*R。"
+  },
+  "ChemPaperLib.MaterialsAndSolidState.DulongPetit.molarEinstein_tendsto_dulongPetit": {
+    "en": "For any positive characteristic temperature theta, the molar Einstein heat capacity approaches the Dulong-Petit limit 3*R as temperature tends to infinity.",
+    "zh": "对任意正的特征温度 theta，当温度趋于无穷大时，摩尔爱因斯坦热容趋于杜隆-珀蒂极限 3*R。"
+  },
+  "ChemPaperLib.MaterialsAndSolidState.DulongPetit.molarEinstein_tendsto_zero": {
+    "en": "For any positive characteristic temperature theta, the molar Einstein heat capacity approaches 0 as temperature approaches 0 from above.",
+    "zh": "对任意正的特征温度 theta，当温度从正方向趋于 0 时，摩尔爱因斯坦热容趋于 0。"
+  },
+  "ChemPaperLib.MaterialsAndSolidState.DulongPetit.molarPhonon_lt_dulongPetit": {
+    "en": "For a three-branch finite phonon spectrum with positive branch characteristic temperatures and any positive temperature T, the molar phonon heat capacity remains strictly below 3*R.",
+    "zh": "对具有三个正特征温度分支的有限声子谱，在任意正温度 T 下，其摩尔声子热容都严格低于 3*R。"
+  },
+  "ChemPaperLib.MaterialsAndSolidState.DulongPetit.molarPhonon_tendsto_dulongPetit": {
+    "en": "For a three-branch finite phonon spectrum with positive branch characteristic temperatures, the molar phonon heat capacity approaches the classical Dulong-Petit limit 3*R as temperature tends to infinity.",
+    "zh": "对具有三个正特征温度分支的有限声子谱，当温度趋于无穷大时，其摩尔声子热容趋于经典杜隆-珀蒂极限 3*R。"
+  },
+  "ChemPaperLib.MaterialsAndSolidState.DulongPetit.molarPhonon_tendsto_zero": {
+    "en": "For a three-branch finite phonon spectrum with positive branch characteristic temperatures, the molar phonon heat capacity approaches 0 as temperature approaches 0 from above.",
+    "zh": "对具有三个正特征温度分支的有限声子谱，当温度从正方向趋于 0 时，其摩尔声子热容趋于 0。"
+  },
+  "ChemPaperLib.MaterialsAndSolidState.DulongPetit.debyeMolarHeatCapacity_lt_dulongPetit": {
+    "en": "For any positive Debye temperature theta_D and positive temperature T, the Debye molar heat capacity remains strictly below the Dulong-Petit value 3*R.",
+    "zh": "对任意正的德拜温度 theta_D 与正温度 T，德拜摩尔热容严格低于杜隆-珀蒂值 3*R。"
+  },
+  "ChemPaperLib.MaterialsAndSolidState.DulongPetit.debyeMolarHeatCapacity_tendsto_dulongPetit": {
+    "en": "For any positive Debye temperature theta_D, the Debye molar heat capacity approaches the Dulong-Petit limit 3*R as temperature tends to infinity.",
+    "zh": "对任意正的德拜温度 theta_D，当温度趋于无穷大时，德拜摩尔热容趋于杜隆-珀蒂极限 3*R。"
+  },
+  "ChemPaperLib.MaterialsAndSolidState.DulongPetit.debyeMolarHeatCapacity_tendsto_zero": {
+    "en": "For any positive Debye temperature theta_D, the Debye molar heat capacity approaches 0 as temperature approaches 0 from above.",
+    "zh": "对任意正的德拜温度 theta_D，当温度从正方向趋于 0 时，德拜摩尔热容趋于 0。"
+  },
+  "ChemPaperLib.MaterialsAndSolidState.LeverRule.microconstituentFractions_sum": {
+    "en": "Whenever the maximum alpha-phase solubility cAlpha differs from the eutectic composition cEutectic, the proeutectic and eutectic microconstituent mass fractions sum to 1.",
+    "zh": "只要 alpha 相最大溶解度 cAlpha 与共晶成分 cEutectic 不相等，先共晶与共晶微观组分的质量分数之和就等于 1。"
+  },
+  "ChemPaperLib.MaterialsAndSolidState.LeverRule.microconstituentFractions_unique": {
+    "en": "When cAlpha is strictly less than cEutectic, any pair of alpha-phase and liquid mass fractions summing to 1 and satisfying the solute mass balance uniquely equals the proeutectic and eutectic microconstituent fractions.",
+    "zh": "当 cAlpha 严格小于 cEutectic 时，任何和为 1 且满足溶质质量守恒的 alpha 相与液相质量分数对都唯一等于先共晶与共晶微观组分的质量分数。"
+  },
+  "ChemPaperLib.MaterialsAndSolidState.LeverRule.proeutecticFraction_nonneg": {
+    "en": "For a binary alloy with cAlpha strictly less than cEutectic and overall composition c0 at most cEutectic, the proeutectic mass fraction is nonnegative.",
+    "zh": "对满足 cAlpha 严格小于 cEutectic 且合金总成分 c0 不超过 cEutectic 的二元合金，其先共晶质量分数非负。"
+  },
+  "ChemPaperLib.MaterialsAndSolidState.LeverRule.proeutecticFraction_le_one": {
+    "en": "For a binary alloy with cAlpha strictly less than cEutectic and overall composition c0 at least cAlpha, the proeutectic mass fraction is at most 1.",
+    "zh": "对满足 cAlpha 严格小于 cEutectic 且合金总成分 c0 不小于 cAlpha 的二元合金，其先共晶质量分数不超过 1。"
+  },
+  "ChemPaperLib.MaterialsAndSolidState.LeverRule.eutecticMicroconstituent_nonneg": {
+    "en": "For a binary alloy with cAlpha strictly less than cEutectic and overall composition c0 at least cAlpha, the eutectic microconstituent mass fraction is nonnegative.",
+    "zh": "对满足 cAlpha 严格小于 cEutectic 且合金总成分 c0 不小于 cAlpha 的二元合金，其共晶微观组分质量分数非负。"
+  },
+  "ChemPaperLib.MaterialsAndSolidState.LeverRule.eutecticMicroconstituent_le_one": {
+    "en": "For a binary alloy with cAlpha strictly less than cEutectic and overall composition c0 at most cEutectic, the eutectic microconstituent mass fraction is at most 1.",
+    "zh": "对满足 cAlpha 严格小于 cEutectic 且合金总成分 c0 不超过 cEutectic 的二元合金，其共晶微观组分质量分数不超过 1。"
+  },
+  "ChemPaperLib.MaterialsAndSolidState.LeverRule.eutecticMicroconstituent_endpoint_solubility": {
+    "en": "When the overall alloy composition equals the maximum alpha-phase solubility cAlpha, the eutectic microconstituent mass fraction is 0.",
+    "zh": "当合金总成分等于 alpha 相最大溶解度 cAlpha 时，共晶微观组分质量分数为 0。"
+  },
+  "ChemPaperLib.MaterialsAndSolidState.LeverRule.eutecticMicroconstituent_endpoint_eutectic": {
+    "en": "Whenever cAlpha differs from cEutectic, an alloy at the eutectic composition cEutectic has a eutectic microconstituent mass fraction equal to 1.",
+    "zh": "只要 cAlpha 与 cEutectic 不相等，成分处于共晶点 cEutectic 的合金其共晶微观组分质量分数就等于 1。"
+  },
+  "ChemPaperLib.MaterialsAndSolidState.LeverRule.eutecticMicroconstituent_slope": {
+    "en": "When cAlpha is strictly less than cEutectic, shifting the overall alloy composition by step changes the eutectic microconstituent mass fraction by step divided by (cEutectic - cAlpha).",
+    "zh": "当 cAlpha 严格小于 cEutectic 时，合金总成分增加 step 会使共晶微观组分质量分数改变 step / (cEutectic - cAlpha)。"
+  },
+  "ChemPaperLib.MaterialsAndSolidState.LeverRule.eutecticMicroconstituent_strictMono": {
+    "en": "For a nondegenerate eutectic tie line with cAlpha strictly less than cEutectic, the eutectic microconstituent mass fraction strictly increases with the overall alloy composition.",
+    "zh": "对满足 cAlpha 严格小于 cEutectic 的非退化共晶结线，共晶微观组分质量分数随合金总成分严格递增。"
+  },
+  "ChemPaperLib.MaterialsAndSolidState.LeverRule.proeutecticFraction_strictAnti": {
+    "en": "For a nondegenerate eutectic tie line with cAlpha strictly less than cEutectic, the proeutectic mass fraction strictly decreases as the overall alloy composition increases.",
+    "zh": "对满足 cAlpha 严格小于 cEutectic 的非退化共晶结线，先共晶质量分数随合金总成分增大而严格递减。"
+  },
+  "ChemPaperLib.MaterialsAndSolidState.LeverRule.totalAlphaFraction_bounds": {
+    "en": "Below the eutectic temperature, for cAlpha strictly less than cBeta and overall composition c0 between cAlpha and cBeta inclusive, the total alpha-phase mass fraction lies between 0 and 1 inclusive.",
+    "zh": "在共晶温度以下，当 cAlpha 严格小于 cBeta 且合金总成分 c0 介于 cAlpha 与 cBeta 之间（含端点）时，总 alpha 相质量分数位于闭区间 [0, 1] 内。"
+  },
+  "ChemPaperLib.MaterialsAndSolidState.LeverRule.totalAlphaFraction_endpoints": {
+    "en": "Whenever the solid-phase boundary compositions cAlpha and cBeta are distinct, the total alpha-phase mass fraction equals 1 at cAlpha and 0 at cBeta.",
+    "zh": "只要固相端际成分 cAlpha 与 cBeta 不相等，总 alpha 相质量分数在 cAlpha 处等于 1，在 cBeta 处等于 0。"
+  },
+  "ChemPaperLib.MaterialsAndSolidState.LeverRule.totalAlphaFraction_decomposition": {
+    "en": "Whenever cAlpha differs from both cEutectic and cBeta, the total alpha-phase mass fraction below the eutectic temperature equals the sum of the proeutectic fraction and the alpha fraction carried by the eutectic microconstituent.",
+    "zh": "只要 cAlpha 与 cEutectic 及 cBeta 均不相等，共晶温度以下的总 alpha 相质量分数等于先共晶质量分数与共晶微观组分所含 alpha 相质量分数之和。"
+  },
+  "ChemPaperLib.MaterialsAndSolidState.LeverRule.proeutecticFraction_lt_totalAlphaFraction": {
+    "en": "When cAlpha is strictly less than c0 and cAlpha is strictly less than cEutectic which is strictly less than cBeta, the proeutectic fraction is strictly smaller than the total alpha-phase fraction below the eutectic temperature.",
+    "zh": "当 cAlpha 严格小于 c0 且满足 cAlpha 严格小于 cEutectic、cEutectic 严格小于 cBeta 时，先共晶质量分数严格小于共晶温度以下的总 alpha 相质量分数。"
+  },
+  "ChemPaperLib.MaterialsAndSolidState.AvramiKinetics.extendedVolume_eq": {
+    "en": "For d-dimensional isotropic growth at constant nucleation rate I, shape factor c, and radial speed v, the extended volume at time t equals rateConstant(d, I, c, v) times t^(d + 1).",
+    "zh": "对恒定形核率 I、形状因子 c 与恒定径向生长速率 v 的 d 维各向同性生长，时刻 t 的扩展体积等于速率常数 rateConstant(d, I, c, v) 乘以 t^(d + 1)。"
+  },
+  "ChemPaperLib.MaterialsAndSolidState.AvramiKinetics.poissonOverlap_solution": {
+    "en": "If the extended volume E is differentiable on nonnegative time with E(0) = 0 and the transformed fraction X satisfies X(0) = 0 and the Poisson impingement equation dX/dt = (1 - X)*dE/dt for all nonnegative t, then X(t) = 1 - exp(-E(t)) on nonnegative time.",
+    "zh": "若扩展体积 E 在非负时间上可微且 E(0) = 0，而相变分数 X 满足 X(0) = 0 及泊松撞击微分方程 dX/dt = (1 - X)*dE/dt，则在所有非负时刻 t 上都有 X(t) = 1 - exp(-E(t))。"
+  },
+  "ChemPaperLib.MaterialsAndSolidState.AvramiKinetics.continuousNucleation_law": {
+    "en": "Under continuous d-dimensional nucleation and growth with X(0) = 0 and the Poisson impingement equation on nonnegative time, the transformed fraction follows the Avrami law with rate constant rateConstant(d, I, c, v) and exponent d + 1.",
+    "zh": "在连续 d 维形核与生长条件下，若 X(0) = 0 且在非负时间上满足泊松撞击方程，则相变分数服从速率常数为 rateConstant(d, I, c, v)、阿夫拉米指数为 d + 1 的阿夫拉米定律。"
+  },
+  "ChemPaperLib.MaterialsAndSolidState.AvramiKinetics.sphericalGrowth_law": {
+    "en": "For three-dimensional spherical grains with shape factor 4*pi/3 satisfying the Avrami model assumptions, the transformed fraction at any nonnegative time t equals 1 - exp(-(pi*I*v^3/3)*t^4).",
+    "zh": "对满足阿夫拉米模型假设、形状因子为 4*pi/3 的三维球形晶粒，任意非负时刻 t 的相变分数等于 1 - exp(-(pi*I*v^3/3)*t^4)。"
+  },
+  "ChemPaperLib.MaterialsAndSolidState.AvramiKinetics.fraction_zero": {
+    "en": "For any positive Avrami exponent n and any rate constant k, the Avrami transformed fraction vanishes at time t = 0.",
+    "zh": "对任意正的阿夫拉米指数 n 与任意速率常数 k，阿夫拉米相变分数在 t = 0 处为 0。"
+  },
+  "ChemPaperLib.MaterialsAndSolidState.AvramiKinetics.fraction_strictMonoOn": {
+    "en": "For positive rate constant k and positive Avrami exponent n, the Avrami transformed fraction is strictly increasing on nonnegative time.",
+    "zh": "对正的速率常数 k 与正的阿夫拉米指数 n，阿夫拉米相变分数在非负时间上严格递增。"
+  },
+  "ChemPaperLib.MaterialsAndSolidState.AvramiKinetics.fraction_tendsto_one": {
+    "en": "For positive rate constant k and positive Avrami exponent n, the Avrami transformed fraction approaches 1 as time tends to infinity.",
+    "zh": "对正的速率常数 k 与正的阿夫拉米指数 n，当时间趋于无穷大时，阿夫拉米相变分数趋于 1。"
+  },
+  "ChemPaperLib.MaterialsAndSolidState.AvramiKinetics.fraction_bounds": {
+    "en": "For positive rate constant k, positive Avrami exponent n, and positive time t, the Avrami transformed fraction lies strictly between 0 and 1.",
+    "zh": "对正的速率常数 k、正的阿夫拉米指数 n 与正时刻 t，阿夫拉米相变分数严格位于 0 与 1 之间。"
+  },
+  "ChemPaperLib.MaterialsAndSolidState.AvramiKinetics.fraction_hasDerivAt": {
+    "en": "Whenever time t is nonzero or the Avrami exponent n is at least 1, the derivative of the Avrami transformed fraction at t equals the transformation rate function.",
+    "zh": "只要时刻 t 非零或阿夫拉米指数 n 不小于 1，阿夫拉米相变分数在 t 处的导数就等于相变速率函数。"
+  },
+  "ChemPaperLib.MaterialsAndSolidState.AvramiKinetics.rate_hasDerivAt": {
+    "en": "At any positive time t, the derivative of the Avrami transformation rate equals (rate(k, n, t) / t) * (n - 1 - k*n*t^n).",
+    "zh": "在任意正时刻 t 处，阿夫拉米相变速率的导数等于 (rate(k, n, t) / t) * (n - 1 - k*n*t^n)。"
+  },
+  "ChemPaperLib.MaterialsAndSolidState.AvramiKinetics.fraction_inflection": {
+    "en": "For positive rate constant k and Avrami exponent n strictly greater than 1, the peak time is positive and the second derivative of the transformed fraction vanishes at the peak time, is strictly positive on positive times before it, and is strictly negative after it.",
+    "zh": "对正的速率常数 k 与严格大于 1 的阿夫拉米指数 n，峰值时间为正，相变分数的二阶导数在峰值时间处为零，在之前的所有正时刻严格为正，在之后严格为负。"
+  },
+  "ChemPaperLib.MaterialsAndSolidState.AvramiKinetics.rate_unique_maximum": {
+    "en": "For positive rate constant k and Avrami exponent n strictly greater than 1, the Avrami transformation rate attains its unique strict global maximum over nonnegative time at the peak time.",
+    "zh": "对正的速率常数 k 与严格大于 1 的阿夫拉米指数 n，阿夫拉米相变速率在非负时间上于峰值时间处取得唯一的严格全局最大值。"
+  },
+  "ChemPaperLib.MaterialsAndSolidState.AvramiKinetics.fraction_eq_half_iff": {
+    "en": "For positive rate constant k, positive Avrami exponent n, and nonnegative time t, the Avrami transformed fraction equals 1/2 if and only if t equals the half-time.",
+    "zh": "对正的速率常数 k、正的阿夫拉米指数 n 与非负时刻 t，阿夫拉米相变分数等于 1/2 当且仅当 t 等于半相变时间。"
+  },
+  "ChemPaperLib.MaterialsAndSolidState.AvramiKinetics.avramiPlot_affine": {
+    "en": "For positive rate constant k and positive time t, the Avrami double-logarithm coordinate log(-log(1 - fraction(k, n, t))) equals log(k) + n*log(t).",
+    "zh": "对正的速率常数 k 与正时刻 t，阿夫拉米双对数纵坐标 log(-log(1 - fraction(k, n, t))) 等于 log(k) + n*log(t)。"
+  },
+  "ChemPaperLib.MaterialsAndSolidState.AvramiKinetics.avramiPlot_slope": {
+    "en": "For any positive rate constant k and any real logarithmic time u, the derivative of the Avrami plot coordinate with respect to u = log(t) equals the Avrami exponent n.",
+    "zh": "对任意正的速率常数 k 与任意实对数时间 u，阿夫拉米作图纵坐标对 u = log(t) 的导数等于阿夫拉米指数 n。"
+  },
+  "ChemPaperLib.MaterialsAndSolidState.BornLandeLattice.potential_hasDerivAt": {
+    "en": "At any positive interionic distance r, the derivative of the Born-Lande pair potential -A/r + B/r^n equals (A*r^(n - 1) - n*B) / (r^(n - 1)*r^2).",
+    "zh": "在任意正的离子间距 r 处，玻恩-朗德离子对势能 -A/r + B/r^n 的导数等于 (A*r^(n - 1) - n*B) / (r^(n - 1)*r^2)。"
+  },
+  "ChemPaperLib.MaterialsAndSolidState.BornLandeLattice.equilibriumSpacing_pos": {
+    "en": "For positive Coulomb coefficient A, positive repulsion constant B, and Born exponent n strictly greater than 1, the equilibrium interionic spacing is strictly positive.",
+    "zh": "对正的库仑系数 A、正的排斥常数 B 以及严格大于 1 的玻恩指数 n，平衡离子间距严格为正。"
+  },
+  "ChemPaperLib.MaterialsAndSolidState.BornLandeLattice.equilibriumSpacing_power": {
+    "en": "For positive Coulomb coefficient A, positive repulsion constant B, and Born exponent n strictly greater than 1, the equilibrium spacing raised to the power n - 1 equals n*B/A.",
+    "zh": "对正的库仑系数 A、正的排斥常数 B 以及严格大于 1 的玻恩指数 n，平衡间距的 n - 1 次幂等于 n*B/A。"
+  },
+  "ChemPaperLib.MaterialsAndSolidState.BornLandeLattice.stationary_iff_eq_equilibrium": {
+    "en": "For positive A and B and Born exponent n strictly greater than 1, a positive interionic distance r is a stationary point of the Born-Lande pair potential if and only if r equals the equilibrium spacing.",
+    "zh": "对正的 A、B 与严格大于 1 的玻恩指数 n，正离子间距 r 是玻恩-朗德对势驻点当且仅当 r 等于平衡间距。"
+  },
+  "ChemPaperLib.MaterialsAndSolidState.BornLandeLattice.equilibrium_repulsion": {
+    "en": "For positive A and B and Born exponent n strictly greater than 1, force balance at equilibrium expresses the repulsion constant B as A times the equilibrium spacing to the power n - 1 divided by n.",
+    "zh": "对正的 A、B 与严格大于 1 的玻恩指数 n，平衡态力平衡给出排斥常数 B 等于 A 乘以平衡间距的 n - 1 次幂再除以 n。"
+  },
+  "ChemPaperLib.MaterialsAndSolidState.BornLandeLattice.equilibrium_strict_global_min": {
+    "en": "For positive A and B and Born exponent n strictly greater than 1, the equilibrium spacing is the unique strict global minimizer of the Born-Lande pair potential over all positive distances.",
+    "zh": "对正的 A、B 与严格大于 1 的玻恩指数 n，平衡间距是玻恩-朗德对势在所有正间距上的唯一严格全局极小点。"
+  },
+  "ChemPaperLib.MaterialsAndSolidState.BornLandeLattice.equilibrium_energy": {
+    "en": "For positive A and B and Born exponent n strictly greater than 1, the Born-Lande pair potential evaluated at the equilibrium spacing s equals -(A/s)*(1 - 1/n).",
+    "zh": "对正的 A、B 与严格大于 1 的玻恩指数 n，玻恩-朗德离子对势能在平衡间距 s 处的值等于 -(A/s)*(1 - 1/n)。"
+  },
+  "ChemPaperLib.MaterialsAndSolidState.BornLandeLattice.bornLande_molar_energy": {
+    "en": "When the Coulomb coefficient A is positive, the repulsion constant B is positive, and the Born exponent n is strictly greater than 1, Avogadro's number NA times the equilibrium pair potential equals the Born-Lande molar cohesive energy.",
+    "zh": "当库仑系数 A 为正、排斥常数 B 为正且玻恩指数 n 严格大于 1 时，阿伏伽德罗常数 NA 乘以平衡离子对势能等于玻恩-朗德摩尔结合能。"
+  },
+  "ChemPaperLib.MaterialsAndSolidState.BornLandeLattice.equilibrium_curvature_hasDerivAt": {
+    "en": "For positive A and B and Born exponent n strictly greater than 1, the second derivative of the Born-Lande pair potential at the equilibrium spacing s equals (n - 1)*A / s^3.",
+    "zh": "对正的 A、B 与严格大于 1 的玻恩指数 n，玻恩-朗德对势在平衡间距 s 处的二阶导数等于 (n - 1)*A / s^3。"
+  },
+  "ChemPaperLib.MaterialsAndSolidState.BornLandeLattice.equilibrium_curvature_pos": {
+    "en": "For positive A and B and Born exponent n strictly greater than 1, the second derivative of the Born-Lande pair potential at the equilibrium spacing is strictly positive.",
+    "zh": "对正的 A、B 与严格大于 1 的玻恩指数 n，玻恩-朗德对势在平衡间距处的二阶导数严格为正。"
+  },
+  "ChemPaperLib.MaterialsAndSolidState.BornLandeLattice.equilibrium_bulkModulus": {
+    "en": "For positive A, B, and volume factor c with Born exponent n strictly greater than 1, the isothermal bulk modulus at the equilibrium spacing s equals (n - 1)*A / (9*c*s^4).",
+    "zh": "对正的 A、B、体积因子 c 以及严格大于 1 的玻恩指数 n，平衡间距 s 处的等温体积模量等于 (n - 1)*A / (9*c*s^4)。"
+  },
+  "ChemPaperLib.MaterialsAndSolidState.BornLandeLattice.equilibrium_bulkModulus_pos": {
+    "en": "For positive A, B, and volume factor c with Born exponent n strictly greater than 1, the isothermal bulk modulus at the equilibrium spacing is strictly positive.",
+    "zh": "对正的 A、B、体积因子 c 以及严格大于 1 的玻恩指数 n，平衡间距处的等温体积模量严格为正。"
+  },
+  "ChemPaperLib.MaterialsAndSolidState.BornLandeLattice.rocksalt_bulkModulus": {
+    "en": "For a rocksalt crystal with volume factor c = 2, positive Coulomb coefficient, positive repulsion constant B, and Born exponent n strictly greater than 1, the equilibrium bulk modulus in SI units equals (n - 1)*M*z^2*e^2 / (18*(4*pi*eps)*s^4).",
+    "zh": "对体积因子 c = 2、库仑系数与排斥常数 B 为正且玻恩指数 n 严格大于 1 的岩盐型离子晶体，国际单位制下的平衡体积模量等于 (n - 1)*M*z^2*e^2 / (18*(4*pi*eps)*s^4)。"
+  },
+  "ChemPaperLib.MaterialsAndSolidState.BornLandeLattice.cohesiveEnergy_madelung_scale": {
+    "en": "At fixed equilibrium spacing and Born exponent, scaling the Madelung constant M by k scales the Born-Lande molar cohesive energy linearly by k.",
+    "zh": "在固定平衡间距与玻恩指数时，将马德隆常数 M 缩放 k 倍会使玻恩-朗德摩尔结合能线性缩放 k 倍。"
+  },
+  "ChemPaperLib.MaterialsAndSolidState.BornLandeLattice.cohesiveEnergy_charge_scale": {
+    "en": "At fixed equilibrium spacing and Born exponent, scaling the ionic valence z by k scales the Born-Lande molar cohesive energy quadratically by k^2.",
+    "zh": "在固定平衡间距与玻恩指数时，将离子价态 z 缩放 k 倍会使玻恩-朗德摩尔结合能按 k^2 二次缩放。"
+  },
+  "ChemPaperLib.MaterialsAndSolidState.CurieWeiss.classical_slope": {
+    "en": "The normalized classical axial polarization of an isotropic magnetic moment has derivative 1/3 at zero dimensionless field.",
+    "zh": "各向同性经典磁矩的归一化轴向极化强度在零无量纲磁场处的导数为 1/3。"
+  },
+  "ChemPaperLib.MaterialsAndSolidState.CurieWeiss.curie_law": {
+    "en": "For positive Boltzmann constant k and positive temperature T, the zero-field susceptibility of independent classical magnetic moments equals the Curie constant N*mu^2/(3*k) divided by T.",
+    "zh": "对正的玻尔兹曼常数 k 与正温度 T，独立经典磁矩在零场处的磁化率等于居里常数 N*mu^2/(3*k) 除以 T。"
+  },
+  "ChemPaperLib.MaterialsAndSolidState.CurieWeiss.molecular_field_response": {
+    "en": "If the bare polarization P has derivative s at 0 and the feedback magnetization M vanishes at 0, has derivative chi at 0, and obeys M(H) = P(H + L*M(H)) near zero field, then chi equals s*(1 + L*chi).",
+    "zh": "若裸响应函数 P 在 0 处导数为 s，且反馈磁化强度 M 满足 M(0) = 0、在 0 处导数为 chi 并在零场附近满足 M(H) = P(H + L*M(H))，则 chi = s*(1 + L*chi)。"
+  },
+  "ChemPaperLib.MaterialsAndSolidState.CurieWeiss.curie_weiss_law": {
+    "en": "For positive k and T, classical moments under molecular-field coupling L admit a local paramagnetic response branch with susceptibility chi if and only if T differs from L*N*mu^2/(3*k) and chi equals (N*mu^2/(3*k)) / (T - L*N*mu^2/(3*k)).",
+    "zh": "对正的 k 与 T，在分子场耦合 L 下的经典磁矩存在磁化率为 chi 的局部顺磁响应分支，当且仅当 T 不等于 L*N*mu^2/(3*k) 且 chi = (N*mu^2/(3*k)) / (T - L*N*mu^2/(3*k))。"
+  },
+  "ChemPaperLib.MaterialsAndSolidState.CurieWeiss.spin_second_moment": {
+    "en": "For any positive integer n = 2*J, the sum of squared normalized Zeeman spin projections over all n + 1 multiplet levels equals (n + 1)*(n + 2)/(3*n).",
+    "zh": "对任意正整数 n = 2*J，全部 n + 1 个塞曼多重态能级的归一化自旋投影平方和等于 (n + 1)*(n + 2)/(3*n)。"
+  },
+  "ChemPaperLib.MaterialsAndSolidState.CurieWeiss.brillouin_canonical": {
+    "en": "For any natural number n and dimensionless field x, the finite-spin Brillouin function equals the canonical Boltzmann expectation value of the normalized Zeeman spin projection at unit inverse temperature.",
+    "zh": "对任意自然数 n 与无量纲磁场 x，有限自旋布里渊函数等于单位逆温度下归一化塞曼自旋投影的正则玻尔兹曼期望值。"
+  },
+  "ChemPaperLib.MaterialsAndSolidState.CurieWeiss.brillouin_odd": {
+    "en": "For any natural number n and real dimensionless field x, the finite-spin Brillouin function is odd, satisfying brillouin(n, -x) = -brillouin(n, x).",
+    "zh": "对任意自然数 n 与实无量纲磁场 x，有限自旋布里渊函数是奇函数，满足 brillouin(n, -x) = -brillouin(n, x)。"
+  },
+  "ChemPaperLib.MaterialsAndSolidState.CurieWeiss.brillouin_slope": {
+    "en": "For any positive integer n = 2*J, the finite-spin Brillouin function has derivative (n + 2)/(3*n) at zero dimensionless field.",
+    "zh": "对任意正整数 n = 2*J，有限自旋布里渊函数在零无量纲磁场处的导数等于 (n + 2)/(3*n)。"
+  },
+  "ChemPaperLib.MaterialsAndSolidState.CurieWeiss.classical_limit": {
+    "en": "As n = 2*J tends to infinity, the zero-field derivative of the finite-spin Brillouin function converges to the zero-field derivative of the classical axial polarization.",
+    "zh": "当 n = 2*J 趋于无穷大时，有限自旋布里渊函数在零场处的导数收敛于经典轴向极化强度在零场处的导数。"
+  },
+  "ChemPaperLib.MaterialsAndSolidState.CurieWeiss.brillouin_le_one": {
+    "en": "For any positive integer n and any real dimensionless field x, the finite-spin Brillouin function is at most 1.",
+    "zh": "对任意正整数 n 与任意实无量纲磁场 x，有限自旋布里渊函数不超过 1。"
+  },
+  "ChemPaperLib.MaterialsAndSolidState.CurieWeiss.brillouin_lt_tangent": {
+    "en": "For any positive integer n and any positive dimensionless field x, the finite-spin Brillouin function lies strictly below its zero-field tangent line ((n + 2)/(3*n))*x.",
+    "zh": "对任意正整数 n 与任意正无量纲磁场 x，有限自旋布里渊函数严格位于其零场切线 ((n + 2)/(3*n))*x 之下。"
+  },
+  "ChemPaperLib.MaterialsAndSolidState.CurieWeiss.self_consistency": {
+    "en": "A normalized magnetization m is a zero-field Gibbs equilibrium in the molecular field L*m if and only if it satisfies the Brillouin self-consistency equation m = brillouin(n, (mu*L/(k*T))*m).",
+    "zh": "归一化磁化强度 m 是分子场 L*m 中的零场吉布斯平衡态，当且仅当其满足布里渊自洽方程 m = brillouin(n, (mu*L/(k*T))*m)。"
+  },
+  "ChemPaperLib.MaterialsAndSolidState.CurieWeiss.nonzero_equilibrium_iff": {
+    "en": "For positive integer n and positive mu, k, T, and L, a nonzero spontaneous Zeeman equilibrium magnetization exists if and only if T is strictly below the Weiss critical temperature ((n + 2)/(3*n))*(mu*L/k).",
+    "zh": "对正整数 n 及正参数 mu、k、T、L，存在非零自发塞曼平衡磁化强度当且仅当温度 T 严格低于外斯临界温度 ((n + 2)/(3*n))*(mu*L/k)。"
+  },
+  "ChemPaperLib.MaterialsAndSolidState.CurieWeiss.classical_transition": {
+    "en": "For positive N, mu, k, T, and L, a nonzero spontaneous classical polarization solving the bulk molecular-field self-consistency equation exists if and only if T is strictly below the classical Weiss temperature L*N*mu^2/(3*k).",
+    "zh": "对正参数 N、mu、k、T、L，体分子场自洽方程存在非零自发经典极化解当且仅当温度 T 严格低于经典外斯温度 L*N*mu^2/(3*k)。"
+  },
+  "ChemPaperLib.MaterialsAndSolidState.CurieWeiss.spin_curie_weiss_law": {
+    "en": "For positive integer n and positive temperature T, finite-spin moments under exchange coupling L admit a local paramagnetic response branch with susceptibility chi per unit saturation magnetization if and only if T differs from L*C and chi = C / (T - L*C), where C = ((n + 2)/(3*n))*(mu/k).",
+    "zh": "对正整数 n 与正温度 T，在交换耦合 L 下的有限自旋体系存在单位饱和磁化强度磁化率为 chi 的局部顺磁响应分支，当且仅当 T 不等于 L*C 且 chi = C / (T - L*C)，其中 C = ((n + 2)/(3*n))*(mu/k)。"
+  },
+  "ChemPaperLib.MaterialsAndSolidState.EinsteinHeatCapacity.oscillator_hasSum": {
+    "en": "For positive energy quantum e and positive inverse temperature b, the series of Boltzmann weights exp(-(b*e)*(n + 1/2)) over all nonnegative integers n converges to exp(-(b*e)/2) / (1 - exp(-(b*e))).",
+    "zh": "对正的能量量子 e 与正的逆温度 b，玻尔兹曼权重 exp(-(b*e)*(n + 1/2)) 对所有非负整数 n 的级数收敛于 exp(-(b*e)/2) / (1 - exp(-(b*e)))。"
+  },
+  "ChemPaperLib.MaterialsAndSolidState.EinsteinHeatCapacity.partition_eq": {
+    "en": "For positive energy quantum e and positive inverse temperature b, the single-oscillator canonical partition function equals exp(-(b*e)/2) / (1 - exp(-(b*e))).",
+    "zh": "对正的能量量子 e 与正的逆温度 b，单个量子谐振子的正则配分函数等于 exp(-(b*e)/2) / (1 - exp(-(b*e)))。"
+  },
+  "ChemPaperLib.MaterialsAndSolidState.EinsteinHeatCapacity.finitePartition_tendsto": {
+    "en": "For positive energy quantum e and positive inverse temperature b, the canonical partition functions truncated to the first m harmonic-oscillator energy levels converge to the full oscillator partition function as m tends to infinity.",
+    "zh": "对正的能量量子 e 与正的逆温度 b，截断至前 m 个谐振子能级的有限正则配分函数在 m 趋于无穷大时收敛于完整的谐振子配分函数。"
+  },
+  "ChemPaperLib.MaterialsAndSolidState.EinsteinHeatCapacity.logPartition_hasDerivAt": {
+    "en": "For positive energy quantum e and positive inverse temperature b, the derivative of the logarithm of the single-oscillator partition function with respect to inverse temperature at b equals -e*(1/2 + 1/(exp(b*e) - 1)).",
+    "zh": "对正的能量量子 e 与正的逆温度 b，单谐振子配分函数对数在 b 处对逆温度的导数等于 -e*(1/2 + 1/(exp(b*e) - 1))。"
+  },
+  "ChemPaperLib.MaterialsAndSolidState.EinsteinHeatCapacity.oscillatorEnergy_eq": {
+    "en": "For positive energy quantum e and positive inverse temperature b, the canonical mean energy of a single quantum harmonic oscillator equals e*(1/2 + 1/(exp(b*e) - 1)).",
+    "zh": "对正的能量量子 e 与正的逆温度 b，单个量子谐振子的正则平均能量等于 e*(1/2 + 1/(exp(b*e) - 1))。"
+  },
+  "ChemPaperLib.MaterialsAndSolidState.EinsteinHeatCapacity.internalEnergy_eq": {
+    "en": "For an Einstein solid satisfying the model assumptions and any positive temperature T, the total internal energy of its 3*N harmonic modes equals 3*N*e*(1/2 + 1/(exp(theta/T) - 1)).",
+    "zh": "对满足模型假设的爱因斯坦固体及任意正温度 T，其 3*N 个谐振模式的总内能等于 3*N*e*(1/2 + 1/(exp(theta/T) - 1))。"
+  },
+  "ChemPaperLib.MaterialsAndSolidState.EinsteinHeatCapacity.internalEnergy_hasDerivAt": {
+    "en": "For an Einstein solid satisfying the model assumptions and any positive temperature T, the temperature derivative of the total internal energy at T equals 3*N*k_B*(theta/T)^2*exp(theta/T) / (exp(theta/T) - 1)^2.",
+    "zh": "对满足模型假设的爱因斯坦固体及任意正温度 T，总内能在 T 处对温度的导数等于 3*N*k_B*(theta/T)^2*exp(theta/T) / (exp(theta/T) - 1)^2。"
+  },
+  "ChemPaperLib.MaterialsAndSolidState.EinsteinHeatCapacity.heatCapacity_eq": {
+    "en": "For an Einstein solid satisfying the model assumptions and any positive temperature T, the lattice heat capacity equals 3*N*k_B*(theta/T)^2*exp(theta/T) / (exp(theta/T) - 1)^2.",
+    "zh": "对满足模型假设的爱因斯坦固体及任意正温度 T，晶格热容等于 3*N*k_B*(theta/T)^2*exp(theta/T) / (exp(theta/T) - 1)^2。"
+  },
+  "ChemPaperLib.MaterialsAndSolidState.EinsteinHeatCapacity.heatCapacity_pos": {
+    "en": "For an Einstein solid satisfying the model assumptions and any positive temperature T, the Einstein lattice heat capacity is strictly positive.",
+    "zh": "对满足模型假设的爱因斯坦固体及任意正温度 T，爱因斯坦晶格热容严格为正。"
+  },
+  "ChemPaperLib.MaterialsAndSolidState.EinsteinHeatCapacity.heatCapacity_strictMonoOn": {
+    "en": "For an Einstein solid satisfying the model assumptions, the Einstein lattice heat capacity is strictly increasing over all positive temperatures.",
+    "zh": "对满足模型假设的爱因斯坦固体，爱因斯坦晶格热容在所有正温度上严格递增。"
+  },
+  "ChemPaperLib.MaterialsAndSolidState.EinsteinHeatCapacity.heatCapacity_lt_classical": {
+    "en": "For an Einstein solid satisfying the model assumptions and any positive temperature T, the Einstein lattice heat capacity stays strictly below the classical value 3*N*k_B.",
+    "zh": "对满足模型假设的爱因斯坦固体及任意正温度 T，爱因斯坦晶格热容严格低于经典值 3*N*k_B。"
+  },
+  "ChemPaperLib.MaterialsAndSolidState.EinsteinHeatCapacity.heatCapacity_tendsto_classical": {
+    "en": "For an Einstein solid satisfying the model assumptions, the Einstein lattice heat capacity approaches the classical limit 3*N*k_B as temperature tends to infinity.",
+    "zh": "对满足模型假设的爱因斯坦固体，当温度趋于无穷大时，爱因斯坦晶格热容趋于经典极限 3*N*k_B。"
+  },
+  "ChemPaperLib.MaterialsAndSolidState.EinsteinHeatCapacity.heatCapacity_eq_decay": {
+    "en": "For an Einstein solid satisfying the model assumptions and any positive temperature T, the lattice heat capacity rewrites in exponential-decay form as 3*N*k_B*(theta/T)^2*exp(-theta/T) / (1 - exp(-theta/T))^2.",
+    "zh": "对满足模型假设的爱因斯坦固体及任意正温度 T，晶格热容可改写为指数衰减形式 3*N*k_B*(theta/T)^2*exp(-theta/T) / (1 - exp(-theta/T))^2。"
+  },
+  "ChemPaperLib.MaterialsAndSolidState.EinsteinHeatCapacity.heatCapacity_decay_ratio": {
+    "en": "For an Einstein solid satisfying the model assumptions, the ratio of the lattice heat capacity to its low-temperature asymptotic form 3*N*k_B*(theta/T)^2*exp(-theta/T) tends to 1 as temperature approaches 0 from above.",
+    "zh": "对满足模型假设的爱因斯坦固体，当温度从正方向趋于 0 时，晶格热容与其低温渐近式 3*N*k_B*(theta/T)^2*exp(-theta/T) 之比趋于 1。"
+  },
+  "ChemPaperLib.MaterialsAndSolidState.EinsteinHeatCapacity.heatCapacity_tendsto_zero": {
+    "en": "For an Einstein solid satisfying the model assumptions, the Einstein lattice heat capacity approaches 0 as temperature approaches 0 from above.",
+    "zh": "对满足模型假设的爱因斯坦固体，当温度从正方向趋于 0 时，爱因斯坦晶格热容趋于 0。"
+  }
+}

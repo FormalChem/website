@@ -1,0 +1,302 @@
+{
+  "ChemPaperLib.MaterialsAndSolidState.GriffithFracture.openingVolume_eq": {
+    "en": "For a central mode-I slit crack of half-length a in an infinite plane-stress plate of Young's modulus E under remote tension stress, the crack opening volume per unit thickness equals (2 * pi * a^2 / E) * stress.",
+    "zh": "在杨氏模量为 E、受远场拉应力 stress 作用的无限大平面应力板中，半长为 a 的中心 I 型裂纹单位厚度的张开体积等于 (2 * pi * a^2 / E) * stress。"
+  },
+  "ChemPaperLib.MaterialsAndSolidState.GriffithFracture.releasedEnergy_eq": {
+    "en": "Integrating the crack opening volume along the loading path gives the elastic potential energy released per unit thickness as (pi * stress^2 / E) * a^2.",
+    "zh": "将裂纹张开体积沿加载路径积分，得到单位厚度释放的弹性势能为 (pi * stress^2 / E) * a^2。"
+  },
+  "ChemPaperLib.MaterialsAndSolidState.GriffithFracture.energyReleaseRate_eq": {
+    "en": "The Griffith energy release rate per increment of projected crack area 2a (counting both tips) equals pi * stress^2 * a / E.",
+    "zh": "按投影裂纹面积 2a 增量（计入双裂尖）计算的格里菲斯能量释放率等于 pi * stress^2 * a / E。"
+  },
+  "ChemPaperLib.MaterialsAndSolidState.GriffithFracture.totalEnergy_hasDerivAt": {
+    "en": "With respect to crack half-length a, the total fracture energy (surface energy of the two exposed faces minus released elastic energy) has derivative 4 * surface - 2 * energyReleaseRate.",
+    "zh": "总断裂能（两个新暴露裂纹面的表面能减去释放的弹性势能）关于裂纹半长 a 的导数为 4 * surface - 2 * energyReleaseRate。"
+  },
+  "ChemPaperLib.MaterialsAndSolidState.GriffithFracture.favourable_iff_release_exceeds_surfaceCost": {
+    "en": "Infinitesimal crack growth is strictly energetically favorable (negative first derivative of total energy in a) if and only if the energy release rate strictly exceeds twice the surface energy 2 * surface.",
+    "zh": "裂纹微扩展在能量上严格有利（总能量对半长 a 的一阶导数为负），当且仅当能量释放率严格大于两倍表面能 2 * surface。"
+  },
+  "ChemPaperLib.MaterialsAndSolidState.GriffithFracture.criticalStress_eq": {
+    "en": "For positive Young's modulus E and positive crack half-length a, the Griffith critical tensile stress equals sqrt(2 * E * surface / (pi * a)).",
+    "zh": "当杨氏模量 E 和裂纹半长 a 均为正时，格里菲斯临界拉应力等于 sqrt(2 * E * surface / (pi * a))。"
+  },
+  "ChemPaperLib.MaterialsAndSolidState.GriffithFracture.stationary_iff_criticalStress": {
+    "en": "For positive E, nonnegative surface energy, and positive half-length a, the total fracture energy is stationary at a if and only if the stress magnitude |stress| equals the critical stress.",
+    "zh": "当 E > 0、表面能非负且半长 a > 0 时，总断裂能在 a 处取驻点当且仅当应力幅值 |stress| 等于临界应力。"
+  },
+  "ChemPaperLib.MaterialsAndSolidState.GriffithFracture.favourable_iff_above_criticalStress": {
+    "en": "For positive E, nonnegative surface energy, and positive half-length a, the derivative of total fracture energy with respect to a is negative if and only if |stress| strictly exceeds the critical stress.",
+    "zh": "当 E > 0、表面能非负且半长 a > 0 时，总断裂能对 a 的导数为负当且仅当 |stress| 严格大于临界应力。"
+  },
+  "ChemPaperLib.MaterialsAndSolidState.GriffithFracture.criticalStress_strictAntiOn_halfLength": {
+    "en": "For positive Young's modulus E and positive surface energy, the Griffith critical stress is strictly decreasing as a function of positive crack half-length a.",
+    "zh": "当杨氏模量 E 与表面能均为正时，格里菲斯临界应力随正裂纹半长 a 严格单调递减。"
+  },
+  "ChemPaperLib.MaterialsAndSolidState.GriffithFracture.criticalStress_strictMonoOn_surfaceEnergy": {
+    "en": "For positive Young's modulus E and positive crack half-length a, the Griffith critical stress is strictly increasing as a function of nonnegative surface energy.",
+    "zh": "当杨氏模量 E 与裂纹半长 a 均为正时，格里菲斯临界应力随非负表面能严格单调递增。"
+  },
+  "ChemPaperLib.MaterialsAndSolidState.GriffithFracture.stationary_iff_criticalLength": {
+    "en": "At positive Young's modulus E and fixed nonzero stress, the total fracture energy has a unique stationary crack half-length given by a = 2 * E * surface / (pi * stress^2).",
+    "zh": "在杨氏模量 E > 0 且非零应力固定时，总断裂能有唯一驻点裂纹半长，即 a = 2 * E * surface / (pi * stress^2)。"
+  },
+  "ChemPaperLib.MaterialsAndSolidState.GriffithFracture.energy_increment": {
+    "en": "For any finite increment step in crack half-length, the exact change in total fracture energy equals step times its first derivative at a minus (pi * stress^2 / E) * step^2.",
+    "zh": "对裂纹半长的任意有限增量 step，总断裂能的精确变化量等于 step 乘以 a 处的一阶导数再减去 (pi * stress^2 / E) * step^2。"
+  },
+  "ChemPaperLib.MaterialsAndSolidState.GriffithFracture.stationary_strictGlobalMaximum": {
+    "en": "For positive Young's modulus E and nonzero stress, any stationary point a of the total fracture energy is a strict global maximum, so the equilibrium crack is unstable.",
+    "zh": "当杨氏模量 E > 0 且应力非零时，总断裂能的驻点 a 是严格全局极大值点，因此平衡裂纹是不稳定的。"
+  },
+  "ChemPaperLib.MaterialsAndSolidState.GriffithFracture.totalEnergy_strictAntiOn_beyond_criticalLength": {
+    "en": "For positive Young's modulus E and nonzero stress, the total fracture energy is strictly decreasing in crack half-length everywhere at or beyond the critical length 2 * E * surface / (pi * stress^2).",
+    "zh": "当杨氏模量 E > 0 且应力非零时，总断裂能在临界半长 2 * E * surface / (pi * stress^2) 及以上区间随裂纹半长严格递减。"
+  },
+  "ChemPaperLib.MaterialsAndSolidState.GriffithFracture.zeroSurfaceEnergy_boundary": {
+    "en": "For positive Young's modulus E and zero surface energy, the critical tensile stress vanishes for every positive crack length, and at zero load both the total energy and its derivative vanish identically.",
+    "zh": "当杨氏模量 E > 0 且表面能为零时，对任意正裂纹半长临界拉应力均为零，且零载荷下总断裂能及其导数恒为零。"
+  },
+  "ChemPaperLib.MaterialsAndSolidState.VoigtReussBounds.uniform_strain_response": {
+    "en": "When a uniform scalar strain t is imposed across both elastic phases, the volume-averaged stress equals (fraction * first + (1 - fraction) * second) * t.",
+    "zh": "在两个弹性相中施加均匀标量应变 t 时，体积平均应力等于 (fraction * first + (1 - fraction) * second) * t。"
+  },
+  "ChemPaperLib.MaterialsAndSolidState.VoigtReussBounds.uniform_stress_response": {
+    "en": "Under the phase model assumptions (volume fraction in [0, 1] and positive moduli), inverting both phase Hooke laws for a prescribed uniform stress s yields stress s everywhere and volume-averaged strain (fraction / first + (1 - fraction) / second) * s.",
+    "zh": "在相模型假设（体积分数位于 [0, 1] 且两相模量为正）下，对给定均匀应力 s 求逆两相胡克定律可处处得到应力 s，且体积平均应变为 (fraction / first + (1 - fraction) / second) * s。"
+  },
+  "ChemPaperLib.MaterialsAndSolidState.VoigtReussBounds.voigt_eq_arithmetic": {
+    "en": "The Voigt upper modulus of a two-phase elastic composite equals the volume-weighted arithmetic mean fraction * first + (1 - fraction) * second of the phase stiffnesses.",
+    "zh": "两相弹性复合材料的沃伊特（Voigt）上界模量等于两相刚度的体积加权算术平均 fraction * first + (1 - fraction) * second。"
+  },
+  "ChemPaperLib.MaterialsAndSolidState.VoigtReussBounds.reuss_eq_harmonic": {
+    "en": "The Reuss lower modulus of a two-phase elastic composite equals the volume-weighted harmonic mean 1 / (fraction / first + (1 - fraction) / second) of the phase stiffnesses.",
+    "zh": "两相弹性复合材料的罗伊斯（Reuss）下界模量等于两相刚度的体积加权调和平均 1 / (fraction / first + (1 - fraction) / second)。"
+  },
+  "ChemPaperLib.MaterialsAndSolidState.VoigtReussBounds.energy_excess": {
+    "en": "For any unit-mean-strain integrable field e and arbitrary constant phase strains u and v, the stored energy difference from the constant field (u, v) splits exactly into twice the linear virtual work term plus the volume-weighted squared-deviation integrals in each phase.",
+    "zh": "对任意单位平均应变的可积应变场 e 与任意常相应变 (u, v)，其储能与常应变场储能之差精确分解为两倍线性虚功项加上各相体积加权的平方偏差积分。"
+  },
+  "ChemPaperLib.MaterialsAndSolidState.VoigtReussBounds.reuss_le_effective": {
+    "en": "Under the phase model assumptions and whenever the uniform unit strain belongs to the kinematically compatible class A, the Reuss harmonic bound is less than or equal to the effective composite stiffness.",
+    "zh": "在相模型假设下，只要均匀单位应变属于运动学相容类 A，罗伊斯调和下界就不超过复合材料的有效刚度。"
+  },
+  "ChemPaperLib.MaterialsAndSolidState.VoigtReussBounds.effective_le_voigt": {
+    "en": "Under the phase model assumptions and whenever the uniform unit strain belongs to the kinematically compatible class A, the effective composite stiffness is less than or equal to the Voigt arithmetic bound.",
+    "zh": "在相模型假设下，只要均匀单位应变属于运动学相容类 A，复合材料的有效刚度就不超过沃伊特算术上界。"
+  },
+  "ChemPaperLib.MaterialsAndSolidState.VoigtReussBounds.effective_eq_voigt_of_uniform_strain": {
+    "en": "If the uniform unit strain is kinematically compatible and its stress does zero virtual work on every compatible unit-load strain increment, then the effective stiffness equals the Voigt upper bound.",
+    "zh": "若均匀单位应变运动学相容，且其应力对任意相容单位载荷应变增量所做虚功为零，则有效刚度恰等于沃伊特上界。"
+  },
+  "ChemPaperLib.MaterialsAndSolidState.VoigtReussBounds.effective_eq_reuss_of_uniform_stress": {
+    "en": "Under the phase model assumptions, if both the uniform unit strain and the uniform-stress strain field at the Reuss stress are kinematically compatible, then the effective stiffness attains the Reuss lower bound.",
+    "zh": "在相模型假设下，若均匀单位应变与罗伊斯应力对应的均匀应力应变场均运动学相容，则有效刚度达到罗伊斯下界。"
+  },
+  "ChemPaperLib.MaterialsAndSolidState.VoigtReussBounds.voigt_reuss_gap": {
+    "en": "Under the phase model assumptions, the gap between the Voigt and Reuss bounds equals fraction * (1 - fraction) * (first - second)^2 / (fraction * second + (1 - fraction) * first).",
+    "zh": "在相模型假设下，沃伊特界与罗伊斯界之差等于 fraction * (1 - fraction) * (first - second)^2 / (fraction * second + (1 - fraction) * first)。"
+  },
+  "ChemPaperLib.MaterialsAndSolidState.VoigtReussBounds.bounds_coincide_iff": {
+    "en": "Under the phase model assumptions, the Voigt and Reuss bounds coincide if and only if the first-phase volume fraction is 0 or 1, or the two phases have identical stiffness.",
+    "zh": "在相模型假设下，沃伊特界与罗伊斯界重合当且仅当第一相体积分数为 0 或 1，或者两相刚度相等。"
+  },
+  "ChemPaperLib.MaterialsAndSolidState.VoigtReussBounds.bounds_coincide_iff_same_stiffness": {
+    "en": "For a genuine two-phase mixture with volume fraction strictly between 0 and 1, the Voigt and Reuss bounds coincide if and only if the two phases have equal stiffness.",
+    "zh": "对体积分数严格介于 0 与 1 之间的两相混合物，沃伊特界与罗伊斯界重合当且仅当两相刚度相同。"
+  },
+  "ChemPaperLib.MaterialsAndSolidState.VoigtReussBounds.identical_phases_effective": {
+    "en": "When both phases have the same positive stiffness and uniform unit strain is compatible, the effective composite stiffness equals that common phase stiffness regardless of geometry.",
+    "zh": "当两相具有相同的正刚度且均匀单位应变相容时，无论几何构型如何，复合材料有效刚度均等于该共同刚度。"
+  },
+  "ChemPaperLib.MaterialsAndSolidState.VoigtReussBounds.pure_phase_effective": {
+    "en": "When uniform unit strain is compatible under the phase model assumptions, a pure second phase (fraction = 0) has effective stiffness equal to the second modulus and a pure first phase (fraction = 1) has effective stiffness equal to the first modulus.",
+    "zh": "在相模型假设且均匀单位应变相容时，纯第二相（fraction = 0）的有效刚度等于第二相模量，纯第一相（fraction = 1）的有效刚度等于第一相模量。"
+  },
+  "ChemPaperLib.MaterialsAndSolidState.VoigtReussBounds.distinct_phases_can_attain_either": {
+    "en": "For a 50-50 composite of phases with moduli 1 and 4, the Reuss bound is strictly below the Voigt bound, yet the parallel-strain compatibility class attains the Voigt bound while the unconstrained series class attains the Reuss bound.",
+    "zh": "对体积分数各占 1/2、模量分别为 1 和 4 的两相复合材料，罗伊斯界严格小于沃伊特界，而各相平均应变均为 1 的并联相容类达到沃伊特上界，无约束的串联类则达到罗伊斯下界。"
+  },
+  "ChemPaperLib.MaterialsAndSolidState.WulffConstruction.wulff_eq_iInter": {
+    "en": "The Wulff crystal body for a directional surface tension function gamma equals the intersection over all unit outward normals n of the closed half-spaces where the inner product of x with n is at most gamma(n).",
+    "zh": "方向表面张力函数 gamma 对应的伍尔夫（Wulff）晶体等于对所有单位外法向 n 的闭半空间（满足 x 与 n 的内积不超过 gamma(n)）的交集。"
+  },
+  "ChemPaperLib.MaterialsAndSolidState.WulffConstruction.wulff_convex": {
+    "en": "For any directional surface tension function gamma on the unit sphere, the resulting Wulff crystal body is a convex set in three-dimensional Euclidean space.",
+    "zh": "对单位球面上任意方向表面张力函数 gamma，构造出的伍尔夫晶体在三维欧几里得空间中都是凸集。"
+  },
+  "ChemPaperLib.MaterialsAndSolidState.WulffConstruction.wulff_ball_bounds": {
+    "en": "When gamma is uniformly bounded between positive innerRadius and outerRadius, the Wulff crystal contains the closed ball of radius innerRadius and is contained in the closed ball of radius outerRadius centered at the origin.",
+    "zh": "当表面张力 gamma 一致介于正的 innerRadius 与 outerRadius 之间时，伍尔夫晶体包含以原点为中心、半径为 innerRadius 的闭球，且被半径为 outerRadius 的闭球所包含。"
+  },
+  "ChemPaperLib.MaterialsAndSolidState.WulffConstruction.wulff_isCompact": {
+    "en": "Under uniformly positive and upper-bounded directional surface tension, the Wulff crystal body is a compact subset of three-dimensional space.",
+    "zh": "在方向表面张力一致为正且有上界的假设下，伍尔夫晶体是三维空间中的紧集。"
+  },
+  "ChemPaperLib.MaterialsAndSolidState.WulffConstruction.support_le_energy": {
+    "en": "Under the Wulff model assumptions, the support function of the Wulff crystal in every unit direction n is less than or equal to the prescribed surface tension gamma(n).",
+    "zh": "在伍尔夫模型假设下，伍尔夫晶体在每个单位方向 n 上的支撑函数都不超过给定的表面张力 gamma(n)。"
+  },
+  "ChemPaperLib.MaterialsAndSolidState.WulffConstruction.wulff_support_envelope": {
+    "en": "Reapplying the Wulff construction to the support function of the Wulff crystal recovers the same crystal, and that support function dominates the support function of every nonempty compact body whose support function lies at or below gamma.",
+    "zh": "用伍尔夫晶体自身的支撑函数再次作伍尔夫构造仍得同一晶体，且该支撑函数控制所有支撑函数不超过 gamma 的非空紧体的支撑函数。"
+  },
+  "ChemPaperLib.MaterialsAndSolidState.WulffConstruction.contact_iff_support_eq": {
+    "en": "Under the Wulff model assumptions, the crystal makes nonempty contact with the defining plane of outward normal n if and only if its support function at n equals gamma(n).",
+    "zh": "在伍尔夫模型假设下，晶体与外法向为 n 的定义平面有非空接触，当且仅当晶体在方向 n 的支撑函数等于 gamma(n)。"
+  },
+  "ChemPaperLib.MaterialsAndSolidState.WulffConstruction.inactive_orientation_absent": {
+    "en": "If the support function of the Wulff crystal in direction n is strictly less than gamma(n), then its contact set with that defining plane is empty, and when gamma is continuous the crystal has no planar facet with outward normal n.",
+    "zh": "若伍尔夫晶体在方向 n 的支撑函数严格小于 gamma(n)，则它与该定义平面的接触集为空，且当 gamma 连续时晶体不具有外法向为 n 的平面晶面。"
+  },
+  "ChemPaperLib.MaterialsAndSolidState.WulffConstruction.wulff_scale": {
+    "en": "Scaling the directional surface tension function gamma by any positive factor a dilates the Wulff crystal homogeneously by the same factor a.",
+    "zh": "将方向表面张力函数 gamma 乘以任意正数 a，会使伍尔夫晶体按同一比例因子 a 齐次缩放。"
+  },
+  "ChemPaperLib.MaterialsAndSolidState.WulffConstruction.facet_distance_ratio": {
+    "en": "For a continuous tension satisfying the model assumptions and any positive dilation factor a, the ratio of the dilated crystal's support distance to gamma(n) equals a at every outward normal n where the Wulff crystal has a planar facet.",
+    "zh": "对满足模型假设的连续表面张力及任意正缩放因子 a，在伍尔夫晶体存在平面晶面的每个外法向 n 上，缩放后晶体的支撑距离与 gamma(n) 之比恒等于 a。"
+  },
+  "ChemPaperLib.MaterialsAndSolidState.WulffConstruction.isotropic_wulff": {
+    "en": "For a constant nonnegative isotropic surface tension r, the Wulff crystal is the closed ball of radius r centered at the origin.",
+    "zh": "对非负常数的各向同性表面张力 r，其伍尔夫晶体是以原点为中心、半径为 r 的闭球。"
+  },
+  "ChemPaperLib.MaterialsAndSolidState.WulffConstruction.wulff_surfaceEnergy": {
+    "en": "For any positive scale r and area measure satisfying the directional first-variation identity on the dilated Wulff crystal r * wulff(gamma), the integrated surface energy equals 3 * r^2 times the Lebesgue volume of wulff(gamma).",
+    "zh": "对任意正比例 r 及在缩放伍尔夫晶体 r * wulff(gamma) 上满足方向一阶变分关系的面积测度，总表面能等于 3 * r^2 乘以 wulff(gamma) 的勒贝格体积。"
+  },
+  "ChemPaperLib.MaterialsAndSolidState.WulffConstruction.fixedVolume_surfaceEnergy_min": {
+    "en": "Among equal-volume Wulff competitors wulff(f) satisfying the directional area-variation identity and the Brunn-Minkowski inequality with wulff(gamma), the positively scaled Wulff crystal r * wulff(gamma) minimizes the total surface energy integrated against the unscaled tension gamma.",
+    "zh": "在与缩放伍尔夫晶体 r * wulff(gamma) 等体积、且满足方向面积变分与布伦-闵可夫斯基不等式的竞争体 wulff(f) 中，该缩放伍尔夫晶体使按未缩放表面张力 gamma 积分的总表面能达到最小。"
+  },
+  "ChemPaperLib.MaterialsAndSolidState.WulffConstruction.orthorhombic_fixedVolume_min": {
+    "en": "For arbitrary positive axial surface tensions a_i, among all axis-aligned orthorhombic boxes of the same Lebesgue volume, the Wulff box with half-widths a_i unconditionally minimizes the six-facet surface energy.",
+    "zh": "对任意正的轴向表面张力 a_i，在所有具有相同勒贝格体积的轴对齐正交长方体中，半宽为 a_i 的伍尔夫长方体无条件地使六个晶面的总表面能最小。"
+  },
+  "ChemPaperLib.MaterialsAndSolidState.WulffConstruction.model_exists": {
+    "en": "The constant unit surface tension provides a concrete instance satisfying the Wulff model assumptions whose crystal is the unit closed ball with strictly positive volume, canonical spherical area variation, and self Brunn-Minkowski property.",
+    "zh": "常值单位表面张力给出了满足伍尔夫模型假设的具体实例，其晶体为体积严格为正的单位闭球，并满足典范球面面积变分与自身布伦-闵可夫斯基性质。"
+  },
+  "ChemPaperLib.MaterialsAndSolidState.SommerfeldGas.densityOfStates_from_modes": {
+    "en": "At any positive energy E in the three-dimensional Sommerfeld free-electron gas, the derivative of the spin-degenerate wave-vector mode count up to energy E with respect to E equals the density of states dos(M, E).",
+    "zh": "在三维索末菲自由电子气的任意正能量 E 处，能量不超过 E 的含自旋简并波矢模式数关于 E 的导数等于态密度 dos(M, E)。"
+  },
+  "ChemPaperLib.MaterialsAndSolidState.SommerfeldGas.occupation_zeroTemperature": {
+    "en": "As thermal energy theta approaches 0 from above, the Fermi-Dirac occupation number at chemical potential mu and energy E converges to 1 for E < mu, 1/2 for E = mu, and 0 for E > mu.",
+    "zh": "当热能 theta 从正侧趋近于 0 时，化学势为 mu、能量为 E 处的费米-狄拉克占据数在 E < mu 时收敛到 1，在 E = mu 时为 1/2，在 E > mu 时收敛到 0。"
+  },
+  "ChemPaperLib.MaterialsAndSolidState.SommerfeldGas.particleCount_integral": {
+    "en": "Integrating the three-dimensional free-electron density of states from 0 to any nonnegative energy E yields (2/3) * prefactor(M) * E^(3/2).",
+    "zh": "将三维自由电子态密度从 0 积分到任意非负能量 E，结果为 (2/3) * prefactor(M) * E^(3/2)。"
+  },
+  "ChemPaperLib.MaterialsAndSolidState.SommerfeldGas.fermiEnergy_from_density": {
+    "en": "For nonnegative energy E, the integrated density of states from 0 to E equals the total electron number volume * density if and only if E equals the Fermi energy.",
+    "zh": "对非负能量 E，态密度在 0 到 E 上的积分等于总电子数 volume * density，当且仅当 E 等于费米能。"
+  },
+  "ChemPaperLib.MaterialsAndSolidState.SommerfeldGas.energy_integral": {
+    "en": "Integrating energy times the three-dimensional density of states from 0 to any nonnegative energy E yields (2/5) * prefactor(M) * E^(5/2).",
+    "zh": "将能量与三维态密度的乘积从 0 积分到任意非负能量 E，结果为 (2/5) * prefactor(M) * E^(5/2)。"
+  },
+  "ChemPaperLib.MaterialsAndSolidState.SommerfeldGas.meanEnergy_zero": {
+    "en": "At zero temperature, the mean energy per electron in the three-dimensional Sommerfeld gas equals three-fifths of the Fermi energy.",
+    "zh": "在绝对零度下，三维索末菲自由电子气中每个电子的平均能量等于费米能的五分之三。"
+  },
+  "ChemPaperLib.MaterialsAndSolidState.SommerfeldGas.degeneracyPressure": {
+    "en": "The zero-temperature degeneracy pressure, defined as minus the fixed-number volume derivative of ground-state energy, equals two-thirds of the ground-state energy density.",
+    "zh": "绝对零度下的简并压（固定粒子数时基态能量对体积导数的负值）等于基态能量密度的三分之二。"
+  },
+  "ChemPaperLib.MaterialsAndSolidState.SommerfeldGas.fermiDirac_tailMoment": {
+    "en": "The first moment integral of the Fermi-Dirac tail x / (1 + exp(x)) over positive x equals pi^2 / 12.",
+    "zh": "费米-狄拉克尾部的一阶矩积分 x / (1 + exp(x)) 在正半轴上的值等于 pi^2 / 12。"
+  },
+  "ChemPaperLib.MaterialsAndSolidState.SommerfeldGas.fermiDirac_moments": {
+    "en": "For any positive dimensionless thermal ratio t = k_B * T / mu (in units where mu = 1), the finite-temperature Fermi-Dirac number and energy moments equal (2/3) * numberFactor(t) and (2/5) * energyFactor(t), respectively.",
+    "zh": "对任意正的无量纲热比 t = k_B * T / mu（取 mu = 1 单位），有限温度下费米-狄拉克粒子数矩与能量矩分别精确等于 (2/3) * numberFactor(t) 与 (2/5) * energyFactor(t)。"
+  },
+  "ChemPaperLib.MaterialsAndSolidState.SommerfeldGas.sommerfeldExpansion": {
+    "en": "As t = k_B * T / mu approaches 0 from above at fixed positive chemical potential, the leading quadratic Sommerfeld corrections (numberFactor(t) - 1) / t^2 and (energyFactor(t) - 1) / t^2 converge to pi^2 / 8 and 5 * pi^2 / 8, respectively.",
+    "zh": "在固定正化学势下当 t = k_B * T / mu 从正侧趋于 0 时，粒子数与能量热因子的领头二次索末菲修正 (numberFactor(t) - 1) / t^2 与 (energyFactor(t) - 1) / t^2 分别收敛到 pi^2 / 8 与 5 * pi^2 / 8。"
+  },
+  "ChemPaperLib.MaterialsAndSolidState.SommerfeldGas.fixedNumber": {
+    "en": "Along the fixed-density thermal branch parameterized by positive t, integrating the Fermi-Dirac occupied density of states over all positive energies recovers the exact particle count volume * density, and its first energy moment equals internalEnergy(M, t).",
+    "zh": "沿正参数 t 参数化的固定密度热力学分支，将费米-狄拉克占据态密度在正能量上积分精确还原总粒子数 volume * density，其能量一阶矩等于 internalEnergy(M, t)。"
+  },
+  "ChemPaperLib.MaterialsAndSolidState.SommerfeldGas.chemicalPotential_lowTemperature": {
+    "en": "At fixed electron number in the low-temperature limit t -> 0+, the relative chemical-potential shift (mu / E_F - 1) divided by (k_B * T / E_F)^2 converges to -pi^2 / 12.",
+    "zh": "在固定电子数目的低温极限 t -> 0+ 下，化学势相对偏移 (mu / E_F - 1) 除以 (k_B * T / E_F)^2 收敛到 -pi^2 / 12。"
+  },
+  "ChemPaperLib.MaterialsAndSolidState.SommerfeldGas.heatCapacity_linear": {
+    "en": "In the low-temperature limit at fixed volume and particle number, the ratio of electronic heat capacity to temperature converges to (pi^2 / 3) * k_B^2 * dos(M, E_F).",
+    "zh": "在定容定粒子数的低温极限下，电子热容与温度之比收敛到 (pi^2 / 3) * k_B^2 * dos(M, E_F)。"
+  },
+  "ChemPaperLib.MaterialsAndSolidState.SommerfeldGas.heatCapacity_density": {
+    "en": "In volumetric density form with Fermi temperature T_F = E_F / k_B, the low-temperature limit of (C_V / V) / (T / T_F) equals (pi^2 / 2) * density * k_B.",
+    "zh": "以单位体积密度与费米温度 T_F = E_F / k_B 表示时，低温极限下 (C_V / V) / (T / T_F) 收敛到 (pi^2 / 2) * density * k_B。"
+  },
+  "ChemPaperLib.MaterialsAndSolidState.SommerfeldGas.model_exists": {
+    "en": "There exists a concrete set of positive Sommerfeld gas parameters for which both the Fermi energy and the integrated density of states from 0 to 1 equal 1.",
+    "zh": "存在一组具体的正索末菲电子气模型参数，使得费米能以及态密度在 0 到 1 上的积分均等于 1。"
+  },
+  "ChemPaperLib.MaterialsAndSolidState.BlochTheorem.translation_group": {
+    "en": "On a periodic chain of N cells, lattice translations form an abelian group action: shifting by 0 is the identity, composing shifts a and b equals shifting by a + b, and any two shifts commute.",
+    "zh": "在含 N 个原胞的周期链上，晶格平移构成阿贝尔群作用：平移 0 为恒等变换，依次平移 b 与 a 等于平移 a + b，且任意两次平移可交换。"
+  },
+  "ChemPaperLib.MaterialsAndSolidState.BlochTheorem.translation_unitary": {
+    "en": "For states taking values in a complex inner product space F, translation by a has inverse translation by -a and preserves the cell-summed Hermitian inner product, so it is unitary.",
+    "zh": "对取值于复内积空间 F 的态，平移 a 的逆是平移 -a，且保持按原胞求和的厄米内积，因而平移算符是酉算符。"
+  },
+  "ChemPaperLib.MaterialsAndSolidState.BlochTheorem.phase_character": {
+    "en": "For each discrete crystal-momentum index q in ZMod N, the Bloch phase factor satisfies phase(q, 0) = 1, multiplicativity phase(q, a + b) = phase(q, a) * phase(q, b), and unit modulus.",
+    "zh": "对每个离散晶格动量指标 q 属于 ZMod N，布洛赫相位因子满足 phase(q, 0) = 1、乘法性 phase(q, a + b) = phase(q, a) * phase(q, b) 以及模长为 1。"
+  },
+  "ChemPaperLib.MaterialsAndSolidState.BlochTheorem.quantized_phase": {
+    "en": "For any crystal-momentum index q in ZMod N and integer lattice displacement j, the discrete Bloch phase equals exp(i * momentum(q) * j), where momentum(q) = 2 * pi * q / N.",
+    "zh": "对任意晶格动量指标 q 属于 ZMod N 及整数晶格位移 j，离散布洛赫相位等于 exp(i * momentum(q) * j)，其中 momentum(q) = 2 * pi * q / N。"
+  },
+  "ChemPaperLib.MaterialsAndSolidState.BlochTheorem.bloch_decomposition": {
+    "en": "Any simultaneous translation eigenstate with character phase(q, -) decomposes at every integer lattice site j as exp(i * momentum(q) * j) times a period-1 cell-periodic envelope u(j) in the intracell orbital space E.",
+    "zh": "任意以 phase(q, -) 为特征标的平移本征态在每个整数格点 j 处都可分解为平面波因子 exp(i * momentum(q) * j) 乘以取值于原胞内轨道空间 E 的周期为 1 的包络函数 u(j)。"
+  },
+  "ChemPaperLib.MaterialsAndSolidState.BlochTheorem.periodic_hamiltonian_commutes": {
+    "en": "The tight-binding chain Hamiltonian with a uniform intracell operator V and real nearest-neighbor hopping t commutes with every cell translation.",
+    "zh": "由均一原胞内算符 V 与实最近邻跃迁 t 构成的紧束缚链哈密顿量与所有晶格原胞平移算符对易。"
+  },
+  "ChemPaperLib.MaterialsAndSolidState.BlochTheorem.hamiltonian_bloch_fiber": {
+    "en": "Any linear Hamiltonian H commuting with cell translations leaves each Bloch momentum sector q invariant, acting on a lifted intracell vector blochLift(q, u) as blochLift(q, fiber(H, q, u)).",
+    "zh": "任意与原胞平移对易的线性哈密顿量 H 都保持每个布洛赫动量扇区 q 不变，它作用在提升态 blochLift(q, u) 上等于 blochLift(q, fiber(H, q, u))。"
+  },
+  "ChemPaperLib.MaterialsAndSolidState.BlochTheorem.translation_eigencharacter": {
+    "en": "For any nonzero state f that is an eigenvector of the unit shift with eigenvalue c, there exists a discrete momentum index q in ZMod N such that c = phase(q, 1) and f transforms by phase(q, a) under every shift a.",
+    "zh": "对任意满足单位平移特征方程 shift(1, f) = c * f 的非零态 f，存在离散动量指标 q 属于 ZMod N，使得 c = phase(q, 1) 且 f 在任意平移 a 下均按 phase(q, a) 变换。"
+  },
+  "ChemPaperLib.MaterialsAndSolidState.BlochTheorem.spectrum_eq_union": {
+    "en": "When the intracell orbital space E is finite-dimensional, the spectrum of any translation-invariant Hamiltonian H equals the union over all discrete momenta q in ZMod N of the eigenvalues of the Bloch fiber operator fiber(H, q).",
+    "zh": "当原胞内轨道空间 E 有限维时，任意平移不变哈密顿量 H 的谱精确等于所有离散动量 q 属于 ZMod N 对应布洛赫纤维算符 fiber(H, q) 的特征值之并。"
+  },
+  "ChemPaperLib.MaterialsAndSolidState.BlochTheorem.reciprocal_equivalence": {
+    "en": "Two real wave numbers k and l define the same point on the unit circle exp(i * k) = exp(i * l) if and only if they differ by an integer multiple of the reciprocal lattice period 2 * pi.",
+    "zh": "两个实波数 k 与 l 在单位圆上对应同一点 exp(i * k) = exp(i * l)，当且仅当二者相差倒格周期 2 * pi 的整数倍。"
+  },
+  "ChemPaperLib.MaterialsAndSolidState.BlochTheorem.first_brillouin_reduction": {
+    "en": "Every real wave number k can be reduced modulo the reciprocal lattice period 2 * pi to a representative l in the first Brillouin zone (-pi, pi].",
+    "zh": "任意实波数 k 都可以模去倒格周期 2 * pi 约化到第一布里渊区 (-pi, pi] 中的代表元 l。"
+  },
+  "ChemPaperLib.MaterialsAndSolidState.BlochTheorem.tight_binding_dispersion": {
+    "en": "For a single-orbital chain with on-site energy epsilon and nearest-neighbor hopping t, each Bloch plane wave blochLift(q, 1) is an eigenstate with eigenvalue equal to the tight-binding dispersion disp(epsilon, t, 1, momentum(q)).",
+    "zh": "对在位能为 epsilon、最近邻跃迁为 t 的单轨道周期链，每个布洛赫平面波 blochLift(q, 1) 都是本征态，其本征值等于紧束缚色散 disp(epsilon, t, 1, momentum(q))。"
+  },
+  "ChemPaperLib.MaterialsAndSolidState.BlochTheorem.band_reciprocal_period": {
+    "en": "The single-orbital tight-binding band dispersion disp(epsilon, t, 1, k) is periodic in wave number k with reciprocal lattice period 2 * pi.",
+    "zh": "单轨道紧束缚能带色散 disp(epsilon, t, 1, k) 关于波数 k 以倒格周期 2 * pi 为周期。"
+  },
+  "ChemPaperLib.MaterialsAndSolidState.BlochTheorem.time_reversal_energy": {
+    "en": "The single-orbital tight-binding band dispersion is even in wave number, satisfying disp(epsilon, t, 1, -k) = disp(epsilon, t, 1, k) by time-reversal symmetry.",
+    "zh": "单轨道紧束缚能带色散关于波数 k 是偶函数，由时间反演对称性满足 disp(epsilon, t, 1, -k) = disp(epsilon, t, 1, k)。"
+  },
+  "ChemPaperLib.MaterialsAndSolidState.BlochTheorem.model_exists": {
+    "en": "On a 4-cell chain with zero on-site potential and unit hopping, there exists a nonzero eigenstate with eigenvalue -2, and the tight-binding dispersion takes distinct values at k = 0 and k = pi.",
+    "zh": "在零在位势、单位跃迁的 4 原胞周期链上，存在特征值为 -2 的非零本征态，且紧束缚色散在 k = 0 与 k = pi 处取值不同。"
+  }
+}

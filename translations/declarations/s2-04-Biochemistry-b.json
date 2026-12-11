@@ -1,0 +1,602 @@
+{
+  "ChemPaperLib.Biochemistry.PhotosyntheticQuantumRequirement.waterOxidation_electrons": {
+    "en": "Under photosynthetic water-oxidation stoichiometry, releasing o moles of oxygen transfers exactly 4*o moles of electrons.",
+    "zh": "在光合作用水氧化化学计量关系下，每释放 o 摩尔氧气恰好转移 4*o 摩尔电子。"
+  },
+  "ChemPaperLib.Biochemistry.PhotosyntheticQuantumRequirement.carbonFixed_eq_oxygen": {
+    "en": "When water oxidation is coupled to CO2 reduction requiring four electrons per mole of fixed carbon, the moles of carbon fixed equal the moles of oxygen evolved.",
+    "zh": "当水氧化与每固定一摩尔碳需要四摩尔电子的 CO2 还原过程耦合时，固定的碳摩尔数等于释放的氧气摩尔数。"
+  },
+  "ChemPaperLib.Biochemistry.PhotosyntheticQuantumRequirement.serialPhotonBudget_iff": {
+    "en": "In the serial Z-scheme electron-transport budget, total photon absorption q satisfies the requirement if and only if q is at least twice the linear electron flux plus any extra photon uptake.",
+    "zh": "在串联 Z 方案电子传递的光子预算中，总光子吸收量 q 满足要求当且仅当 q 不少于线性电子通量的两倍加上额外光子吸收量。"
+  },
+  "ChemPaperLib.Biochemistry.PhotosyntheticQuantumRequirement.oxygenPhotonMinimum": {
+    "en": "Without extra photon absorption, the minimum total photon requirement to evolve one mole of oxygen via water oxidation is exactly 8 moles of photons.",
+    "zh": "在没有额外光子吸收时，通过水氧化释放一摩尔氧气所需的最小总光子吸收量恰好为 8 摩尔光子。"
+  },
+  "ChemPaperLib.Biochemistry.PhotosyntheticQuantumRequirement.carbonPhotonRequirement": {
+    "en": "Coupling four-electron carbon fixation to the serial Z-scheme photon budget requires at least 8 moles of photons per mole of fixed carbon plus any extra photon uptake.",
+    "zh": "将四电子碳固定与串联 Z 方案光子预算耦合时，每固定一摩尔碳至少需要 8 摩尔光子加上额外光子吸收量。"
+  },
+  "ChemPaperLib.Biochemistry.PhotosyntheticQuantumRequirement.molarPhotonEnergy_pos": {
+    "en": "For positive Avogadro constant, Planck constant, speed of light, and representative wavelength, the molar photon energy is strictly positive.",
+    "zh": "当阿伏伽德罗常数、普朗克常数、光速和代表波长均为正时，摩尔光子能量严格为正。"
+  },
+  "ChemPaperLib.Biochemistry.PhotosyntheticQuantumRequirement.photonRequirement_perPair": {
+    "en": "Given positive molar photon energy and thermodynamic energy balance for two electron pairs per oxygen molecule, at least g divided by the molar photon energy moles of photons are needed per electron pair.",
+    "zh": "在摩尔光子能量为正且每分子氧气对应两对电子满足热力学能量平衡的条件下，每摩尔电子对至少需要 g 除以摩尔光子能量摩尔的光子。"
+  },
+  "ChemPaperLib.Biochemistry.PhotosyntheticQuantumRequirement.photonRequirement_perOxygen": {
+    "en": "Given positive molar photon energy and thermodynamic energy balance for storing 2*g energy per mole of oxygen, total photon uptake q is at least 2*g divided by the molar photon energy.",
+    "zh": "在摩尔光子能量为正且每摩尔氧气储存 2*g 能量满足热力学能量平衡时，总光子吸收量 q 至少为 2*g 除以摩尔光子能量。"
+  },
+  "ChemPaperLib.Biochemistry.PhotosyntheticQuantumRequirement.jointPhotonMinimum": {
+    "en": "At fixed extra photon uptake and positive molar photon energy, the minimum photon absorption per mole of oxygen compatible with both Z-scheme stoichiometry and thermodynamic energy balance is the larger of 8 plus extra uptake and 2*g divided by the molar photon energy.",
+    "zh": "在固定额外光子吸收且摩尔光子能量为正时，同时满足 Z 方案化学计量与热力学能量平衡的每摩尔氧气最小光子吸收量，等于 8 加额外吸收量与 2*g 除以摩尔光子能量两者中的较大值。"
+  },
+  "ChemPaperLib.Biochemistry.PhotosyntheticQuantumRequirement.eightPhotons_feasible_iff": {
+    "en": "Without extra photon absorption, eight moles of photons per mole of oxygen satisfy both Z-scheme stoichiometry and the energy balance if and only if the stored energy per electron pair does not exceed four times the molar photon energy.",
+    "zh": "在无额外光子吸收时，每摩尔氧气 8 摩尔光子同时满足 Z 方案化学计量与能量平衡，当且仅当每摩尔电子对储存的能量不超过四倍摩尔光子能量。"
+  },
+  "ChemPaperLib.Biochemistry.PhotosyntheticQuantumRequirement.conversionEfficiency_nonneg": {
+    "en": "Whenever stored chemical energy is nonnegative and both photon uptake and molar photon energy are positive, photosynthetic energy conversion efficiency is nonnegative.",
+    "zh": "只要储存的化学能非负且光子吸收量与摩尔光子能量均为正，光合作用能量转换效率即非负。"
+  },
+  "ChemPaperLib.Biochemistry.PhotosyntheticQuantumRequirement.conversionEfficiency_le_one": {
+    "en": "When positive photon uptake supplies at least as much radiant energy as is stored chemically, the photosynthetic conversion efficiency is at most one.",
+    "zh": "当正的光子吸收量所提供的辐射能不少于化学储能时，光合作用能量转换效率不超过 1。"
+  },
+  "ChemPaperLib.Biochemistry.PhotosyntheticQuantumRequirement.conversionEfficiency_antitone": {
+    "en": "At fixed nonnegative stored energy and positive molar photon energy, increasing the absorbed photon count from q to r cannot raise the conversion efficiency.",
+    "zh": "在非负储能与正摩尔光子能量固定时，将吸收光子数从 q 增至 r 只会使能量转换效率不增。"
+  },
+  "ChemPaperLib.Biochemistry.PhotosyntheticQuantumRequirement.conversionEfficiency_le_stoichiometricCap": {
+    "en": "Under water-oxidation stoichiometry and the Z-scheme photon budget with nonnegative extra uptake and stored energy, conversion efficiency is bounded above by 2*g divided by the energy of 8 plus extra moles of photons.",
+    "zh": "在非负额外吸收与非负储能的水氧化化学计量和 Z 方案光子预算下，能量转换效率不超过 2*g 除以 8 加额外吸收摩尔光子的总能量。"
+  },
+  "ChemPaperLib.Biochemistry.PhotosyntheticQuantumRequirement.conversionEfficiency_le_jointCap": {
+    "en": "When both Z-scheme stoichiometry and thermodynamic energy balance hold per mole of oxygen, photosynthetic conversion efficiency is bounded above by the minimum of 1 and the stoichiometric efficiency cap.",
+    "zh": "当每摩尔氧气同时满足 Z 方案化学计量与热力学能量平衡时，光合作用能量转换效率不超过 1 与化学计量效率上限两者中的较小值。"
+  },
+  "ChemPaperLib.Biochemistry.PHRateProfile.rate_from_mass_action": {
+    "en": "When the diprotic enzyme species EH2, EH, and E obey rapid-equilibrium acid dissociation with constants a and b and only EH is catalytically active, the fraction of EH times the intrinsic scale V equals the pH-rate profile formula.",
+    "zh": "当双质子酶物种 EH2、EH 与 E 遵循解离常数为 a 和 b 的快速酸解离平衡且仅 EH 具催化活性时，EH 所占比例乘以本征速率标度 V 即等于 pH-速率曲线公式。"
+  },
+  "ChemPaperLib.Biochemistry.PHRateProfile.hasDerivAt_rate": {
+    "en": "For positive dissociation constants a and b and positive hydrogen-ion activity h, the bell-shaped enzymatic rate has derivative V*(a*b - h^2) divided by a*h^2 times the squared ionization denominator.",
+    "zh": "对正解离常数 a、b 与正氢离子活度 h，钟形酶促速率对 h 的导数等于 V*(a*b - h^2) 除以 a*h^2 与电离分母平方之积。"
+  },
+  "ChemPaperLib.Biochemistry.PHRateProfile.stationary_iff": {
+    "en": "For positive dissociation constants, intrinsic rate V, and hydrogen-ion activity h, the pH-rate derivative vanishes if and only if h equals the geometric-mean optimum of a and b.",
+    "zh": "对正解离常数、正本征速率 V 与正氢离子活度 h，pH-速率导数为零当且仅当 h 等于 a 与 b 的几何平均最适活度。"
+  },
+  "ChemPaperLib.Biochemistry.PHRateProfile.strict_global_maximum": {
+    "en": "With positive dissociation constants and intrinsic rate, every positive hydrogen-ion activity distinct from the optimum yields a strictly smaller reaction rate than the peak.",
+    "zh": "在解离常数和本征速率均为正时，任何异于最适活度的正氢离子活度所对应的反应速率都严格低于峰值速率。"
+  },
+  "ChemPaperLib.Biochemistry.PHRateProfile.optimum_pH": {
+    "en": "For positive successive dissociation constants a and b, the optimal pH of the bell-shaped active-site profile is the arithmetic mean of pKa(a) and pKa(b).",
+    "zh": "对正的连续解离常数 a 与 b，钟形活性位点速率曲线的最适 pH 等于 pKa(a) 与 pKa(b) 的算术平均值。"
+  },
+  "ChemPaperLib.Biochemistry.PHRateProfile.symmetric_about_optimum": {
+    "en": "For any displacement d in pH units around the optimal pH, the bell-shaped active-site rate takes the same value at equal distances above and below the optimum.",
+    "zh": "对最适 pH 两侧任意相等的 pH 偏移量 d，钟形活性位点速率曲线在最适值上方与下方取得相同的速率值。"
+  },
+  "ChemPaperLib.Biochemistry.PHRateProfile.peak_lt_intrinsic": {
+    "en": "Even at the optimal hydrogen-ion activity, the peak enzymatic rate remains strictly less than the intrinsic rate scale V because all three protonation states retain positive weight.",
+    "zh": "即使在最适氢离子活度处，由于三种质子化状态均具正权重，酶促反应的峰值速率仍严格小于本征速率标度 V。"
+  },
+  "ChemPaperLib.Biochemistry.PHRateProfile.separated_pKa_half_peak": {
+    "en": "Parameterizing the ratio b/a as t^2, as the two pKa values separate with t approaching zero from above, the relative rates at both pKa points converge to one half of the actual peak rate.",
+    "zh": "令 b/a 等于 t^2，当 t 从正侧趋于零使两个 pKa 间距拉大时，两个 pKa 处的相对速率均趋近于实际峰值速率的一半。"
+  },
+  "ChemPaperLib.Biochemistry.PHRateProfile.hasDerivAt_logRate": {
+    "en": "For positive dissociation constants and intrinsic rate, the base-ten logarithm of the enzymatic rate as a function of pH is differentiable everywhere with derivative given by the log-slope formula.",
+    "zh": "对正解离常数和正本征速率，以 pH 为自变量的常用对数速率函数处处可微，其导数由对数斜率公式给出。"
+  },
+  "ChemPaperLib.Biochemistry.PHRateProfile.asymptotic_log_slopes": {
+    "en": "On a base-ten log-rate versus pH Dixon-Webb plot, the slope approaches +1 in the strongly acidic limit and -1 in the strongly alkaline limit.",
+    "zh": "在以 10 为底的对数速率对 pH 的 Dixon-Webb 图中，斜率在强酸性极限下趋于 +1，在强碱性极限下趋于 -1。"
+  },
+  "ChemPaperLib.Biochemistry.PHRateProfile.half_height_iff": {
+    "en": "For positive dissociation constants, intrinsic rate, and hydrogen-ion activity, the rate equals half its peak value if and only if h equals one of the two explicit half-height activities.",
+    "zh": "在解离常数、本征速率与氢离子活度均为正时，反应速率等于峰值一半当且仅当 h 等于两个显式半高活度之一。"
+  },
+  "ChemPaperLib.Biochemistry.PHRateProfile.full_width_half_maximum": {
+    "en": "The two half-height pH values are strictly ordered, and the full width at half maximum of the bell-shaped pH-rate curve equals the base-ten logarithm of the explicit radical ratio in a and b.",
+    "zh": "两个半高 pH 值严格有序，且钟形 pH-速率曲线的半高全宽等于由 a 与 b 给出的显式根式比值的常用对数。"
+  },
+  "ChemPaperLib.Biochemistry.PHRateProfile.hasDerivAt_singleFraction": {
+    "en": "For a single ionizable group with positive dissociation constant k, the deprotonated fraction as a function of pH is differentiable at every pH with derivative equal to the single-group slope.",
+    "zh": "对解离常数 k 为正的单一可电离基团，其去质子化分数作为 pH 的函数在任意 pH 处可微，导数等于单基团斜率。"
+  },
+  "ChemPaperLib.Biochemistry.PHRateProfile.singleFraction_strictMono": {
+    "en": "For a single ionizable group with positive dissociation constant k, the deprotonated population fraction is strictly increasing with pH.",
+    "zh": "对解离常数 k 为正的单一可电离基团，其去质子化物种分数随 pH 严格单调递增。"
+  },
+  "ChemPaperLib.Biochemistry.PHRateProfile.singleFraction_inflection": {
+    "en": "The second derivative of the single-group titration curve with respect to pH is positive below pKa, zero at pKa, and negative above pKa, so pKa is its unique inflection point.",
+    "zh": "单基团滴定分数对 pH 的二阶导数在 pKa 以下为正、在 pKa 处为零、在 pKa 以上为负，因此 pKa 是其唯一拐点。"
+  },
+  "ChemPaperLib.Biochemistry.AllostericMWCModel.relaxedFraction_formula": {
+    "en": "In the concerted MWC oligomer with n sites and nonnegative parameters c, L, and ligand activity a, the relaxed-state probability and its complementary tense-state probability follow the normalized two-state weight formulas.",
+    "zh": "在含 n 个位点且参数 c、L 及配体活度 a 非负的协同 MWC 寡聚体中，松弛态 R 概率及其互补紧张态 T 概率由归一化双态权重公式给出。"
+  },
+  "ChemPaperLib.Biochemistry.AllostericMWCModel.saturation_formula": {
+    "en": "For an MWC oligomer of k+1 sites, fractional ligand saturation equals a times the weighted sum of R- and T-state occupancy factors divided by the full two-state partition function.",
+    "zh": "对含 k+1 个位点的 MWC 寡聚体，配体饱和度等于活度 a 乘以 R 态与 T 态占据因子加权和再除以双态配分函数。"
+  },
+  "ChemPaperLib.Biochemistry.AllostericMWCModel.saturation_odds": {
+    "en": "At positive ligand activity and nonnegative c and L, the occupied-to-vacant binding odds of a (k+1)-site MWC oligomer equal a times the ratio of marked occupied to vacant conformational sums.",
+    "zh": "在正配体活度及非负参数 c、L 下，含 k+1 个位点的 MWC 寡聚体的占据与空位几率比等于 a 乘以标记位点占据与空位构象权重和之比。"
+  },
+  "ChemPaperLib.Biochemistry.AllostericMWCModel.hillSlope_formula": {
+    "en": "At positive ligand activity, the MWC Hill slope equals 1 plus a nonnegative term proportional to k and the squared affinity difference (1 - c)^2 between the R and T states.",
+    "zh": "在正配体活度下，MWC 模型的 Hill 斜率等于 1 加上一个与 k 以及 R、T 两态亲和力差平方 (1 - c)^2 成正比的非负项。"
+  },
+  "ChemPaperLib.Biochemistry.AllostericMWCModel.saturation_mem_unitInterval": {
+    "en": "At any positive ligand activity and nonnegative parameters c and L, the fractional saturation of a (k+1)-site MWC oligomer lies strictly between 0 and 1.",
+    "zh": "在任意正配体活度与非负参数 c、L 下，含 k+1 个位点的 MWC 寡聚体饱和度严格介于 0 与 1 之间。"
+  },
+  "ChemPaperLib.Biochemistry.AllostericMWCModel.hillSlope_bounds": {
+    "en": "For any (k+1)-site MWC oligomer at positive ligand activity with nonnegative c and L, the Hill slope is always at least 1 and at most k+1, ruling out negative cooperativity.",
+    "zh": "对任意含 k+1 个位点、参数 c 与 L 非负且处于正配体活度的 MWC 寡聚体，其 Hill 斜率恒介于 1 与 k+1 之间，从而排除了负协同性。"
+  },
+  "ChemPaperLib.Biochemistry.AllostericMWCModel.hillSlope_gt_one_iff": {
+    "en": "In the MWC model at positive ligand activity, the Hill slope strictly exceeds 1 if and only if the oligomer has at least two sites, the T-to-R ratio L is positive, and c differs from 1.",
+    "zh": "在正配体活度的 MWC 模型中，Hill 斜率严格大于 1 当且仅当寡聚体至少有两个位点、T/R 构象比 L 为正且亲和力比 c 不等于 1。"
+  },
+  "ChemPaperLib.Biochemistry.AllostericMWCModel.saturation_shift_iff": {
+    "en": "At fixed positive ligand activity, changing the allosteric constant from L1 to L2 strictly lowers MWC saturation if and only if (L2 - L1)*(1 - c) is positive.",
+    "zh": "在固定正配体活度下，将变构常数从 L1 变为 L2 会严格降低 MWC 饱和度，当且仅当 (L2 - L1)*(1 - c) 为正。"
+  },
+  "ChemPaperLib.Biochemistry.AllostericMWCModel.effectiveL_bias": {
+    "en": "For positive allosteric constant L, positive effector activity, and nonnegative R-state effector affinity, the effective T-to-R ratio decreases precisely when the effector favors R and increases precisely when it favors T.",
+    "zh": "在正变构常数 L、正效应物活度及非负 R 态效应物亲和力下，有效 T/R 比值减小当且仅当效应物偏向 R 态，增大当且仅当效应物偏向 T 态。"
+  },
+  "ChemPaperLib.Biochemistry.AllostericMWCModel.half_saturation_iff": {
+    "en": "A (k+1)-site MWC oligomer reaches half saturation if and only if the signed occupied-minus-vacant marked-site weights of the R and T conformations cancel to zero.",
+    "zh": "含 k+1 个位点的 MWC 寡聚体达到半饱和，当且仅当 R 态与 T 态的标记位点占据与空位净权重之和为零。"
+  },
+  "ChemPaperLib.Biochemistry.AllostericMWCModel.median_activity_counterexample": {
+    "en": "For a trimer with c = 1/8 and L = 64/9, the constant and cubic partition-function terms balance at activity 2, yet saturation equals 187/368 rather than 1/2.",
+    "zh": "对 c = 1/8、L = 64/9 的三聚体，尽管配分函数的常数项与三次项在活度 2 处平衡，但此时饱和度为 187/368 而非 1/2。"
+  },
+  "ChemPaperLib.Biochemistry.AllostericMWCModel.twoSite_curvature": {
+    "en": "For a two-site MWC dimer at nonnegative ligand activity, the second derivative of saturation with respect to activity equals twice the explicit curvature numerator divided by the cube of the quadratic partition function.",
+    "zh": "对处于非负配体活度的双位点 MWC 二聚体，饱和度对活度的二阶导数等于显式曲率分子的两倍除以二次配分函数的立方。"
+  },
+  "ChemPaperLib.Biochemistry.AllostericMWCModel.twoSite_convex_region_iff": {
+    "en": "A two-site MWC dimer has a strictly convex saturation region at positive linear ligand activity if and only if 2*(1 + L*c)^2 is strictly less than (1 + L)*(1 + L*c^2).",
+    "zh": "双位点 MWC 二聚体在正线性配体活度轴上存在严格凸区间，当且仅当 2*(1 + L*c)^2 严格小于 (1 + L)*(1 + L*c^2)。"
+  },
+  "ChemPaperLib.Biochemistry.AllostericMWCModel.sigmoidal_counterexample": {
+    "en": "A cooperative MWC dimer with c = 1/2 and L = 2 has strictly negative saturation curvature at every nonnegative ligand activity, showing positive cooperativity need not produce an S-shaped linear binding curve.",
+    "zh": "参数为 c = 1/2、L = 2 的正协同 MWC 二聚体在所有非负配体活度处饱和度二阶导数恒为负，表明正协同性在线性活度轴上未必产生 S 形结合曲线。"
+  },
+  "ChemPaperLib.Biochemistry.AllostericMWCModel.modelAssumptions_nonempty": {
+    "en": "The two-state Monod-Wyman-Changeux allosteric model assumptions are jointly satisfiable by an explicit valid parameter set.",
+    "zh": "双态 Monod-Wyman-Changeux 变构模型的全部模型假设可由一组显式有效参数同时满足。"
+  },
+  "ChemPaperLib.Biochemistry.MetabolicControlAnalysis.massAction_balance": {
+    "en": "In a mass-action reaction network with reference concentrations x and rate constants k, evaluating the vector field at scaled activities a and concentration ratios s equals the reference-flux-weighted stoichiometric column map applied to the relative reaction rates.",
+    "zh": "在参考浓度为 x、速率常数为 k 的质量作用反应网络中，缩放活度 a 与浓度比 s 处的质量作用向量场，等于以参考通量加权的化学计量列映射作用在相对反应速率上的结果。"
+  },
+  "ChemPaperLib.Biochemistry.MetabolicControlAnalysis.uniform_activity_balance": {
+    "en": "Scaling all enzyme activities uniformly by any real factor t preserves the steady-state balance at the unit reference concentrations.",
+    "zh": "将所有酶活度按任意实数因子 t 统一缩放时，单位参考浓度处依然满足稳态平衡方程。"
+  },
+  "ChemPaperLib.Biochemistry.MetabolicControlAnalysis.concentration_homogeneous": {
+    "en": "Locally near unit scale along the uniform activity ray, the steady-state independent metabolite concentrations remain identically equal to their reference values, expressing degree-zero homogeneity.",
+    "zh": "在沿统一活度射线接近单位标度的局部邻域内，稳态独立代谢物浓度恒等于参考值，即呈现零次齐次性。"
+  },
+  "ChemPaperLib.Biochemistry.MetabolicControlAnalysis.flux_homogeneous": {
+    "en": "Locally near unit scale along the uniform activity ray, every steady-state reaction flux scales linearly with the uniform activity factor t, expressing degree-one homogeneity.",
+    "zh": "在沿统一活度射线接近单位标度的局部邻域内，每条稳态反应通量均随统一活度因子 t 线性缩放，即呈现一次齐次性。"
+  },
+  "ChemPaperLib.Biochemistry.MetabolicControlAnalysis.flux_derivative": {
+    "en": "In metabolic control analysis, the linearized flux response to an activity perturbation u equals the direct perturbation u plus the elasticity map applied to the induced concentration response.",
+    "zh": "在代谢控制分析中，通量对活度微扰 u 的线性响应等于直接微扰 u 加上弹性映射作用于诱导浓度响应的结果。"
+  },
+  "ChemPaperLib.Biochemistry.MetabolicControlAnalysis.differentiated_balance": {
+    "en": "Implicitly differentiating the steady-state mass balance in any activity perturbation direction u shows that the balance map annihilates u plus the elasticity-mediated concentration response.",
+    "zh": "沿任意活度微扰方向 u 对稳态质量平衡作隐函数求导表明，平衡映射将 u 与弹性介导的浓度响应之和映为零。"
+  },
+  "ChemPaperLib.Biochemistry.MetabolicControlAnalysis.concentration_euler": {
+    "en": "Differentiating degree-zero homogeneity of steady-state concentrations along the all-ones activity vector yields the Euler identity that the concentration control map sends the all-ones vector to zero.",
+    "zh": "沿全 1 活度方向对稳态浓度的零次齐次律求导，得到浓度控制映射将全 1 向量映为零的欧拉恒等式。"
+  },
+  "ChemPaperLib.Biochemistry.MetabolicControlAnalysis.flux_euler": {
+    "en": "Differentiating degree-one homogeneity of steady-state fluxes along the all-ones activity vector yields the Euler identity that the flux control map fixes the all-ones vector.",
+    "zh": "沿全 1 活度方向对稳态通量的一次齐次律求导，得到通量控制映射保持全 1 向量不变的欧拉恒等式。"
+  },
+  "ChemPaperLib.Biochemistry.MetabolicControlAnalysis.flux_summation": {
+    "en": "By the Kacser-Burns flux summation theorem, for every reaction r the sum of its scaled flux control coefficients over all reactions equals 1.",
+    "zh": "由 Kacser-Burns 通量求和定理，对每条反应 r，其关于所有反应的归一化通量控制系数之和等于 1。"
+  },
+  "ChemPaperLib.Biochemistry.MetabolicControlAnalysis.concentration_summation": {
+    "en": "By the concentration summation theorem, for every independent metabolite j the sum of its scaled concentration control coefficients over all reactions equals 0.",
+    "zh": "由浓度求和定理，对每种独立代谢物 j，其关于所有反应的归一化浓度控制系数之和等于 0。"
+  },
+  "ChemPaperLib.Biochemistry.MetabolicControlAnalysis.flux_connectivity": {
+    "en": "By the flux connectivity theorem, for every reaction r and independent metabolite k, the elasticity-weighted sum of flux control coefficients over all reactions vanishes.",
+    "zh": "由通量连通性定理，对每条反应 r 与每种独立代谢物 k，各反应的通量控制系数按该代谢物弹性加权求和等于 0。"
+  },
+  "ChemPaperLib.Biochemistry.MetabolicControlAnalysis.concentration_connectivity": {
+    "en": "By the concentration connectivity theorem, for independent metabolites j and k, the elasticity-weighted sum of concentration control coefficients equals minus one when j equals k and zero otherwise.",
+    "zh": "由浓度连通性定理，对独立代谢物 j 与 k，浓度控制系数按代谢物 k 的弹性加权求和在 j 等于 k 时为 -1，否则为 0。"
+  },
+  "ChemPaperLib.Biochemistry.MetabolicControlAnalysis.response_factorization": {
+    "en": "Along any differentiable steady-state branch driven by an external parameter p sharing the reference kinetics, both systemic concentration and flux response coefficients factor as control coefficients contracted with the direct parameter elasticities.",
+    "zh": "沿由外部参数 p 驱动且共享参考动力学的任意可微稳态分支，系统浓度响应系数与通量响应系数均分解为相应控制系数与直接参数弹性的内积。"
+  },
+  "ChemPaperLib.Biochemistry.MetabolicControlAnalysis.modelAssumptions_satisfiable": {
+    "en": "There exists an open two-reaction metabolic pathway with one internal metabolite that satisfies all regular steady-state assumptions of metabolic control analysis.",
+    "zh": "存在一个包含两条反应与一种内部代谢物的开放代谢途径，满足代谢控制分析正则稳态的全部模型假设。"
+  },
+  "ChemPaperLib.Biochemistry.MetabolicControlAnalysis.quadratic_activity_counterexample": {
+    "en": "A two-reaction pathway with quadratic activity dependence v1 = a^2 and v2 = b*x has a regular steady state with Jacobian derivative -1 yet scaled flux sensitivities summing to 2, demonstrating that linear activity dependence is essential for flux summation.",
+    "zh": "在速率满足二次活度依赖 v1 = a^2 与 v2 = b*x 的双反应途径中，稳态导数为 -1 但归一化通量敏感度之和为 2，证明活度线性假设对通量求和定理不可或缺。"
+  },
+  "ChemPaperLib.Biochemistry.MembranePotentialGHK.integratingFactor_profile": {
+    "en": "For a steady constant-field electrodiffusion flux across the unit-thickness membrane, multiplying P*k*c(x) - J by the integrating factor exp(-k*x) stays constant and equal to its inner-boundary value throughout the interval from 0 to 1.",
+    "zh": "对穿过单位厚度膜的稳态恒场电扩散通量，将 P*k*c(x) - J 乘以积分因子 exp(-k*x) 在区间 0 到 1 上处处保持常数并等于内侧边界值。"
+  },
+  "ChemPaperLib.Biochemistry.MembranePotentialGHK.zeroField_flux": {
+    "en": "At zero dimensionless membrane field, a steady electrodiffusion flux reduces to Fick's law J = P*(c(0) - c(1)), including the impermeable case P = 0.",
+    "zh": "在无量纲膜电场为零时，稳态电扩散通量退化为 Fick 定律 J = P*(c(0) - c(1))，且包含不透膜 P = 0 的情形。"
+  },
+  "ChemPaperLib.Biochemistry.MembranePotentialGHK.steadyFlux_eq_goldman": {
+    "en": "Any steady-state solution of the constant-field Nernst-Planck equation across the membrane necessarily has particle flux equal to the Goldman-Hodgkin-Katz flux formula.",
+    "zh": "膜内恒场 Nernst-Planck 方程的任意稳态解，其粒子通量必然等于 Goldman-Hodgkin-Katz 通量公式。"
+  },
+  "ChemPaperLib.Biochemistry.MembranePotentialGHK.singleIon_current": {
+    "en": "Under an affine transmembrane electrical potential with inside-minus-outside voltage V, the Nernst-Planck law yields the single-ion Goldman-Hodgkin-Katz electrical current density z*F*J.",
+    "zh": "在以内外电压差为 V 的仿射跨膜电势下，Nernst-Planck 定律导出单离子 Goldman-Hodgkin-Katz 电流密度 z*F*J。"
+  },
+  "ChemPaperLib.Biochemistry.MembranePotentialGHK.monovalent_current": {
+    "en": "For any monovalent ion of either sign, the transmembrane electrical current factors through the common positive field factor evaluated at -u times exp(u) times its denominator concentration minus its numerator concentration.",
+    "zh": "对任意电性符号的一价离子，其跨膜电流均可分解为在 -u 处取值的公共正电场因子乘以 exp(u) 倍分母浓度减去分子浓度。"
+  },
+  "ChemPaperLib.Biochemistry.MembranePotentialGHK.netCurrent_factorization": {
+    "en": "Summing independent monovalent ion currents over a finite set factors into F times the common field factor at -u times exp(u) times the permeability-weighted denominator sum minus the permeability-weighted numerator sum.",
+    "zh": "对有限离子集合上的独立一价离子电流求和，可因式分解为 F 乘以 -u 处的公共电场因子，再乘以 exp(u) 倍渗透率加权分母浓度和减去渗透率加权分子浓度和。"
+  },
+  "ChemPaperLib.Biochemistry.MembranePotentialGHK.zeroCurrent_iff_voltage": {
+    "en": "For a nonempty finite set of positively permeant monovalent ions with positive Faraday constant and thermal voltage, the net transmembrane current vanishes if and only if the voltage equals the Goldman-Hodgkin-Katz reversal voltage.",
+    "zh": "对非空有限组具正渗透率的一价离子，在法拉第常数与热电压均为正时，净跨膜电流为零当且仅当膜电压等于 Goldman-Hodgkin-Katz 反转电压。"
+  },
+  "ChemPaperLib.Biochemistry.MembranePotentialGHK.singlePermeant_nernst": {
+    "en": "When only a single monovalent ion species has positive permeability, its permeability cancels out and the Goldman-Hodgkin-Katz voltage reduces to that ion's signed Nernst equilibrium potential.",
+    "zh": "当仅有一种一价离子具有正渗透率时，其渗透率相消，Goldman-Hodgkin-Katz 电压退化为该离子的带符号 Nernst 平衡电势。"
+  },
+  "ChemPaperLib.Biochemistry.MembranePotentialGHK.donnan_balance_iff": {
+    "en": "Every permeant ion shares the membrane voltage as its Nernst potential if and only if each individual Goldman flux vanishes and the net electrical current is zero.",
+    "zh": "所有可渗透离子均以膜电压为其 Nernst 电势，当且仅当每种离子的单独 Goldman 通量为零且净电流为零。"
+  },
+  "ChemPaperLib.Biochemistry.MembranePotentialGHK.voltage_bounds": {
+    "en": "With positive thermal voltage and positive permeabilities on a nonempty ion set, the Goldman-Hodgkin-Katz voltage lies between any lower-bounding and upper-bounding Nernst potentials of the permeant ions.",
+    "zh": "在热电压与各离子渗透率均为正的非空离子集上，Goldman-Hodgkin-Katz 电压夹在可渗透离子任意下界与上界 Nernst 电势之间。"
+  },
+  "ChemPaperLib.Biochemistry.MembranePotentialGHK.strict_bounds_iff": {
+    "en": "For attained minimum and maximum Nernst potentials among positively permeant ions, the Goldman-Hodgkin-Katz voltage lies strictly between them if and only if the minimum and maximum Nernst potentials are distinct.",
+    "zh": "对正渗透率离子集合中达到的最小与最大 Nernst 电势，Goldman-Hodgkin-Katz 电压严格介于两者之间，当且仅当该最小与最大 Nernst 电势不相等。"
+  },
+  "ChemPaperLib.Biochemistry.MembranePotentialGHK.equalPotentials_counterexample": {
+    "en": "Two positively permeant ions of opposite charge can have identical Nernst potentials so that the Goldman-Hodgkin-Katz voltage attains both its lower and upper Nernst bounds simultaneously.",
+    "zh": "两种电荷相反且具正渗透率的离子可以拥有相同的 Nernst 电势，从而使 Goldman-Hodgkin-Katz 电压同时达到上下 Nernst 界。"
+  },
+  "ChemPaperLib.Biochemistry.MembranePotentialGHK.permeability_monotonicity": {
+    "en": "Adding a positive increment to one permeant ion's permeability strictly raises, leaves unchanged, or strictly lowers the Goldman-Hodgkin-Katz voltage according as that ion's Nernst potential is above, equal to, or below the original voltage.",
+    "zh": "将某一可渗透离子的渗透率增加正量时，Goldman-Hodgkin-Katz 电压严格升高、保持不变或严格降低，分别对应于该离子的 Nernst 电势高于、等于或低于原电压。"
+  },
+  "ChemPaperLib.Biochemistry.MembranePotentialGHK.reversal_without_donnan": {
+    "en": "Two equally permeant cations with swapped boundary concentrations produce zero net current at zero voltage while sustaining opposite unit Goldman fluxes, showing reversal does not imply Donnan equilibrium.",
+    "zh": "两种等渗透率且内外浓度互换的阳离子在零电压下净电流为零却维持大小相等方向相反的单位 Goldman 通量，表明电流反转不意味着 Donnan 平衡。"
+  },
+  "ChemPaperLib.Biochemistry.MembranePotentialGHK.modelAssumptions_nonempty": {
+    "en": "The constant-field Goldman-Hodgkin-Katz membrane electrodiffusion model assumptions are realized by an explicit two-ion steady state with distinct profiles and nonzero counterfluxes.",
+    "zh": "恒场 Goldman-Hodgkin-Katz 膜电扩散模型的假设可由一个具有不同浓度分布与非零反向通量的双离子稳态显式实现。"
+  },
+  "ChemPaperLib.Biochemistry.ZeroOrderUltrasensitivity.balance_iff_quadratic": {
+    "en": "For positive scaled Michaelis constants a and b and modified substrate fraction w between 0 and 1, steady-state kinase-phosphatase rate balance holds if and only if w solves the Goldbeter-Koshland quadratic equation.",
+    "zh": "对正的归一化米氏常数 a、b 与介于 0 和 1 之间的修饰底物分数 w，稳态激酶-磷酸酶速率平衡成立当且仅当 w 满足 Goldbeter-Koshland 二次方程。"
+  },
+  "ChemPaperLib.Biochemistry.ZeroOrderUltrasensitivity.unique_physical_root": {
+    "en": "For positive activity ratio r and positive scaled Michaelis constants a and b, the radical Goldbeter-Koshland root lies strictly between 0 and 1 and is the unique interior steady-state solution.",
+    "zh": "对正活度比 r 与正归一化米氏常数 a、b，Goldbeter-Koshland 根式解严格位于 0 与 1 之间，且是区间内唯一的稳态解。"
+  },
+  "ChemPaperLib.Biochemistry.ZeroOrderUltrasensitivity.modelAssumptions_nonempty": {
+    "en": "The Goldbeter-Koshland single-site covalent modification cycle assumptions are satisfiable by an explicit positive parameter choice.",
+    "zh": "Goldbeter-Koshland 单位点共价修饰循环的模型假设可由一组显式正参数满足。"
+  },
+  "ChemPaperLib.Biochemistry.ZeroOrderUltrasensitivity.response_strictMonoOn": {
+    "en": "For positive scaled Michaelis constants a and b, the steady-state modified substrate fraction is strictly increasing as a function of the positive kinase-to-phosphatase capacity ratio r.",
+    "zh": "对正归一化米氏常数 a 与 b，稳态修饰底物分数作为正激酶/磷酸酶容量比 r 的函数严格单调递增。"
+  },
+  "ChemPaperLib.Biochemistry.ZeroOrderUltrasensitivity.half_activation": {
+    "en": "For positive r, a, and b, the steady-state modified fraction equals one half if and only if the activity ratio r equals (1 + 2*a) divided by (1 + 2*b).",
+    "zh": "对正参数 r、a 与 b，稳态修饰底物分数等于 1/2 当且仅当活度比 r 等于 (1 + 2*a) 除以 (1 + 2*b)。"
+  },
+  "ChemPaperLib.Biochemistry.ZeroOrderUltrasensitivity.equal_activity_value_and_slope": {
+    "en": "When kinase and phosphatase capacities are equal at r = 1, the modified fraction equals b/(a + b) and its derivative with respect to r equals a*b*(1 + a + b) divided by (a + b)^3.",
+    "zh": "当激酶与磷酸酶容量相等即 r = 1 时，稳态修饰分数等于 b/(a + b)，且其对 r 的导数等于 a*b*(1 + a + b) 除以 (a + b)^3。"
+  },
+  "ChemPaperLib.Biochemistry.ZeroOrderUltrasensitivity.hillCoefficient_formula": {
+    "en": "For positive scaled Michaelis constants a and b, the local midpoint Hill coefficient of the covalent modification cycle equals the reciprocal of a/(1 + 2*a) plus b/(1 + 2*b).",
+    "zh": "对正归一化米氏常数 a 与 b，共价修饰循环在半激活点处的局部 Hill 系数等于 a/(1 + 2*a) 与 b/(1 + 2*b) 之和的倒数。"
+  },
+  "ChemPaperLib.Biochemistry.ZeroOrderUltrasensitivity.hillCoefficient_strictAnti": {
+    "en": "Strictly lowering either positive scaled Michaelis constant while not increasing the other strictly raises the midpoint Hill coefficient.",
+    "zh": "在另一个正归一化米氏常数不增的前提下严格减小其中任一常数，会严格提高半激活点处的 Hill 系数。"
+  },
+  "ChemPaperLib.Biochemistry.ZeroOrderUltrasensitivity.hillCoefficient_tendsto_atTop": {
+    "en": "As both scaled Michaelis constants approach zero along arbitrary positive paths into the zero-order regime, the midpoint Hill coefficient diverges to plus infinity.",
+    "zh": "当两个归一化米氏常数沿任意正路径同时趋于零而进入零级区时，半激活点处的 Hill 系数发散至正无穷。"
+  },
+  "ChemPaperLib.Biochemistry.ZeroOrderUltrasensitivity.hillCoefficient_symmetry": {
+    "en": "At fixed sum a + b the symmetric pair minimizes the midpoint Hill coefficient uniquely (witnessed by (1, 1) versus (1/2, 3/2)), whereas at fixed product k^2 symmetry maximizes it among unequal pairs if and only if k is at most 1/2.",
+    "zh": "在固定和 a + b 时对称配对唯一使半激活 Hill 系数取极小（如 (1, 1) 小于 (1/2, 3/2)），而在固定积 k^2 时对称配对在不相等配对中取极大当且仅当 k 不超过 1/2。"
+  },
+  "ChemPaperLib.Biochemistry.ZeroOrderUltrasensitivity.switch_slope_diverges_iff": {
+    "en": "As positive scaled Michaelis constants a and b both vanish, the linear-activity slope at r = 1 diverges to plus infinity if and only if a*b/(a + b)^3 diverges to plus infinity.",
+    "zh": "当正归一化米氏常数 a 与 b 同时趋于零时，r = 1 处的线性活度斜率发散至正无穷当且仅当 a*b/(a + b)^3 发散至正无穷。"
+  },
+  "ChemPaperLib.Biochemistry.ZeroOrderUltrasensitivity.switch_slope_path_examples": {
+    "en": "Approaching zero along any fixed positive ray (c*t, t) makes the equal-activity slope diverge to infinity, whereas along the asymmetric curve (t^3, t) that slope converges to zero.",
+    "zh": "沿任意固定正射线 (c*t, t) 趋于零时等活度处斜率发散至无穷，而沿非对称路径 (t^3, t) 趋于零时该斜率反而趋近于零。"
+  },
+  "ChemPaperLib.Biochemistry.ZeroOrderUltrasensitivity.zero_order_step": {
+    "en": "As both scaled Michaelis constants vanish, the steady-state modified fraction converges pointwise to 0 for r less than 1 and to 1 for r greater than 1, forming an ideal switch.",
+    "zh": "当两个归一化米氏常数同时趋于零时，稳态修饰分数在 r 小于 1 时逐点收敛到 0、在 r 大于 1 时逐点收敛到 1，形成理想阶跃开关。"
+  },
+  "ChemPaperLib.Biochemistry.ZeroOrderUltrasensitivity.first_order_michaelian": {
+    "en": "As the phosphatase constant b tends to infinity with positive a, the steady-state response converges to the Michaelian fraction r/(r + k) if and only if the ratio a/b converges to k.",
+    "zh": "当磷酸酶常数 b 趋于无穷且 a 为正时，稳态响应收敛到米氏分式 r/(r + k) 当且仅当比值 a/b 收敛到 k。"
+  },
+  "ChemPaperLib.Biochemistry.ZeroOrderUltrasensitivity.response_shape": {
+    "en": "On the positive linear activity axis, the Goldbeter-Koshland response changes from positive to negative curvature at a unique inflection point when a*b is strictly less than 1 + a, and stays strictly concave throughout when a*b is at least 1 + a.",
+    "zh": "在正线性活度轴上，当 a*b 严格小于 1 + a 时 Goldbeter-Koshland 响应存在唯一拐点使曲率由正转负，而当 a*b 不小于 1 + a 时响应全程严格上凸。"
+  },
+  "ChemPaperLib.Biochemistry.WymanLinkage.modelAssumptions_nonempty": {
+    "en": "For any nonempty finite state type, the two-ligand Wyman linkage equilibrium ensemble assumptions are satisfiable.",
+    "zh": "对任意非空有限状态类型，双配体 Wyman 连锁平衡系综的模型假设均可满足。"
+  },
+  "ChemPaperLib.Biochemistry.WymanLinkage.logPartition_hasDerivAt_X": {
+    "en": "The partial derivative of the log binding partition function with respect to the log activity u of ligand X equals the equilibrium mean occupancy of X.",
+    "zh": "对数结合配分函数关于配体 X 对数活度 u 的偏导数等于 X 的平衡平均结合数。"
+  },
+  "ChemPaperLib.Biochemistry.WymanLinkage.logPartition_hasDerivAt_Y": {
+    "en": "The partial derivative of the log binding partition function with respect to the log activity v of effector Y equals the equilibrium mean occupancy of Y.",
+    "zh": "对数结合配分函数关于效应物 Y 对数活度 v 的偏导数等于 Y 的平衡平均结合数。"
+  },
+  "ChemPaperLib.Biochemistry.WymanLinkage.meanX_hasDerivAt_Y": {
+    "en": "The derivative of the equilibrium mean binding of ligand X with respect to the log activity v of effector Y equals the binding covariance between X and Y.",
+    "zh": "配体 X 的平衡平均结合数对效应物 Y 对数活度 v 的偏导数等于 X 与 Y 结合数的协方差。"
+  },
+  "ChemPaperLib.Biochemistry.WymanLinkage.meanY_hasDerivAt_X": {
+    "en": "The derivative of the equilibrium mean binding of effector Y with respect to the log activity u of ligand X equals the same binding covariance between X and Y.",
+    "zh": "效应物 Y 的平衡平均结合数对配体 X 对数活度 u 的偏导数等于相同的 X 与 Y 结合数协方差。"
+  },
+  "ChemPaperLib.Biochemistry.WymanLinkage.mixedPartials_eq_covariance": {
+    "en": "Both second mixed partial derivatives of the log binding partition function with respect to u and v equal the equilibrium covariance of X and Y binding, establishing Wyman reciprocity.",
+    "zh": "对数结合配分函数关于 u 与 v 的两个二阶混合偏导数均等于 X 与 Y 结合数的平衡协方差，从而确立 Wyman 互易关系。"
+  },
+  "ChemPaperLib.Biochemistry.WymanLinkage.selfResponses_eq_variances": {
+    "en": "Each ligand's mean occupancy has derivative with respect to its own log activity equal to its binding variance, and both self-variances are nonnegative.",
+    "zh": "每种配体的平均结合数对其自身对数活度的导数等于其结合数方差，且两个自方差均非负。"
+  },
+  "ChemPaperLib.Biochemistry.WymanLinkage.responseMatrix_posSemidefinite": {
+    "en": "The two-by-two Wyman binding response matrix formed by the variances and covariance of X and Y is positive semidefinite at every pair of log activities.",
+    "zh": "由 X 与 Y 的结合数方差及协方差构成的二阶 Wyman 结合响应矩阵在任意对数活度对处均为半正定。"
+  },
+  "ChemPaperLib.Biochemistry.WymanLinkage.logAssociation_hasDerivAt": {
+    "en": "Between any two populated X-occupancy sectors k and l, the derivative of the log effective association constant with respect to effector log activity v equals the difference in mean Y uptake between those sectors.",
+    "zh": "对任意两个有布居的 X 结合扇区 k 与 l，有效结合常数对数关于效应物对数活度 v 的导数等于两扇区之间平均 Y 结合数之差。"
+  },
+  "ChemPaperLib.Biochemistry.WymanLinkage.positiveLinkage_iff": {
+    "en": "Between two populated X-occupancy sectors k and l, the log effective association constant increases locally with effector log activity v if and only if sector l binds strictly more Y on average than sector k.",
+    "zh": "对两个有布居的 X 结合扇区 k 与 l，有效结合常数对数随效应物对数活度 v 局部递增，当且仅当扇区 l 的平均 Y 结合数严格高于扇区 k。"
+  },
+  "ChemPaperLib.Biochemistry.WymanLinkage.positiveLinkage_stepwise_counterexample": {
+    "en": "An explicit two-site model exhibits positive local linkage slope 1/2 for X association at v = 0 even though the first stepwise Y association constant is smaller in the X-bound state than in the X-free state.",
+    "zh": "一个显式双位点模型在 v = 0 处呈现正的局部 X 结合连锁斜率 1/2，尽管 X 结合态下的第一步 Y 结合常数小于无 X 态下的对应常数。"
+  },
+  "ChemPaperLib.Biochemistry.WymanLinkage.linkageFreeEnergy_integral": {
+    "en": "The change in linkage free energy between effector log activities a and b equals minus the thermal energy scale times the definite integral of the sector Y-uptake difference from a to b.",
+    "zh": "效应物对数活度从 a 变到 b 时的连锁自由能变化，等于负热能标度乘以扇区 Y 结合数差值在 a 到 b 上的定积分。"
+  },
+  "ChemPaperLib.Biochemistry.WymanLinkage.bohrSlope": {
+    "en": "For proton linkage with pH scaling, the derivative of the base-ten log association constant with respect to pH equals minus the proton uptake difference between sectors k and l.",
+    "zh": "当效应物为质子并按 pH 标度时，以 10 为底的对数结合常数对 pH 的导数等于扇区 k 与 l 之间质子吸收差值的相反数。"
+  },
+  "ChemPaperLib.Biochemistry.WymanLinkage.medianActivity_linkageIntegral": {
+    "en": "For positive capacity n with populated empty and n-bound sectors, n times the shift in log median X activity between effector log activities a and b equals minus the integral of the net Y uptake difference from a to b.",
+    "zh": "对容量为正整数 n 且空态与 n 结合态均有布居的体系，效应物对数活度从 a 到 b 引起的对数中位 X 活度偏移的 n 倍，等于空态至满态净 Y 吸收差值积分的相反数。"
+  },
+  "ChemPaperLib.Biochemistry.WymanLinkage.medianActivity_equalAreas": {
+    "en": "When all positive-weight states hold at most n copies of X and both endpoint sectors are populated, the improper area under the binding isotherm below the log median activity equals the improper area above it and both equal the log partition jump from the empty sector.",
+    "zh": "当所有正权重状态的 X 结合数不超过 n 且两端扇区均有布居时，结合等温线在对数中位活度左侧下方的广义面积与右侧上方的广义面积分别收敛且相等，均等于该处对数配分函数与空态对数权重和之差。"
+  },
+  "ChemPaperLib.Biochemistry.KineticProofreading.modelAssumptions_nonempty": {
+    "en": "The reduced Hopfield-Ninio kinetic proofreading cascade assumptions are satisfiable by an explicit positive parameter tuple.",
+    "zh": "简化 Hopfield-Ninio 动力学校对级联的模型假设可由一组显式正参数满足。"
+  },
+  "ChemPaperLib.Biochemistry.KineticProofreading.detailedBalance_odds": {
+    "en": "Under detailed balance with equal association influx, unit wrong off-rate, and Boltzmann-suppressed correct off-rate, the equilibrium wrong-to-right occupancy ratio equals the Boltzmann factor of the binding energy gap.",
+    "zh": "在结合通量相等、错误解离速率为 1 且正确解离速率按玻尔兹曼因子抑制的细致平衡下，平衡态错对占据比等于结合能差的玻尔兹曼因子。"
+  },
+  "ChemPaperLib.Biochemistry.KineticProofreading.stationary_exit_currents": {
+    "en": "At a steady-state proofreading intermediate with positive forward rate k and off-rate off balancing input flux, the forward and rejection exit currents equal the input multiplied by the pass probability and its complement.",
+    "zh": "在正前向速率 k 与正脱附速率 off 平衡输入通量的稳态校对中间体处，前向与淘汰出口通量分别等于输入通量乘以通过概率及其余概率。"
+  },
+  "ChemPaperLib.Biochemistry.KineticProofreading.cascade_odds": {
+    "en": "Across an n-stage kinetic proofreading cascade with positive Boltzmann factor f and forward rate k, the wrong-to-right product odds equal f times ((k + f)/(k + 1))^n.",
+    "zh": "在含正玻尔兹曼因子 f 与正前向速率 k 的 n 级动力学校对级联中，错误与正确产物的通量比等于 f 乘以 ((k + f)/(k + 1))^n。"
+  },
+  "ChemPaperLib.Biochemistry.KineticProofreading.cascade_strict_floor": {
+    "en": "For any positive forward rate k and Boltzmann factor f strictly between 0 and 1, the error odds after n+1 proofreading stages remain strictly above the equilibrium-powered floor f^(n+2).",
+    "zh": "对任意正前向速率 k 与严格介于 0 和 1 之间的玻尔兹曼因子 f，经过 n+1 级校对后的错误几率比严格高于理论下界 f^(n+2)。"
+  },
+  "ChemPaperLib.Biochemistry.KineticProofreading.single_trial_bounds": {
+    "en": "With positive forward rate k and Boltzmann factor f strictly between 0 and 1, a single proofreading stage achieves error odds strictly between f^2 and f.",
+    "zh": "在正前向速率 k 与严格介于 0 和 1 之间的玻尔兹曼因子 f 下，单级校对所得错误几率比严格介于 f^2 与 f 之间。"
+  },
+  "ChemPaperLib.Biochemistry.KineticProofreading.sharp_floor_limit": {
+    "en": "As the forward rate k approaches zero from above, the n-stage proofreading error odds converge to the sharp floor f^(n+1) while the correct product synthesis current simultaneously vanishes.",
+    "zh": "当前向速率 k 从正侧趋于零时，n 级校对的错误几率比收敛到紧下界 f^(n+1)，但与此同时正确产物的合成通量趋于零。"
+  },
+  "ChemPaperLib.Biochemistry.KineticProofreading.finite_rate_counterexample": {
+    "en": "At f = 1/2 and k = 1, a single proofreading stage has error odds 3/8, which strictly exceeds the limiting squared floor 1/4.",
+    "zh": "当 f = 1/2 且 k = 1 时，单级校对的错误几率比为 3/8，严格大于极限平方下界 1/4。"
+  },
+  "ChemPaperLib.Biochemistry.KineticProofreading.normalized_error_fraction": {
+    "en": "For positive correct output and nonnegative wrong output, the fractional error wrong/(right + wrong) equals the wrong-to-right odds divided by one plus those odds.",
+    "zh": "对正的正确通量与非负错误通量，归一化错误比例 wrong/(right + wrong) 等于错对几率比除以 1 加该几率比。"
+  },
+  "ChemPaperLib.Biochemistry.KineticProofreading.speed_error_bound": {
+    "en": "In a single-stage proofreading cycle with f strictly between 0 and 1 and positive forward rate k, the error excess above f^2 strictly exceeds f^2*(1 - f) times the correct synthesis speed.",
+    "zh": "在 f 严格介于 0 和 1 之间且前向速率 k 为正的单级校对循环中，错误几率比超出 f^2 的余量严格大于 f^2*(1 - f) 乘以正确产物合成速率。"
+  },
+  "ChemPaperLib.Biochemistry.KineticProofreading.work_per_correct_product": {
+    "en": "Counting one fuel payment per entry into either branch of a single proofreading stage, the mean work expended per correct product times the correct product current equals drive*(1 + f).",
+    "zh": "若进入单级校对任一分支均消耗一份燃料功，则每分子正确产物消耗的平均功乘以正确产物流等于 drive*(1 + f)。"
+  },
+  "ChemPaperLib.Biochemistry.KineticProofreading.work_error_bound": {
+    "en": "For f strictly between 0 and 1, positive forward rate k, and positive fuel drive, the product of mean work per correct product and the error excess above f^2 strictly exceeds drive*(1 + f)*f^2*(1 - f).",
+    "zh": "当 f 严格介于 0 和 1 之间、前向速率 k 为正且燃料驱动功为正时，每分子正确产物的平均功与错误几率比超出 f^2 余量之积严格大于 drive*(1 + f)*f^2*(1 - f)。"
+  },
+  "ChemPaperLib.Biochemistry.KineticProofreading.cascade_fuel_lower_bound": {
+    "en": "In an n-stage proofreading cascade with nonnegative input and fuel drive and positive rates, the total fuel power is at least n times the fuel drive per step multiplied by the final product current.",
+    "zh": "在非负输入与燃料驱动功且速率为正的 n 级校对级联中，总燃料功率至少等于每步驱动功的 n 倍乘以最终产物流。"
+  },
+  "ChemPaperLib.Biochemistry.KineticProofreading.linear_cost_counterexample": {
+    "en": "At f = 1/2, k = 1, and unit fuel drive, mean work per correct product more than doubles when increasing from one proofreading stage to two, refuting linear cost scaling.",
+    "zh": "在 f = 1/2、k = 1 且单位燃料驱动功下，将校对级数从一级增至两级会使每分子正确产物的平均功超过原来的两倍，否定了线性能耗标度。"
+  },
+  "ChemPaperLib.Biochemistry.KineticProofreading.successful_path_work": {
+    "en": "Along a single successful trajectory passing through n proofreading entries, the additive fuel work equals n times the single-step drive.",
+    "zh": "沿一条顺利通过 n 次校对入口的单一成功轨迹，累加消耗的燃料功等于单步驱动功的 n 倍。"
+  },
+  "ChemPaperLib.Biochemistry.BisubstrateKinetics.ordered_steady_state": {
+    "en": "Eliminating free enzyme E and binary complex EA from the ordered bisubstrate steady-state balances and total enzyme conservation yields the bilinear initial-rate law with the ordered denominator.",
+    "zh": "由有序双底物稳态的游离酶 E、二元复合物 EA 平衡方程及总酶量守恒消元，可导出带有有序机理分母的双线性初速率公式。"
+  },
+  "ChemPaperLib.Biochemistry.BisubstrateKinetics.random_rapid_equilibrium": {
+    "en": "Under rapid-equilibrium random bisubstrate binding with nonzero A*B*E, thermodynamic path consistency forces a*c = b*f and total enzyme conservation gives the random initial-rate law.",
+    "zh": "在 A*B*E 非零的快速平衡随机双底物结合下，两条三元复合物路径一致迫使 a*c = b*f，并由总酶守恒给出随机机理初速率公式。"
+  },
+  "ChemPaperLib.Biochemistry.BisubstrateKinetics.pingPong_steady_state": {
+    "en": "Under steady-state ping-pong bisubstrate balances with common turnover flux transferring enzyme between E and F pools, the initial rate obeys the ping-pong rate law without a constant denominator term.",
+    "zh": "在共同周转通量于 E 与 F 两酶池间转移的稳态乒乓双底物平衡下，初速率服从不含常数分母项的乒乓速率方程。"
+  },
+  "ChemPaperLib.Biochemistry.BisubstrateKinetics.reciprocal_rate": {
+    "en": "For positive substrate concentrations A and B, positive numerator n, and positive denominator value, the reciprocal initial velocity is an affine Lineweaver-Burk line in 1/A parameterized by 1/B.",
+    "zh": "对正底物浓度 A、B、正分子 n 与正分母值，初速率的倒数构成以 1/B 为参数的关于 1/A 的仿射 Lineweaver-Burk 直线。"
+  },
+  "ChemPaperLib.Biochemistry.BisubstrateKinetics.sequential_intersection": {
+    "en": "Whenever the constant denominator coefficient is nonzero and two fixed cosubstrate levels differ, the corresponding Lineweaver-Burk reciprocal lines intersect at the unique abscissa -d.a/d.c.",
+    "zh": "只要分母常数项系数非零且两个固定共底物水平不同，对应的 Lineweaver-Burk 倒数直线必交于唯一横坐标 -d.a/d.c。"
+  },
+  "ChemPaperLib.Biochemistry.BisubstrateKinetics.pingPong_parallel": {
+    "en": "When the constant denominator term vanishes and the A-coefficient is nonzero, reciprocal lines at distinct fixed cosubstrate levels share the same slope b/n and never intersect.",
+    "zh": "当分母常数项为零且 A 项系数非零时，不同固定共底物水平下的倒数直线具有相同斜率 b/n 且互不相交。"
+  },
+  "ChemPaperLib.Biochemistry.BisubstrateKinetics.inhibition_conditions": {
+    "en": "For a Lineweaver-Burk line with positive intercept c, inhibition is competitive iff the intercept shift is zero and slope shift is positive, and pure noncompetitive iff the intercept shift is positive and preserves the slope-to-intercept ratio.",
+    "zh": "对正截距 c 的 Lineweaver-Burk 直线，抑制为竞争性当且仅当截距增量为零且斜率增量为正，为纯非竞争性当且仅当截距增量为正且保持斜率与截距之比不变。"
+  },
+  "ChemPaperLib.Biochemistry.BisubstrateKinetics.free_enzyme_product_counterexample": {
+    "en": "In rapid-equilibrium ordered or random bisubstrate binding where product rebinds only to free enzyme E, positive product concentration yields competitive inhibition against both A and B and never pure noncompetitive inhibition against B.",
+    "zh": "在产物仅重新结合游离酶 E 的快速平衡有序或随机双底物模型中，正产物浓度对 A 与 B 均表现为竞争性抑制，且对 B 从不表现为纯非竞争性抑制。"
+  },
+  "ChemPaperLib.Biochemistry.BisubstrateKinetics.ordered_product_inhibition": {
+    "en": "In an ordered steady-state bisubstrate assay with product Q binding free E, Q acts competitively against A and noncompetitively against B, becoming purely noncompetitive against B if and only if EA dissociation equals ternary turnover (r = k).",
+    "zh": "在产物 Q 结合游离酶 E 的有序稳态双底物测定中，Q 对 A 为竞争性抑制、对 B 为非竞争性抑制，且对 B 为纯非竞争性当且仅当 EA 解离速率等于三元周转速率 (r = k)。"
+  },
+  "ChemPaperLib.Biochemistry.BisubstrateKinetics.ordered_random_indistinguishable": {
+    "en": "An explicit ordered model and random model share identical product-free velocities for all A and B, yet adding product Q bound to free E produces competitive inhibition against B in the random model with strictly higher velocity than in the ordered model.",
+    "zh": "一个显式有序模型与一个随机模型在无产物时对所有 A、B 具有完全相同的初速率，但加入结合游离酶 E 的产物 Q 后，随机模型对 B 呈竞争性抑制且速率严格高于有序模型。"
+  },
+  "ChemPaperLib.Biochemistry.BisubstrateKinetics.denominator_degree_two_iff": {
+    "en": "The bilinear bisubstrate rate-law denominator polynomial has total degree 2 if and only if its product-term coefficient d.ab is nonzero.",
+    "zh": "双底物速率方程的双线性分母多项式总次数为 2，当且仅当其乘积项系数 d.ab 非零。"
+  },
+  "ChemPaperLib.Biochemistry.BisubstrateKinetics.four_form_degree_counterexample": {
+    "en": "A four-form double-displacement cycle with two exchanging free conformers has a reduced denominator of total degree 1, whereas a four-form random binder has degree 2, with both denominators coprime to A*B.",
+    "zh": "一个含两种互变游离构象的四态双置换循环其约化分母总次数为 1，而四态随机结合模型的分母次数为 2，且两者均与 A*B 互素。"
+  },
+  "ChemPaperLib.Biochemistry.BisubstrateKinetics.elementary_haldane": {
+    "en": "In a four-step reversible bisubstrate cycle covering both sequential and double-displacement step orders, net steady flux vanishes if and only if the reaction quotient equals the ratio of forward to reverse elementary rate-constant products.",
+    "zh": "在同时涵盖有序与双置换步骤顺序的四步可逆双底物循环中，净稳态通量为零当且仅当反应商等于正向与逆向基元速率常数乘积之比。"
+  },
+  "ChemPaperLib.Biochemistry.BisubstrateKinetics.specificity_haldane": {
+    "en": "In a reversible rapid-equilibrium ternary bisubstrate mechanism, zero net flux holds if and only if the product-to-substrate ratio P*Q/(A*B) equals the ratio of forward to reverse apparent specificity constants.",
+    "zh": "在可逆快速平衡三元复合物双底物机理中，净通量为零当且仅当产物底物比 P*Q/(A*B) 等于正向与逆向表观特异性常数之比。"
+  },
+  "ChemPaperLib.Biochemistry.BisubstrateKinetics.modelAssumptions_satisfiable": {
+    "en": "The bisubstrate reciprocal-line assay assumptions are satisfiable both with vanishing constant denominator term (ping-pong) and with strictly positive constant denominator term (sequential).",
+    "zh": "双底物倒数直线测定的模型假设在分母常数项为零（乒乓机理）与严格为正（顺序机理）两种情形下均可满足。"
+  },
+  "ChemPaperLib.Biochemistry.PathwayThermodynamicFeasibility.gibbs_from_massAction": {
+    "en": "For positive species concentrations in an ideal mass-action network, the Gibbs free-energy change of reaction j equals its standard free-energy change plus RT times the logarithm of the mass-action reaction quotient.",
+    "zh": "在正物种浓度的理想质量作用网络中，反应 j 的吉布斯自由能变等于其标准自由能变加上 RT 乘以质量作用反应商的对数。"
+  },
+  "ChemPaperLib.Biochemistry.PathwayThermodynamicFeasibility.gibbs_eq_potential": {
+    "en": "When standard reaction free energies arise from standard species formation potentials mu0, the reaction Gibbs energy change equals the dot product of the chemical potential vector mu0 + RT*log(c) with the reaction stoichiometric column.",
+    "zh": "当标准反应自由能来自物种标准生成势 mu0 时，反应吉布斯自由能变等于化学势向量 mu0 + RT*log(c) 与反应化学计量列向量的点积。"
+  },
+  "ChemPaperLib.Biochemistry.PathwayThermodynamicFeasibility.netConversion_energy": {
+    "en": "For any reaction weights w and species chemical potentials mu, the flux-weighted sum of reaction free-energy changes equals the chemical potential dot product with the net stoichiometric conversion.",
+    "zh": "对任意反应权重 w 与物种化学势 mu，各反应自由能变的通量加权和等于化学势与净化学计量转化的点积。"
+  },
+  "ChemPaperLib.Biochemistry.PathwayThermodynamicFeasibility.potential_iff_cycleLaw": {
+    "en": "By the additive Wegscheider criterion, a vector of reaction free energies derives from species chemical potentials if and only if its weighted sum vanishes around every stoichiometric cycle.",
+    "zh": "由加性 Wegscheider 判据，一组反应自由能来自物种化学势，当且仅当其沿每个化学计量循环的加权和为零。"
+  },
+  "ChemPaperLib.Biochemistry.PathwayThermodynamicFeasibility.fluxFeasible_iff_cycleFree": {
+    "en": "At positive thermal energy RT, there exist positive species concentrations making every active reaction in a signed flux vector descend in Gibbs free energy if and only if the oriented active columns admit no internal cycle.",
+    "zh": "在正热能 RT 下，存在正物种浓度使带符号通量向量中每条活跃反应均沿吉布斯自由能下降方向进行，当且仅当按通量定向的活跃列向量不含内部循环。"
+  },
+  "ChemPaperLib.Biochemistry.PathwayThermodynamicFeasibility.linearPath_energy": {
+    "en": "Along a linear pathway whose reaction columns are consecutive state differences, the sum of step free-energy changes telescopes to the potential difference between final and initial states.",
+    "zh": "在各反应列为相邻状态之差的线性代谢途径中，各步自由能变之和逐项抵消为终态与初态的化学势之差。"
+  },
+  "ChemPaperLib.Biochemistry.PathwayThermodynamicFeasibility.dissipation_zero_criterion": {
+    "en": "Under weak thermodynamic sign feasibility, pathway dissipation is nonnegative and vanishes iff every reaction is either stalled or at equilibrium, so excluding off-equilibrium stalls makes zero dissipation equivalent to full equilibrium.",
+    "zh": "在弱热力学符号可行性下，途径耗散率非负且为零当且仅当每条反应停滞或处于平衡，因此排除非平衡停滞后零耗散等价于全途径平衡。"
+  },
+  "ChemPaperLib.Biochemistry.PathwayThermodynamicFeasibility.reversible_dissipation": {
+    "en": "For positive forward and reverse one-way rates obeying local detailed balance with Gibbs energy RT*log(rev/fwd), total dissipation is nonnegative and vanishes if and only if every reaction is at equilibrium.",
+    "zh": "对满足局部细致平衡即吉布斯能为 RT*log(rev/fwd) 的正双向速率，总耗散率非负且为零当且仅当每条反应均处于热力学平衡。"
+  },
+  "ChemPaperLib.Biochemistry.PathwayThermodynamicFeasibility.stalled_counterexample": {
+    "en": "A zero-flux reaction with nonzero Gibbs free-energy change satisfies weak sign feasibility and zero dissipation, showing that stalled reactions can exhibit zero dissipation away from equilibrium.",
+    "zh": "一条通量为零而吉布斯自由能变非零的反应满足弱符号可行性且耗散率为零，表明停滞反应可在远离平衡时呈现零耗散。"
+  },
+  "ChemPaperLib.Biochemistry.PathwayThermodynamicFeasibility.zeroLoopEnergy_counterexample": {
+    "en": "Two opposite active stoichiometric columns satisfy zero loop energy for every chemical potential vector yet form an internal cycle and cannot both descend strictly in free energy.",
+    "zh": "两条互为相反数的活跃化学计量列对任意化学势向量均满足循环能量和为零，却构成内部循环而无法同时严格降低自由能。"
+  },
+  "ChemPaperLib.Biochemistry.PathwayThermodynamicFeasibility.concentrationWindow_iff": {
+    "en": "A positive concentration box admitting thermodynamic driving force at least m on every reaction is equivalent to a closed log-concentration box satisfying the corresponding simultaneous affine force inequalities.",
+    "zh": "正浓度箱内存在使每条反应热力学驱动力至少为 m 的浓度点，等价于闭对数浓度箱内存在满足相应联立仿射驱动力不等式的点。"
+  },
+  "ChemPaperLib.Biochemistry.PathwayThermodynamicFeasibility.mdf_attained": {
+    "en": "Over any nonempty closed log-concentration box, the max-min driving force (MDF) is attained as the maximum of the bottleneck driving force over the box.",
+    "zh": "在任意非空闭对数浓度箱上，最大-最小驱动力 MDF 作为瓶颈驱动力在该箱上的最大值能够实际取到。"
+  },
+  "ChemPaperLib.Biochemistry.PathwayThermodynamicFeasibility.concentrationMargin_iff_le_mdf": {
+    "en": "A uniform thermodynamic driving-force margin m is achievable within a positive concentration window if and only if m does not exceed the pathway's max-min driving force.",
+    "zh": "在给定正浓度窗口内可实现一致热力学驱动力裕度 m，当且仅当 m 不超过该途径的最大-最小驱动力 MDF。"
+  },
+  "ChemPaperLib.Biochemistry.PathwayThermodynamicFeasibility.mdf_weighted_bound": {
+    "en": "For nonnegative thermal energy RT and any normalized nonnegative reaction weighting w, the pathway MDF is bounded above by minus the weighted standard Gibbs energy plus RT times the best-endpoint log-concentration inner product with the net conversion.",
+    "zh": "对非负热能 RT 与任意归一化非负反应权重 w，途径 MDF 不超过加权标准吉布斯自由能与 RT 倍净转化和最优端点对数浓度内积之和的相反数。"
+  },
+  "ChemPaperLib.Biochemistry.PathwayThermodynamicFeasibility.modelAssumptions_nonempty": {
+    "en": "For any finite species and reaction index types, the ideal-solution pathway thermodynamic feasibility model assumptions are jointly satisfiable.",
+    "zh": "对任意有限物种与反应指标类型，理想溶液代谢途径热力学可行性模型的全部假设均可同时满足。"
+  }
+}

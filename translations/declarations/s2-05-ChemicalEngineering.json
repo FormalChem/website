@@ -1,0 +1,602 @@
+{
+  "ChemPaperLib.ChemicalEngineering.FickDiffusion.steadyFlux_constant": {
+    "en": "Under the steady one-dimensional Fick diffusion assumptions across a plane slab from 0 to L, the molar flux is constant throughout the closed interval [0, L] and equals its value at the left face.",
+    "zh": "在平板层从 0 到 L 的稳态一维 Fick 扩散假设下，摩尔通量在整个闭区间 [0, L] 上保持恒定，并等于左端面处的通量。"
+  },
+  "ChemPaperLib.ChemicalEngineering.FickDiffusion.steadyFlux_eq": {
+    "en": "For steady one-dimensional diffusion through a slab of constant diffusivity D and thickness L with face concentrations a and b, the uniform flux at every position in [0, L] equals D * (a - b) / L.",
+    "zh": "在扩散系数 D 和厚度 L 恒定、两端浓度分别为 a 与 b 的平板稳态一维扩散中，闭区间 [0, L] 上任意位置的通量均等于 D * (a - b) / L。"
+  },
+  "ChemPaperLib.ChemicalEngineering.FickDiffusion.concentration_eq_affine": {
+    "en": "Under the steady Fick diffusion assumptions with positive diffusivity, the concentration at every point in [0, L] must equal the linear profile interpolating between the boundary concentrations a and b.",
+    "zh": "在扩散系数为正的稳态 Fick 扩散假设下，[0, L] 上每一点的浓度必然等于在两端浓度 a 与 b 之间线性插值的仿射分布。"
+  },
+  "ChemPaperLib.ChemicalEngineering.FickDiffusion.affineSolution": {
+    "en": "Whenever diffusivity D and slab thickness L are positive, the linear concentration profile paired with the constant slab flux D * (a - b) / L satisfies all steady Fick diffusion boundary-value assumptions.",
+    "zh": "只要扩散系数 D 与平板厚度 L 均为正，线性浓度分布配上恒定平板通量 D * (a - b) / L 就满足全部稳态 Fick 扩散边值假设。"
+  },
+  "ChemPaperLib.ChemicalEngineering.FickDiffusion.slabFlux_scale_diffusivity": {
+    "en": "Multiplying the diffusivity D by any real factor s scales the steady slab diffusion flux by the same factor s.",
+    "zh": "将扩散系数 D 乘以任意实数因子 s，稳态平板扩散通量也按相同因子 s 缩放。"
+  },
+  "ChemPaperLib.ChemicalEngineering.FickDiffusion.slabFlux_scale_drop": {
+    "en": "Multiplying the concentration drop d across the slab by any real factor s scales the steady slab diffusion flux by the same factor s.",
+    "zh": "将平板两端的浓度差 d 乘以任意实数因子 s，稳态平板扩散通量也按相同因子 s 缩放。"
+  },
+  "ChemPaperLib.ChemicalEngineering.FickDiffusion.slabFlux_strictAntiOn_thickness": {
+    "en": "When both diffusivity D and the concentration driving drop d are positive, the steady slab flux is strictly decreasing as a function of positive slab thickness L.",
+    "zh": "当扩散系数 D 与浓度驱动差 d 均为正时，稳态平板通量随正厚度 L 的增大而严格递减。"
+  },
+  "ChemPaperLib.ChemicalEngineering.FickDiffusion.slabFlux_strictMono_diffusivity": {
+    "en": "When both slab thickness L and the concentration driving drop d are positive, the steady slab flux is strictly increasing as a function of diffusivity D.",
+    "zh": "当平板厚度 L 与浓度驱动差 d 均为正时，稳态平板通量随扩散系数 D 的增大而严格递增。"
+  },
+  "ChemPaperLib.ChemicalEngineering.FickDiffusion.slabFlux_strictMono_drop": {
+    "en": "When diffusivity D and slab thickness L are positive, the steady slab flux is strictly increasing as a function of the signed concentration drop.",
+    "zh": "当扩散系数 D 与平板厚度 L 均为正时，稳态平板通量随带符号的浓度差增大而严格递增。"
+  },
+  "ChemPaperLib.ChemicalEngineering.FickDiffusion.filmLaw_of_slab": {
+    "en": "A single steady diffusive slab of diffusivity D and thickness L satisfies the film mass-transfer law J = (D / L) * (a - b) at every position in [0, L].",
+    "zh": "扩散系数为 D、厚度为 L 的单个稳态扩散平板在 [0, L] 上处处满足膜传质定律 J = (D / L) * (a - b)。"
+  },
+  "ChemPaperLib.ChemicalEngineering.FickDiffusion.series_drop": {
+    "en": "For n mass-transfer films in series with positive individual coefficients k_i carrying a common flux q, the total concentration drop across all films equals q times the sum of the reciprocal coefficients 1 / k_i.",
+    "zh": "对 n 层串联且各自传质系数 k_i 为正、承载共同通量 q 的传质膜，总浓度差等于 q 乘以各膜传质系数倒数 1 / k_i 之和。"
+  },
+  "ChemPaperLib.ChemicalEngineering.FickDiffusion.series_flux_eq": {
+    "en": "For a positive number n of films in series with positive coefficients k_i, the shared flux q equals the overall driving drop divided by the sum of the individual film resistances 1 / k_i, including when the drop is zero.",
+    "zh": "对正数 n 层传质系数 k_i 均为正的串联膜，共同通量 q 等于总驱动浓度差除以各膜阻力 1 / k_i 之和，即使浓度差为零亦成立。"
+  },
+  "ChemPaperLib.ChemicalEngineering.FickDiffusion.series_reciprocal": {
+    "en": "For n films in series with positive coefficients k_i and a nonzero flux q obeying q = K * (s_0 - s_n), the overall mass-transfer resistance 1 / K equals the sum of the individual film resistances 1 / k_i.",
+    "zh": "对 n 层传质系数 k_i 为正的串联膜，若非零通量 q 满足 q = K * (s_0 - s_n)，则总传质阻力 1 / K 等于各单膜阻力 1 / k_i 之和。"
+  },
+  "ChemPaperLib.ChemicalEngineering.FickDiffusion.series_coefficient_le_film": {
+    "en": "Under nonzero flux through n films in series with positive coefficients, the overall mass-transfer coefficient K is bounded above by every individual film coefficient k_i.",
+    "zh": "在通过 n 层正系数串联膜的非零通量下，总传质系数 K 不超过其中任意单层的膜传质系数 k_i。"
+  },
+  "ChemPaperLib.ChemicalEngineering.FickDiffusion.slowerFilm_larger_drop": {
+    "en": "For nonnegative forward flux through n films in series with positive coefficients, a film with a smaller mass-transfer coefficient carries a concentration drop at least as large as a film with a larger coefficient.",
+    "zh": "在非负正向通量通过 n 层正系数串联膜时，传质系数较小的膜所承担的浓度降不小于传质系数较大的膜。"
+  },
+  "ChemPaperLib.ChemicalEngineering.HenryLaw.stationary_iff_equal_potentials": {
+    "en": "In the two-phase solute exchange state space, the directional derivative of the internal energy U along the gas-liquid transfer direction vanishes if and only if the solute chemical potentials in the two phases are equal.",
+    "zh": "在两相溶质交换状态空间中，内能 U 沿气液迁移方向的方向导数为零，当且仅当溶质在两相中的化学势相等。"
+  },
+  "ChemPaperLib.ChemicalEngineering.HenryLaw.henryConstant_pos": {
+    "en": "Whenever the reference pressure pRef is positive, the Henry constant determined by R, T, pRef, and the gas and liquid standard chemical potentials is strictly positive.",
+    "zh": "只要参考压力 pRef 为正，由 R、T、pRef 及气液两相标准化学势决定的 Henry 常数严格为正。"
+  },
+  "ChemPaperLib.ChemicalEngineering.HenryLaw.log_henryConstant": {
+    "en": "For positive reference pressure pRef, the natural logarithm of the Henry constant equals log(pRef) plus the standard chemical potential difference (liq - gas) divided by R * T.",
+    "zh": "当参考压力 pRef 为正时，Henry 常数的自然对数等于 log(pRef) 加上液气标准化学势之差 (liq - gas) 除以 R * T。"
+  },
+  "ChemPaperLib.ChemicalEngineering.HenryLaw.equilibrium_log_activity_gap": {
+    "en": "At positive gas constant R and temperature T, gas-liquid phase equilibrium forces log(p / pRef) - log(a) to equal (liq - gas) / (R * T).",
+    "zh": "在气体常数 R 与温度 T 均为正时，气液相平衡要求 log(p / pRef) - log(a) 等于 (liq - gas) / (R * T)。"
+  },
+  "ChemPaperLib.ChemicalEngineering.HenryLaw.pressure_eq_henry_mul_activity": {
+    "en": "At positive R, T, pRef, solute partial pressure p, and liquid activity a, phase equilibrium implies that p equals the Henry constant multiplied by the liquid activity a.",
+    "zh": "当 R、T、pRef、溶质分压 p 及液相活度 a 均为正时，相平衡意味着分压 p 等于 Henry 常数乘以液相活度 a。"
+  },
+  "ChemPaperLib.ChemicalEngineering.HenryLaw.dilute_pressure": {
+    "en": "For an ideal-dilute solution where liquid activity equals mole fraction x > 0 and partial pressure p > 0 under positive R, T, and pRef, phase equilibrium implies p / x equals the Henry constant.",
+    "zh": "对以摩尔分数 x > 0 为液相活度的理想稀溶液，在 R、T、pRef 及分压 p 均为正的相平衡下，p / x 等于 Henry 常数。"
+  },
+  "ChemPaperLib.ChemicalEngineering.HenryLaw.henry_ratio_independent": {
+    "en": "For any two ideal-dilute equilibrium states (p, x) and (q, y) at the same positive R, T, pRef and standard potentials, the pressure-to-mole-fraction ratios p / x and q / y are equal.",
+    "zh": "在相同的正值 R、T、pRef 与标准化学势下，任意两个理想稀溶液平衡态 (p, x) 与 (q, y) 的分压与摩尔分数之比 p / x 与 q / y 相等。"
+  },
+  "ChemPaperLib.ChemicalEngineering.HenryLaw.dilute_pressure_increasing": {
+    "en": "At fixed positive R, T, pRef and standard potentials, if two ideal-dilute equilibrium states satisfy x < y in liquid mole fraction, then their equilibrium partial pressures satisfy p < q.",
+    "zh": "在固定的正值 R、T、pRef 与标准化学势下，若两个理想稀溶液平衡态的液相摩尔分数满足 x < y，则其平衡分压满足 p < q。"
+  },
+  "ChemPaperLib.ChemicalEngineering.HenryLaw.infinite_dilution_limit": {
+    "en": "For a nonideal liquid whose activity coefficient gamma(y) approaches 1 as mole fraction y approaches 0 from above and satisfies equilibrium with partial pressure P(y) near zero, the ratio P(y) / y converges to the Henry constant.",
+    "zh": "对非理想液相，若当摩尔分数 y 从正侧趋于 0 时活度系数 gamma(y) 趋于 1 且在零附近与分压 P(y) 满足相平衡，则比值 P(y) / y 收敛于 Henry 常数。"
+  },
+  "ChemPaperLib.ChemicalEngineering.HenryLaw.log_henryConstant_hasDerivAt": {
+    "en": "At fixed positive R and reference pressure pRef and differentiable gas and liquid standard potentials G and L at positive temperature T, the temperature derivative of log(henryConstant) equals the gas minus liquid standard enthalpy divided by R * T^2.",
+    "zh": "在固定的正值 R 与参考压力 pRef 下，若气液标准化学势 G、L 在正温度 T 处可微，则 log(Henry 常数) 对温度的导数等于气相与液相标准焓之差除以 R * T^2。"
+  },
+  "ChemPaperLib.ChemicalEngineering.HenryLaw.log_henryConstant_deriv_of_solution_enthalpy": {
+    "en": "When deltaH is defined as the liquid minus gas standard enthalpy of dissolution at positive R, T, and pRef, the temperature derivative of log(henryConstant) equals -deltaH / (R * T^2).",
+    "zh": "在 R、T、pRef 均为正且将溶解焓 deltaH 定义为液相减气相标准焓时，log(Henry 常数) 对温度的导数等于 -deltaH / (R * T^2)。"
+  },
+  "ChemPaperLib.ChemicalEngineering.HenryLaw.distribution_eq_henry_ratio": {
+    "en": "When two dilute liquid phases A and B with positive mole fractions xA and xB equilibrate with the same gas at positive partial pressure p, the distribution ratio xB / xA equals the ratio of the Henry constant of phase A to that of phase B.",
+    "zh": "当摩尔分数 xA、xB 为正的两种稀液相 A 与 B 与同一正分压 p 的气相达成平衡时，相分配比 xB / xA 等于液相 A 与液相 B 的 Henry 常数之比。"
+  },
+  "ChemPaperLib.ChemicalEngineering.HenryLaw.distribution_independent": {
+    "en": "If two dilute liquid phases A and B equilibrate with a common gas at two different positive pressures p and q, the solute mole-fraction ratio xB / xA is identical to yB / yA and independent of pressure.",
+    "zh": "若两种稀液相 A 与 B 分别在两个不同正分压 p 与 q 下与同一气相平衡，则溶质在两液相中的摩尔分数比 xB / xA 等于 yB / yA，与压力无关。"
+  },
+  "ChemPaperLib.ChemicalEngineering.HenryLaw.distribution_eq_exp_transfer": {
+    "en": "When two dilute liquid phases A and B equilibrate with the same positive-pressure gas, their equilibrium distribution coefficient xB / xA equals exp((liqA - liqB) / (R * T)).",
+    "zh": "当两种稀液相 A 与 B 与同一正压气相平衡时，它们的平衡分配系数 xB / xA 等于 exp((liqA - liqB) / (R * T))。"
+  },
+  "ChemPaperLib.ChemicalEngineering.HenryLaw.log_henryConstant_deriv_of_heat_released": {
+    "en": "When heat is defined as the gas minus liquid standard enthalpy released upon dissolution at positive R, T, and pRef, the temperature derivative of log(henryConstant) equals heat / (R * T^2).",
+    "zh": "在 R、T、pRef 均为正且将溶解放热 heat 定义为气相减液相标准焓时，log(Henry 常数) 对温度的导数等于 heat / (R * T^2)。"
+  },
+  "ChemPaperLib.ChemicalEngineering.ReactionEnthalpy.molarEnthalpy_hasDerivAt": {
+    "en": "For a species with continuous molar heat capacity Cp, its molar enthalpy defined by integrating Cp from reference temperature T0 has temperature derivative equal to Cp(T) at every temperature T.",
+    "zh": "对摩尔热容 Cp 连续的组分，由参考温度 T0 积分 Cp 定义的摩尔焓在任意温度 T 处对温度的导数等于 Cp(T)。"
+  },
+  "ChemPaperLib.ChemicalEngineering.ReactionEnthalpy.reactionEnthalpy_eq_reference_add_integral": {
+    "en": "If each species heat capacity Cp_i is continuous on the interval between T0 and T, the reaction enthalpy at T equals the reference reaction enthalpy at T0 plus the integral of the stoichiometric heat-capacity difference deltaCp from T0 to T.",
+    "zh": "若各组分热容 Cp_i 在 T0 与 T 之间的区间上连续，则温度 T 处的反应焓等于 T0 处的参考反应焓加上化学计量热容差 deltaCp 从 T0 到 T 的积分。"
+  },
+  "ChemPaperLib.ChemicalEngineering.ReactionEnthalpy.reactionEnthalpy_hasDerivAt": {
+    "en": "When every species heat capacity Cp_i is continuous everywhere, the reaction enthalpy is differentiable at every temperature T with derivative equal to the stoichiometric heat-capacity difference deltaCp at T.",
+    "zh": "当各组分热容 Cp_i 处处连续时，反应焓在任意温度 T 处可微，且导数等于该温度下的化学计量热容差 deltaCp（微分 Kirchhoff 定律）。"
+  },
+  "ChemPaperLib.ChemicalEngineering.ReactionEnthalpy.deriv_reactionEnthalpy": {
+    "en": "Under continuous species heat capacities Cp_i, the temperature derivative of the reaction enthalpy at T equals deltaCp(T).",
+    "zh": "在各组分热容 Cp_i 连续的条件下，反应焓在温度 T 处的导数值等于 deltaCp(T)。"
+  },
+  "ChemPaperLib.ChemicalEngineering.ReactionEnthalpy.reactionEnthalpy_sub_eq_integral": {
+    "en": "If all species heat capacities are continuous on the smallest closed interval containing T0, T1, and T2, then the change in reaction enthalpy from T1 to T2 equals the integral of deltaCp from T1 to T2 regardless of whether T2 is above or below T1.",
+    "zh": "若各组分热容在包含 T0、T1 与 T2 的最小闭区间上连续，则无论 T2 高于还是低于 T1，反应焓从 T1 到 T2 的变化都等于 deltaCp 从 T1 到 T2 的积分。"
+  },
+  "ChemPaperLib.ChemicalEngineering.ReactionEnthalpy.reactionEnthalpy_const_deltaCp_affine": {
+    "en": "If the species heat capacities are continuous on the path between T0 and T and deltaCp equals a constant d throughout that path, then the reaction enthalpy at T equals its value at T0 plus d * (T - T0).",
+    "zh": "若各组分热容在 T0 到 T 的路径上连续且 deltaCp 在该路径上恒等于常数 d，则温度 T 处的反应焓等于 T0 处的值加上 d * (T - T0)。"
+  },
+  "ChemPaperLib.ChemicalEngineering.ReactionEnthalpy.reactionEnthalpy_strictMono": {
+    "en": "If species heat capacities are continuous across the range spanning T0 and [T1, T2] and deltaCp is strictly positive on [T1, T2], then the reaction enthalpy is strictly increasing on [T1, T2].",
+    "zh": "若各组分热容在涵盖 T0 与 [T1, T2] 的区间上连续且 deltaCp 在 [T1, T2] 上严格为正，则反应焓在 [T1, T2] 上严格递增。"
+  },
+  "ChemPaperLib.ChemicalEngineering.ReactionEnthalpy.reactionEnthalpy_strictAnti": {
+    "en": "If species heat capacities are continuous across the range spanning T0 and [T1, T2] and deltaCp is strictly negative on [T1, T2], then the reaction enthalpy is strictly decreasing on [T1, T2].",
+    "zh": "若各组分热容在涵盖 T0 与 [T1, T2] 的区间上连续且 deltaCp 在 [T1, T2] 上严格为负，则反应焓在 [T1, T2] 上严格递减。"
+  },
+  "ChemPaperLib.ChemicalEngineering.ReactionEnthalpy.hess_add": {
+    "en": "At any common temperature T, the reaction enthalpy of the sum of two stoichiometric vectors nu and mu equals the sum of their individual reaction enthalpies.",
+    "zh": "在任意共同温度 T 下，两个化学计量向量 nu 与 mu 之和对应的反应焓等于各自反应焓之和（Hess 定律可加形式）。"
+  },
+  "ChemPaperLib.ChemicalEngineering.ReactionEnthalpy.hess_smul": {
+    "en": "At any temperature T, multiplying a reaction's stoichiometric vector nu by a real scalar c multiplies its reaction enthalpy by the same scalar c.",
+    "zh": "在任意温度 T 下，将反应的化学计量向量 nu 乘以实数 c，其反应焓也乘以相同的倍数 c。"
+  },
+  "ChemPaperLib.ChemicalEngineering.ReactionEnthalpy.hess_sum": {
+    "en": "At any common temperature T, the reaction enthalpy of a weighted linear combination of reactions equals the same weighted combination of their individual reaction enthalpies.",
+    "zh": "在任意共同温度 T 下，若干反应按权重线性组合所得总反应的反应焓，等于各分步反应焓的同权重线性组合。"
+  },
+  "ChemPaperLib.ChemicalEngineering.ReactionEnthalpy.hess_cycle_zero": {
+    "en": "If a weighted combination of reactions forms a closed cycle whose net stoichiometric coefficients vanish for every species, then the weighted sum of their reaction enthalpies at temperature T is zero.",
+    "zh": "若若干反应的加权组合构成闭合循环，使每个组分的净化学计量系数均为零，则这些反应在温度 T 下的加权反应焓之和为零。"
+  },
+  "ChemPaperLib.ChemicalEngineering.ReactionEnthalpy.reactionEnthalpy_neg": {
+    "en": "Negating a reaction's stoichiometric vector reverses the sign of its reaction enthalpy at every temperature T.",
+    "zh": "将反应的化学计量向量取负，其在任意温度 T 处的反应焓也随之反号。"
+  },
+  "ChemPaperLib.ChemicalEngineering.ReactionEnthalpy.exothermic_magnitude_strictAnti": {
+    "en": "When deltaCp is strictly positive on [T1, T2] with continuous heat capacities from T0 across the window, any exothermic reaction that remains nonpositive in enthalpy at b > a in [T1, T2] has a strictly smaller enthalpy magnitude at b than at a.",
+    "zh": "当热容在涵盖 T0 与 [T1, T2] 的区间上连续且 deltaCp 在 [T1, T2] 上严格为正时，若放热反应在区间内较高温度 b 处反应焓仍非正，则其在 b 处的反应焓绝对值严格小于较低温度 a 处。"
+  },
+  "ChemPaperLib.ChemicalEngineering.ReactionEnthalpy.heatPerConversion_strictAnti": {
+    "en": "When species heat capacities are continuous across the range from T0 to [T1, T2] and deltaCp is strictly positive on [T1, T2], the signed heat released per unit conversion (-Delta H_r) is strictly decreasing on [T1, T2].",
+    "zh": "当各组分热容在涵盖 T0 与 [T1, T2] 的区间上连续且 deltaCp 在 [T1, T2] 上严格为正时，单位转化的带符号放热量（-Delta H_r）在 [T1, T2] 上严格递减。"
+  },
+  "ChemPaperLib.ChemicalEngineering.ConversionSelectivity.consumption_eq_product_sum": {
+    "en": "When the three-pool stoichiometry matrix is element-balanced in reactant equivalents, the consumed feed equals the sum of the outlet flows of the desired product and all other products.",
+    "zh": "当三池化学计量矩阵按反应物当量满足元素守恒时，消耗的进料量等于目标产物与其他全部产物的出口流率之和。"
+  },
+  "ChemPaperLib.ChemicalEngineering.ConversionSelectivity.yield_eq_conversion_mul_selectivity": {
+    "en": "Whenever desired product formation is nonnegative and does not exceed consumed feed, product yield equals conversion multiplied by fractional selectivity.",
+    "zh": "只要目标产物生成量非负且不超过进料消耗量，产物产率就等于转化率与分数选择性之积。"
+  },
+  "ChemPaperLib.ChemicalEngineering.ConversionSelectivity.fractions_mem_unitInterval": {
+    "en": "For positive feed with 0 <= made <= spent <= feed, conversion, product yield, and selectivity all lie in the closed unit interval [0, 1].",
+    "zh": "当进料量为正且满足 0 <= 生成量 <= 消耗量 <= 进料量时，转化率、产物产率与选择性均位于闭单位区间 [0, 1] 内。"
+  },
+  "ChemPaperLib.ChemicalEngineering.ConversionSelectivity.yield_le_conversion": {
+    "en": "For positive feed and desired product not exceeding consumed feed, product yield is at most conversion, with equality if and only if all consumed feed becomes desired product.",
+    "zh": "当进料量为正且目标产物量不超过消耗量时，产物产率不超过转化率，且等号成立当且仅当消耗的进料全部转化为目标产物。"
+  },
+  "ChemPaperLib.ChemicalEngineering.ConversionSelectivity.cstr_selectivity_eq_exit": {
+    "en": "In a steady CSTR of positive volume where both feed consumption and product formation equal volume times their exit rates, the overall selectivity equals the local exit selectivity.",
+    "zh": "在体积为正的稳态连续搅拌釜（CSTR）中，若进料消耗量与产物生成量均等于体积乘以出口速率，则总选择性等于出口处的局部选择性。"
+  },
+  "ChemPaperLib.ChemicalEngineering.ConversionSelectivity.pfr_selectivity_eq_weightedAverage": {
+    "en": "Under the differential plug-flow molar-flow balance over reactor volume [0, v], the overall selectivity equals the integral average of the local selectivity weighted by the local reactant disappearance rate.",
+    "zh": "在反应器体积 [0, v] 上的平推流（PFR）微分摩尔流率衡算下，总选择性等于以局部反应物消耗速率为权重的局部选择性积分平均。"
+  },
+  "ChemPaperLib.ChemicalEngineering.ConversionSelectivity.pfr_selectivity_between_endpoints": {
+    "en": "In a plug-flow reactor whose local selectivity is either monotone nondecreasing or monotone nonincreasing over [0, v], the overall selectivity lies between the inlet and outlet local selectivities.",
+    "zh": "在平推流反应器中，若局部选择性在 [0, v] 上单调不减或单调不增，则总选择性必介于入口与出口的局部选择性之间。"
+  },
+  "ChemPaperLib.ChemicalEngineering.ConversionSelectivity.parallel_outlet_from_extents": {
+    "en": "For two parallel pathways A -> P and A -> B with extents desired and other from a pure feed, the outlet flow vector is (feed - desired - other, desired, other).",
+    "zh": "对纯进料下进料共享的两条平行路径 A -> P 与 A -> B，若反应进度分别为 desired 与 other，则出口流率向量为 (feed - desired - other, desired, other)。"
+  },
+  "ChemPaperLib.ChemicalEngineering.ConversionSelectivity.parallel_selectivity_strictMono": {
+    "en": "When the desired parallel reaction is second-order with positive rate constant kd and the undesired reaction is first-order with positive rate constant ku, local selectivity is strictly increasing in positive reactant concentration.",
+    "zh": "当目标平行反应为速率常数 kd > 0 的二级反应、副反应为速率常数 ku > 0 的一级反应时，局部选择性随正的反应物浓度严格递增。"
+  },
+  "ChemPaperLib.ChemicalEngineering.ConversionSelectivity.parallel_optimum_at_upper_endpoint": {
+    "en": "For positive rate constants kd and ku, positive conversion x, and reactant concentration c in a positive closed interval [lo, hi], the yield x * parallelSelectivity(c) is uniquely maximized at the upper concentration bound hi.",
+    "zh": "对正的速率常数 kd、ku，正转化率 x 及位于正闭区间 [lo, hi] 内的反应物浓度 c，产率 x * parallelSelectivity(c) 在浓度上界 hi 处取得唯一最大值。"
+  },
+  "ChemPaperLib.ChemicalEngineering.ConversionSelectivity.series_outlet_from_extents": {
+    "en": "For consecutive pathways A -> P -> B with extents first and second from a pure feed, the outlet flow vector is (feed - first, first - second, second).",
+    "zh": "对纯进料下的连串路径 A -> P -> B，若两步反应进度分别为 first 与 second，则出口流率向量为 (feed - first, first - second, second)。"
+  },
+  "ChemPaperLib.ChemicalEngineering.ConversionSelectivity.series_yield_bound": {
+    "en": "In the consecutive network A -> P -> B with positive feed and 0 <= second <= first, the intermediate yield lies in [0, conversion] and equals conversion if and only if the second reaction extent is zero.",
+    "zh": "在正进料且满足 0 <= second <= first 的连串反应 A -> P -> B 中，中间产物产率位于 [0, 转化率] 内，且等于转化率当且仅当第二步反应进度为零。"
+  },
+  "ChemPaperLib.ChemicalEngineering.ConversionSelectivity.series_tank_yield_from_balances": {
+    "en": "In a steady CSTR with positive feed, positive first-order series rate constants k1 and k2, and nonnegative residence time t, the intermediate product yield equals k1 * t / ((1 + k1 * t) * (1 + k2 * t)).",
+    "zh": "在正进料、一级连串速率常数 k1、k2 为正且停留时间 t 非负的稳态搅拌釜中，中间产物产率等于 k1 * t / ((1 + k1 * t) * (1 + k2 * t))。"
+  },
+  "ChemPaperLib.ChemicalEngineering.ConversionSelectivity.series_tank_selectivity_from_balances": {
+    "en": "In a steady CSTR with positive feed, positive first-order series rate constants k1 and k2, and positive residence time t, the selectivity toward the intermediate equals 1 / (1 + k2 * t).",
+    "zh": "在正进料、一级连串速率常数 k1、k2 为正且停留时间 t 为正的稳态搅拌釜中，对中间产物的选择性等于 1 / (1 + k2 * t)。"
+  },
+  "ChemPaperLib.ChemicalEngineering.ConversionSelectivity.series_tank_optimal_residence": {
+    "en": "For first-order series reactions in a steady CSTR with positive feed and rate constants k1 and k2, the intermediate yield achieves a unique global maximum over all nonnegative residence times at t = 1 / sqrt(k1 * k2).",
+    "zh": "对正进料且速率常数 k1、k2 为正的稳态搅拌釜一级连串反应，中间产物产率在所有非负停留时间中于 t = 1 / sqrt(k1 * k2) 处取得唯一全局最大值。"
+  },
+  "ChemPaperLib.ChemicalEngineering.ResidenceTimeDistribution.cstr_from_balance": {
+    "en": "For a well-mixed tank of positive volume V and volumetric flow v with unit initial tracer inventory satisfying the unsteady tracer balance V * C'(t) = -v * C(t), the exit tracer flux v * C(t) equals the exponential CSTR residence-time density with mean V / v for all t >= 0.",
+    "zh": "对正体积 V、正体积流率 v 且初始示踪剂存量为 1 的全混釜，若满足非稳态示踪剂衡算 V * C'(t) = -v * C(t)，则对所有 t >= 0，出口示踪剂通量 v * C(t) 等于均值为 V / v 的指数型 CSTR 停留时间密度。"
+  },
+  "ChemPaperLib.ChemicalEngineering.ResidenceTimeDistribution.cstr_cumulative": {
+    "en": "For any nonnegative time t, integrating the CSTR residence-time density with mean time tau from 0 to t yields the cumulative distribution 1 - exp(-t / tau).",
+    "zh": "对任意非负时间 t，将平均停留时间为 tau 的 CSTR 停留时间密度从 0 积分到 t，得到累积分布 1 - exp(-t / tau)。"
+  },
+  "ChemPaperLib.ChemicalEngineering.ResidenceTimeDistribution.pfr_delay": {
+    "en": "In an ideal plug-flow reactor with residence time tau, a unit Dirac pulse at time 0 is shifted to a Dirac mass at tau, and convolving any inlet history with this measure outputs the delayed signal inlet(t - tau).",
+    "zh": "在停留时间为 tau 的理想平推流反应器中，t = 0 处的单位脉冲平移为 tau 处的 Dirac 测度，且任意入口历史与该测度的卷积输出延迟信号 inlet(t - tau)。"
+  },
+  "ChemPaperLib.ChemicalEngineering.ResidenceTimeDistribution.pfr_mean": {
+    "en": "The mean residence time of an ideal plug-flow reactor modeled by a Dirac measure at tau equals tau.",
+    "zh": "由 tau 处 Dirac 测度刻画的理想平推流反应器，其平均停留时间等于 tau。"
+  },
+  "ChemPaperLib.ChemicalEngineering.ResidenceTimeDistribution.pfr_variance": {
+    "en": "The residence-time variance of an ideal plug-flow reactor modeled by a Dirac measure at tau is zero.",
+    "zh": "由 tau 处 Dirac 测度刻画的理想平推流反应器，其停留时间方差为零。"
+  },
+  "ChemPaperLib.ChemicalEngineering.ResidenceTimeDistribution.series_erlang": {
+    "en": "For n >= 1 equal mixed tanks in series with total mean residence time tau, the residence-time density at time t equals the Erlang formula (n / tau)^n * t^(n - 1) * exp(-n * t / tau) / (n - 1)!.",
+    "zh": "对 n >= 1 个总平均停留时间为 tau 的等容串联全混釜，其停留时间密度在时刻 t 等于 Erlang 公式 (n / tau)^n * t^(n - 1) * exp(-n * t / tau) / (n - 1)!。"
+  },
+  "ChemPaperLib.ChemicalEngineering.ResidenceTimeDistribution.series_one_eq_cstr": {
+    "en": "The tanks-in-series residence-time density with n = 1 tank coincides with the single-CSTR exponential density of the same mean residence time tau.",
+    "zh": "釜数 n = 1 的串联全混釜停留时间密度与相同平均停留时间 tau 的单个 CSTR 指数密度完全一致。"
+  },
+  "ChemPaperLib.ChemicalEngineering.ResidenceTimeDistribution.series_normalization": {
+    "en": "For positive total mean residence time tau and any tank count n >= 1, the tanks-in-series density integrates to 1 over (0, infinity) and defines a probability measure.",
+    "zh": "当总平均停留时间 tau 为正且釜数 n >= 1 时，串联全混釜停留时间密度在 (0, 无穷) 上的积分为 1，并构成一个概率测度。"
+  },
+  "ChemPaperLib.ChemicalEngineering.ResidenceTimeDistribution.series_mean": {
+    "en": "For positive total mean residence time tau and any tank count n >= 1, the expected residence time of the n-tank series distribution equals tau.",
+    "zh": "当总平均停留时间 tau 为正且釜数 n >= 1 时，n 釜串联停留时间分布的数学期望等于 tau。"
+  },
+  "ChemPaperLib.ChemicalEngineering.ResidenceTimeDistribution.series_variance": {
+    "en": "For positive total mean residence time tau and any tank count n >= 1, the variance of the n-tank series residence-time distribution equals tau^2 / n.",
+    "zh": "当总平均停留时间 tau 为正且釜数 n >= 1 时，n 釜串联停留时间分布的方差等于 tau^2 / n。"
+  },
+  "ChemPaperLib.ChemicalEngineering.ResidenceTimeDistribution.cstr_normalization": {
+    "en": "For positive mean residence time tau, the single-CSTR residence-time density integrates to 1 over (0, infinity) and induces a probability measure.",
+    "zh": "当平均停留时间 tau 为正时，单个 CSTR 的停留时间密度在 (0, 无穷) 上的积分为 1，并诱导出一个概率测度。"
+  },
+  "ChemPaperLib.ChemicalEngineering.ResidenceTimeDistribution.cstr_mean": {
+    "en": "For positive mean residence time tau, the expected value of the single-CSTR residence-time distribution equals tau.",
+    "zh": "当平均停留时间 tau 为正时，单个 CSTR 停留时间分布的期望值等于 tau。"
+  },
+  "ChemPaperLib.ChemicalEngineering.ResidenceTimeDistribution.cstr_variance": {
+    "en": "For positive mean residence time tau, the variance of the single-CSTR residence-time distribution equals tau^2.",
+    "zh": "当平均停留时间 tau 为正时，单个 CSTR 停留时间分布的方差等于 tau^2。"
+  },
+  "ChemPaperLib.ChemicalEngineering.ResidenceTimeDistribution.series_variance_strictAnti": {
+    "en": "At fixed positive total mean residence time tau, the residence-time variance of n equal tanks in series strictly decreases as the tank count n increases over n >= 1.",
+    "zh": "在固定的正总平均停留时间 tau 下，等容串联全混釜的停留时间方差随釜数 n（n >= 1）的增加而严格递减。"
+  },
+  "ChemPaperLib.ChemicalEngineering.ResidenceTimeDistribution.series_variance_tendsto": {
+    "en": "At fixed positive total mean residence time tau, the residence-time variance of n equal tanks in series converges to 0 as n tends to infinity, approaching plug-flow behavior.",
+    "zh": "在固定的正总平均停留时间 tau 下，随着釜数 n 趋于无穷，等容串联全混釜的停留时间方差收敛于 0，趋近于平推流行为。"
+  },
+  "ChemPaperLib.ChemicalEngineering.EffectivenessNTU.terminal_gap": {
+    "en": "For a single-pass heat exchanger of positive NTU n and signed capacity ratio s satisfying the stream energy balances, the outlet temperature gap H(n) - C(n) equals the inlet gap H(0) - C(0) times exp(-(1 + s) * n).",
+    "zh": "对满足流股能量衡算、传热单元数 NTU 为正值 n 且带符号热容流率比为 s 的单程换热器，出口温差 H(n) - C(n) 等于入口温差 H(0) - C(0) 乘以 exp(-(1 + s) * n)。"
+  },
+  "ChemPaperLib.ChemicalEngineering.EffectivenessNTU.parallel_of_balances": {
+    "en": "In a parallel-flow heat exchanger with positive NTU n, nonnegative capacity ratio r, energy balances with s = r, and inlet ordering C(0) < H(0), the thermal effectiveness equals the closed-form parallel-flow formula parallel(n, r).",
+    "zh": "在 NTU 为正值 n、热容流率比 r 非负、满足 s = r 的并流能量衡算且入口温度满足 C(0) < H(0) 的并流换热器中，传热效能等于并流显式公式 parallel(n, r)。"
+  },
+  "ChemPaperLib.ChemicalEngineering.EffectivenessNTU.balanced_of_balances": {
+    "en": "In a balanced counterflow heat exchanger (s = -1) with positive NTU n and inlet ordering C(n) < H(0), the thermal effectiveness equals n / (1 + n).",
+    "zh": "在满足平衡逆流能量衡算（s = -1）、NTU 为正值 n 且入口温度满足 C(n) < H(0) 的换热器中，传热效能等于 n / (1 + n)。"
+  },
+  "ChemPaperLib.ChemicalEngineering.EffectivenessNTU.counter_of_balances": {
+    "en": "In a counterflow heat exchanger with positive NTU n, capacity ratio r in [0, 1], energy balances with s = -r, and inlet ordering C(n) < H(0), the thermal effectiveness equals the counterflow formula counter(n, r).",
+    "zh": "在 NTU 为正值 n、热容流率比 r 属于 [0, 1]、满足 s = -r 的逆流能量衡算且入口温度满足 C(n) < H(0) 的逆流换热器中，传热效能等于逆流公式 counter(n, r)。"
+  },
+  "ChemPaperLib.ChemicalEngineering.EffectivenessNTU.counter_unbalanced": {
+    "en": "Whenever the capacity ratio r is strictly less than 1, the counterflow effectiveness counter(n, r) equals (1 - exp(-(1 - r) * n)) / (1 - r * exp(-(1 - r) * n)).",
+    "zh": "只要热容流率比 r 严格小于 1，逆流效能 counter(n, r) 就等于 (1 - exp(-(1 - r) * n)) / (1 - r * exp(-(1 - r) * n))。"
+  },
+  "ChemPaperLib.ChemicalEngineering.EffectivenessNTU.counter_balanced": {
+    "en": "At unit capacity ratio r = 1, the counterflow effectiveness counter(n, 1) evaluates to n / (1 + n).",
+    "zh": "当热容流率比 r = 1 时，逆流效能 counter(n, 1) 的取值等于 n / (1 + n)。"
+  },
+  "ChemPaperLib.ChemicalEngineering.EffectivenessNTU.reservoir_value": {
+    "en": "At zero capacity ratio r = 0 (an isothermal reservoir or phase-change stream), both counterflow and parallel-flow effectiveness equal 1 - exp(-n).",
+    "zh": "当热容流率比 r = 0（等温热源或相变流股）时，逆流与并流的传热效能均等于 1 - exp(-n)。"
+  },
+  "ChemPaperLib.ChemicalEngineering.EffectivenessNTU.balanced_limit": {
+    "en": "For any nonnegative NTU n, the counterflow effectiveness counter(n, r) converges continuously to the balanced value n / (1 + n) as the capacity ratio r approaches 1.",
+    "zh": "对任意非负 NTU 值 n，当热容流率比 r 趋于 1 时，逆流效能 counter(n, r) 连续收敛于平衡值 n / (1 + n)。"
+  },
+  "ChemPaperLib.ChemicalEngineering.EffectivenessNTU.reservoir_limit": {
+    "en": "For any NTU n, both counterflow and parallel-flow effectiveness converge to 1 - exp(-n) as the capacity ratio r approaches 0.",
+    "zh": "对任意 NTU 值 n，当热容流率比 r 趋于 0 时，逆流与并流的传热效能均收敛于 1 - exp(-n)。"
+  },
+  "ChemPaperLib.ChemicalEngineering.EffectivenessNTU.effectiveness_bounds": {
+    "en": "For positive NTU n and capacity ratio r in [0, 1], both parallel-flow and counterflow effectiveness lie strictly between 0 and 1.",
+    "zh": "当 NTU 为正值 n 且热容流率比 r 属于 [0, 1] 时，并流与逆流的传热效能均严格位于开区间 (0, 1) 内。"
+  },
+  "ChemPaperLib.ChemicalEngineering.EffectivenessNTU.effectiveness_strictMono": {
+    "en": "For any capacity ratio r in [0, 1], both parallel-flow and counterflow effectiveness are strictly increasing functions of NTU n on [0, infinity).",
+    "zh": "对任意热容流率比 r 属于 [0, 1]，并流与逆流的传热效能均为非负 NTU 值 n 的严格递增函数。"
+  },
+  "ChemPaperLib.ChemicalEngineering.EffectivenessNTU.balanced_strictConcave": {
+    "en": "The balanced counterflow effectiveness n -> counter(n, 1) is strictly concave on [0, infinity), reflecting diminishing returns from adding heat-transfer area.",
+    "zh": "平衡逆流效能函数 n -> counter(n, 1) 在 [0, 无穷) 上严格凹，体现了增加传热面积带来的边际收益递减。"
+  },
+  "ChemPaperLib.ChemicalEngineering.EffectivenessNTU.parallel_lt_counter": {
+    "en": "For positive NTU n and capacity ratio r in (0, 1], parallel-flow effectiveness is strictly less than counterflow effectiveness.",
+    "zh": "当 NTU 为正值 n 且热容流率比 r 属于 (0, 1] 时，并流传热效能严格小于逆流传热效能。"
+  },
+  "ChemPaperLib.ChemicalEngineering.EffectivenessNTU.counter_tendsto_one": {
+    "en": "For any capacity ratio r <= 1, the counterflow effectiveness counter(n, r) converges to 1 as NTU n tends to infinity.",
+    "zh": "对任意热容流率比 r <= 1，当 NTU 值 n 趋于无穷时，逆流效能 counter(n, r) 收敛于 1。"
+  },
+  "ChemPaperLib.ChemicalEngineering.EffectivenessNTU.counter_area_limit_iff": {
+    "en": "At fixed positive factor k = U / Cmin and capacity ratio r in [0, 1] with eventually nonnegative heat-transfer area A, counterflow effectiveness counter(k * A, r) approaches 1 if and only if the area A diverges to infinity.",
+    "zh": "在固定的正因子 k = U / Cmin、热容流率比 r 属于 [0, 1] 且传热面积 A 最终非负的条件下，逆流效能 counter(k * A, r) 趋于 1 当且仅当传热面积 A 发散至无穷。"
+  },
+  "ChemPaperLib.ChemicalEngineering.ErgunPackedBed.hydraulicDiameter_eq": {
+    "en": "For a packed bed of uniform spheres of diameter d and porosity e, the hydraulic diameter simplifies to 2 * e * d / (3 * (1 - e)).",
+    "zh": "对球径为 d、孔隙率为 e 的均匀球体填充床，其水力直径可化简为 2 * e * d / (3 * (1 - e))。"
+  },
+  "ChemPaperLib.ChemicalEngineering.ErgunPackedBed.blakeKozeny": {
+    "en": "Substituting the packed-bed hydraulic diameter expresses the viscous pressure-gradient term in the Blake-Kozeny form 150 * (1 - e)^2 * mu * u / (e^3 * d^2).",
+    "zh": "代入填充床水力直径后，黏性压降梯度项化为 Blake-Kozeny 形式 150 * (1 - e)^2 * mu * u / (e^3 * d^2)。"
+  },
+  "ChemPaperLib.ChemicalEngineering.ErgunPackedBed.burkePlummer": {
+    "en": "Substituting the packed-bed hydraulic diameter expresses the inertial pressure-gradient term in the Burke-Plummer form (7 / 4) * (1 - e) * rho * u^2 / (e^3 * d).",
+    "zh": "代入填充床水力直径后，惯性压降梯度项化为 Burke-Plummer 形式 (7 / 4) * (1 - e) * rho * u^2 / (e^3 * d)。"
+  },
+  "ChemPaperLib.ChemicalEngineering.ErgunPackedBed.ergunEquation": {
+    "en": "The total packed-bed pressure gradient equals the Ergun sum 150 * (1 - e)^2 * mu * u / (e^3 * d^2) + (7 / 4) * (1 - e) * rho * u^2 / (e^3 * d).",
+    "zh": "填充床总压降梯度等于 Ergun 方程之和 150 * (1 - e)^2 * mu * u / (e^3 * d^2) + (7 / 4) * (1 - e) * rho * u^2 / (e^3 * d)。"
+  },
+  "ChemPaperLib.ChemicalEngineering.ErgunPackedBed.frictionFactor_eq": {
+    "en": "For porosity e in (0, 1) and positive sphere diameter d, fluid density rho, and superficial velocity u, the dimensionless Ergun friction factor equals 150 / Re_p + 7 / 4 evaluated at the modified particle Reynolds number.",
+    "zh": "当孔隙率 e 属于 (0, 1) 且球径 d、流体密度 rho 与表观流速 u 均为正时，无量纲 Ergun 摩擦因子等于以修正颗粒雷诺数计算的 150 / Re_p + 7 / 4。"
+  },
+  "ChemPaperLib.ChemicalEngineering.ErgunPackedBed.resistanceRatio": {
+    "en": "For porosity e in (0, 1) and positive diameter d, viscosity mu, and superficial velocity u, the ratio of inertial to viscous pressure gradient equals the particle Reynolds number divided by 600 / 7.",
+    "zh": "当孔隙率 e 属于 (0, 1) 且球径 d、黏度 mu 与表观流速 u 均为正时，惯性与黏性压降梯度之比等于颗粒雷诺数除以 600 / 7。"
+  },
+  "ChemPaperLib.ChemicalEngineering.ErgunPackedBed.crossover": {
+    "en": "For porosity e in (0, 1) and positive d, mu, and u, the inertial and viscous pressure-gradient terms are equal if and only if the modified particle Reynolds number equals 600 / 7.",
+    "zh": "当孔隙率 e 属于 (0, 1) 且 d、mu、u 均为正时，惯性压降项与黏性压降项相等当且仅当修正颗粒雷诺数等于 600 / 7。"
+  },
+  "ChemPaperLib.ChemicalEngineering.ErgunPackedBed.dominance": {
+    "en": "For porosity e in (0, 1) and positive d, mu, and u, viscous resistance dominates inertial resistance if and only if particleRe < 600 / 7, and inertial resistance dominates if and only if particleRe > 600 / 7.",
+    "zh": "当孔隙率 e 属于 (0, 1) 且 d、mu、u 均为正时，黏性阻力占主导当且仅当颗粒雷诺数小于 600 / 7，惯性阻力占主导当且仅当颗粒雷诺数大于 600 / 7。"
+  },
+  "ChemPaperLib.ChemicalEngineering.ErgunPackedBed.lowRe_limit": {
+    "en": "As the particle Reynolds number r approaches 0 from above, the product r * frictionLaw(r) converges to the Blake-Kozeny constant 150.",
+    "zh": "当颗粒雷诺数 r 从正侧趋于 0 时，乘积 r * frictionLaw(r) 收敛于 Blake-Kozeny 常数 150。"
+  },
+  "ChemPaperLib.ChemicalEngineering.ErgunPackedBed.highRe_limit": {
+    "en": "As the particle Reynolds number tends to infinity, the Ergun friction factor frictionLaw(r) converges to the Burke-Plummer constant 7 / 4.",
+    "zh": "当颗粒雷诺数趋于无穷时，Ergun 摩擦因子 frictionLaw(r) 收敛于 Burke-Plummer 常数 7 / 4。"
+  },
+  "ChemPaperLib.ChemicalEngineering.ErgunPackedBed.gradient_pos": {
+    "en": "For porosity e in (0, 1) and positive d, mu, rho, and u, the Ergun pressure gradient across the packed bed is strictly positive.",
+    "zh": "当孔隙率 e 属于 (0, 1) 且 d、mu、rho、u 均为正时，填充床的 Ergun 压降梯度严格为正。"
+  },
+  "ChemPaperLib.ChemicalEngineering.ErgunPackedBed.gradient_strictMono_velocity": {
+    "en": "For porosity e in (0, 1) and positive d, mu, and rho, the Ergun pressure gradient is strictly increasing with nonnegative superficial velocity u.",
+    "zh": "当孔隙率 e 属于 (0, 1) 且 d、mu、rho 均为正时，Ergun 压降梯度随非负表观流速 u 严格递增。"
+  },
+  "ChemPaperLib.ChemicalEngineering.ErgunPackedBed.gradient_strictAnti_diameter": {
+    "en": "For porosity e in (0, 1) and positive mu, rho, and u, the Ergun pressure gradient is strictly decreasing with positive particle diameter d.",
+    "zh": "当孔隙率 e 属于 (0, 1) 且 mu、rho、u 均为正时，Ergun 压降梯度随正颗粒直径 d 严格递减。"
+  },
+  "ChemPaperLib.ChemicalEngineering.ErgunPackedBed.gradient_strictAnti_porosity": {
+    "en": "For positive d, mu, rho, and u, the Ergun pressure gradient is strictly decreasing with bed porosity e over (0, 1).",
+    "zh": "当 d、mu、rho、u 均为正时，Ergun 压降梯度随区间 (0, 1) 内的床层孔隙率 e 严格递减。"
+  },
+  "ChemPaperLib.ChemicalEngineering.ErgunPackedBed.gradient_strictConvex_velocity": {
+    "en": "For porosity e in (0, 1) and positive particle diameter d and fluid density rho, the Ergun pressure gradient is a strictly convex function of nonnegative superficial velocity u.",
+    "zh": "当孔隙率 e 属于 (0, 1) 且颗粒直径 d 与流体密度 rho 均为正时，Ergun 压降梯度是关于非负表观流速 u 的严格凸函数。"
+  },
+  "ChemPaperLib.ChemicalEngineering.ConsecutiveReactions.solution_exists": {
+    "en": "For any initial reactant concentration c and rate constants k and l, there exists a forward trajectory x satisfying the consecutive first-order A -> B -> C mass balances.",
+    "zh": "对任意初始反应物浓度 c 与速率常数 k、l，都存在满足连串一级反应 A -> B -> C 物料衡算的正向解轨迹 x。"
+  },
+  "ChemPaperLib.ChemicalEngineering.ConsecutiveReactions.reactant_concentration": {
+    "en": "For every solution of the consecutive first-order balances starting from pure A of concentration c, the concentration of reactant A at any nonnegative time t equals c * exp(-k * t).",
+    "zh": "对任意从纯 A（浓度 c）出发的连串一级反应衡算解，在任意非负时刻 t 反应物 A 的浓度均等于 c * exp(-k * t)。"
+  },
+  "ChemPaperLib.ChemicalEngineering.ConsecutiveReactions.intermediate_unequal": {
+    "en": "When the two rate constants are distinct (l != k), the intermediate B concentration in any forward solution at t >= 0 equals c * k / (l - k) * (exp(-k * t) - exp(-l * t)).",
+    "zh": "当两步速率常数不相等（l != k）时，任意正向解在 t >= 0 处的中间产物 B 浓度等于 c * k / (l - k) * (exp(-k * t) - exp(-l * t))。"
+  },
+  "ChemPaperLib.ChemicalEngineering.ConsecutiveReactions.intermediate_equal": {
+    "en": "When both consecutive first-order steps share the same rate constant k, the intermediate B concentration at t >= 0 equals c * k * t * exp(-k * t).",
+    "zh": "当两步连串一级反应的速率常数相等均为 k 时，在 t >= 0 处的中间产物 B 浓度等于 c * k * t * exp(-k * t)。"
+  },
+  "ChemPaperLib.ChemicalEngineering.ConsecutiveReactions.zero_feed_degeneracy": {
+    "en": "With zero initial reactant feed, the intermediate concentration vanishes for all t >= 0 and no strict concentration peak exists.",
+    "zh": "当初始反应物进料为零时，中间产物浓度在所有 t >= 0 上恒为零，且不存在严格的浓度峰值。"
+  },
+  "ChemPaperLib.ChemicalEngineering.ConsecutiveReactions.intermediate_coalescing_rates": {
+    "en": "As the second rate constant l approaches k with l != k, the unequal-rate intermediate formula converges smoothly to the equal-rate value c * k * t * exp(-k * t).",
+    "zh": "当第二步速率常数 l（l != k）趋近于 k 时，不等速率下的中间产物浓度公式平滑收敛到等速率值 c * k * t * exp(-k * t)。"
+  },
+  "ChemPaperLib.ChemicalEngineering.ConsecutiveReactions.peak_time_unequal": {
+    "en": "For positive initial feed c and distinct positive rate constants k and l, the intermediate concentration uniquely peaks at time log(l / k) / (l - k).",
+    "zh": "当初始进料 c 为正且两步正速率常数 k、l 不相等时，中间产物浓度在时刻 log(l / k) / (l - k) 处达到峰值。"
+  },
+  "ChemPaperLib.ChemicalEngineering.ConsecutiveReactions.peak_concentration_unequal": {
+    "en": "For distinct positive rate constants k and l, the intermediate concentration evaluated at the peak time log(l / k) / (l - k) equals c * (k / l)^(l / (l - k)).",
+    "zh": "当两步正速率常数 k、l 不相等时，中间产物在峰值时刻 log(l / k) / (l - k) 处的浓度等于 c * (k / l)^(l / (l - k))。"
+  },
+  "ChemPaperLib.ChemicalEngineering.ConsecutiveReactions.peak_time_equal": {
+    "en": "For positive initial feed c and equal positive rate constants k = l, the intermediate concentration peaks at time 1 / k.",
+    "zh": "当初始进料 c 为正且两步正速率常数相等（k = l）时，中间产物浓度在时刻 1 / k 处达到峰值。"
+  },
+  "ChemPaperLib.ChemicalEngineering.ConsecutiveReactions.peak_concentration_equal": {
+    "en": "For equal positive rate constants k = l, the intermediate concentration at the peak time 1 / k equals c * exp(-1).",
+    "zh": "当两步正速率常数相等（k = l）时，中间产物在峰值时刻 1 / k 处的浓度等于 c * exp(-1)。"
+  },
+  "ChemPaperLib.ChemicalEngineering.ConsecutiveReactions.peakYield_unequal": {
+    "en": "For any positive rate-constant ratio r != 1, the dimensionless peak intermediate yield equals (1 / r)^(r / (r - 1)).",
+    "zh": "对任意不等于 1 的正速率常数比 r，无量纲中间产物峰值产率等于 (1 / r)^(r / (r - 1))。"
+  },
+  "ChemPaperLib.ChemicalEngineering.ConsecutiveReactions.peakYield_equal": {
+    "en": "At unit rate-constant ratio r = 1, the dimensionless peak intermediate yield equals exp(-1).",
+    "zh": "当速率常数比 r = 1 时，无量纲中间产物峰值产率等于 exp(-1)。"
+  },
+  "ChemPaperLib.ChemicalEngineering.ConsecutiveReactions.peakYield_strictAntiOn": {
+    "en": "The dimensionless peak intermediate yield is strictly decreasing as a function of the positive rate-constant ratio r = l / k across all positive values including r = 1.",
+    "zh": "无量纲中间产物峰值产率随正速率常数比 r = l / k（包括跨越 r = 1 处）严格递减。"
+  },
+  "ChemPaperLib.ChemicalEngineering.ConsecutiveReactions.peakYield_tendsto_one": {
+    "en": "As the rate-constant ratio r = l / k approaches 0 from above, the dimensionless peak intermediate yield converges to 1.",
+    "zh": "当速率常数比 r = l / k 从正侧趋于 0 时，无量纲中间产物峰值产率收敛于 1。"
+  },
+  "ChemPaperLib.ChemicalEngineering.ConsecutiveReactions.peak_concentration_scaled": {
+    "en": "For positive feed c and positive rate constants k and l, the peak intermediate concentration at any peak time u equals c times peakYield(l / k), depending on the kinetics only through the ratio l / k.",
+    "zh": "当初始进料 c 与速率常数 k、l 均为正时，任意峰值时刻 u 处的中间产物峰值浓度等于 c * peakYield(l / k)，仅通过比值 l / k 依赖于动力学参数。"
+  },
+  "ChemPaperLib.ChemicalEngineering.EquilibriumConversion.equilibrium_with_product_iff": {
+    "en": "For a constant-volume reversible isomerization A <-> B with positive inlet reactant concentration a, inlet product concentration b, and positive equilibrium constant K, the system is at equilibrium if and only if conversion X = (K - b / a) / (1 + K).",
+    "zh": "对正入口反应物浓度 a、入口产物浓度 b 与正平衡常数 K 的恒容可逆异构化反应 A <-> B，体系处于平衡当且仅当转化率 X = (K - b / a) / (1 + K)。"
+  },
+  "ChemPaperLib.ChemicalEngineering.EquilibriumConversion.pureFeed_equilibrium_existsUnique": {
+    "en": "For pure reactant feed (a = 1, b = 0) and any positive equilibrium constant K, there exists a unique equilibrium conversion X.",
+    "zh": "对纯反应物进料（a = 1, b = 0）和任意正平衡常数 K，存在唯一的平衡转化率 X。"
+  },
+  "ChemPaperLib.ChemicalEngineering.EquilibriumConversion.equilibriumConversion_eq": {
+    "en": "For any positive equilibrium constant K, the pure-feed equilibrium conversion of the reversible isomerization equals K / (1 + K).",
+    "zh": "对任意正平衡常数 K，可逆异构化反应在纯进料下的平衡转化率等于 K / (1 + K)。"
+  },
+  "ChemPaperLib.ChemicalEngineering.EquilibriumConversion.equilibriumConversion_mem_Ioo": {
+    "en": "For every positive equilibrium constant K, the pure-feed equilibrium conversion lies strictly between 0 and 1.",
+    "zh": "对任意正平衡常数 K，纯进料平衡转化率严格位于开区间 (0, 1) 内。"
+  },
+  "ChemPaperLib.ChemicalEngineering.EquilibriumConversion.equilibriumConversion_strictMonoOn": {
+    "en": "The pure-feed equilibrium conversion is a strictly increasing function of the positive equilibrium constant K.",
+    "zh": "纯进料平衡转化率是关于正平衡常数 K 的严格递增函数。"
+  },
+  "ChemPaperLib.ChemicalEngineering.EquilibriumConversion.reactionGibbs_zero_iff": {
+    "en": "For positive R, T, inlet reactant a, X < 1, and positive product concentration b + a * X, the reaction Gibbs energy G(T) + R * T * log((b + a * X) / (a * (1 - X))) vanishes if and only if the mixture is at chemical equilibrium with K(T).",
+    "zh": "当 R、T、入口反应物浓度 a 为正，且 X < 1、产物浓度 b + a * X 为正时，反应 Gibbs 能 G(T) + R * T * log((b + a * X) / (a * (1 - X))) 为零当且仅当混合物与平衡常数 K(T) 达成化学平衡。"
+  },
+  "ChemPaperLib.ChemicalEngineering.EquilibriumConversion.equilibriumConstant_hasDerivAt": {
+    "en": "At positive R and T where the standard reaction Gibbs energy G has derivative -S, the equilibrium constant K(T) has temperature derivative K(T) * (G(T) + T * S) / (R * T^2), reproducing the van 't Hoff equation.",
+    "zh": "在正值 R 与 T 处，若标准反应 Gibbs 能 G 的导数为 -S，则平衡常数 K(T) 对温度的导数等于 K(T) * (G(T) + T * S) / (R * T^2)，即 van 't Hoff 方程。"
+  },
+  "ChemPaperLib.ChemicalEngineering.EquilibriumConversion.exothermic_conversion_strictAntiOn": {
+    "en": "On a convex positive temperature interval I where G'(T) = -S(T) and the standard reaction enthalpy G(T) + T * S(T) is strictly negative, the pure-feed equilibrium conversion is strictly decreasing with temperature.",
+    "zh": "在满足 G'(T) = -S(T) 且标准反应焓 G(T) + T * S(T) 严格为负的正温度凸区间 I 上，纯进料平衡转化率随温度升高而严格递减。"
+  },
+  "ChemPaperLib.ChemicalEngineering.EquilibriumConversion.netRate_factorization": {
+    "en": "For positive equilibrium constant K and reverse rate constant kr, the dimensionless net reaction rate factors as kr * (1 + K) * (equilibriumConversion(K) - X).",
+    "zh": "对正平衡常数 K 与逆反应速率常数 kr，无量纲净反应速率可因式分解为 kr * (1 + K) * (equilibriumConversion(K) - X)。"
+  },
+  "ChemPaperLib.ChemicalEngineering.EquilibriumConversion.netRate_pos_iff": {
+    "en": "For positive equilibrium constant K and positive reverse rate constant kr, the net forward reaction rate is strictly positive if and only if conversion X is strictly below the equilibrium conversion.",
+    "zh": "当平衡常数 K 与逆反应速率常数 kr 均为正时，净正向反应速率严格为正当且仅当转化率 X 严格低于平衡转化率。"
+  },
+  "ChemPaperLib.ChemicalEngineering.EquilibriumConversion.cstrVolume_eq": {
+    "en": "For positive K and kr and conversion X below equilibrium, the isothermal CSTR design balance V * netRate(X) = q * X uniquely determines V as (q * X / (kr * (1 + K))) / (equilibriumConversion(K) - X).",
+    "zh": "当 K、kr 为正且转化率 X 低于平衡值时，等温 CSTR 设计方程 V * netRate(X) = q * X 唯一确定反应器体积 V 为 (q * X / (kr * (1 + K))) / (equilibriumConversion(K) - X)。"
+  },
+  "ChemPaperLib.ChemicalEngineering.EquilibriumConversion.cstrVolume_tendsto": {
+    "en": "For positive K, kr, and volumetric flow q, the required isothermal CSTR volume diverges to infinity as conversion X approaches the equilibrium conversion from below.",
+    "zh": "当 K、kr 与体积流率 q 均为正时，随着转化率 X 从下方趋近平衡转化率，所需等温 CSTR 体积发散至无穷。"
+  },
+  "ChemPaperLib.ChemicalEngineering.EquilibriumConversion.pfrVolume_eq": {
+    "en": "For positive K and conversion X below equilibrium, the isothermal PFR design volume equals (q / (kr * (1 + K))) * (log(X_eq) - log(X_eq - X)).",
+    "zh": "当平衡常数 K 为正且转化率 X 低于平衡转化率 X_eq 时，等温 PFR 设计体积等于 (q / (kr * (1 + K))) * (log(X_eq) - log(X_eq - X))。"
+  },
+  "ChemPaperLib.ChemicalEngineering.EquilibriumConversion.pfrVolume_tendsto": {
+    "en": "For positive K, kr, and volumetric flow q, the required isothermal PFR volume diverges to infinity as conversion X approaches the equilibrium conversion from below.",
+    "zh": "当 K、kr 与体积流率 q 均为正时，随着转化率 X 从下方趋近平衡转化率，所需等温 PFR 体积发散至无穷。"
+  },
+  "ChemPaperLib.ChemicalEngineering.EquilibriumConversion.squareRootRate_finiteVolume": {
+    "en": "For any positive equilibrium conversion e, there exists a continuous restoring rate vanishing at e like a square root whose plug-flow volume approaches the finite limit 2 * sqrt(e) as X approaches e from below, showing that infinite volume is not forced by equilibrium vanishing alone.",
+    "zh": "对任意正平衡转化率 e，存在在 e 处按平方根规律趋零的连续回复速率函数，当 X 从下方趋近 e 时其平推流体积收敛于有限值 2 * sqrt(e)，表明仅凭平衡处速率归零并不足以导致无限体积。"
+  },
+  "ChemPaperLib.ChemicalEngineering.PinchAnalysis.shifted_match_dominance": {
+    "en": "For any thermodynamically feasible heat-exchanger match with minimum approach d and any shifted temperature cut t, the cold-stream heat above t does not exceed the hot-stream heat above t + d.",
+    "zh": "对任意满足最小传热温差 d 的可行换热匹配及任意平移温度切面 t，冷流股在 t 以上的热负荷不超过热流股在 t + d 以上的热负荷。"
+  },
+  "ChemPaperLib.ChemicalEngineering.PinchAnalysis.interval_energy_balance": {
+    "en": "In the shifted heat cascade with hot utility q, the residual heat at a lower temperature cut equals the residual heat at an upper cut plus the hot-stream heat released minus the cold-stream heat absorbed across the intervening interval.",
+    "zh": "在热公用工程量为 q 的平移热级联中，较低温度切面处的剩余热流等于较高切面处的剩余热流加上该区间内热流股放热量减去冷流股吸热量。"
+  },
+  "ChemPaperLib.ChemicalEngineering.PinchAnalysis.utility_targets_extrema": {
+    "en": "For any stream problem p and minimum approach d, there exists a temperature cut t in p.cuts minimizing the cumulative surplus such that hotTarget equals -surplus(t) and coldTarget equals total(hot) - total(cold) - surplus(t).",
+    "zh": "对任意流股问题 p 与最小温差 d，在切面集 p.cuts 中存在使累积盈余取最小值的温度切面 t，使得最小热公用工程目标等于 -surplus(t)，最小冷公用工程目标等于热流总负荷减冷流总负荷再减去 surplus(t)。"
+  },
+  "ChemPaperLib.ChemicalEngineering.PinchAnalysis.feasible_cascade_iff": {
+    "en": "A hot-utility supply q yields a nonnegative residual heat cascade at every cut in p.cuts if and only if q is at least the minimum hot-utility target.",
+    "zh": "热公用工程供给量 q 在所有切面 p.cuts 上均产生非负剩余热级联，当且仅当 q 不小于最小热公用工程目标。"
+  },
+  "ChemPaperLib.ChemicalEngineering.PinchAnalysis.pinch_iff_zero_residual": {
+    "en": "A temperature cut t in p.cuts is a pinch point of problem p at minimum approach d if and only if the optimal heat cascade has zero residual heat at t.",
+    "zh": "切面集 p.cuts 中的温度切面 t 是问题 p 在最小温差 d 下的夹点，当且仅当最优热级联在 t 处的剩余热流为零。"
+  },
+  "ChemPaperLib.ChemicalEngineering.PinchAnalysis.pinch_subcascades": {
+    "en": "At any pinch point t, the optimal cascade restricts to valid subcascades above and below t, and any two independently balanced subcascades on [t, top] and [bottom, t] with zero heat flow at t glue together to recover the global optimal cascade.",
+    "zh": "在任意夹点 t 处，最优热级联可限制为 t 上下两个有效子级联，且任意两个在 [t, top] 与 [bottom, t] 上各自平衡并在 t 处热流为零的子级联拼接后恰还原全局最优级联。"
+  },
+  "ChemPaperLib.ChemicalEngineering.PinchAnalysis.pinch_utility_penalty": {
+    "en": "For any feasible heat-exchanger network and any pinch point t, both total hot utility and total cold utility exceed their minimum targets by the exact additive penalty crossing(t) + coolingAbove(t) + heatingBelow(t).",
+    "zh": "对任意可行换热网络与任意夹点 t，实际总热公用工程与总冷公用工程均恰好比各自最小目标多出同一惩罚项：跨夹点传热量、夹点以上冷公用工程量与夹点以下热公用工程量之和。"
+  },
+  "ChemPaperLib.ChemicalEngineering.PinchAnalysis.network_utility_lower_bounds": {
+    "en": "Every feasible heat-exchanger network for problem p at minimum approach d uses at least hotTarget in hot utility and at least coldTarget in cold utility.",
+    "zh": "问题 p 在最小温差 d 下的任意可行换热网络，其热公用工程用量均不低于热公用工程目标，冷公用工程用量均不低于冷公用工程目标。"
+  },
+  "ChemPaperLib.ChemicalEngineering.PinchAnalysis.optimal_iff_pinch_rules": {
+    "en": "At any pinch point t, a heat-exchanger network achieves either the minimum hot-utility target or the minimum cold-utility target if and only if it has zero heat crossing the pinch, zero cooling above the pinch, and zero heating below the pinch.",
+    "zh": "在任意夹点 t 处，换热网络达到最小热公用工程目标或最小冷公用工程目标，当且仅当跨夹点传热、夹点以上冷却与夹点以下加热三项违背均为零。"
+  },
+  "ChemPaperLib.ChemicalEngineering.PinchAnalysis.utilities_mono_approach": {
+    "en": "Increasing the minimum approach temperature from d to e >= d cannot decrease either the minimum hot-utility target or the minimum cold-utility target.",
+    "zh": "将最小传热温差从 d 增大到 e >= d 时，最小热公用工程目标与最小冷公用工程目标均不会减小。"
+  },
+  "ChemPaperLib.ChemicalEngineering.PinchAnalysis.problem_table_feasible_iff": {
+    "en": "Given a valid problem-table partition of shifted temperature intervals with piecewise-constant active streams, a hot utility q meets or exceeds the hot target if and only if the cascade residual is nonnegative at both endpoints of every table interval.",
+    "zh": "给定将平移温度区间划分为活动流股分段常数的有效问题表后，热公用工程量 q 不小于热目标当且仅当级联剩余热流在每个表区间的两端点均非负。"
+  },
+  "ChemPaperLib.ChemicalEngineering.PinchAnalysis.balanced_pair_targets": {
+    "en": "For the balanced unit-capacity stream pair with minimum approach d in (0, 1), both hot and cold utility targets equal d and are attained by a feasible network whose installed area equals trainArea(d).",
+    "zh": "对最小温差 d 属于 (0, 1) 的平衡单位热容流股对，热冷公用工程目标均等于 d，且存在达到该目标、安装总面积等于 trainArea(d) 的可行换热网络。"
+  },
+  "ChemPaperLib.ChemicalEngineering.PinchAnalysis.area_comparison_iff": {
+    "en": "For positive heat-transfer coefficients u and v and positive log-mean temperature differences, required exchanger area for duty r at (v, z, w) is at most that for duty q at (u, x, y) if and only if r * u * logMean(x, y) <= q * v * logMean(z, w).",
+    "zh": "当传热系数 u、v 及对数平均温差均为正时，工况 (r, v, z, w) 所需换热面积不超过工况 (q, u, x, y) 当且仅当 r * u * logMean(x, y) <= q * v * logMean(z, w)。"
+  },
+  "ChemPaperLib.ChemicalEngineering.PinchAnalysis.network_area_counterexample": {
+    "en": "On the balanced stream pair, tightening minimum approach from 1/2 to 1/4 lowers the hot utility target and total area from 51 to 28 (strictly below the 100/3 lower bound for every half-approach network), and for 0 < d < e < 1 the train area decreases with larger approach if and only if 100 * d * e <= 1.",
+    "zh": "在平衡流股对上，将最小温差从 1/2 缩窄至 1/4 可降低热公用工程目标并将总面积从 51 降至 28（严格低于所有 1/2 温差网络的 100/3 下界），且对 0 < d < e < 1，更大温差降低面积当且仅当 100 * d * e <= 1。"
+  },
+  "ChemPaperLib.ChemicalEngineering.PinchAnalysis.modelAssumptions_nonempty": {
+    "en": "The pinch-analysis model assumptions structure is inhabited, showing that the formalized covering-problem hypotheses are consistent.",
+    "zh": "夹点分析模型假设结构非空，表明所形式化的覆盖问题前提条件彼此相容。"
+  }
+}

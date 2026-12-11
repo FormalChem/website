@@ -1,0 +1,482 @@
+{
+  "ChemPaperLib.SurfaceAndCatalysis.ArrheniusLaw.logRate_affine_inverseTemperature": {
+    "en": "For a positive pre-exponential factor A, the natural logarithm of the Arrhenius rate constant at temperature 1/x is an affine function of inverse temperature x equal to log(A) - (Ea/R)*x.",
+    "zh": "对正的指前因子 A，温度 1/x 处阿伦尼乌斯速率常数的自然对数是逆温度 x 的仿射函数，等于 log(A) - (Ea/R)*x。"
+  },
+  "ChemPaperLib.SurfaceAndCatalysis.ArrheniusLaw.logRate_strictAnti_inverseTemperature": {
+    "en": "When the pre-exponential factor A, activation energy Ea, and gas constant R are positive, the logarithm of the Arrhenius rate constant is strictly decreasing in inverse temperature x on the positive half-line.",
+    "zh": "当指前因子 A、活化能 Ea 与气体常数 R 均为正时，阿伦尼乌斯速率常数的对数在正半轴上随逆温度 x 严格递减。"
+  },
+  "ChemPaperLib.SurfaceAndCatalysis.ArrheniusLaw.energy_from_two_measurements": {
+    "en": "From two Arrhenius rate measurements k1 and k2 at positive temperatures T1 < T2 with positive A and R, the activation energy Ea is recovered as R*log(k2/k1)/(1/T1 - 1/T2).",
+    "zh": "在正参数 A、R 及正温度 T1 < T2 下，由两次阿伦尼乌斯速率测量值 k1 与 k2 可唯一反推出活化能 Ea = R*log(k2/k1)/(1/T1 - 1/T2)。"
+  },
+  "ChemPaperLib.SurfaceAndCatalysis.ArrheniusLaw.energy_unique_of_two_measurements": {
+    "en": "Given two rate measurements k1 and k2 at positive temperatures T1 < T2 that fit some Arrhenius law with positive pre-exponential factor and gas constant, there is a unique activation energy E compatible with those two measurements.",
+    "zh": "在正温度 T1 < T2 与正气体常数下，若两组速率测量值 k1、k2 符合某个正指前因子的阿伦尼乌斯定律，则与这两组测量相容的活化能 E 唯一存在。"
+  },
+  "ChemPaperLib.SurfaceAndCatalysis.ArrheniusLaw.recoveredEnergy_pos": {
+    "en": "For positive gas constant R, positive temperatures T1 < T2, and positive measured rates k1 < k2, the two-point Arrhenius activation energy formula R*log(k2/k1)/(1/T1 - 1/T2) is strictly positive.",
+    "zh": "对正气体常数 R、正温度 T1 < T2 与正速率测量值 k1 < k2，由两点阿伦尼乌斯公式算得的活化能 R*log(k2/k1)/(1/T1 - 1/T2) 严格为正。"
+  },
+  "ChemPaperLib.SurfaceAndCatalysis.ArrheniusLaw.tenDegreeRatio_eq": {
+    "en": "For positive A, R, and T, the ratio of the Arrhenius rate constant at T + 10 to its value at T equals exp((10*Ea/R)/(T*(T + 10))).",
+    "zh": "对正的 A、R 与 T，温度升高 10 单位后的阿伦尼乌斯速率常数比值 k(T + 10)/k(T) 等于 exp((10*Ea/R)/(T*(T + 10)))。"
+  },
+  "ChemPaperLib.SurfaceAndCatalysis.ArrheniusLaw.tenDegreeRatio_strictAntiOn": {
+    "en": "For positive pre-exponential factor A, activation energy Ea, and gas constant R, the ten-degree Arrhenius rate ratio k(T + 10)/k(T) is strictly decreasing in temperature T on the positive half-line.",
+    "zh": "当指前因子 A、活化能 Ea 与气体常数 R 均为正时，升温 10 单位的阿伦尼乌斯速率比值 k(T + 10)/k(T) 在正温度区间上随温度 T 严格递减。"
+  },
+  "ChemPaperLib.SurfaceAndCatalysis.ArrheniusLaw.logElementaryRate_hasDerivAt": {
+    "en": "At any positive temperature T with positive A and R, the natural logarithm of the elementary Arrhenius rate constant has temperature derivative Ea/(R*T^2).",
+    "zh": "在正参数 A、R 与正温度 T 下，基元阿伦尼乌斯速率常数的自然对数关于温度的导数为 Ea/(R*T^2)。"
+  },
+  "ChemPaperLib.SurfaceAndCatalysis.ArrheniusLaw.coverage_hasDerivAt": {
+    "en": "At fixed positive pressure p, if the adsorption equilibrium constant K is positive and has derivative v at T, then the Langmuir coverage has derivative coverage*(1 - coverage)*(v/K(T)) at T.",
+    "zh": "在固定正压力 p 下，若吸附平衡常数 K 在 T 处为正且导数为 v，则朗缪尔覆盖度在 T 处的导数为 coverage*(1 - coverage)*(v/K(T))。"
+  },
+  "ChemPaperLib.SurfaceAndCatalysis.ArrheniusLaw.logCoverage_hasDerivAt": {
+    "en": "With positive prefactor B, gas constant R, pressure p, and temperature T, the logarithm of the Langmuir coverage under a van 't Hoff adsorption constant has temperature derivative (1 - coverage)*Hads/(R*T^2).",
+    "zh": "在正指前因子 B、气体常数 R、压力 p 与温度 T 下，服从范特霍夫吸附常数的朗缪尔覆盖度其自然对数关于温度的导数为 (1 - coverage)*Hads/(R*T^2)。"
+  },
+  "ChemPaperLib.SurfaceAndCatalysis.ArrheniusLaw.logProduct_hasDerivAt": {
+    "en": "For two functions that are positive and continuous at T with logarithmic derivatives u and v at T, the natural logarithm of their product has derivative u + v at T.",
+    "zh": "若两个函数在 T 处为正且连续，其自然对数在 T 处的导数分别为 u 与 v，则两函数乘积的自然对数在 T 处的导数为 u + v。"
+  },
+  "ChemPaperLib.SurfaceAndCatalysis.ArrheniusLaw.logSurfaceRate_hasDerivAt": {
+    "en": "For positive A, B, R, p, and T, the logarithm of the unimolecular surface rate has temperature derivative (Ea + (1 - coverage)*Hads)/(R*T^2).",
+    "zh": "对正的 A、B、R、p 与 T，单分子表面反应速率的自然对数关于温度的导数为 (Ea + (1 - coverage)*Hads)/(R*T^2)。"
+  },
+  "ChemPaperLib.SurfaceAndCatalysis.ArrheniusLaw.apparentEnergy_eq": {
+    "en": "For positive A, B, R, p, and T, the apparent activation energy of the unimolecular surface reaction equals the intrinsic activation energy Ea plus the vacant-site fraction (1 - coverage) times the adsorption enthalpy Hads.",
+    "zh": "对正的 A、B、R、p 与 T，单分子表面反应的表观活化能等于本征活化能 Ea 加上空位分数 (1 - coverage) 乘以吸附焓 Hads。"
+  },
+  "ChemPaperLib.SurfaceAndCatalysis.ArrheniusLaw.apparentEnergy_lowCoverage": {
+    "en": "At fixed positive parameters A, B, R, and T, as the gas pressure p approaches zero from above, the apparent activation energy of the surface reaction converges to Ea + Hads.",
+    "zh": "在固定的正参数 A、B、R 与 T 下，当气体压力 p 从正方向趋于 0 时，表面反应的表观活化能收敛到 Ea + Hads。"
+  },
+  "ChemPaperLib.SurfaceAndCatalysis.ArrheniusLaw.apparentEnergy_saturation": {
+    "en": "At fixed positive parameters A, B, R, and T, as the gas pressure p tends to infinity toward full surface saturation, the apparent activation energy converges to the intrinsic barrier Ea.",
+    "zh": "在固定的正参数 A、B、R 与 T 下，当气体压力 p 趋于无穷大、表面趋向饱和时，表面反应的表观活化能收敛到本征活化能 Ea。"
+  },
+  "ChemPaperLib.SurfaceAndCatalysis.AdsorptionRelaxation.desorption_le_rate": {
+    "en": "When the adsorption rate constant ka and gas pressure p are nonnegative, the desorption rate constant kd is at most the total relaxation rate ka*p + kd.",
+    "zh": "当吸附速率常数 ka 与气体压力 p 非负时，脱附速率常数 kd 不超过总弛豫速率 ka*p + kd。"
+  },
+  "ChemPaperLib.SurfaceAndCatalysis.AdsorptionRelaxation.rate_strictMono_pressure": {
+    "en": "For a strictly positive adsorption rate constant ka, the adsorption-desorption relaxation rate ka*p + kd is strictly increasing in the gas pressure p.",
+    "zh": "当吸附速率常数 ka 严格为正时，吸附-脱附弛豫速率 ka*p + kd 随气体压力 p 严格递增。"
+  },
+  "ChemPaperLib.SurfaceAndCatalysis.AdsorptionRelaxation.equilibrium_iff_zero_flux": {
+    "en": "Whenever the relaxation rate ka*p + kd is nonzero, the net surface adsorption flux vanishes at coverage x if and only if x equals the equilibrium coverage.",
+    "zh": "只要弛豫速率 ka*p + kd 非零，覆盖度 x 处的净吸附通量为零当且仅当 x 等于平衡覆盖度。"
+  },
+  "ChemPaperLib.SurfaceAndCatalysis.AdsorptionRelaxation.equilibrium_eq_langmuir": {
+    "en": "When both the relaxation rate ka*p + kd and the desorption constant kd are nonzero, the kinetic equilibrium coverage coincides with the Langmuir isotherm coverage for equilibrium constant ka/kd.",
+    "zh": "当弛豫速率 ka*p + kd 与脱附常数 kd 均非零时，动力学平衡覆盖度与平衡常数为 ka/kd 的朗缪尔等温覆盖度一致。"
+  },
+  "ChemPaperLib.SurfaceAndCatalysis.AdsorptionRelaxation.equilibrium_mem_unitInterval": {
+    "en": "For nonnegative adsorption constant ka and pressure p and strictly positive desorption constant kd, the equilibrium coverage lies in the closed unit interval [0, 1].",
+    "zh": "对非负的吸附常数 ka 与压力 p 以及严格为正的脱附常数 kd，平衡覆盖度落在闭单位区间 [0, 1] 内。"
+  },
+  "ChemPaperLib.SurfaceAndCatalysis.AdsorptionRelaxation.netFlux_eq_centered": {
+    "en": "Whenever the relaxation rate ka*p + kd is nonzero, the net adsorption flux at coverage x equals minus the relaxation rate times the displacement of x from equilibrium.",
+    "zh": "只要弛豫速率 ka*p + kd 非零，覆盖度 x 处的净吸附通量等于负的弛豫速率乘以 x 相对平衡覆盖度的偏离量。"
+  },
+  "ChemPaperLib.SurfaceAndCatalysis.AdsorptionRelaxation.solution_formula": {
+    "en": "For a nonzero relaxation rate, every solution theta to the adsorption-desorption site balance decays exponentially to equilibrium as equilibrium + (theta(0) - equilibrium)*exp(-rate*t).",
+    "zh": "当弛豫速率非零时，吸附-脱附位点平衡方程的任意解 theta 都按 equilibrium + (theta(0) - equilibrium)*exp(-rate*t) 指数弛豫至平衡。"
+  },
+  "ChemPaperLib.SurfaceAndCatalysis.AdsorptionRelaxation.existsUnique_solution": {
+    "en": "Whenever the relaxation rate ka*p + kd is nonzero, each initial coverage x determines a unique global trajectory solving the adsorption-desorption site balance.",
+    "zh": "只要弛豫速率 ka*p + kd 非零，任意初始覆盖度 x 都唯一确定一条满足吸附-脱附位点平衡方程的全局轨迹。"
+  },
+  "ChemPaperLib.SurfaceAndCatalysis.AdsorptionRelaxation.solution_isGlobalForwardSolution": {
+    "en": "Any coverage trajectory solving the adsorption-desorption balance embeds as a single-species global forward solution in the dynamical flow framework.",
+    "zh": "任何满足吸附-脱附平衡方程的覆盖度轨迹都可以作为单物种全局前向解嵌入动力学流框架中。"
+  },
+  "ChemPaperLib.SurfaceAndCatalysis.AdsorptionRelaxation.solution_monotone_from_below": {
+    "en": "With a positive relaxation rate, a coverage trajectory starting at or below the equilibrium value is monotonically nondecreasing in time.",
+    "zh": "在正弛豫速率下，从不高于平衡覆盖度处出发的吸附弛豫轨迹随时间单调不减。"
+  },
+  "ChemPaperLib.SurfaceAndCatalysis.AdsorptionRelaxation.solution_antitone_from_above": {
+    "en": "With a positive relaxation rate, a coverage trajectory starting at or above the equilibrium value is monotonically nonincreasing in time.",
+    "zh": "在正弛豫速率下，从不低于平衡覆盖度处出发的吸附弛豫轨迹随时间单调不增。"
+  },
+  "ChemPaperLib.SurfaceAndCatalysis.AdsorptionRelaxation.solution_tendsto_equilibrium": {
+    "en": "Whenever the relaxation rate ka*p + kd is strictly positive, every solution to the adsorption-desorption balance converges to the equilibrium coverage as time goes to infinity.",
+    "zh": "只要弛豫速率 ka*p + kd 严格为正，吸附-脱附平衡方程的每一条解轨迹在时间趋于无穷时都收敛到平衡覆盖度。"
+  },
+  "ChemPaperLib.SurfaceAndCatalysis.AdsorptionRelaxation.solution_mem_unitInterval": {
+    "en": "For nonnegative ka and p and positive kd, any solution starting with initial coverage in [0, 1] remains in [0, 1] for all nonnegative times.",
+    "zh": "对非负的 ka、p 与正的 kd，初始覆盖度在 [0, 1] 内的任意平衡方程解在所有非负时刻均保持在 [0, 1] 内。"
+  },
+  "ChemPaperLib.SurfaceAndCatalysis.AdsorptionRelaxation.relaxationTime_iff": {
+    "en": "For a positive relaxation rate and a trajectory starting away from equilibrium, the displacement from equilibrium drops by a factor of exp(-1) if and only if time t equals the relaxation time constant 1/rate.",
+    "zh": "在正弛豫速率且初始覆盖度偏离平衡的条件下，覆盖度偏离量衰减为初值的 exp(-1) 倍当且仅当时间 t 等于弛豫时间常数 1/rate。"
+  },
+  "ChemPaperLib.SurfaceAndCatalysis.AdsorptionRelaxation.relaxationTime_strictAntiOn_pressure": {
+    "en": "When both adsorption and desorption rate constants ka and kd are strictly positive, the relaxation time constant 1/(ka*p + kd) is strictly decreasing in nonnegative gas pressure p.",
+    "zh": "当吸附与脱附速率常数 ka、kd 均严格为正时，弛豫时间常数 1/(ka*p + kd) 在非负气体压力区间上随压力 p 严格递减。"
+  },
+  "ChemPaperLib.SurfaceAndCatalysis.AdsorptionVanHoff.fixedState_gibbs_difference": {
+    "en": "Subtracting the negated Legendre transforms of two fixed-entropy enthalpy states yields the standard adsorption free energy (Hb - Ha) - T*(Sb - Sa).",
+    "zh": "两个定熵焓态的负勒让德变换之差等于标准吸附自由能 (Hb - Ha) - T*(Sb - Sa)。"
+  },
+  "ChemPaperLib.SurfaceAndCatalysis.AdsorptionVanHoff.equilibriumConstant_of_freeEnergy_balance": {
+    "en": "For positive gas constant R, temperature T, and equilibrium constant K, the thermodynamic balance standardFreeEnergy(H, S, T) + R*T*log(K) = 0 uniquely fixes K to the van 't Hoff equilibrium constant.",
+    "zh": "在正气体常数 R、温度 T 与平衡常数 K 下，热力学平衡关系 standardFreeEnergy(H, S, T) + R*T*log(K) = 0 唯一决定 K 等于范特霍夫平衡常数。"
+  },
+  "ChemPaperLib.SurfaceAndCatalysis.AdsorptionVanHoff.equilibriumConstant_eq_exp": {
+    "en": "For positive R and T, the adsorption equilibrium constant equals exp(-H/(R*T) + S/R) in terms of standard adsorption enthalpy H and entropy S.",
+    "zh": "对正的 R 与 T，吸附平衡常数可用标准吸附焓 H 与标准吸附熵 S 表示为 exp(-H/(R*T) + S/R)。"
+  },
+  "ChemPaperLib.SurfaceAndCatalysis.AdsorptionVanHoff.logEquilibriumConstant_hasDerivAt": {
+    "en": "At positive R and T, the natural logarithm of the adsorption equilibrium constant has temperature derivative H/(R*T^2), expressing the differential van 't Hoff equation.",
+    "zh": "对正的 R 与 T，吸附平衡常数的自然对数关于温度的导数为 H/(R*T^2)，即微分形式的范特霍夫方程。"
+  },
+  "ChemPaperLib.SurfaceAndCatalysis.AdsorptionVanHoff.vanTHoff_intervalIntegral": {
+    "en": "For positive R and any two positive temperatures a and b, the oriented integral of H/(R*t^2) from a to b equals log(K(b)) - log(K(a)).",
+    "zh": "对正的 R 与任意两个正温度 a、b，函数 H/(R*t^2) 从 a 到 b 的定向积分等于 log(K(b)) - log(K(a))。"
+  },
+  "ChemPaperLib.SurfaceAndCatalysis.AdsorptionVanHoff.vanTHoff_log_ratio": {
+    "en": "For positive R and positive temperatures a and b, the logarithm of the adsorption equilibrium constant ratio K(b)/K(a) equals (H/R)*(1/a - 1/b).",
+    "zh": "对正的 R 与正温度 a、b，吸附平衡常数之比 K(b)/K(a) 的自然对数等于 (H/R)*(1/a - 1/b)。"
+  },
+  "ChemPaperLib.SurfaceAndCatalysis.AdsorptionVanHoff.equilibriumConstant_hasDerivAt": {
+    "en": "At positive R and T, the adsorption equilibrium constant itself has temperature derivative K(T)*H/(R*T^2).",
+    "zh": "在正的 R 与 T 下，吸附平衡常数本身关于温度的导数为 K(T)*H/(R*T^2)。"
+  },
+  "ChemPaperLib.SurfaceAndCatalysis.AdsorptionVanHoff.equilibriumConstant_strictAntiOn": {
+    "en": "For exothermic adsorption (H < 0) with positive R, the adsorption equilibrium constant is strictly decreasing in temperature on the positive half-line.",
+    "zh": "对放热吸附（H < 0）与正气体常数 R，吸附平衡常数在正温度区间上随温度严格递减。"
+  },
+  "ChemPaperLib.SurfaceAndCatalysis.AdsorptionVanHoff.isobarCoverage_hasDerivAt": {
+    "en": "At positive R, pressure p, and temperature T, the isobaric Langmuir coverage has temperature derivative p*K(T)*(H/(R*T^2))/(1 + K(T)*p)^2.",
+    "zh": "在正的 R、压力 p 与温度 T 下，等压朗缪尔覆盖度关于温度的导数为 p*K(T)*(H/(R*T^2))/(1 + K(T)*p)^2。"
+  },
+  "ChemPaperLib.SurfaceAndCatalysis.AdsorptionVanHoff.isobarCoverage_strictAntiOn": {
+    "en": "For exothermic adsorption (H < 0) at fixed positive pressure p and positive R, the isobaric Langmuir coverage is strictly decreasing in positive temperature.",
+    "zh": "对放热吸附（H < 0）及固定的正压力 p 与正气体常数 R，等压朗缪尔覆盖度在正温度上严格递减。"
+  },
+  "ChemPaperLib.SurfaceAndCatalysis.AdsorptionVanHoff.isosterePressure_pos": {
+    "en": "For any surface coverage theta strictly between 0 and 1, the isosteric equilibrium pressure required to maintain that coverage is strictly positive.",
+    "zh": "对任意严格介于 0 与 1 之间的表面覆盖度 theta，维持该覆盖度所需的等量吸附平衡压力严格为正。"
+  },
+  "ChemPaperLib.SurfaceAndCatalysis.AdsorptionVanHoff.coverage_eq_iff_pressure_eq_isostere": {
+    "en": "For positive pressure p and coverage theta strictly between 0 and 1, the isobaric coverage at pressure p equals theta if and only if p equals the isostere pressure for theta.",
+    "zh": "对正压力 p 与严格介于 0、1 之间的覆盖度 theta，压力 p 下的等压覆盖度等于 theta 当且仅当 p 等于对应 theta 的等量吸附压力。"
+  },
+  "ChemPaperLib.SurfaceAndCatalysis.AdsorptionVanHoff.logIsosterePressure_hasDerivAt": {
+    "en": "For positive R and T and coverage theta in (0, 1), the natural logarithm of the isostere pressure has temperature derivative -H/(R*T^2).",
+    "zh": "对正的 R、T 与区间 (0, 1) 内的覆盖度 theta，等量吸附压力的自然对数关于温度的导数为 -H/(R*T^2)。"
+  },
+  "ChemPaperLib.SurfaceAndCatalysis.AdsorptionVanHoff.isostericHeat_eq_neg_enthalpy": {
+    "en": "For positive R and T and any coverage theta strictly between 0 and 1, the Clausius-Clapeyron isosteric heat of adsorption equals the negative of the standard adsorption enthalpy H.",
+    "zh": "对正的 R、T 与任意严格介于 0、1 之间的覆盖度 theta，克劳修斯-克拉佩龙等量吸附热等于标准吸附焓 H 的相反数。"
+  },
+  "ChemPaperLib.SurfaceAndCatalysis.AdsorptionVanHoff.isostericHeat_independent_of_coverage": {
+    "en": "For positive R and T and any two coverages theta and phi in (0, 1), the isosteric heat of ideal Langmuir adsorption takes the same value at theta and at phi.",
+    "zh": "对正的 R、T 与区间 (0, 1) 内的任意两个覆盖度 theta 和 phi，理想朗缪尔吸附的等量吸附热在两处取值相同，与覆盖度无关。"
+  },
+  "ChemPaperLib.SurfaceAndCatalysis.CatalyticCycle.loading_conserved": {
+    "en": "Along a cyclic catalytic network, any vector of step reaction extents preserves the total catalyst site loading summed over all sites.",
+    "zh": "在循环催化网络中，任意一组基元步反应进度向量都保持全部催化位点的总负载量守恒。"
+  },
+  "ChemPaperLib.SurfaceAndCatalysis.CatalyticCycle.steady_flux_and_loading": {
+    "en": "If an initial inventory has total loading L and net accumulation vanishes at every site around the ring, then all edges share a single steady flux r and the total site loading remains L.",
+    "zh": "若初始位点分布的总负载量为 L 且环上每个位点的净累积率为零，则环上所有边共享同一稳态通量 r，且总位点负载量仍为 L。"
+  },
+  "ChemPaperLib.SurfaceAndCatalysis.CatalyticCycle.steady_coverages_iff": {
+    "en": "In a two-step reversible catalytic cycle with nonzero rate sum a + b + c + d, coverages x and y satisfy steady state with total loading L if and only if x = L*(b + c)/(a + b + c + d) and y = L*(a + d)/(a + b + c + d).",
+    "zh": "在速率和 a + b + c + d 非零的两步可逆催化循环中，覆盖度 x、y 满足总负载量为 L 的稳态条件当且仅当 x = L*(b + c)/(a + b + c + d) 且 y = L*(a + d)/(a + b + c + d)。"
+  },
+  "ChemPaperLib.SurfaceAndCatalysis.CatalyticCycle.steady_rate_formula": {
+    "en": "At steady state of a two-step catalytic cycle with nonzero rate sum, both step net fluxes a*x - b*y and c*y - d*x equal the site loading L times the turnover frequency.",
+    "zh": "在速率和非零的两步催化循环稳态下，两步的净通量 a*x - b*y 与 c*y - d*x 均等于位点负载量 L 乘以转换频率。"
+  },
+  "ChemPaperLib.SurfaceAndCatalysis.CatalyticCycle.existsUnique_steady_rate": {
+    "en": "Whenever the rate sum a + b + c + d is nonzero, a two-step catalytic cycle with total loading L has a unique steady-state net rate r.",
+    "zh": "只要速率和 a + b + c + d 非零，总负载量为 L 的两步催化循环就存在唯一的稳态净反应速率 r。"
+  },
+  "ChemPaperLib.SurfaceAndCatalysis.CatalyticCycle.turnover_direction": {
+    "en": "When the two-step rate sum is positive, the turnover frequency is positive iff a*c > b*d, negative iff a*c < b*d, and nonzero iff a*c != b*d.",
+    "zh": "当两步循环速率和为正时，转换频率为正当且仅当 a*c > b*d，为负当且仅当 a*c < b*d，非零当且仅当 a*c != b*d。"
+  },
+  "ChemPaperLib.SurfaceAndCatalysis.CatalyticCycle.zero_iff_detailed_balance": {
+    "en": "At steady state of a two-step catalytic cycle with nonzero rate sum and positive loading L, the turnover frequency vanishes iff a*c = b*d, which holds iff both elementary steps are individually in detailed balance.",
+    "zh": "在速率和非零且负载量 L 为正的两步催化循环稳态下，转换频率为零当且仅当 a*c = b*d，也当且仅当两个基元步各自满足细致平衡。"
+  },
+  "ChemPaperLib.SurfaceAndCatalysis.CatalyticCycle.equilibrium_constant_product": {
+    "en": "If each step's forward-to-reverse rate constant ratio kf(i)/kr(i) equals exp(-g(i)), then the ratio of the product of forward constants to the product of reverse constants equals the overall cycle equilibrium constant.",
+    "zh": "若每一步的正逆速率常数比 kf(i)/kr(i) 均等于 exp(-g(i))，则全部正向速率常数之积与全部逆向速率常数之积的比值等于循环总平衡常数。"
+  },
+  "ChemPaperLib.SurfaceAndCatalysis.CatalyticCycle.operating_product_ratio": {
+    "en": "Weighting thermodynamically consistent forward and reverse rate constants by reactant and product activities yields an operating rate-product ratio equal to the cycle equilibrium constant divided by the reaction quotient.",
+    "zh": "将满足热力学一致性的正逆速率常数分别乘以反应物和产物活度后，所得运行速率乘积比等于循环总平衡常数除以反应商。"
+  },
+  "ChemPaperLib.SurfaceAndCatalysis.CatalyticCycle.cycle_flux_direction": {
+    "en": "For positive forward rates, reverse rates, and site coverages sharing a common steady edge flux r around the ring, the sign of r (positive, zero, or negative) matches whether the forward-to-reverse rate-product ratio exceeds, equals, or is below 1.",
+    "zh": "对环上具有正的正逆速率常数、正位点覆盖度及共同稳态边通量 r 的催化循环，r 为正、为零或为负分别等价于正逆速率乘积比大于 1、等于 1 或小于 1。"
+  },
+  "ChemPaperLib.SurfaceAndCatalysis.CatalyticCycle.campbell_sum_of_homogeneous": {
+    "en": "Any rate response F that is differentiable and nonzero at unit step multipliers and positively homogeneous of degree one under uniform scaling has Campbell degrees of rate control summing to 1.",
+    "zh": "若速率响应函数 F 在单位步长倍率处可微且非零，并在一致正缩放下呈一次正齐次，则其各步坎贝尔速率控制度之和等于 1。"
+  },
+  "ChemPaperLib.SurfaceAndCatalysis.CatalyticCycle.steady_rate_unique": {
+    "en": "For positive forward rates, reverse rates, and step multipliers, at most one steady-state turnover frequency can be realized by a positive unit-loading site coverage distribution around the cycle.",
+    "zh": "对正的正逆速率常数与正步长倍率，循环上由正的单位负载覆盖度分布所能实现的稳态转换频率至多只有一个。"
+  },
+  "ChemPaperLib.SurfaceAndCatalysis.CatalyticCycle.cycle_campbell_sum": {
+    "en": "For a differentiable, nonzero steady-state turnover frequency response F realized on a positive-rate catalytic cycle for all positive step multipliers, the Campbell degrees of rate control sum to 1.",
+    "zh": "若在正速率催化循环上对所有正步长倍率均可实现的稳态转换频率响应 F 在单位倍率处可微且非零，则其各步坎贝尔速率控制度之和等于 1。"
+  },
+  "ChemPaperLib.SurfaceAndCatalysis.CatalyticCycle.twoStep_scaling": {
+    "en": "Scaling both steps of the two-step catalytic cycle response by the same factor t multiplies the steady-state turnover frequency by t.",
+    "zh": "将两步催化循环响应中的两步同时按同一因子 t 缩放，会使稳态转换频率变为原来的 t 倍。"
+  },
+  "ChemPaperLib.SurfaceAndCatalysis.CatalyticCycle.twoStep_campbell_sum": {
+    "en": "For a two-step catalytic cycle with nonzero rate sum and nonzero thermodynamic driving force (a*c != b*d), the two Campbell degrees of rate control sum to 1.",
+    "zh": "对速率和非零且热力学驱动力非零（a*c != b*d）的两步催化循环，两个基元步的坎贝尔速率控制度之和等于 1。"
+  },
+  "ChemPaperLib.SurfaceAndCatalysis.Deactivation.firstOrder_exp_solution": {
+    "en": "The exponential decay function exp(-k*t) satisfies the first-order catalyst deactivation assumptions of unit initial activity and derivative -k*a(t) for all nonnegative times.",
+    "zh": "指数衰减函数 exp(-k*t) 满足一阶催化剂失活模型假设，即初始活性为 1 且在所有非负时刻满足导数等于 -k*a(t)。"
+  },
+  "ChemPaperLib.SurfaceAndCatalysis.Deactivation.firstOrder_unique": {
+    "en": "Every activity trajectory satisfying the first-order deactivation model assumptions equals exp(-k*t) at all nonnegative times t.",
+    "zh": "任何满足一阶失活模型假设的催化剂活性轨迹在所有非负时刻 t 都唯一等于 exp(-k*t)。"
+  },
+  "ChemPaperLib.SurfaceAndCatalysis.Deactivation.firstOrder_forwardSolution": {
+    "en": "Any first-order catalyst deactivation trajectory embeds as a single-coordinate global forward solution to the linear decay flow.",
+    "zh": "任何一阶催化剂失活轨迹都可以作为单坐标全局前向解嵌入线性衰减流方程中。"
+  },
+  "ChemPaperLib.SurfaceAndCatalysis.Deactivation.firstOrder_strictAnti": {
+    "en": "When the first-order deactivation constant k is strictly positive, the catalyst activity is strictly decreasing on the nonnegative time half-line.",
+    "zh": "当一阶失活速率常数 k 严格为正时，催化剂活性在非负在线时间半轴上严格递减。"
+  },
+  "ChemPaperLib.SurfaceAndCatalysis.Deactivation.firstOrder_halfLife_iff": {
+    "en": "Under first-order deactivation with positive constant k, the catalyst activity at nonnegative time t equals 1/2 if and only if t equals the half-life log(2)/k.",
+    "zh": "在正失活常数 k 的一阶失活条件下，非负时刻 t 处的催化剂活性等于 1/2 当且仅当 t 等于半衰期 log(2)/k。"
+  },
+  "ChemPaperLib.SurfaceAndCatalysis.Deactivation.secondOrder_solution": {
+    "en": "For a nonnegative second-order deactivation constant k, the reciprocal activity trajectory (1 + k*t)^(-1) has unit initial activity and derivative -k*a(t)^2 for all t >= 0.",
+    "zh": "对非负的二阶失活常数 k，倒数型活性轨迹 (1 + k*t)^(-1) 在初时刻取值为 1，且在所有 t >= 0 上满足导数为 -k*a(t)^2。"
+  },
+  "ChemPaperLib.SurfaceAndCatalysis.Deactivation.secondOrder_unique": {
+    "en": "For a nonnegative second-order deactivation constant k, any activity trajectory with a(0) = 1 and derivative -k*a(s)^2 for all s >= 0 equals (1 + k*t)^(-1) at every nonnegative time t.",
+    "zh": "对非负的二阶失活常数 k，任何满足 a(0) = 1 且在所有 s >= 0 上导数为 -k*a(s)^2 的活性轨迹在每个非负时刻 t 都唯一等于 (1 + k*t)^(-1)。"
+  },
+  "ChemPaperLib.SurfaceAndCatalysis.Deactivation.conversion_of_balance": {
+    "en": "For nonnegative fresh Damkohler number d and catalyst activity u, the normalized well-mixed reactor balance X = d*u*(1 - X) solves explicitly to X = d*u/(1 + d*u).",
+    "zh": "对非负的新鲜丹姆科勒数 d 与催化剂活性 u，归一化全混釜物料衡算 X = d*u*(1 - X) 可显式解得转化率 X = d*u/(1 + d*u)。"
+  },
+  "ChemPaperLib.SurfaceAndCatalysis.Deactivation.exitConversion_strictAnti": {
+    "en": "In a quasi-steady well-mixed reactor with positive Damkohler number d and first-order catalyst deactivation of positive constant k, the exit conversion X(t) is strictly decreasing on nonnegative time on stream.",
+    "zh": "在具有正丹姆科勒数 d 与正失活常数 k 的一阶失活准稳态全混釜中，出口转化率 X(t) 随非负在线时间严格递减。"
+  },
+  "ChemPaperLib.SurfaceAndCatalysis.Deactivation.cumulativeYield_eq": {
+    "en": "Under first-order deactivation with nonzero constant k, the cumulative yield up to nonnegative time t at fresh production rate r equals (r/k)*(1 - exp(-k*t)).",
+    "zh": "在失活常数 k 非零的一阶失活条件下，以新鲜产率 r 运行至非负时刻 t 的累积收率等于 (r/k)*(1 - exp(-k*t))。"
+  },
+  "ChemPaperLib.SurfaceAndCatalysis.Deactivation.cumulativeYield_strictAnti": {
+    "en": "At fixed positive fresh production rate r and positive operating time t, a catalyst with a larger first-order deactivation constant k2 > k1 achieves a strictly smaller cumulative yield than one with k1.",
+    "zh": "在固定的正新鲜产率 r 与正运行时间 t 下，一阶失活常数更大的催化剂（k2 > k1）所得累积收率严格小于失活常数 k1 对应的累积收率。"
+  },
+  "ChemPaperLib.SurfaceAndCatalysis.Deactivation.cumulativeYield_tendsto": {
+    "en": "Under first-order deactivation with positive constant k, the cumulative yield approaches the finite lifetime limit r/k as time on stream tends to infinity.",
+    "zh": "在正失活常数 k 的一阶失活下，随着在线时间趋于无穷，累积收率收敛至有限的全寿命极限值 r/k。"
+  },
+  "ChemPaperLib.SurfaceAndCatalysis.Deactivation.constantRate_iff_reciprocalTemperature": {
+    "en": "Under first-order deactivation at nonnegative time t with positive A, E, R, T0, and T, maintaining constant effective rate a(t)*arrhenius(A, E, R, T) = arrhenius(A, E, R, T0) holds iff 1/T = 1/T0 - k*t/(E/R).",
+    "zh": "在一阶失活及非负时刻 t 与正参数 A、E、R、T0、T 下，为保持有效速率恒定 a(t)*arrhenius(A, E, R, T) = arrhenius(A, E, R, T0) 当且仅当 1/T = 1/T0 - k*t/(E/R)。"
+  },
+  "ChemPaperLib.SurfaceAndCatalysis.Deactivation.constantRate_feasible_iff": {
+    "en": "Under first-order deactivation at nonnegative time t with positive A, E, R, and T0, a finite positive compensating temperature T maintaining the initial reaction rate exists iff 1/T0 - k*t/(E/R) > 0.",
+    "zh": "在一阶失活及非负时刻 t 与正参数 A、E、R、T0 下，存在有限正补偿温度 T 以维持初始反应速率当且仅当 1/T0 - k*t/(E/R) > 0。"
+  },
+  "ChemPaperLib.SurfaceAndCatalysis.Deactivation.constantRate_temperature_strictMono": {
+    "en": "Under first-order deactivation with positive k, A, E, R, and T0, any positive temperature schedule T(t) maintaining constant effective reaction rate on a set of nonnegative times is strictly increasing in time.",
+    "zh": "在正参数 k、A、E、R、T0 的一阶失活下，任何在非负时间集合上保持有效反应速率恒定的正温度调控曲线 T(t) 都随时间严格递增。"
+  },
+  "ChemPaperLib.SurfaceAndCatalysis.EleyRideal.rate_eq": {
+    "en": "The Eley-Rideal reaction rate between adsorbed A and gas-phase B equals k*KA*pA*pB/(1 + KA*pA).",
+    "zh": "吸附态物种 A 与气相物种 B 之间的伊来-里迪尔反应速率等于 k*KA*pA*pB/(1 + KA*pA)。"
+  },
+  "ChemPaperLib.SurfaceAndCatalysis.EleyRideal.impact_rate_of_site_balance": {
+    "en": "When desorption constant kd is nonzero, combining site conservation theta + vacant = 1 with adsorption-desorption balance ka*pA*vacant = kd*theta reduces the collision rate k*theta*pB to the Eley-Rideal rate law.",
+    "zh": "当脱附常数 kd 非零时，联立位点守恒 theta + vacant = 1 与吸附-脱附平衡 ka*pA*vacant = kd*theta，即可将碰撞速率 k*theta*pB 化为伊来-里迪尔速率方程。"
+  },
+  "ChemPaperLib.SurfaceAndCatalysis.EleyRideal.rate_linear_pB": {
+    "en": "At fixed k, KA, and pA, the Eley-Rideal rate is strictly linear in the gas-phase pressure pB with slope k*KA*pA/(1 + KA*pA).",
+    "zh": "在固定的 k、KA 与 pA 下，伊来-里迪尔反应速率关于气相压力 pB 呈严格线性关系，斜率为 k*KA*pA/(1 + KA*pA)。"
+  },
+  "ChemPaperLib.SurfaceAndCatalysis.EleyRideal.rate_strictMono_pB": {
+    "en": "For positive rate constant k, adsorption constant KA, and pressure pA, the Eley-Rideal rate is strictly increasing in the gas-phase pressure pB.",
+    "zh": "当速率常数 k、吸附常数 KA 与压力 pA 均为正时，伊来-里迪尔反应速率随气相压力 pB 严格递增。"
+  },
+  "ChemPaperLib.SurfaceAndCatalysis.EleyRideal.rate_tendsto_atTop_pB": {
+    "en": "For positive k, KA, and pA, the Eley-Rideal reaction rate grows without bound as the gas-phase pressure pB tends to infinity.",
+    "zh": "当 k、KA 与 pA 均为正时，随着气相压力 pB 趋于无穷，伊来-里迪尔反应速率无界趋于无穷。"
+  },
+  "ChemPaperLib.SurfaceAndCatalysis.EleyRideal.apparentOrder_pB_eq_one": {
+    "en": "For positive k, KA, pA, and pB, the apparent reaction order of the Eley-Rideal rate with respect to gas-phase reactant B is identically 1.",
+    "zh": "对正的 k、KA、pA 与 pB，伊来-里迪尔反应速率关于气相反应物 B 的表观反应级数恒等于 1。"
+  },
+  "ChemPaperLib.SurfaceAndCatalysis.EleyRideal.rate_strictMonoOn_pA": {
+    "en": "For positive k, KA, and pB, the Eley-Rideal reaction rate is strictly increasing in the pressure pA of the adsorbing species on the nonnegative half-line.",
+    "zh": "当 k、KA 与 pB 均为正时，伊来-里迪尔反应速率在非负压力区间上随吸附物种压力 pA 严格递增。"
+  },
+  "ChemPaperLib.SurfaceAndCatalysis.EleyRideal.rate_lt_saturation": {
+    "en": "For positive k, KA, and pB and nonnegative pA, the Eley-Rideal rate stays strictly below its full-coverage saturation ceiling k*pB.",
+    "zh": "对正的 k、KA、pB 与非负的 pA，伊来-里迪尔反应速率严格低于满覆盖饱和上限 k*pB。"
+  },
+  "ChemPaperLib.SurfaceAndCatalysis.EleyRideal.rate_tendsto_saturation": {
+    "en": "For positive adsorption constant KA, the Eley-Rideal reaction rate converges to the saturation limit k*pB as the adsorbate pressure pA tends to infinity.",
+    "zh": "对正吸附常数 KA，当吸附物种压力 pA 趋于无穷时，伊来-里迪尔反应速率收敛到饱和极限 k*pB。"
+  },
+  "ChemPaperLib.SurfaceAndCatalysis.EleyRideal.rate_hasDerivAt_pA": {
+    "en": "Whenever 1 + KA*pA is nonzero, the derivative of the Eley-Rideal rate with respect to pA equals k*KA*pB/(1 + KA*pA)^2.",
+    "zh": "只要 1 + KA*pA 非零，伊来-里迪尔反应速率关于压力 pA 的导数为 k*KA*pB/(1 + KA*pA)^2。"
+  },
+  "ChemPaperLib.SurfaceAndCatalysis.EleyRideal.apparentOrder_pA_eq": {
+    "en": "For positive k, KA, pA, and pB, the apparent reaction order of the Eley-Rideal rate with respect to pA equals the vacant site fraction 1/(1 + KA*pA).",
+    "zh": "对正的 k、KA、pA 与 pB，伊来-里迪尔反应速率关于压力 pA 的表观反应级数等于空位分数 1/(1 + KA*pA)。"
+  },
+  "ChemPaperLib.SurfaceAndCatalysis.EleyRideal.apparentOrder_pA_tendsto_one": {
+    "en": "For positive k, KA, and pB, the apparent reaction order with respect to pA converges to 1 as pA approaches zero from above.",
+    "zh": "对正的 k、KA 与 pB，当 pA 从正方向趋于 0 时，伊来-里迪尔速率关于 pA 的表观反应级数收敛到 1。"
+  },
+  "ChemPaperLib.SurfaceAndCatalysis.EleyRideal.apparentOrder_pA_tendsto_zero": {
+    "en": "For positive k, KA, and pB, the apparent reaction order with respect to pA converges to 0 as pA tends to infinity.",
+    "zh": "对正的 k、KA 与 pB，当 pA 趋于无穷时，伊来-里迪尔速率关于 pA 的表观反应级数收敛到 0。"
+  },
+  "ChemPaperLib.SurfaceAndCatalysis.EleyRideal.langmuirHinshelwoodRate_tendsto_zero": {
+    "en": "For positive k, KA, KB, and pB, competitive displacement drives the binary Langmuir-Hinshelwood rate to 0 as pA tends to infinity.",
+    "zh": "对正的 k、KA、KB 与 pB，随着 pA 趋于无穷，竞争吸附排挤使双分子朗缪尔-欣谢尔伍德反应速率收敛到 0。"
+  },
+  "ChemPaperLib.SurfaceAndCatalysis.EleyRideal.eventually_langmuirHinshelwoodRate_lt_rate": {
+    "en": "For any positive kinetic and adsorption parameters and positive pB, the Eley-Rideal rate eventually exceeds the competitive Langmuir-Hinshelwood rate at sufficiently large pressure pA.",
+    "zh": "对任意正的动力学与吸附参数及正压力 pB，当压力 pA 足够大时，伊来-里迪尔速率终将严格大于竞争性朗缪尔-欣谢尔伍德速率。"
+  },
+  "ChemPaperLib.SurfaceAndCatalysis.LangmuirHinshelwood.rate_eq": {
+    "en": "The competitive Langmuir-Hinshelwood bimolecular surface rate equals k*KA*KB*pA*pB/(1 + KA*pA + KB*pB)^2.",
+    "zh": "竞争性朗缪尔-欣谢尔伍德双分子表面反应速率等于 k*KA*KB*pA*pB/(1 + KA*pA + KB*pB)^2。"
+  },
+  "ChemPaperLib.SurfaceAndCatalysis.LangmuirHinshelwood.rate_eq_of_siteBalance": {
+    "en": "For two competing adsorbates with nonzero desorption constants, site conservation and both adsorption-desorption balances eliminate the coverages to yield the Langmuir-Hinshelwood rate law.",
+    "zh": "对两个脱附常数非零的竞争吸附物种，联立位点守恒与两项吸附-脱附平衡可消去覆盖度，直接推出朗缪尔-欣谢尔伍德速率公式。"
+  },
+  "ChemPaperLib.SurfaceAndCatalysis.LangmuirHinshelwood.rate_pos": {
+    "en": "When the surface rate constant k, adsorption constants KA and KB, and partial pressures pA and pB are all strictly positive, the Langmuir-Hinshelwood rate is strictly positive.",
+    "zh": "当表面速率常数 k、吸附常数 KA 与 KB 及分压 pA、pB 均严格为正时，朗缪尔-欣谢尔伍德反应速率严格为正。"
+  },
+  "ChemPaperLib.SurfaceAndCatalysis.LangmuirHinshelwood.rate_hasDerivAt": {
+    "en": "For positive KA, KB, and pB and nonnegative pA, the partial derivative of the Langmuir-Hinshelwood rate with respect to pA equals k*KA*KB*pB*(1 + KB*pB - KA*pA)/(1 + KA*pA + KB*pB)^3.",
+    "zh": "对正的 KA、KB、pB 与非负的 pA，朗缪尔-欣谢尔伍德速率关于压力 pA 的偏导数为 k*KA*KB*pB*(1 + KB*pB - KA*pA)/(1 + KA*pA + KB*pB)^3。"
+  },
+  "ChemPaperLib.SurfaceAndCatalysis.LangmuirHinshelwood.rate_strictMonoOn": {
+    "en": "For positive k, KA, KB, and pB, the Langmuir-Hinshelwood rate is strictly increasing in pA from 0 up to the optimal pressure (1 + KB*pB)/KA.",
+    "zh": "对正的 k、KA、KB 与 pB，朗缪尔-欣谢尔伍德反应速率在 pA 从 0 到最优压力 (1 + KB*pB)/KA 的闭区间上严格递增。"
+  },
+  "ChemPaperLib.SurfaceAndCatalysis.LangmuirHinshelwood.rate_strictAntiOn": {
+    "en": "For positive k, KA, KB, and pB, the Langmuir-Hinshelwood rate is strictly decreasing in pA for all pressures at or above the optimal pressure (1 + KB*pB)/KA.",
+    "zh": "对正的 k、KA、KB 与 pB，朗缪尔-欣谢尔伍德反应速率在 pA 不小于最优压力 (1 + KB*pB)/KA 的区间上严格递减。"
+  },
+  "ChemPaperLib.SurfaceAndCatalysis.LangmuirHinshelwood.rate_lt_at_optimalPressure": {
+    "en": "For positive k, KA, KB, and pB, every nonnegative pressure pA distinct from the optimal pressure (1 + KB*pB)/KA gives a strictly lower Langmuir-Hinshelwood rate than the peak.",
+    "zh": "对正的 k、KA、KB 与 pB，任何不等于最优压力 (1 + KB*pB)/KA 的非负压力 pA 所对应的朗缪尔-欣谢尔伍德速率都严格低于峰值速率。"
+  },
+  "ChemPaperLib.SurfaceAndCatalysis.LangmuirHinshelwood.rate_maximal_iff": {
+    "en": "For positive k, KA, KB, and pB and nonnegative pA, the Langmuir-Hinshelwood rate attains its global maximum over nonnegative A pressures at pA if and only if KA*pA = 1 + KB*pB.",
+    "zh": "对正的 k、KA、KB、pB 与非负的 pA，朗缪尔-欣谢尔伍德速率在 pA 处取得非负压力下的全局最大值当且仅当 KA*pA = 1 + KB*pB。"
+  },
+  "ChemPaperLib.SurfaceAndCatalysis.LangmuirHinshelwood.coverage1_at_optimalPressure": {
+    "en": "For positive KA, KB, and pB, the surface coverage of species A at the optimal pressure (1 + KB*pB)/KA equals exactly 1/2.",
+    "zh": "对正的 KA、KB 与 pB，在最优压力 (1 + KB*pB)/KA 处物种 A 的表面覆盖度恰好等于 1/2。"
+  },
+  "ChemPaperLib.SurfaceAndCatalysis.LangmuirHinshelwood.rate_at_optimalPressure": {
+    "en": "For positive KA, KB, and pB, the peak Langmuir-Hinshelwood rate attained at the optimal A pressure equals k*KB*pB/(4*(1 + KB*pB)).",
+    "zh": "对正的 KA、KB 与 pB，在最优压力处取得的朗缪尔-欣谢尔伍德峰值速率等于 k*KB*pB/(4*(1 + KB*pB))。"
+  },
+  "ChemPaperLib.SurfaceAndCatalysis.LangmuirHinshelwood.rate_lt_quarter": {
+    "en": "For positive k, KA, KB, and pB and any nonnegative pA, the Langmuir-Hinshelwood bimolecular rate is strictly bounded above by k/4.",
+    "zh": "对正的 k、KA、KB、pB 与任意非负压力 pA，朗缪尔-欣谢尔伍德双分子反应速率严格小于上界 k/4。"
+  },
+  "ChemPaperLib.SurfaceAndCatalysis.LangmuirHinshelwood.apparentOrder_eq": {
+    "en": "For positive k, KA, KB, pA, and pB, the apparent reaction order of the Langmuir-Hinshelwood rate with respect to pA equals (1 + KB*pB - KA*pA)/(1 + KA*pA + KB*pB).",
+    "zh": "对正的 k、KA、KB、pA 与 pB，朗缪尔-欣谢尔伍德反应速率关于压力 pA 的表观反应级数等于 (1 + KB*pB - KA*pA)/(1 + KA*pA + KB*pB)。"
+  },
+  "ChemPaperLib.SurfaceAndCatalysis.LangmuirHinshelwood.apparentOrder_tendsto_low": {
+    "en": "For positive k, KA, KB, and pB, the apparent reaction order with respect to pA in Langmuir-Hinshelwood kinetics converges to 1 as pA approaches zero from above.",
+    "zh": "对正的 k、KA、KB 与 pB，当压力 pA 从正方向趋于 0 时，朗缪尔-欣谢尔伍德速率关于 pA 的表观反应级数收敛到 1。"
+  },
+  "ChemPaperLib.SurfaceAndCatalysis.LangmuirHinshelwood.apparentOrder_at_optimalPressure": {
+    "en": "For positive k, KA, KB, and pB, the apparent reaction order with respect to pA vanishes at the optimal pressure (1 + KB*pB)/KA.",
+    "zh": "对正的 k、KA、KB 与 pB，朗缪尔-欣谢尔伍德速率关于 pA 的表观反应级数在最优压力 (1 + KB*pB)/KA 处等于 0。"
+  },
+  "ChemPaperLib.SurfaceAndCatalysis.LangmuirHinshelwood.apparentOrder_tendsto_high": {
+    "en": "For positive k, KA, KB, and pB, self-inhibition drives the apparent reaction order with respect to pA in Langmuir-Hinshelwood kinetics to -1 as pA tends to infinity.",
+    "zh": "对正的 k、KA、KB 与 pB，当压力 pA 趋于无穷时，自抑制效应使朗缪尔-欣谢尔伍德速率关于 pA 的表观反应级数收敛到 -1。"
+  },
+  "ChemPaperLib.SurfaceAndCatalysis.SiteBlocking.accessibleSites_of_conservation": {
+    "en": "If total surface sites partition into accessible sites plus blocked sites and a fraction theta of all sites are blocked, then the accessible site count equals (1 - theta) times the total.",
+    "zh": "若总表面位点划分为可及位点与被封堵位点，且被封堵位点占比为 theta，则可及位点数等于 (1 - theta) 乘以总位点数。"
+  },
+  "ChemPaperLib.SurfaceAndCatalysis.SiteBlocking.ensembleRate_eq": {
+    "en": "For an m-site ensemble reaction with clean rate clean and poison coverage theta, the poisoned ensemble rate equals clean*(1 - theta)^m.",
+    "zh": "对需要 m 个位点的集合反应，在洁净表面速率为 clean 且毒物覆盖度为 theta 时，中毒后的集合反应速率等于 clean*(1 - theta)^m。"
+  },
+  "ChemPaperLib.SurfaceAndCatalysis.SiteBlocking.poisoningFactor_eq": {
+    "en": "For a positive clean rate clean, the residual activity ratio of an m-site ensemble reaction at poison coverage theta equals (1 - theta)^m.",
+    "zh": "对正的洁净速率 clean，毒物覆盖度为 theta 时 m 位点集合反应的残留活性比值等于 (1 - theta)^m。"
+  },
+  "ChemPaperLib.SurfaceAndCatalysis.SiteBlocking.ensembleRate_strictAnti_coverage": {
+    "en": "For a positive clean rate and positive ensemble size m, the ensemble reaction rate is strictly decreasing in poison coverage theta over the closed unit interval [0, 1].",
+    "zh": "当洁净速率与集合位点数 m 均为正时，集合反应速率在毒物覆盖度闭区间 [0, 1] 上随 theta 严格递减。"
+  },
+  "ChemPaperLib.SurfaceAndCatalysis.SiteBlocking.ensembleRate_endpoints": {
+    "en": "For a positive ensemble size m, the ensemble rate equals the clean rate at zero poison coverage and vanishes completely at full poison coverage theta = 1.",
+    "zh": "对正的集合位点数 m，集合反应速率在零毒物覆盖度时等于洁净速率，在满毒物覆盖度 theta = 1 时完全降为零。"
+  },
+  "ChemPaperLib.SurfaceAndCatalysis.SiteBlocking.ensembleRate_pos_iff": {
+    "en": "For a positive clean rate, positive ensemble size m, and poison coverage theta <= 1, the ensemble reaction rate is strictly positive if and only if theta < 1.",
+    "zh": "在正洁净速率、正集合位点数 m 与毒物覆盖度 theta <= 1 的条件下，集合反应速率严格为正当且仅当 theta < 1。"
+  },
+  "ChemPaperLib.SurfaceAndCatalysis.SiteBlocking.ensembleRate_strictAnti_size": {
+    "en": "For a positive clean rate and partial poison coverage theta strictly between 0 and 1, the poisoned ensemble rate is strictly decreasing as the required ensemble size m increases.",
+    "zh": "在正洁净速率与严格介于 0、1 之间的部分毒物覆盖度下，中毒后的集合反应速率随所需集合位点数 m 增大而严格递减。"
+  },
+  "ChemPaperLib.SurfaceAndCatalysis.SiteBlocking.poisonCoverage_of_balance": {
+    "en": "For two competing species with nonzero desorption constants, site conservation and adsorption-desorption balance determine the poison coverage as (ka0/kd0*p0)/(1 + ka0/kd0*p0 + ka1/kd1*p1).",
+    "zh": "对两个脱附常数非零的竞争物种，联立位点守恒与吸附-脱附平衡可得毒物覆盖度为 (ka0/kd0*p0)/(1 + ka0/kd0*p0 + ka1/kd1*p1)。"
+  },
+  "ChemPaperLib.SurfaceAndCatalysis.SiteBlocking.poisonCoverage_strictMono_poisonPressure": {
+    "en": "For positive poison and reactant adsorption constants kp and ka and nonnegative reactant pressure a, the competitive equilibrium poison coverage is strictly increasing in nonnegative poison pressure p.",
+    "zh": "对正的毒物与反应物吸附常数 kp、ka 及非负反应物压力 a，竞争平衡下的毒物覆盖度在非负毒物压力区间上随 p 严格递增。"
+  },
+  "ChemPaperLib.SurfaceAndCatalysis.SiteBlocking.poisonCoverage_strictAnti_reactantPressure": {
+    "en": "For positive adsorption constants kp and ka and positive poison pressure p, the competitive equilibrium poison coverage is strictly decreasing in nonnegative reactant pressure a.",
+    "zh": "对正的吸附常数 kp、ka 与正毒物压力 p，竞争平衡下的毒物覆盖度在非负反应物压力区间上随 a 严格递减。"
+  },
+  "ChemPaperLib.SurfaceAndCatalysis.SiteBlocking.equilibriumRate_strictAnti_poisonPressure": {
+    "en": "For positive clean rate, ensemble size m, adsorption constants kp and ka, and nonnegative reactant pressure a, the equilibrium poisoned ensemble rate is strictly decreasing in nonnegative poison pressure p.",
+    "zh": "对正洁净速率、正集合位点数 m、正吸附常数 kp 与 ka 及非负反应物压力 a，平衡中毒集合反应速率在非负毒物压力上随 p 严格递减。"
+  },
+  "ChemPaperLib.SurfaceAndCatalysis.SiteBlocking.equilibriumRate_strictMono_reactantPressure": {
+    "en": "For positive clean rate, ensemble size m, adsorption constants kp and ka, and positive poison pressure p, the equilibrium poisoned ensemble rate is strictly increasing in nonnegative reactant pressure a.",
+    "zh": "对正洁净速率、正集合位点数 m、正吸附常数 kp 与 ka 及正毒物压力 p，平衡中毒集合反应速率在非负反应物压力上随 a 严格递增。"
+  },
+  "ChemPaperLib.SurfaceAndCatalysis.SiteBlocking.equilibriumPoisoningFactor_eq": {
+    "en": "For a positive clean rate and positive denominator 1 + kp*p + ka*a, the competitive-adsorption residual activity factor of an m-site ensemble equals ((1 + ka*a)/(1 + kp*p + ka*a))^m.",
+    "zh": "在正洁净速率与正分母 1 + kp*p + ka*a 条件下，竞争吸附下 m 位点集合反应的残留活性因子等于 ((1 + ka*a)/(1 + kp*p + ka*a))^m。"
+  },
+  "ChemPaperLib.SurfaceAndCatalysis.SiteBlocking.promotedRate_eq": {
+    "en": "At fixed poison coverage theta and ensemble size m, an electronic promoter that lowers the activation barrier by drop multiplies the Arrhenius ensemble rate by the Boltzmann factor exp(drop/(R*T)).",
+    "zh": "在固定毒物覆盖度 theta 与集合位点数 m 下，电子助剂使活化能垒降低 drop 后，阿伦尼乌斯集合反应速率变为原来的玻尔兹曼因子 exp(drop/(R*T)) 倍。"
+  },
+  "ChemPaperLib.SurfaceAndCatalysis.SiteBlocking.promotedRate_gt": {
+    "en": "For positive prefactor, barrier reduction drop, gas constant R, and temperature T on a surface that is not fully poisoned (theta < 1), electronic promotion strictly increases the m-site ensemble rate.",
+    "zh": "在正指前因子、正能垒降幅 drop、正气体常数 R、正温度 T 且表面未完全中毒（theta < 1）时，电子助剂作用严格提高 m 位点集合反应速率。"
+  }
+}

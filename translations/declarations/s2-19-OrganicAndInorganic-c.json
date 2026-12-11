@@ -1,0 +1,422 @@
+{
+  "ChemPaperLib.OrganicAndInorganic.HSABHardness.energy_derivatives": {
+    "en": "For any species in the Parr-Pearson quadratic energy model, the first derivative of energy with respect to electron-number increment n equals minus the electronegativity plus twice the hardness times n, and the second derivative is constantly twice the hardness.",
+    "zh": "在 Parr-Pearson 二次能量模型中，任一物种的能量对电子数增量 n 的一阶导数等于负电负性加上两倍硬度乘以 n，二阶导数恒为两倍硬度。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.HSABHardness.mulliken_electronegativity": {
+    "en": "In the Parr-Pearson quadratic model, a species's electronegativity equals the arithmetic mean of its ionization energy and electron affinity.",
+    "zh": "在 Parr-Pearson 二次模型中，物种的电负性等于其电离能与电子亲和能的算术平均。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.HSABHardness.pearson_hardness": {
+    "en": "In the Parr-Pearson quadratic model, a species's absolute hardness equals half the difference between its ionization energy and its electron affinity.",
+    "zh": "在 Parr-Pearson 二次模型中，物种的绝对硬度等于其电离能与电子亲和能之差的一半。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.HSABHardness.transfer_energy_expansion": {
+    "en": "The charge-transfer energy for moving q electrons from partner b to partner a expands as the sum of their hardnesses times q squared minus their electronegativity difference times q.",
+    "zh": "将 q 个电子从配体 b 转移到物种 a 时的电荷转移能量，可展开为两者硬度之和乘以 q 的平方再减去两者电负性之差乘以 q。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.HSABHardness.transfer_complete_square": {
+    "en": "When two species have positive combined hardness, their charge-transfer energy completes the square around the optimal charge transfer with minimum value minus the squared electronegativity gap divided by four times the combined hardness.",
+    "zh": "当两个物种的硬度之和为正时，其电荷转移能量可围绕最优转移量配方，极小值为负的电负性差平方除以四倍总硬度。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.HSABHardness.unique_optimal_transfer": {
+    "en": "When two species have positive combined hardness, a charge transfer q minimizes the transfer energy across all real values if and only if q equals the Parr-Pearson optimal transfer.",
+    "zh": "当两个物种的硬度之和为正时，转移量 q 在所有实数中使电荷转移能量取极小值，当且仅当 q 等于 Parr-Pearson 最优转移量。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.HSABHardness.sanderson_equalization": {
+    "en": "When two species have positive combined hardness, their post-transfer chemical potentials (energy derivatives at q and -q) become equal if and only if q equals the optimal charge transfer.",
+    "zh": "当两个物种的硬度之和为正时，转移后两者的化学势（分别在 q 与 -q 处的能量导数）相等，当且仅当 q 等于最优电荷转移量。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.HSABHardness.stabilization_energy": {
+    "en": "When two species have positive combined hardness, their optimal charge-transfer stabilization equals minus the squared electronegativity difference divided by four times the combined hardness, is always nonpositive, and vanishes if and only if their electronegativities are equal.",
+    "zh": "当两个物种的硬度之和为正时，最优电荷转移稳定化能等于负的电负性差平方除以四倍总硬度，恒非正，且为零当且仅当两者电负性相等。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.HSABHardness.electrophilicity": {
+    "en": "For a species with positive hardness coupled to a zero-chemical-potential electron reservoir, the optimal electron uptake chi / (2 * eta) globally minimizes the species's energy and yields an energy lowering equal to the Parr electrophilicity index chi^2 / (4 * eta).",
+    "zh": "对硬度为正的物种，在与零化学势电子库耦合时，最优电子摄取量 chi / (2 * eta) 使物种能量达到全局极小，并给出等于 Parr 亲电指数 chi^2 / (4 * eta) 的能量降低。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.HSABHardness.maximum_hardness": {
+    "en": "Between two species with the same sum of +1 and -1 charged-state energies, one has greater or equal hardness if and only if it has a lower or equal neutral-state energy.",
+    "zh": "对正负一价态能量之和相同的两个物种，其一硬度不小于另一者，当且仅当其中性态能量不高于另一者。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.HSABHardness.stabilization_order_at_fixed_gap": {
+    "en": "Among two species pairs sharing the same nonzero electronegativity difference and positive combined hardness, the pair with strictly smaller combined hardness achieves a strictly more negative charge-transfer stabilization energy.",
+    "zh": "在具有相同非零电负性差且总硬度为正的两对物种中，总硬度严格更小的一对获得严格更负的电荷转移稳定化能。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.HSABHardness.hsab_exchange_favorable_iff": {
+    "en": "For four species of positive hardness, the hard-soft acid-base exchange toward matched hard-hard and soft-soft pairs has negative free energy if and only if the crossed-pair transfer scores plus four times the residual free energy are strictly less than the matched-pair transfer scores.",
+    "zh": "对四个硬度均为正的物种，朝向硬-硬与软-软配对的酸碱交换自由能为负，当且仅当交叉配对的电荷转移得分之和加上四倍残余自由能严格小于匹配配对的得分之和。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.HSABHardness.hsab_matching_of_common_gap": {
+    "en": "In a purely charge-transfer acid-base exchange where both acids share one electronegativity, both bases share another distinct electronegativity, and the hard partners have strictly greater positive hardness than the soft ones, matched hard-hard and soft-soft pairing is strictly exergonic.",
+    "zh": "在纯电荷转移酸碱交换中，若两种酸电负性相同、两种碱电负性相同且酸碱电负性不等，同时硬酸与硬碱的硬度严格大于对应软物种的正硬度，则硬-硬与软-软匹配配对严格放能。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.HSABHardness.hsab_exchange_counterexample": {
+    "en": "There exist hard and soft acids and bases with positive ordered hardnesses and both acids more electronegative than both bases for which the purely charge-transfer exchange free energy is strictly positive, making the crossed hard-soft pairs more stable.",
+    "zh": "存在满足正硬度偏序且两酸电负性均高于两碱的硬软酸碱四元组，其纯电荷转移交换自由能严格为正，从而交叉的硬-软配对更稳定。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.HSABHardness.modelAssumptions_nonempty": {
+    "en": "The Parr-Pearson charge-transfer model assumptions requiring an acceptor and a donor whose ionization energies exceed their electron affinities are satisfiable.",
+    "zh": "要求受体与供体的电离能均大于电子亲和能的 Parr-Pearson 电荷转移模型假设是可满足的。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.WadeMingosClusterRules.modelAssumptions_nonempty": {
+    "en": "The Wade-Mingos surface-orbital cluster model assumptions are satisfiable, witnessed by the closed octahedral parent deltahedron.",
+    "zh": "Wade-Mingos 表面轨道团簇模型假设是可满足的，可由闭合八面体母体三角多面体见证。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.WadeMingosClusterRules.closo_rule": {
+    "en": "A Wade-Mingos cluster with zero missing parent vertices (closo) has n + 1 skeletal electron pairs and 14n + 2 total valence electrons in an isolobal metal cluster, where n is the occupied vertex count.",
+    "zh": "无缺失母体顶点的闭式（closo）Wade-Mingos 团簇含有 n + 1 对骨架电子，在等瓣金属团簇中对应 14n + 2 个总价电子，其中 n 为占据顶点数。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.WadeMingosClusterRules.nido_rule": {
+    "en": "A Wade-Mingos cluster with one missing parent vertex (nido) has n + 2 skeletal electron pairs and 14n + 4 total valence electrons in an isolobal metal cluster of n occupied vertices.",
+    "zh": "缺失一个母体顶点的巢式（nido）Wade-Mingos 团簇含有 n + 2 对骨架电子，在 n 个占据顶点的等瓣金属团簇中对应 14n + 4 个总价电子。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.WadeMingosClusterRules.arachno_rule": {
+    "en": "A Wade-Mingos cluster with two missing parent vertices (arachno) has n + 3 skeletal electron pairs and 14n + 6 total valence electrons in an isolobal metal cluster of n occupied vertices.",
+    "zh": "缺失两个母体顶点的网式（arachno）Wade-Mingos 团簇含有 n + 3 对骨架电子，在 n 个占据顶点的等瓣金属团簇中对应 14n + 6 个总价电子。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.WadeMingosClusterRules.hypho_rule": {
+    "en": "A Wade-Mingos cluster with three missing parent vertices (hypho) has n + 4 skeletal electron pairs, where n is the number of occupied vertices.",
+    "zh": "缺失三个母体顶点的链网式（hypho）Wade-Mingos 团簇含有 n + 4 对骨架电子，其中 n 为占据顶点数。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.WadeMingosClusterRules.vacancy_class_iff": {
+    "en": "A Wade-Mingos cluster has exactly k missing parent vertices if and only if its skeletal electron pairs equal n + k + 1, and equivalently if and only if its isolobal metal valence count equals 14n + 2(k + 1).",
+    "zh": "一个 Wade-Mingos 团簇恰有 k 个缺失母体顶点，当且仅当其骨架电子对数为 n + k + 1，也等价于其等瓣金属价电子总数为 14n + 2(k + 1)。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.WadeMingosClusterRules.isoelectronic_class": {
+    "en": "Any two Wade-Mingos clusters with the same occupied vertex count and the same number of skeletal electron pairs have the same number of parent vacancies and therefore belong to the same structural class.",
+    "zh": "任意两个占据顶点数相同且骨架电子对数相同的 Wade-Mingos 团簇具有相同的母体空位数，因而属于同一结构类型。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.WadeMingosClusterRules.borane_formulae": {
+    "en": "For an n-vertex Wade-Mingos cluster, the total valence electron count of the closo dianion B_nH_n(2-) when there are zero vacancies, and of the neutral nido borane B_nH_(n+4) when there is one vacancy, equals 2n terminal B-H electrons plus twice the skeletal electron pairs.",
+    "zh": "对 n 顶点的 Wade-Mingos 团簇，零空位时闭式二价阴离子 B_nH_n(2-) 与单空位时中性巢式硼烷 B_nH_(n+4) 的总价电子数，均等于 2n 个端基 B-H 电子加上两倍骨架电子对数。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.WadeMingosClusterRules.skeletal_half_valence_iff": {
+    "en": "When a closed-shell total electron count equals twice the non-skeletal local pairs plus twice the skeletal pairs, halving the total gives the skeletal pair count if and only if there are no local pairs, whereas subtracting twice the local pairs before halving always recovers the skeletal pairs.",
+    "zh": "当闭壳层总电子数等于两倍非骨架局域电子对加两倍骨架电子对时，直接将总数减半得到骨架电子对数当且仅当局域电子对数为零，而先减去两倍局域电子对再减半总能还原骨架电子对数。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.WadeMingosClusterRules.hexaborate_counterexample": {
+    "en": "The closed octahedral hexaborate dianion B6H6(2-) provides a model with 6 vertices, 0 vacancies, 26 valence electrons, and 7 skeletal pairs, refuting the unqualified claim that skeletal pairs equal half the total valence electrons.",
+    "zh": "闭式八面体六硼酸根二价阴离子 B6H6(2-) 给出一个 6 顶点、0 空位、26 价电子、7 对骨架电子的模型实例，反驳了不加限定地将总价电子数减半当作骨架电子对数的说法。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.WadeMingosClusterRules.condensation_balance": {
+    "en": "When two metal cluster fragments fuse across a compatible interface, their vertex counts obey inclusion-exclusion and the fused valence count plus 18 electrons per shared metal and 2 per extra delocalized interface pair equals the summed fragment valences plus 2 per shared two-center bond.",
+    "zh": "当两个金属团簇片段沿相容界面缩合时，顶点数满足容斥关系，且缩合后价电子数加上每个共享金属的 18 电子及每对额外离域界面电子对的 2 电子，等于两片段价电子数之和加上每条共享双中心键的 2 电子。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.WadeMingosClusterRules.vertex_condensation": {
+    "en": "Fusing two cluster fragments through a single shared metal vertex with no shared bonds or extra delocalized interface pairs reduces the summed vertex count by 1 and the summed valence electron count by 18.",
+    "zh": "通过单个共享金属顶点缩合两个团簇片段（无共享键及额外离域界面电子对）时，总顶点数比两片段之和少 1，总价电子数少 18。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.WadeMingosClusterRules.edge_condensation": {
+    "en": "Fusing two cluster fragments along a shared edge of two metals and one two-center bond with no extra delocalized interface pairs reduces the summed vertex count by 2 and the summed valence electron count by 34.",
+    "zh": "沿由两个共享金属和一条共享双中心键构成的边缩合两个团簇片段（无额外离域界面电子对）时，总顶点数比两片段之和少 2，总价电子数少 34。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.WadeMingosClusterRules.face_condensation": {
+    "en": "Fusing two cluster fragments across a triangular face of three shared metals and three shared bonds reduces the summed vertex count by 3, and lowers the summed valence electron count by 48 if and only if there are zero extra delocalized interface pairs or by 50 if and only if there is one.",
+    "zh": "沿由三个共享金属和三条共享键构成的三角面缩合两个团簇片段时，总顶点数比两片段之和少 3，且总价电子数减少 48 当且仅当额外离域界面电子对数为 0，减少 50 当且仅当其为 1。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.WadeMingosClusterRules.capping_principle": {
+    "en": "Capping a core cluster on a triangular face with an electron-precise four-vertex tetrahedron across three shared metals, three shared bonds, and no extra delocalized pairs adds 1 vertex and 12 valence electrons while leaving the skeletal electron pair count unchanged.",
+    "zh": "用一个电子精确的四顶点四面体沿三个共享金属、三条共享键且无额外离域电子对的三角面给核心团簇加帽时，顶点数增加 1、总价电子数增加 12，而骨架电子对数保持不变。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.IrvingWilliamsSeries.lfse_double_hump": {
+    "en": "Across high-spin octahedral d0 through d10 ions, the unit ligand-field stabilization weight strictly increases on d0 to d3 and d5 to d8 and strictly decreases on d3 to d5 and d8 to d10, forming the characteristic double-humped curve.",
+    "zh": "在高自旋八面体 d0 至 d10 离子序列中，单位配体场稳定化权重在 d0 到 d3 与 d5 到 d8 严格上升，在 d3 到 d5 与 d8 到 d10 严格下降，形成典型的双峰曲线。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.IrvingWilliamsSeries.corrected_residual": {
+    "en": "After subtracting the inverse-radius ionic baseline and, at d9, the net Jahn-Teller distortion stabilization from log K, the remaining stability residual equals the unit ligand-field stabilization weight times the ligand-minus-water splitting gain.",
+    "zh": "从 log K 中扣除反半径离子基线以及 d9 处的净 Jahn-Teller 畸变稳定化项后，剩余稳定度残差等于单位配体场稳定化权重乘以配体相对水的分裂能增益。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.IrvingWilliamsSeries.endpoint_residuals": {
+    "en": "At both d5 (Mn2+) and d10 (Zn2+), the modeled log K equals the pure ionic baseline with zero ligand-field or distortion residual.",
+    "zh": "在 d5（Mn2+）和 d10（Zn2+）两个端点处，模型给出的 log K 恰等于纯离子基线，不含配体场或畸变残差。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.IrvingWilliamsSeries.positive_manganese_deviation_impossible": {
+    "en": "In this octahedral exchange model, the d5 (Mn2+) stability constant log K cannot strictly exceed its ionic baseline.",
+    "zh": "在这一八面体配体交换模型中，d5（Mn2+）的稳定常数 log K 不可能严格高于其离子基线。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.IrvingWilliamsSeries.ionic_step_pos": {
+    "en": "Whenever the electrostatic charge factor is positive and the ionic radius strictly contracts from d_n to d_(n+1) while remaining positive, the ionic baseline increment across that step is strictly positive.",
+    "zh": "只要静电电荷因子为正且离子半径在保持为正的同时从 d_n 到 d_(n+1) 严格收缩，该步的离子基线增量就严格为正。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.IrvingWilliamsSeries.early_step_identity": {
+    "en": "For each step from d5 to d8 (Mn to Ni), the change in log K equals the ionic baseline increment plus two-fifths of the ligand-minus-water splitting gain, regardless of the sign of the gain.",
+    "zh": "在从 d5 到 d8（Mn 至 Ni）的每一步中，log K 的变化量等于离子基线增量加上五分之二的配体相对水分裂能增益，且无论该增益正负均成立。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.IrvingWilliamsSeries.nickel_copper_iff": {
+    "en": "Stability strictly increases from d8 (Ni2+) to d9 (Cu2+) if and only if three-fifths of the ligand splitting gain is strictly less than the d8-to-d9 ionic increment plus the net Jahn-Teller distortion energy.",
+    "zh": "从 d8（Ni2+）到 d9（Cu2+）稳定度严格上升，当且仅当五分之三的配体分裂能增益严格小于 d8 到 d9 的离子基线增量与净 Jahn-Teller 畸变能之和。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.IrvingWilliamsSeries.copper_zinc_iff": {
+    "en": "Stability strictly drops from d9 (Cu2+) to d10 (Zn2+) if and only if the d9-to-d10 ionic increment is strictly less than three-fifths of the ligand splitting gain plus the net Jahn-Teller distortion energy.",
+    "zh": "从 d9（Cu2+）到 d10（Zn2+）稳定度严格下降，当且仅当 d9 到 d10 的离子基线增量严格小于五分之三的配体分裂能增益与净 Jahn-Teller 畸变能之和。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.IrvingWilliamsSeries.series_iff": {
+    "en": "The full Irving-Williams stability ordering Mn < Fe < Co < Ni < Cu > Zn holds if and only if each d5-to-d8 ionic increment exceeds minus two-fifths of the splitting gain and both the Ni-to-Cu rise and Cu-to-Zn drop margin inequalities are satisfied.",
+    "zh": "完整的 Irving-Williams 稳定度序列 Mn < Fe < Co < Ni < Cu > Zn 成立，当且仅当 d5 到 d8 每一步的离子增量均大于负五分之二倍分裂能增益，且 Ni 到 Cu 上升与 Cu 到 Zn 下降的裕度不等式同时满足。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.IrvingWilliamsSeries.weak_field_boundary": {
+    "en": "For any step in d5 through d7, log K stays flat or reverses downward if and only if the ligand splitting gain equals or falls strictly below minus five-halves of that step's ionic increment.",
+    "zh": "对 d5 至 d7 中的任一步，log K 持平或反向下滑，当且仅当配体分裂能增益等于或严格小于该步离子增量的负二分之五倍。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.IrvingWilliamsSeries.reversed_field_counterexample": {
+    "en": "Even with strictly contracting positive radii, positive charge factor, positive fields, and positive Jahn-Teller stabilization, a ligand weaker than water can reverse the Mn-to-Fe step so that log K at d6 is strictly below d5.",
+    "zh": "即使满足正半径严格收缩、正电荷因子、正配体场与正 Jahn-Teller 稳定化，弱于水的配体仍可使 Mn 到 Fe 反转，导致 d6 处的 log K 严格低于 d5。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.IrvingWilliamsSeries.enhanced_field_counterexample": {
+    "en": "There exists a parameter set satisfying contracting positive radii, a stronger-than-water ligand, positive Jahn-Teller distortion, and the Ni-to-Cu rise margin, yet violating the Cu-to-Zn margin so that stability still rises from d9 (Cu2+) to d10 (Zn2+).",
+    "zh": "存在满足正半径收缩、配体强于水、正 Jahn-Teller 畸变以及 Ni 到 Cu 上升裕度，但违反 Cu 到 Zn 裕度的参数组，使得稳定度从 d9（Cu2+）到 d10（Zn2+）依然上升。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.IrvingWilliamsSeries.series_of_assumptions": {
+    "en": "Whenever the Irving-Williams model assumptions hold—positive contracting radii, positive attraction, stronger-than-water ligand, positive Jahn-Teller term, and both Ni-Cu and Cu-Zn margins—the full Irving-Williams stability ordering follows.",
+    "zh": "只要 Irving-Williams 模型假设（正收缩半径、正静电吸引、强于水的配体、正 Jahn-Teller 项以及 Ni-Cu 与 Cu-Zn 裕度）成立，即可推出完整的 Irving-Williams 稳定度序列。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.IrvingWilliamsSeries.modelAssumptions_satisfiable": {
+    "en": "There exists an explicit parameter assignment satisfying all assumptions of the Irving-Williams octahedral exchange model.",
+    "zh": "存在显式参数赋值满足 Irving-Williams 八面体配体交换模型的全部假设。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.IrvingWilliamsSeries.distortion_obstructs_affine_residual": {
+    "en": "Whenever the net d9 Jahn-Teller distortion stabilization is strictly positive, the non-ionic stability residual across d5 through d10 cannot be represented as any affine function of the unit ligand-field stabilization weight alone.",
+    "zh": "只要 d9 处的净 Jahn-Teller 畸变稳定化能严格为正，d5 至 d10 上的非离子稳定度残差就无法表示为单纯关于单位配体场稳定化权重的任何仿射函数。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.FrontierOrbitalPerturbation.closedShell_nonneg": {
+    "en": "Under the frontier-orbital model assumptions, the closed-shell occupied-orbital overlap repulsion energy is always nonnegative.",
+    "zh": "在前线轨道模型假设下，闭壳层占据轨道重叠排斥能恒非负。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.FrontierOrbitalPerturbation.electrostatic_attractive_iff": {
+    "en": "With positive dielectric constant and contact distance, the screened electrostatic interaction energy is strictly attractive (negative) if and only if the donor and acceptor carry charges of opposite sign.",
+    "zh": "在介电常数与接触距离均为正的前提下，屏蔽静电相互作用能严格吸引（为负），当且仅当供体与受体携带异号电荷。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.FrontierOrbitalPerturbation.klopmanSalem_decomposition": {
+    "en": "Completing the square decomposes the two-electron frontier-orbital trial energy at mixing amplitude t into closed-shell repulsion, electrostatics, minus twice the per-electron second-order stabilization, plus a nonnegative quadratic mixing penalty.",
+    "zh": "通过配方，可将混合振幅 t 处的双电子前线轨道试探能量分解为闭壳层排斥项、静电项、减去两倍单电子二阶稳定化能，再加上一个非负的二次混合惩罚项。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.FrontierOrbitalPerturbation.mixing_minimum": {
+    "en": "Setting the mixing amplitude to minus the coupling divided by the HOMO-LUMO gap globally minimizes the Klopman-Salem trial energy and attains the repulsion plus electrostatic minus twice the orbital stabilization value.",
+    "zh": "将混合振幅取为负的耦合除以 HOMO-LUMO 能隙可使 Klopman-Salem 试探能量达到全局极小，其极小值等于排斥能加静电能减去两倍单电子轨道稳定化能。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.FrontierOrbitalPerturbation.stabilization_strictAnti_gap": {
+    "en": "For any nonzero orbital coupling, the second-order frontier-orbital stabilization energy strictly decreases as the positive HOMO-LUMO gap increases.",
+    "zh": "对任意非零轨道耦合，二阶前线轨道稳定化能随正的 HOMO-LUMO 能隙增大而严格递减。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.FrontierOrbitalPerturbation.orbital_control_iff": {
+    "en": "The two-electron orbital stabilization exceeds the magnitude of the electrostatic interaction (orbital control) if and only if the HOMO-LUMO gap times the electrostatic magnitude is strictly less than twice the squared coupling.",
+    "zh": "双电子轨道稳定化能大于静电相互作用绝对值（轨道控制），当且仅当 HOMO-LUMO 能隙乘以静电能绝对值严格小于两倍耦合平方。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.FrontierOrbitalPerturbation.secular_roots": {
+    "en": "The eigenvalues of the exact two-state donor-acceptor secular equation with diagonal levels E and E + g and coupling v are precisely E minus the exact lowering and E + g plus that same lowering.",
+    "zh": "对角能级为 E 与 E + g、耦合为 v 的精确二态供受体久期方程的特征值，恰好为 E 减去精确下移量以及 E + g 加上同一位移量。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.FrontierOrbitalPerturbation.exact_splitting": {
+    "en": "The energy difference between the upper and lower exact two-state secular eigenvalues equals the exact level splitting sqrt(g^2 + 4v^2).",
+    "zh": "精确二态久期方程上下两个特征值之差等于精确能级分裂 sqrt(g^2 + 4v^2)。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.FrontierOrbitalPerturbation.degenerate_splitting": {
+    "en": "At zero unperturbed energy gap, the exact two-state splitting equals twice the absolute coupling and converges continuously to twice the absolute coupling as the gap approaches zero.",
+    "zh": "在未微扰能隙为零时，精确二态分裂等于两倍耦合绝对值，且当能隙趋近于零时连续收敛到该值。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.FrontierOrbitalPerturbation.perturbation_error": {
+    "en": "For any positive energy gap g, the overestimate of second-order perturbation stabilization over the exact single-electron lowering equals the squared exact lowering divided by g.",
+    "zh": "对任意正能隙 g，二阶微扰稳定化能相对于精确单电子能量下移的高估误差，恰等于精确下移量的平方除以 g。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.FrontierOrbitalPerturbation.fourth_order_bound": {
+    "en": "For any positive energy gap g and coupling v, the per-electron error of second-order frontier-orbital perturbation is nonnegative and bounded above by v^4 / g^3.",
+    "zh": "对任意正能隙 g 与耦合 v，二阶前线轨道微扰的单电子误差非负且有上界 v^4 / g^3。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.FrontierOrbitalPerturbation.breakdown_boundary": {
+    "en": "For a positive gap g and nonzero coupling v, second-order perturbation theory overestimates the exact orbital lowering by at least 100 percent if and only if v^2 is at least 2 g^2.",
+    "zh": "对正能隙 g 与非零耦合 v，二阶微扰理论对精确轨道能量下移的高估达到或超过百分之百，当且仅当 v^2 不小于 2 g^2。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.FrontierOrbitalPerturbation.site_factorization": {
+    "en": "Under the single-contact coupling approximation v = k * a * b, the second-order stabilization energy factors into the squared contact integral k^2 times the site-specific score a^2 * b^2 / g.",
+    "zh": "在单接触耦合近似 v = k * a * b 下，二阶稳定化能可分解为接触积分平方 k^2 乘以位点专属得分 a^2 * b^2 / g。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.FrontierOrbitalPerturbation.site_maximum_iff": {
+    "en": "For a nonzero common contact integral k across candidate reaction sites with positive gaps, a site maximizes the second-order frontier-orbital stabilization if and only if it maximizes the local site score a^2 * b^2 / g.",
+    "zh": "在候选反应位点具有正能隙与共同非零接触积分 k 时，某位点使二阶前线轨道稳定化能最大，当且仅当它使局域位点得分 a^2 * b^2 / g 最大。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.FrontierOrbitalPerturbation.model_exists": {
+    "en": "There exists a frontier-orbital perturbation model instance exhibiting positive closed-shell repulsion, attractive electrostatics, positive second-order stabilization, and weak coupling strictly smaller than the HOMO-LUMO gap.",
+    "zh": "存在满足正闭壳层排斥、吸引静电作用、正二阶稳定化能且耦合绝对值严格小于 HOMO-LUMO 能隙的前线轨道微扰模型实例。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.JahnTellerTheorem.symmetric_square_decomposition": {
+    "en": "Any symmetric electronic quadratic form on a real orbital doublet decomposes into an isotropic trace term proportional to u^2 + v^2 plus two traceless channels proportional to u^2 - v^2 and 2uv.",
+    "zh": "实轨道二重态上的任意对称电子二次型，均可分解为与 u^2 + v^2 成正比的各向同性迹分量以及与 u^2 - v^2、2uv 成正比的两个无迹通道。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.JahnTellerTheorem.symmetric_channels_rotation": {
+    "en": "Under a planar rotation of the real orbital doublet with c^2 + s^2 = 1, the trace bilinear u^2 + v^2 is invariant while the traceless pair (u^2 - v^2, 2uv) rotates through twice the angle.",
+    "zh": "在满足 c^2 + s^2 = 1 的实轨道二重态平面旋转下，迹双线性量 u^2 + v^2 保持不变，而无迹对 (u^2 - v^2, 2uv) 旋转二倍角度。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.JahnTellerTheorem.secular_factorization": {
+    "en": "The secular polynomial of the linear E-by-e Jahn-Teller electronic Hamiltonian with coupling F at vibrational coordinate q factors as (l + |F| * radius q) * (l - |F| * radius q).",
+    "zh": "耦合强度为 F、振动坐标为 q 的线性 E-e Jahn-Teller 电子哈密顿量的久期多项式可分解为 (l + |F| * radius q) * (l - |F| * radius q)。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.JahnTellerTheorem.electronic_levels": {
+    "en": "The electronic energy eigenvalues of the linear Jahn-Teller doublet at vibrational displacement q are precisely plus and minus |F| times the radial distortion amplitude.",
+    "zh": "线性 Jahn-Teller 二重态在振动位移 q 处的电子能量特征值，恰好为正负 |F| 乘以径向畸变幅度。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.JahnTellerTheorem.conical_gap": {
+    "en": "At every vibrational coordinate q, the vertical energy gap between the upper and lower adiabatic sheets of the linear Jahn-Teller potential equals 2 * |F| * radius q.",
+    "zh": "在任意振动坐标 q 处，线性 Jahn-Teller 势能面上下两支绝热势能面之间的垂直能隙等于 2 * |F| * radius q。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.JahnTellerTheorem.sheets_meet_iff": {
+    "en": "For nonzero linear Jahn-Teller coupling F, the upper and lower adiabatic potential sheets intersect if and only if the vibrational coordinate q is at the high-symmetry origin (0, 0).",
+    "zh": "对非零线性 Jahn-Teller 耦合 F，上下绝热势能面相交当且仅当振动坐标 q 位于高对称原点 (0, 0)。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.JahnTellerTheorem.completed_square": {
+    "en": "For positive harmonic stiffness K, the radial lower-sheet energy completes the square around radius |F| / K with minimum energy -F^2 / (2K).",
+    "zh": "对正谐振刚度 K，下支径向能量可围绕半径 |F| / K 配方，极小能量为 -F^2 / (2K)。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.JahnTellerTheorem.minimum_circle": {
+    "en": "For positive stiffness K, a vibrational coordinate q globally minimizes the lower adiabatic Jahn-Teller sheet if and only if q lies on the Mexican-hat trough circle of radius |F| / K.",
+    "zh": "对正刚度 K，振动坐标 q 使线性 Jahn-Teller 下支绝热势能面达到全局极小，当且仅当 q 位于半径为 |F| / K 的墨西哥帽极小圆环上。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.JahnTellerTheorem.axis_minimizers": {
+    "en": "Along the second vibrational coordinate axis (0, x) with positive stiffness K, the lower adiabatic sheet attains its global minimum if and only if x equals |F| / K or -(|F| / K).",
+    "zh": "在正刚度 K 下沿第二振动坐标轴 (0, x) 移动时，下支绝热势能面达到全局极小当且仅当 x 等于 |F| / K 或 -(|F| / K)。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.JahnTellerTheorem.stabilization_energy": {
+    "en": "For positive stiffness K, the Jahn-Teller stabilization energy gained by distorting from the high-symmetry origin to the trough radius |F| / K equals F^2 / (2K).",
+    "zh": "对正刚度 K，从高对称原点畸变至势能槽半径 |F| / K 所获得的 Jahn-Teller 稳定化能等于 F^2 / (2K)。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.JahnTellerTheorem.arbitrarily_small_descent": {
+    "en": "For positive stiffness K and nonzero coupling F, every positive neighborhood of the origin contains a positive active-mode displacement that strictly lowers the ground-state adiabatic energy, proving spontaneous symmetry breaking.",
+    "zh": "对正刚度 K 与非零耦合 F，原点的任意正邻域内都存在一个沿活性模式的正位移使基态绝热能量严格降低，从而证明自发对称性破缺。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.JahnTellerTheorem.conical_cusp": {
+    "en": "For nonzero linear Jahn-Teller coupling F, the lower adiabatic potential surface is not differentiable at the conical intersection origin (0, 0).",
+    "zh": "对非零线性 Jahn-Teller 耦合 F，下支绝热势能面在锥形交叉原点 (0, 0) 处不可微。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.JahnTellerTheorem.linear_bend_selection": {
+    "en": "Any linear bending perturbation of a linear molecule that is invariant under the axial half-turn negating the transverse bend coordinates must have both linear coupling coefficients equal to zero, accounting for the linear-molecule exception.",
+    "zh": "对线性分子，任何在使横向弯曲坐标反号的轴向半转下保持不变的线性弯曲微扰，其两个线性耦合系数必然均为零，这解释了线性分子例外。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.JahnTellerTheorem.kramers_scalar": {
+    "en": "Any Hermitian time-reversal-even perturbation on an isolated Kramers doublet must be a real scalar multiple of the identity, leaving Kramers degeneracy unsplit.",
+    "zh": "孤立 Kramers 二重态上的任意时间反演偶厄米微扰必为单位矩阵的实标量倍，因而不能劈裂 Kramers 简并。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.JahnTellerTheorem.model_exists": {
+    "en": "There exists a linear Jahn-Teller model with positive stiffness and nonzero coupling whose lower adiabatic sheet is strictly lower at the distorted geometry (0, 1) than at the symmetric origin (0, 0).",
+    "zh": "存在具有正刚度与非零耦合的线性 Jahn-Teller 模型实例，其下支绝热势能面在畸变构型 (0, 1) 处严格低于高对称原点 (0, 0)。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.CycloadditionSigmatropicRules.terminal_phase_parity": {
+    "en": "For the k-th Hückel standing wave on an n-site linear polyene with 1 <= k <= n, the product of the two terminal orbital amplitudes is strictly positive if and only if k is odd and strictly negative if and only if k is even.",
+    "zh": "对 n 位点线性多烯上满足 1 <= k <= n 的第 k 个 Hückel 驻波轨道，其两端轨道振幅之积严格为正当且仅当 k 为奇数，严格为负当且仅当 k 为偶数。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.CycloadditionSigmatropicRules.woodward_hoffmann_count": {
+    "en": "A concerted pericyclic transition state of arbitrary component list forms a thermally closed cyclic shell if and only if the number of suprafacial (4q + 2)-electron and antarafacial (4r)-electron components is odd.",
+    "zh": "由任意组分列表构成的协同周环过渡态形成热闭壳层环状轨道体系，当且仅当同面 (4q + 2) 电子组分与异面 4r 电子组分的总数为奇数。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.CycloadditionSigmatropicRules.thermal_supra_supra_iff": {
+    "en": "Between two closed-shell even polyene chains of lengths m and n, a thermal suprafacial-suprafacial cycloaddition is orbital-symmetry allowed if and only if m + n is congruent to 2 modulo 4.",
+    "zh": "在长度为 m 与 n 的两条闭壳层偶数多烯链之间，热同面-同面环加成轨道对称允许，当且仅当 m + n 模 4 余 2。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.CycloadditionSigmatropicRules.photo_supra_supra_iff": {
+    "en": "Between two closed-shell even polyene chains of lengths m and n, a photochemical suprafacial-suprafacial cycloaddition is orbital-symmetry allowed if and only if m + n is divisible by 4.",
+    "zh": "在长度为 m 与 n 的两条闭壳层偶数多烯链之间，光化学同面-同面环加成轨道对称允许，当且仅当 m + n 被 4 整除。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.CycloadditionSigmatropicRules.thermal_supra_antara_iff": {
+    "en": "Between two closed-shell even polyene chains of lengths m and n, a thermal suprafacial-antarafacial cycloaddition is orbital-symmetry allowed if and only if m + n is divisible by 4.",
+    "zh": "在长度为 m 与 n 的两条闭壳层偶数多烯链之间，热同面-异面环加成轨道对称允许，当且仅当 m + n 被 4 整除。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.CycloadditionSigmatropicRules.photo_supra_antara_iff": {
+    "en": "Between two closed-shell even polyene chains of lengths m and n, a photochemical suprafacial-antarafacial cycloaddition is orbital-symmetry allowed if and only if m + n is congruent to 2 modulo 4.",
+    "zh": "在长度为 m 与 n 的两条闭壳层偶数多烯链之间，光化学同面-异面环加成轨道对称允许，当且仅当 m + n 模 4 余 2。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.CycloadditionSigmatropicRules.diels_alder_thermal": {
+    "en": "The thermal suprafacial-suprafacial [4 + 2] Diels-Alder cycloaddition is orbital-symmetry allowed.",
+    "zh": "热同面-同面 [4 + 2] Diels-Alder 环加成是轨道对称允许的。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.CycloadditionSigmatropicRules.two_plus_two_thermal_forbidden": {
+    "en": "The thermal suprafacial-suprafacial [2 + 2] cycloaddition is orbital-symmetry forbidden.",
+    "zh": "热同面-同面 [2 + 2] 环加成是轨道对称禁阻的。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.CycloadditionSigmatropicRules.two_plus_two_photo_allowed": {
+    "en": "The photochemical suprafacial-suprafacial [2 + 2] cycloaddition is orbital-symmetry allowed.",
+    "zh": "光化学同面-同面 [2 + 2] 环加成是轨道对称允许的。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.CycloadditionSigmatropicRules.hydrogen_shift_supra_iff": {
+    "en": "For an odd-site polyenyl fragment of length j, a thermal suprafacial [1, j] hydrogen sigmatropic shift is orbital-symmetry allowed if and only if 1 + j is congruent to 2 modulo 4.",
+    "zh": "对奇数位点数 j 的多烯自由基片段，热同面 [1, j] 氢 sigma 迁移轨道对称允许，当且仅当 1 + j 模 4 余 2。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.CycloadditionSigmatropicRules.hydrogen_shift_antara_iff": {
+    "en": "For an odd-site polyenyl fragment of length j, a thermal antarafacial [1, j] hydrogen sigmatropic shift is orbital-symmetry allowed if and only if 1 + j is divisible by 4.",
+    "zh": "对奇数位点数 j 的多烯自由基片段，热异面 [1, j] 氢 sigma 迁移轨道对称允许，当且仅当 1 + j 被 4 整除。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.CycloadditionSigmatropicRules.hydrogen_shift_one_five": {
+    "en": "The thermal suprafacial [1, 5] hydrogen sigmatropic shift is orbital-symmetry allowed.",
+    "zh": "热同面 [1, 5] 氢 sigma 迁移是轨道对称允许的。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.CycloadditionSigmatropicRules.hydrogen_shift_one_three": {
+    "en": "For the four-electron [1, 3] thermal hydrogen shift, the suprafacial path is orbital-symmetry forbidden while the antarafacial path is allowed.",
+    "zh": "对四电子热 [1, 3] 氢迁移，同面路径轨道对称禁阻，而异面路径轨道对称允许。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.CycloadditionSigmatropicRules.hydrogen_shift_one_seven": {
+    "en": "For the eight-electron [1, 7] thermal hydrogen shift, the suprafacial path is orbital-symmetry forbidden while the antarafacial path is allowed.",
+    "zh": "对八电子热 [1, 7] 氢迁移，同面路径轨道对称禁阻，而异面路径轨道对称允许。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.CycloadditionSigmatropicRules.model_exists": {
+    "en": "There exist valid chain and radical sizes satisfying the Woodward-Hoffmann model assumptions for which the thermal suprafacial cycloaddition is allowed and the thermal [1, j] hydrogen shift is suprafacially forbidden yet antarafacially allowed.",
+    "zh": "存在满足 Woodward-Hoffmann 模型假设的链长与自由基尺寸，使得热同面环加成被允许，同时热 [1, j] 氢迁移同面禁阻而异面允许。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.OrganometallicCatalyticCycle.steady_iff_common_flux": {
+    "en": "A concentration profile on a single catalytic cycle is at steady state if and only if the net flux across every elementary step equals the flux across step 0.",
+    "zh": "单催化循环上的中间体浓度分布处于稳态，当且仅当每一基元步骤的净通量都等于第 0 步的通量。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.OrganometallicCatalyticCycle.catalyst_balance": {
+    "en": "At every state of a closed single catalytic cycle, the sum of all intermediate concentration rates of change equals zero.",
+    "zh": "在封闭单催化循环的任意状态下，所有中间体浓度变化率之和恒为零。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.OrganometallicCatalyticCycle.catalyst_conserved": {
+    "en": "Along any differentiable trajectory solving the catalytic cycle's mass-action ordinary differential equations, the total catalyst concentration remains constant over time.",
+    "zh": "沿催化循环质量作用常微分方程的任意可微解轨线，总催化剂浓度随时间保持守恒。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.OrganometallicCatalyticCycle.turnover_eq_common_flux": {
+    "en": "At steady state on a single catalytic cycle, the turnover frequency equals the net flux of any step i divided by the total catalyst concentration.",
+    "zh": "在单催化循环稳态下，转换频率等于任意第 i 步的净通量除以总催化剂浓度。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.OrganometallicCatalyticCycle.cycle_path_identity": {
+    "en": "At steady state with positive forward rate constants, the difference between the forward and reverse cycle rate products times any intermediate concentration x_i equals the steady cycle flux times that intermediate's rooted path weight.",
+    "zh": "在正向速率常数为正的稳态下，正向与逆向循环速率乘积之差乘以任一中间体浓度 x_i，等于稳态循环通量乘以该中间体的有根路径权重。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.OrganometallicCatalyticCycle.path_denominator_pos": {
+    "en": "Whenever all forward and reverse rate constants around the catalytic cycle are strictly positive, the sum of all rooted path weights forming the Christiansen denominator is strictly positive.",
+    "zh": "只要催化循环上所有正向与逆向速率常数均严格为正，构成 Christiansen 分母的全部有根路径权重之和就严格为正。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.OrganometallicCatalyticCycle.turnover_closed_form": {
+    "en": "For a steady catalytic cycle with positive forward and reverse rates and positive total catalyst, Christiansen's law expresses the turnover frequency as the forward minus reverse rate product divided by the sum of all rooted path weights.",
+    "zh": "对正向与逆向速率为正且总催化剂浓度为正的稳态催化循环，Christiansen 公式给出转换频率等于正向与逆向速率乘积之差除以全部有根路径权重之和。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.OrganometallicCatalyticCycle.step_equilibrium_ratio": {
+    "en": "For a single elementary catalytic step at detailed balance with positive reverse rate and positive intermediate activities, the standard forward-to-reverse rate ratio equals the external step quotient times the product-to-reactant intermediate activity ratio.",
+    "zh": "对处于细致平衡、逆向速率与中间体活度均为正的单个基元催化步骤，标准正逆速率常数之比等于外部步骤商乘以产物与反应物中间体活度之比。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.OrganometallicCatalyticCycle.equilibrium_product": {
+    "en": "If a catalytic cycle with positive reverse rates admits a detailed-balance equilibrium state for overall equilibrium constant K, then the product of all standard step rate ratios f_i / b_i around the cycle equals K.",
+    "zh": "若逆向速率为正的催化循环对总平衡常数 K 存在细致平衡态，则绕循环一周的所有标准步骤速率比 f_i / b_i 之积必等于 K。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.OrganometallicCatalyticCycle.inconsistent_no_detailed_balance": {
+    "en": "Whenever the product of standard step rate ratios around a catalytic cycle with positive reverse rates differs from the overall equilibrium constant K, no detailed-balance equilibrium state can exist.",
+    "zh": "只要逆向速率为正的催化循环的标准步骤速率比之积不等于总平衡常数 K，就不存在任何细致平衡态。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.OrganometallicCatalyticCycle.inconsistent_example": {
+    "en": "A two-step catalytic cycle in which both steps have standard forward rate 2 and reverse rate 1 cannot satisfy detailed balance for an overall equilibrium constant K = 1.",
+    "zh": "两步标准正向速率均为 2、逆向速率均为 1 的两步催化循环，不可能对总平衡常数 K = 1 满足细致平衡。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.OrganometallicCatalyticCycle.driving_iff_positive_turnover": {
+    "en": "In a thermodynamically consistent steady catalytic cycle with positive rates, working quotients, temperature factor RT, and total catalyst, the net reaction free energy is strictly negative if and only if the steady turnover frequency is strictly positive.",
+    "zh": "在热力学自洽、速率常数、工作商、温度因子 RT 与总催化剂浓度均为正的稳态催化循环中，净反应自由能严格为负当且仅当稳态转换频率严格为正。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.OrganometallicCatalyticCycle.eyring_path_time": {
+    "en": "When elementary rates follow the Eyring form with positive frequency factor nu and thermal energy RT, the path time for cutting the cycle r steps after intermediate i equals exp(pathSpan / RT) / nu.",
+    "zh": "当基元速率取正频率因子 nu 与正热能 RT 的 Eyring 形式时，从中间体 i 出发经过 r 步截断循环的路径时间等于 exp(pathSpan / RT) / nu。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.OrganometallicCatalyticCycle.energetic_span_upper_bound": {
+    "en": "For a steady catalytic cycle governed by Eyring rates with positive nu, RT, and total catalyst, the turnover frequency is bounded above by nu * exp(-energeticSpan / RT).",
+    "zh": "对满足正 nu、正 RT 及正总催化剂浓度的 Eyring 速率稳态催化循环，其转换频率不超过 nu * exp(-energeticSpan / RT)。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.OrganometallicCatalyticCycle.model_exists": {
+    "en": "There exists a thermodynamically consistent two-intermediate catalytic cycle model with equilibrium constant 4 and strictly positive steady-state turnover frequency 1/2.",
+    "zh": "存在一个热力学自洽的两中间体催化循环模型实例，其总平衡常数为 4，且稳态转换频率严格为正并等于 1/2。"
+  }
+}

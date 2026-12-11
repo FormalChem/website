@@ -1,0 +1,362 @@
+{
+  "ChemPaperLib.SpectroscopyAndPhotochemistry.ChemicalShift.localField_pos_and_lt": {
+    "en": "For an isotropic nuclear shielding constant strictly between 0 and 1 and a positive applied magnetic field B0, the local magnetic field at the nucleus is strictly positive and strictly smaller than B0.",
+    "zh": "当各向同性核屏蔽常数严格介于 0 与 1 之间且外加磁场 B0 为正时，核处的局域磁场严格为正且严格小于 B0。"
+  },
+  "ChemPaperLib.SpectroscopyAndPhotochemistry.ChemicalShift.larmorFreq_affine_in_shielding": {
+    "en": "The Larmor resonance frequency is an affine function of the shielding constant sigma, equal to gamma*B0/(2*pi) minus (gamma*B0/(2*pi))*sigma.",
+    "zh": "拉莫尔共振频率是屏蔽常数 sigma 的仿射函数，等于 gamma*B0/(2*pi) 减去 (gamma*B0/(2*pi))*sigma。"
+  },
+  "ChemPaperLib.SpectroscopyAndPhotochemistry.ChemicalShift.larmorFreq_hasDerivAt_shielding": {
+    "en": "When both the gyromagnetic ratio gamma and the applied magnetic field B0 are positive, the Larmor frequency has derivative -(gamma*B0/(2*pi)) with respect to the shielding constant, and the magnitude gamma*B0/(2*pi) is strictly positive.",
+    "zh": "当旋磁比 gamma 与外加磁场 B0 均为正时，拉莫尔频率对屏蔽常数的导数为 -(gamma*B0/(2*pi))，且其斜率大小 gamma*B0/(2*pi) 严格为正。"
+  },
+  "ChemPaperLib.SpectroscopyAndPhotochemistry.ChemicalShift.larmorFreq_strictAntiOn_shielding": {
+    "en": "For positive gyromagnetic ratio and positive applied magnetic field, the Larmor frequency is strictly decreasing as a function of the shielding constant on the domain sigma <= 1.",
+    "zh": "在旋磁比与外加磁场均为正的条件下，拉莫尔频率在 sigma <= 1 的区间上随屏蔽常数严格递减。"
+  },
+  "ChemPaperLib.SpectroscopyAndPhotochemistry.ChemicalShift.larmorFreq_gt_iff_shielding_lt": {
+    "en": "At fixed positive gyromagnetic ratio and positive applied magnetic field, one nucleus has a strictly higher Larmor frequency than another if and only if its shielding constant is strictly smaller.",
+    "zh": "在固定的正旋磁比与正外加磁场下，一个核的拉莫尔频率严格高于另一个核，当且仅当其屏蔽常数严格更小。"
+  },
+  "ChemPaperLib.SpectroscopyAndPhotochemistry.ChemicalShift.larmorFreq_ratio_of_localField": {
+    "en": "For nonzero gyromagnetic ratio, nonzero applied magnetic field, and two nuclei with shielding constants different from 1, the ratio of their Larmor frequencies equals the ratio (1 - sigma1)/(1 - sigma2) of their shielded residuals.",
+    "zh": "当旋磁比与外加磁场非零且两核的屏蔽常数均不等于 1 时，两核拉莫尔频率之比等于其屏蔽余量之比 (1 - sigma1)/(1 - sigma2)。"
+  },
+  "ChemPaperLib.SpectroscopyAndPhotochemistry.ChemicalShift.shiftPPM_eq_shielding": {
+    "en": "Whenever the gyromagnetic ratio, applied magnetic field, and reference shielded residual 1 - sigmaRef are all nonzero, the frequency-based chemical shift in ppm equals the shielding-only formula shiftPPMOfShielding.",
+    "zh": "只要旋磁比、外加磁场以及参比屏蔽余量 1 - sigmaRef 均非零，由频率定义的 ppm 化学位移就等于仅由屏蔽常数给出的公式 shiftPPMOfShielding。"
+  },
+  "ChemPaperLib.SpectroscopyAndPhotochemistry.ChemicalShift.shiftPPM_scale_eq": {
+    "en": "Under nonzero gyromagnetic ratio, nonzero applied field, and nonzero reference residual 1 - sigmaRef, dividing the ppm chemical shift by one million recovers the dimensionless ratio (sigmaRef - sigma)/(1 - sigmaRef).",
+    "zh": "在旋磁比、外加磁场与参比余量 1 - sigmaRef 均非零时，将 ppm 化学位移除以一百万即得无量纲比值 (sigmaRef - sigma)/(1 - sigmaRef)。"
+  },
+  "ChemPaperLib.SpectroscopyAndPhotochemistry.ChemicalShift.shiftPPM_fieldIndependent": {
+    "en": "For nonzero gyromagnetic ratios, nonzero applied magnetic fields, and a reference shielding constant different from 1, the frequency-defined ppm chemical shift takes the same value at any two choices of field strength and gyromagnetic ratio.",
+    "zh": "在旋磁比与外加磁场均非零且参比屏蔽常数不等于 1 时，由频率定义的 ppm 化学位移在任意两组磁场强度与旋磁比下取值完全相同。"
+  },
+  "ChemPaperLib.SpectroscopyAndPhotochemistry.ChemicalShift.shiftPPM_gyrMagneticIndependent": {
+    "en": "At a fixed nonzero applied magnetic field and a reference shielding constant different from 1, the ppm chemical shift is identical for any two nonzero gyromagnetic ratios.",
+    "zh": "在固定非零外加磁场且参比屏蔽常数不等于 1 时，任意两个非零旋磁比给出的 ppm 化学位移完全一致。"
+  },
+  "ChemPaperLib.SpectroscopyAndPhotochemistry.ChemicalShift.shiftPPM_ref": {
+    "en": "When the gyromagnetic ratio, applied magnetic field, and reference residual 1 - sigmaRef are nonzero, a sample with the same shielding constant as the reference standard has a chemical shift of 0 ppm.",
+    "zh": "当旋磁比、外加磁场与参比余量 1 - sigmaRef 均非零时，屏蔽常数与参比标样相同的样品其化学位移为 0 ppm。"
+  },
+  "ChemPaperLib.SpectroscopyAndPhotochemistry.ChemicalShift.shiftPPM_pos_iff": {
+    "en": "For a reference shielding constant strictly less than 1, the shielding-based ppm chemical shift is strictly positive if and only if the sample shielding constant is strictly smaller than that of the reference.",
+    "zh": "当参比屏蔽常数严格小于 1 时，由屏蔽常数给出的 ppm 化学位移严格为正，当且仅当样品的屏蔽常数严格小于参比。"
+  },
+  "ChemPaperLib.SpectroscopyAndPhotochemistry.ChemicalShift.shiftPPM_strictAntiOn_shielding": {
+    "en": "For a reference shielding constant strictly less than 1, the ppm chemical shift is strictly decreasing in the sample shielding constant on the domain sigma <= 1.",
+    "zh": "当参比屏蔽常数严格小于 1 时，ppm 化学位移在 sigma <= 1 的区间上随样品屏蔽常数严格递减。"
+  },
+  "ChemPaperLib.SpectroscopyAndPhotochemistry.ChemicalShift.lambDiamagneticShielding_strictResponse": {
+    "en": "In the discrete Lamb diamagnetic shielding model with positive prefactor, shell weights, and radii, increasing the electron density on every radial shell and strictly on at least one shell—while keeping the denser state's shielding below 1—strictly increases the shielding and strictly lowers both the Larmor frequency and the ppm chemical shift.",
+    "zh": "在具有正前因子、壳层权重与半径的离散 Lamb 抗磁屏蔽模型中，若每个径向壳层的电子密度不减且至少一个壳层严格增大（同时较密态的屏蔽常数仍小于 1），则屏蔽常数严格增大，而拉莫尔频率与 ppm 化学位移均严格降低。"
+  },
+  "ChemPaperLib.SpectroscopyAndPhotochemistry.ChemicalShift.shiftPPM_change_reference": {
+    "en": "When both reference shielding constants are strictly less than 1, switching from one reference standard to another rescales the ppm chemical shift by (1 - sigmaRef)/(1 - sigmaRef2) and adds the offset 10^6*(sigmaRef2 - sigmaRef)/(1 - sigmaRef2).",
+    "zh": "当两个参比屏蔽常数均严格小于 1 时，更换参比标样会把原 ppm 化学位移乘以比例 (1 - sigmaRef)/(1 - sigmaRef2)，并加上平移量 10^6*(sigmaRef2 - sigmaRef)/(1 - sigmaRef2)。"
+  },
+  "ChemPaperLib.SpectroscopyAndPhotochemistry.KoopmansIonization.orbitalEnergy_eq_core_add_coulombSubExchange": {
+    "en": "For any occupied orbital set S and orbital index k, the Hartree-Fock orbital energy equals the one-electron core integral h(k) plus the sum of Coulomb integrals J(k, j) over j in S minus the sum of exchange integrals K(k, j) over j in S.",
+    "zh": "对任意占据轨道集合 S 与轨道指标 k，Hartree-Fock 轨道能量等于单电子核芯积分 h(k) 加上 j 遍历 S 的库仑积分 J(k, j) 之和，再减去 j 遍历 S 的交换积分 K(k, j) 之和。"
+  },
+  "ChemPaperLib.SpectroscopyAndPhotochemistry.KoopmansIonization.orbitalEnergy_excluding_self": {
+    "en": "Assuming zero self-interaction J(i, i) - K(i, i) = 0 for all orbitals, the orbital energy of an occupied orbital k in S equals h(k) plus the sum of J(k, j) - K(k, j) over all occupied orbitals j other than k.",
+    "zh": "若对所有轨道均有自相互作用为零即 J(i, i) - K(i, i) = 0，则占据轨道 k 的轨道能量等于 h(k) 加上除 k 外所有占据轨道 j 上 J(k, j) - K(k, j) 的和。"
+  },
+  "ChemPaperLib.SpectroscopyAndPhotochemistry.KoopmansIonization.sum_orbitalEnergy_eq_core_add_two_mul_repulsion": {
+    "en": "The sum of the Hartree-Fock orbital energies over an occupied set S equals the total one-electron core energy plus twice the electron-electron repulsion energy.",
+    "zh": "占据集合 S 上所有 Hartree-Fock 轨道能量之和等于单电子核芯总能量加上电子-电子排斥能量的两倍。"
+  },
+  "ChemPaperLib.SpectroscopyAndPhotochemistry.KoopmansIonization.sum_orbitalEnergy_eq_determinantEnergy_add_repulsion": {
+    "en": "The sum of the occupied Hartree-Fock orbital energies equals the total single-determinant electronic energy plus the electron-electron repulsion energy.",
+    "zh": "所有占据 Hartree-Fock 轨道能量之和等于单行列式总电子能量加上电子-电子排斥能量。"
+  },
+  "ChemPaperLib.SpectroscopyAndPhotochemistry.KoopmansIonization.determinantEnergy_eq_sum_orbitalEnergy_sub_repulsion": {
+    "en": "The total single-determinant electronic energy equals the sum of the occupied orbital energies minus one copy of the electron-electron repulsion energy.",
+    "zh": "单行列式总电子能量等于占据轨道能量之和减去一份电子-电子排斥能量。"
+  },
+  "ChemPaperLib.SpectroscopyAndPhotochemistry.KoopmansIonization.ionizationEnergy_eq_neg_orbitalEnergy": {
+    "en": "Under symmetric Coulomb and exchange integrals with zero self-interaction, the frozen-orbital ionization energy for removing an electron from an occupied orbital k equals the negative of its Hartree-Fock orbital energy.",
+    "zh": "在库仑与交换积分对称且无自相互作用的条件下，从占据轨道 k 移去一个电子的冻结轨道电离能等于该轨道 Hartree-Fock 能量的相反数。"
+  },
+  "ChemPaperLib.SpectroscopyAndPhotochemistry.KoopmansIonization.attachmentEnergy_eq_neg_orbitalEnergy": {
+    "en": "Under symmetric Coulomb and exchange integrals with zero self-interaction, the frozen-orbital electron attachment energy for placing an extra electron into an unoccupied orbital a equals the negative of its Hartree-Fock orbital energy.",
+    "zh": "在库仑与交换积分对称且无自相互作用的条件下，向未占据轨道 a 添加一个电子的冻结轨道电子亲和能等于该轨道 Hartree-Fock 能量的相反数。"
+  },
+  "ChemPaperLib.SpectroscopyAndPhotochemistry.KoopmansIonization.repulsionEnergy_insert": {
+    "en": "Under symmetric Coulomb and exchange integrals with zero self-interaction, inserting an unoccupied orbital k into the occupied set S increases the total repulsion energy by the sum of J(k, j) - K(k, j) over all j in S.",
+    "zh": "在库仑与交换积分对称且无自相互作用的条件下，将未占据轨道 k 加入占据集合 S 会使总排斥能量增加 j 遍历 S 的 J(k, j) - K(k, j) 之和。"
+  },
+  "ChemPaperLib.SpectroscopyAndPhotochemistry.KoopmansIonization.ionizationEnergy_anti": {
+    "en": "Under symmetric two-electron integrals and zero self-interaction, whenever occupied orbital k has orbital energy at most that of occupied orbital k', the frozen-orbital ionization energy of k' is at most that of k.",
+    "zh": "在双电子积分对称且无自相互作用的条件下，若占据轨道 k 的轨道能量不超过占据轨道 k' 的轨道能量，则 k' 的冻结轨道电离能不超过 k 的电离能。"
+  },
+  "ChemPaperLib.SpectroscopyAndPhotochemistry.KoopmansIonization.ionizationEnergy_strictAnti": {
+    "en": "Under symmetric two-electron integrals and zero self-interaction, a strictly lower occupied orbital energy yields a strictly higher frozen-orbital ionization energy.",
+    "zh": "在双电子积分对称且无自相互作用的条件下，占据轨道能量严格更低则其冻结轨道电离能严格更高。"
+  },
+  "ChemPaperLib.SpectroscopyAndPhotochemistry.KoopmansIonization.ionizationEnergy_homo_le_occupied": {
+    "en": "Under symmetric two-electron integrals and zero self-interaction, an occupied orbital achieving the maximum orbital energy in S attains the smallest frozen-orbital ionization energy among all occupied orbitals in S.",
+    "zh": "在双电子积分对称且无自相互作用的条件下，在占据集合 S 中轨道能量最高的占据轨道具有所有占据轨道中最小的冻结轨道电离能。"
+  },
+  "ChemPaperLib.SpectroscopyAndPhotochemistry.KoopmansIonization.ionizationEnergy_relaxed_le_koopmans": {
+    "en": "If the frozen-orbital cation state belongs to an admissible variational set and the relaxed cation state minimizes the energy functional E over that set, then the relaxed ionization energy E(relaxed) - E(neutral) is at most the Koopmans value minus the orbital energy of k.",
+    "zh": "若冻结轨道阳离子态属于容许变分集合且弛豫阳离子态在该集合上使能量泛函 E 取极小值，则弛豫电离能 E(relaxed) - E(neutral) 不超过 Koopmans 电离能即轨道 k 能量的相反数。"
+  },
+  "ChemPaperLib.SpectroscopyAndPhotochemistry.KoopmansIonization.determinantEnergy_empty": {
+    "en": "The total single-determinant electronic energy of the empty occupied orbital set is zero.",
+    "zh": "空占据轨道集合对应的单行列式总电子能量为零。"
+  },
+  "ChemPaperLib.SpectroscopyAndPhotochemistry.KoopmansIonization.determinantEnergy_singleton": {
+    "en": "Assuming zero self-interaction, the total electronic energy of a single occupied orbital k equals its one-electron core integral h(k).",
+    "zh": "在无自相互作用的假设下，仅含单个占据轨道 k 的体系总电子能量等于其单电子核芯积分 h(k)。"
+  },
+  "ChemPaperLib.SpectroscopyAndPhotochemistry.KoopmansIonization.determinantEnergy_pair": {
+    "en": "Under symmetric Coulomb and exchange integrals with zero self-interaction, the total electronic energy of two distinct occupied orbitals i and j equals h(i) + h(j) + J(i, j) - K(i, j).",
+    "zh": "在库仑与交换积分对称且无自相互作用的条件下，两个不同占据轨道 i 与 j 组成的体系总电子能量等于 h(i) + h(j) + J(i, j) - K(i, j)。"
+  },
+  "ChemPaperLib.SpectroscopyAndPhotochemistry.DopplerBroadening.dopplerLine_eq_velocityDensity": {
+    "en": "For positive rest frequency nu0 and positive speed of light c, evaluating the Gaussian Doppler line profile at frequency nu equals the Maxwellian velocity density at the inverted Doppler velocity (nu - nu0)/(nu0/c) divided by the Jacobian factor |nu0/c|.",
+    "zh": "当静止中心频率 nu0 与光速 c 均为正时，高斯多普勒线型在频率 nu 处的值等于麦克斯韦速度分布密度在反解速度 (nu - nu0)/(nu0/c) 处的值除以雅可比因子 |nu0/c|。"
+  },
+  "ChemPaperLib.SpectroscopyAndPhotochemistry.DopplerBroadening.doppler_changeOfVariables": {
+    "en": "For positive rest frequency nu0 and positive speed of light c, integrating any observable q against the Gaussian Doppler line profile over frequency equals integrating q composed with the linear Doppler shift against the Maxwellian velocity density over velocity.",
+    "zh": "当静止中心频率 nu0 与光速 c 均为正时，任意可观测量 q 对高斯多普勒线型的频率积分等于将 q 与线性多普勒频移复合后对麦克斯韦速度分布密度的速度积分。"
+  },
+  "ChemPaperLib.SpectroscopyAndPhotochemistry.DopplerBroadening.dopplerLine_integral": {
+    "en": "For any center frequency nu0 and strictly positive Doppler standard deviation s, the Gaussian Doppler line profile integrates to 1 over the real line.",
+    "zh": "对任意中心频率 nu0 与严格为正的多普勒标准差 s，高斯多普勒线型在实数轴上的总积分为 1。"
+  },
+  "ChemPaperLib.SpectroscopyAndPhotochemistry.DopplerBroadening.dopplerLine_symmetric": {
+    "en": "The Gaussian Doppler line profile is symmetric about its unperturbed center frequency nu0, taking equal values at nu0 - x and nu0 + x.",
+    "zh": "高斯多普勒线型关于未受扰动的中心频率 nu0 对称，在 nu0 - x 与 nu0 + x 处取值相等。"
+  },
+  "ChemPaperLib.SpectroscopyAndPhotochemistry.DopplerBroadening.dopplerLine_unique_peak": {
+    "en": "For a strictly positive Doppler standard deviation s, the Gaussian Doppler line profile attains a unique strict global maximum at the center frequency nu0.",
+    "zh": "当多普勒标准差 s 严格为正时，高斯多普勒线型在中心频率 nu0 处取得唯一的严格全局极大值。"
+  },
+  "ChemPaperLib.SpectroscopyAndPhotochemistry.DopplerBroadening.dopplerLine_halfMaximum_iff": {
+    "en": "For a strictly positive Doppler standard deviation s, the Gaussian Doppler line profile equals half its peak value at frequency nu if and only if the detuning |nu - nu0| equals the half-width at half-maximum.",
+    "zh": "当多普勒标准差 s 严格为正时，高斯多普勒线型在频率 nu 处等于峰值一半，当且仅当失谐量 |nu - nu0| 等于半高半宽。"
+  },
+  "ChemPaperLib.SpectroscopyAndPhotochemistry.DopplerBroadening.fwhm_eq": {
+    "en": "For positive speed of light c, Boltzmann constant k, temperature T, and molecular mass m, the Doppler full width at half maximum equals 2*nu0*sqrt(2*k*T*log(2)/(m*c^2)).",
+    "zh": "当光速 c、玻尔兹曼常数 k、温度 T 与分子质量 m 均为正时，多普勒半高全宽等于 2*nu0*sqrt(2*k*T*log(2)/(m*c^2))。"
+  },
+  "ChemPaperLib.SpectroscopyAndPhotochemistry.DopplerBroadening.fwhm_temperature_scale": {
+    "en": "Scaling the absolute temperature by a strictly positive factor a multiplies the Doppler full width at half maximum by sqrt(a).",
+    "zh": "将绝对温度按严格正因子 a 缩放会使多普勒半高全宽乘以 sqrt(a)。"
+  },
+  "ChemPaperLib.SpectroscopyAndPhotochemistry.DopplerBroadening.fwhm_mass_scale": {
+    "en": "Scaling the molecular mass by a strictly positive factor a divides the Doppler full width at half maximum by sqrt(a).",
+    "zh": "将分子质量按严格正因子 a 缩放会使多普勒半高全宽除以 sqrt(a)。"
+  },
+  "ChemPaperLib.SpectroscopyAndPhotochemistry.DopplerBroadening.fwhm_molar": {
+    "en": "Multiplying both the Boltzmann constant k and the molecular mass m by the same strictly positive factor N leaves the Doppler full width at half maximum unchanged, so the formula applies identically with the gas constant R and molar mass M.",
+    "zh": "将玻尔兹曼常数 k 与分子质量 m 同时乘以同一严格正因子 N 不改变多普勒半高全宽，因此该公式同样适用于气体常数 R 与摩尔质量 M。"
+  },
+  "ChemPaperLib.SpectroscopyAndPhotochemistry.DopplerBroadening.voigt_convolution": {
+    "en": "By definition, the Voigt line profile at detuning x is the convolution integral of the Gaussian profile of width s with the Lorentzian profile of half-width g.",
+    "zh": "按定义，失谐量 x 处的 Voigt 轮廓等于标准差为 s 的高斯轮廓与半宽为 g 的洛伦兹轮廓的卷积积分。"
+  },
+  "ChemPaperLib.SpectroscopyAndPhotochemistry.DopplerBroadening.voigt_integral": {
+    "en": "For strictly positive Gaussian standard deviation s and Lorentzian half-width g, the Voigt profile integrates to 1 over all detunings.",
+    "zh": "当高斯标准差 s 与洛伦兹半宽 g 均严格为正时，Voigt 轮廓在全实数失谐上的总积分为 1。"
+  },
+  "ChemPaperLib.SpectroscopyAndPhotochemistry.DopplerBroadening.voigt_symmetric": {
+    "en": "The Voigt profile is an even function of the detuning x, taking the same value at -x and x.",
+    "zh": "Voigt 轮廓是关于失谐量 x 的偶函数，在 -x 与 x 处取值相同。"
+  },
+  "ChemPaperLib.SpectroscopyAndPhotochemistry.DopplerBroadening.voigt_tendsto_gaussian": {
+    "en": "For a fixed strictly positive Doppler standard deviation s and any detuning x, the Voigt profile converges pointwise to the Gaussian profile as the Lorentzian half-width g tends to 0 from above.",
+    "zh": "对固定的严格正多普勒标准差 s 与任意失谐量 x，当洛伦兹半宽 g 从正方向趋于 0 时，Voigt 轮廓逐点收敛到高斯轮廓。"
+  },
+  "ChemPaperLib.SpectroscopyAndPhotochemistry.DopplerBroadening.voigt_tendsto_lorentzian": {
+    "en": "For a fixed strictly positive Lorentzian half-width g and any detuning x, the Voigt profile converges pointwise to the Lorentzian profile as the Doppler standard deviation s tends to 0 from above.",
+    "zh": "对固定的严格正洛伦兹半宽 g 与任意失谐量 x，当多普勒标准差 s 从正方向趋于 0 时，Voigt 轮廓逐点收敛到洛伦兹轮廓。"
+  },
+  "ChemPaperLib.SpectroscopyAndPhotochemistry.EinsteinCoefficients.modelAssumptions_nonempty": {
+    "en": "The two-level radiative equilibrium model assumptions (positive physical constants, transition frequency, and level degeneracies) are consistent and inhabited.",
+    "zh": "二能级辐射平衡模型的假设条件（正物理常数、跃迁频率与能级简并度）是一致且非空的。"
+  },
+  "ChemPaperLib.SpectroscopyAndPhotochemistry.EinsteinCoefficients.planckPrefactor_pos": {
+    "en": "Under the model assumptions, the frequency-dependent Planck numerator 8*pi*h*nu^3/c^3 is strictly positive.",
+    "zh": "在模型假设下，依赖频率的普朗克前因子 8*pi*h*nu^3/c^3 严格为正。"
+  },
+  "ChemPaperLib.SpectroscopyAndPhotochemistry.EinsteinCoefficients.thermalExponential_gt_one": {
+    "en": "At any strictly positive temperature T, the Boltzmann exponential exp(h*nu/(kB*T)) is strictly greater than 1.",
+    "zh": "在任意严格为正的温度 T 下，玻尔兹曼指数因子 exp(h*nu/(kB*T)) 严格大于 1。"
+  },
+  "ChemPaperLib.SpectroscopyAndPhotochemistry.EinsteinCoefficients.thermalExponential_injective": {
+    "en": "The map sending temperature T to exp(h*nu/(kB*T)) is injective, so distinct temperatures yield distinct thermal exponentials.",
+    "zh": "将温度 T 映射到 exp(h*nu/(kB*T)) 的函数是单射，因此不同温度对应不同的热指数因子。"
+  },
+  "ChemPaperLib.SpectroscopyAndPhotochemistry.EinsteinCoefficients.planckDensity_pos": {
+    "en": "At every strictly positive temperature T, the Planck spectral energy density is strictly positive.",
+    "zh": "在任意严格为正的温度 T 下，普朗克光谱能量密度严格为正。"
+  },
+  "ChemPaperLib.SpectroscopyAndPhotochemistry.EinsteinCoefficients.reduced_balance": {
+    "en": "Eliminating the level populations via the Boltzmann ratio reduces radiative detailed balance at temperature T to (g1*B12*exp(h*nu/(kB*T)) - g2*B21)*u = g2*A21.",
+    "zh": "利用玻尔兹曼布居比消去上下能级布居数后，温度 T 处的辐射细致平衡方程化简为 (g1*B12*exp(h*nu/(kB*T)) - g2*B21)*u = g2*A21。"
+  },
+  "ChemPaperLib.SpectroscopyAndPhotochemistry.EinsteinCoefficients.equilibrium_density": {
+    "en": "Whenever the denominator g1*B12*exp(h*nu/(kB*T)) - g2*B21 is nonzero, detailed balance uniquely expresses the equilibrium radiation density u as g2*A21 / (g1*B12*exp(h*nu/(kB*T)) - g2*B21).",
+    "zh": "只要分母 g1*B12*exp(h*nu/(kB*T)) - g2*B21 非零，细致平衡就唯一地将平衡辐射能量密度 u 表示为 g2*A21 / (g1*B12*exp(h*nu/(kB*T)) - g2*B21)。"
+  },
+  "ChemPaperLib.SpectroscopyAndPhotochemistry.EinsteinCoefficients.planck_match_constraint": {
+    "en": "If detailed balance holds at a positive temperature T with the Planck spectral energy density, then the Einstein coefficients satisfy the linear relation (g1*B12*planckPrefactor - g2*A21)*exp(h*nu/(kB*T)) = g2*B21*planckPrefactor - g2*A21.",
+    "zh": "若在正温度 T 处普朗克光谱能量密度满足细致平衡，则爱因斯坦系数满足关于 exp(h*nu/(kB*T)) 的线性约束 (g1*B12*planckPrefactor - g2*A21)*exp(h*nu/(kB*T)) = g2*B21*planckPrefactor - g2*A21。"
+  },
+  "ChemPaperLib.SpectroscopyAndPhotochemistry.EinsteinCoefficients.coefficients_of_two_planck_matches": {
+    "en": "If B12 is positive and detailed balance matches the Planck spectrum at two distinct positive temperatures, then both Einstein relations hold: g1*B12 = g2*B21 and A21/B21 equals the Planck prefactor 8*pi*h*nu^3/c^3.",
+    "zh": "若 B12 为正且细致平衡在两个不同正温度下均与普朗克谱一致，则两个爱因斯坦关系同时成立：g1*B12 = g2*B21 且 A21/B21 等于普朗克前因子 8*pi*h*nu^3/c^3。"
+  },
+  "ChemPaperLib.SpectroscopyAndPhotochemistry.EinsteinCoefficients.density_eq_planck_of_coefficients": {
+    "en": "Conversely, if B12 is positive and the Einstein coefficients satisfy g1*B12 = g2*B21 and A21/B21 = planckPrefactor, then detailed balance at any positive temperature forces the equilibrium radiation density u to equal the Planck density.",
+    "zh": "反之，若 B12 为正且爱因斯坦系数满足 g1*B12 = g2*B21 与 A21/B21 = planckPrefactor，则任意正温度下的细致平衡都迫使平衡辐射能量密度 u 等于普朗克密度。"
+  },
+  "ChemPaperLib.SpectroscopyAndPhotochemistry.EinsteinCoefficients.noStim_density": {
+    "en": "With positive absorption coefficient B12 and stimulated emission set to zero (B21 = 0), detailed balance forces the equilibrium radiation density u into the Wien form (A21/B12)*(g2/g1)*exp(-h*nu/(kB*T)).",
+    "zh": "当吸收系数 B12 为正且受激发射系数 B21 设为 0 时，细致平衡迫使平衡辐射能量密度 u 取维恩形式 (A21/B12)*(g2/g1)*exp(-h*nu/(kB*T))。"
+  },
+  "ChemPaperLib.SpectroscopyAndPhotochemistry.EinsteinCoefficients.noStim_match_iff": {
+    "en": "At a positive temperature T, a Wien spectrum C*exp(-h*nu/(kB*T)) equals the Planck density if and only if (C - planckPrefactor)*exp(h*nu/(kB*T)) = C.",
+    "zh": "在正温度 T 处，维恩谱 C*exp(-h*nu/(kB*T)) 等于普朗克密度，当且仅当 (C - planckPrefactor)*exp(h*nu/(kB*T)) = C。"
+  },
+  "ChemPaperLib.SpectroscopyAndPhotochemistry.EinsteinCoefficients.calibrated_wien_lt_planck": {
+    "en": "At every positive temperature T, the Wien spectrum calibrated with amplitude equal to the Planck prefactor is strictly smaller than the Planck spectral energy density.",
+    "zh": "在任意正温度 T 下，以普朗克前因子为振幅标定的维恩谱严格小于普朗克光谱能量密度。"
+  },
+  "ChemPaperLib.SpectroscopyAndPhotochemistry.EinsteinCoefficients.noStim_cannot_match_two_temperatures": {
+    "en": "No single fixed positive amplitude C allows a Wien spectrum C*exp(-h*nu/(kB*T)) to match the Planck spectral energy density at two distinct positive temperatures.",
+    "zh": "不存在任何固定的正振幅 C，能使维恩谱 C*exp(-h*nu/(kB*T)) 在两个不同的正温度下同时匹配普朗克光谱能量密度。"
+  },
+  "ChemPaperLib.SpectroscopyAndPhotochemistry.EinsteinCoefficients.noStim_cannot_match_all_temperatures": {
+    "en": "No fixed positive amplitude C allows a Wien spectrum without stimulated emission to match the Planck spectral energy density across all positive temperatures.",
+    "zh": "不存在任何固定的正振幅 C，能使不含受激发射的维恩谱在所有正温度下都与普朗克光谱能量密度一致。"
+  },
+  "ChemPaperLib.SpectroscopyAndPhotochemistry.VibrationalNormalModes.rigid_finrank_nonlinear": {
+    "en": "For a nonlinear equilibrium configuration of N nuclei, the subspace of infinitesimal rigid translations and rotations has real dimension 6.",
+    "zh": "对非线性平衡构型的 N 原子分子，无穷小刚体平动与转动子空间的实维数为 6。"
+  },
+  "ChemPaperLib.SpectroscopyAndPhotochemistry.VibrationalNormalModes.rigid_finrank_linear": {
+    "en": "For a linear equilibrium configuration of N nuclei, the subspace of infinitesimal rigid motions has real dimension 5.",
+    "zh": "对线性平衡构型的 N 原子分子，无穷小刚体运动子空间的实维数为 5。"
+  },
+  "ChemPaperLib.SpectroscopyAndPhotochemistry.VibrationalNormalModes.mem_vibrationalSubspace": {
+    "en": "A Cartesian nuclear displacement vector v belongs to the vibrational subspace if and only if it is mass-orthogonal to every vector u in the rigid-motion subspace.",
+    "zh": "笛卡尔核位移向量 v 属于振动子空间，当且仅当它对刚体运动子空间中的每个向量 u 都满足质量加权正交。"
+  },
+  "ChemPaperLib.SpectroscopyAndPhotochemistry.VibrationalNormalModes.vibrational_finrank_nonlinear": {
+    "en": "For a nonlinear N-atom molecule with strictly positive nuclear masses, the vibrational subspace has real dimension 3*N - 6.",
+    "zh": "对具有严格正核质量的非线性 N 原子分子，振动子空间的实维数为 3*N - 6。"
+  },
+  "ChemPaperLib.SpectroscopyAndPhotochemistry.VibrationalNormalModes.vibrational_finrank_linear": {
+    "en": "For a linear N-atom molecule with strictly positive nuclear masses, the vibrational subspace has real dimension 3*N - 5.",
+    "zh": "对具有严格正核质量的线性 N 原子分子，振动子空间的实维数为 3*N - 5。"
+  },
+  "ChemPaperLib.SpectroscopyAndPhotochemistry.VibrationalNormalModes.weightedHessian_isHermitian": {
+    "en": "Whenever the force-constant matrix F is symmetric (Hermitian over the reals), the mass-weighted Hessian matrix constructed from masses m and F is also symmetric.",
+    "zh": "只要力常数矩阵 F 对称（实埃尔米特），由质量 m 与 F 构造的质量加权海森矩阵同样对称。"
+  },
+  "ChemPaperLib.SpectroscopyAndPhotochemistry.VibrationalNormalModes.generalized_iff_GF": {
+    "en": "For strictly positive masses m, a vector v and scalar l solve the generalized eigenvalue equation F*v = l*M*v with diagonal mass matrix M if and only if they solve the Wilson GF eigenvalue equation M^(-1)*F*v = l*v.",
+    "zh": "当质量 m 严格为正时，向量 v 与标量 l 满足广义本征值方程 F*v = l*M*v（M 为对角质量矩阵），当且仅当它们满足 Wilson GF 本征值方程 M^(-1)*F*v = l*v。"
+  },
+  "ChemPaperLib.SpectroscopyAndPhotochemistry.VibrationalNormalModes.generalized_iff_weighted": {
+    "en": "For strictly positive masses m, a vector v and scalar l satisfy F*v = l*M*v if and only if the mass-weighted vector M^(1/2)*v is an eigenvector of the mass-weighted Hessian with the same eigenvalue l.",
+    "zh": "当质量 m 严格为正时，向量 v 与标量 l 满足 F*v = l*M*v，当且仅当质量加权向量 M^(1/2)*v 是质量加权海森矩阵对应同一本征值 l 的本征向量。"
+  },
+  "ChemPaperLib.SpectroscopyAndPhotochemistry.VibrationalNormalModes.generalized_eigenvalue_nonneg": {
+    "en": "For strictly positive masses and a positive semidefinite force-constant matrix F, every generalized eigenvalue l belonging to a nonzero eigenvector v is nonnegative.",
+    "zh": "当质量严格为正且力常数矩阵 F 半正定时，任意非零广义本征向量 v 所对应的广义本征值 l 均非负。"
+  },
+  "ChemPaperLib.SpectroscopyAndPhotochemistry.VibrationalNormalModes.normalBasis_generalized": {
+    "en": "For strictly positive masses and a symmetric force-constant matrix F, every basis vector k of the constructed normal-mode basis satisfies the generalized eigenvalue equation F*b(k) = l(k)*M*b(k).",
+    "zh": "当质量严格为正且力常数矩阵 F 对称时，所构造简正模基中的每个基向量 k 都满足广义本征值方程 F*b(k) = l(k)*M*b(k)。"
+  },
+  "ChemPaperLib.SpectroscopyAndPhotochemistry.VibrationalNormalModes.normalBasis_mass_orthogonal": {
+    "en": "The constructed normal-mode basis vectors are orthonormal with respect to the diagonal mass inner product: b(j) dot (M*b(k)) equals 1 when j = k and 0 otherwise.",
+    "zh": "所构造的简正模基向量关于对角质量内积标准正交：b(j) 与 M*b(k) 的点积在 j = k 时为 1，否则为 0。"
+  },
+  "ChemPaperLib.SpectroscopyAndPhotochemistry.VibrationalNormalModes.normalBasis_force_orthogonal": {
+    "en": "The constructed normal-mode basis diagonalizes the force-constant matrix F: b(j) dot (F*b(k)) equals the k-th normal eigenvalue when j = k and 0 otherwise.",
+    "zh": "所构造的简正模基将力常数矩阵 F 对角化：b(j) 与 F*b(k) 的点积在 j = k 时等于第 k 个简正本征值，否则为 0。"
+  },
+  "ChemPaperLib.SpectroscopyAndPhotochemistry.VibrationalNormalModes.kinetic_energy_decoupled": {
+    "en": "When a velocity vector is expanded in the normal-mode basis with modal velocities P, the total kinetic energy decouples into (1/2) times the sum of P(k)^2 over all modes.",
+    "zh": "当速度向量按简正模基展开为模态速度 P 时，总动能解耦为 (1/2) 乘以各模态 P(k)^2 之和。"
+  },
+  "ChemPaperLib.SpectroscopyAndPhotochemistry.VibrationalNormalModes.potential_energy_decoupled": {
+    "en": "When a displacement vector is expanded in the normal-mode basis with modal coordinates Q, the harmonic potential energy decouples into (1/2) times the sum of normalEigenvalue(k)*Q(k)^2 over all modes.",
+    "zh": "当位移向量按简正模基展开为模态坐标 Q 时，谐振势能解耦为 (1/2) 乘以各模态 normalEigenvalue(k)*Q(k)^2 之和。"
+  },
+  "ChemPaperLib.SpectroscopyAndPhotochemistry.VibrationalNormalModes.harmonic_hamiltonian_decoupled": {
+    "en": "For strictly positive masses and a positive semidefinite force-constant matrix F, the total harmonic Hamiltonian separates into a sum of independent unit-mass harmonic oscillators (1/2)*(P(k)^2 + omega(k)^2*Q(k)^2) with angular frequencies omega(k) = sqrt(normalEigenvalue(k)).",
+    "zh": "当质量严格为正且力常数矩阵 F 半正定时，总谐振哈密顿量分解为彼此独立的单位质量谐振子之和 (1/2)*(P(k)^2 + omega(k)^2*Q(k)^2)，其中角频率 omega(k) = sqrt(normalEigenvalue(k))。"
+  },
+  "ChemPaperLib.SpectroscopyAndPhotochemistry.StarkEffect.inducedWork_quadratic": {
+    "en": "The quasistatic charging work against an induced dipole of polarizability alpha in a static electric field equals -alpha*field^2/2.",
+    "zh": "在静电场中对极化率为 alpha 的诱导偶极做准静态充电功的结果为 -alpha*field^2/2。"
+  },
+  "ChemPaperLib.SpectroscopyAndPhotochemistry.StarkEffect.energyJet_exists": {
+    "en": "Whenever every coupled neighboring level in a symmetry sector has a nonzero energy gap from the reference level, there exist first-order and second-order Stark energy coefficients l and q admitting a valid second-order perturbative EnergyJet.",
+    "zh": "只要对称扇区中每个耦合邻近能级与参考能级的能隙均非零，就存在一阶与二阶斯塔克能量系数 l 和 q，使合法的二阶微扰 EnergyJet 存在。"
+  },
+  "ChemPaperLib.SpectroscopyAndPhotochemistry.StarkEffect.firstOrder_diagonal": {
+    "en": "In any second-order Stark EnergyJet for a dipole moment mu and static field F, the first-order energy shift l equals -(mu*F) times the sector's diagonal direction-cosine matrix element.",
+    "zh": "在偶极矩为 mu、静电场为 F 的任意二阶斯塔克 EnergyJet 中，一阶能量移动 l 等于 -(mu*F) 乘以该扇区的对角方向余弦矩阵元。"
+  },
+  "ChemPaperLib.SpectroscopyAndPhotochemistry.StarkEffect.symmetricTop_linear": {
+    "en": "For a symmetric-top rotational state with positive total angular momentum J and quantum numbers K and M whose diagonal matrix element is rotorDiagonal(J, K, M), the first-order Stark shift is -(mu*F)*K*M/(J*(J + 1)).",
+    "zh": "对总角动量 J 为正、量子数为 K 与 M 且对角矩阵元为 rotorDiagonal(J, K, M) 的对称陀螺转动态，其一阶斯塔克位移为 -(mu*F)*K*M/(J*(J + 1))。"
+  },
+  "ChemPaperLib.SpectroscopyAndPhotochemistry.StarkEffect.linearRotor_firstOrder": {
+    "en": "For a linear rigid rotor (K = 0) with diagonal matrix element rotorDiagonal(J, 0, M), the first-order Stark energy shift vanishes identically.",
+    "zh": "对 K = 0 且对角矩阵元为 rotorDiagonal(J, 0, M) 的线性刚性转子，一阶斯塔克能量移动恒为零。"
+  },
+  "ChemPaperLib.SpectroscopyAndPhotochemistry.StarkEffect.firstOrder_noDipole": {
+    "en": "When the permanent dipole moment mu is zero, the first-order Stark energy shift l vanishes in every symmetry sector.",
+    "zh": "当永久偶极矩 mu 为零时，任意对称扇区中的一阶斯塔克能量移动 l 均为零。"
+  },
+  "ChemPaperLib.SpectroscopyAndPhotochemistry.StarkEffect.mixingAmplitude": {
+    "en": "For any coupled neighbor i with nonzero energy gap in a second-order Stark EnergyJet, the first-order state-mixing amplitude equals mu*F*coupling(i)/gap(i).",
+    "zh": "在二阶斯塔克 EnergyJet 中，对任意能隙非零的耦合邻近态 i，一阶态混合振幅等于 mu*F*coupling(i)/gap(i)。"
+  },
+  "ChemPaperLib.SpectroscopyAndPhotochemistry.StarkEffect.secondOrder_spectralSum": {
+    "en": "When all coupled neighbor gaps are nonzero, the second-order Stark energy coefficient q equals -(mu^2*F^2) times the spectral sum of coupling(i)^2/gap(i) minus the polarizability term alpha*F^2/2.",
+    "zh": "当所有耦合邻近能隙均非零时，二阶斯塔克能量系数 q 等于 -(mu^2*F^2) 乘以 coupling(i)^2/gap(i) 的谱和，再减去极化率项 alpha*F^2/2。"
+  },
+  "ChemPaperLib.SpectroscopyAndPhotochemistry.StarkEffect.nonpolar_quadratic": {
+    "en": "For a nonpolar molecule with permanent dipole moment mu = 0, the first-order Stark shift vanishes and the second-order shift is purely the induced-dipole term -alpha*F^2/2.",
+    "zh": "对永久偶极矩 mu = 0 的非极性分子，一阶斯塔克位移为零，而二阶位移纯粹为诱导偶极项 -alpha*F^2/2。"
+  },
+  "ChemPaperLib.SpectroscopyAndPhotochemistry.StarkEffect.nonpolar_response_nonzero_iff": {
+    "en": "For a nonpolar molecule (mu = 0), the second-order Stark energy shift q is nonzero if and only if both the polarizability alpha and the applied electric field F are nonzero.",
+    "zh": "对非极性分子（mu = 0），二阶斯塔克能量位移 q 非零，当且仅当极化率 alpha 与外加电场 F 均非零。"
+  },
+  "ChemPaperLib.SpectroscopyAndPhotochemistry.StarkEffect.rotor_signedGaps": {
+    "en": "In the two-neighbor linear rigid-rotor sector with rotational constant B and quantum numbers J and M, the signed energy gaps to the J - 1 and J + 1 neighbors are -2*B*J and 2*B*(J + 1), respectively.",
+    "zh": "在转动常数为 B、量子数为 J 与 M 的线性刚性转子两邻近扇区中，到 J - 1 与 J + 1 邻近态的有符号能隙分别为 -2*B*J 与 2*B*(J + 1)。"
+  },
+  "ChemPaperLib.SpectroscopyAndPhotochemistry.StarkEffect.linearRotor_secondOrder": {
+    "en": "For a polar linear rigid rotor with positive rotational constant B, positive J, |M| <= J, and zero polarizability, the second-order Stark energy shift equals mu^2*F^2*(J*(J + 1) - 3*M^2)/(2*B*J*(J + 1)*(2*J - 1)*(2*J + 3)).",
+    "zh": "对转动常数 B 为正、J 为正、|M| <= J 且极化率为零的极性线性刚性转子，其二阶斯塔克能量位移等于 mu^2*F^2*(J*(J + 1) - 3*M^2)/(2*B*J*(J + 1)*(2*J - 1)*(2*J + 3))。"
+  },
+  "ChemPaperLib.SpectroscopyAndPhotochemistry.StarkEffect.rotor_cancellation": {
+    "en": "In a polar linear rigid rotor with positive rotational constant B and zero polarizability, the second-order Stark shift vanishes identically in the (J = 3, M = 2) state because J*(J + 1) = 3*M^2 cancels the numerator.",
+    "zh": "对转动常数 B 为正且极化率为零的极性线性刚性转子，在 (J = 3, M = 2) 态中由于分子满足 J*(J + 1) = 3*M^2 相互抵消，二阶斯塔克位移恒为零。"
+  },
+  "ChemPaperLib.SpectroscopyAndPhotochemistry.StarkEffect.groundRotor_quadratic": {
+    "en": "For a polar linear rigid rotor with positive rotational constant B and zero polarizability in its rotational ground state (J = 0), the second-order Stark shift equals -(mu^2*F^2)/(6*B).",
+    "zh": "对转动常数 B 为正且极化率为零的极性线性刚性转子，在转动基态 (J = 0) 下的二阶斯塔克位移等于 -(mu^2*F^2)/(6*B)。"
+  },
+  "ChemPaperLib.SpectroscopyAndPhotochemistry.StarkEffect.shrinkingGaps_unbounded": {
+    "en": "With nonzero permanent dipole moment, nonzero field, nonzero neighbor gaps, and a nonzero spectral sum, scaling all sector gaps by a sufficiently small positive factor B makes the magnitude of the second-order perturbative shift |q| exceed any prescribed bound R.",
+    "zh": "当永久偶极矩、外加电场、各邻近能隙以及谱和均非零时，将扇区所有能隙统一乘以足够小的正缩放因子 B，可使二阶微扰位移的绝对值 |q| 超过任意给定的界 R。"
+  }
+}

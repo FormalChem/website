@@ -1,0 +1,482 @@
+{
+  "ChemPaperLib.Electrochemistry.ElectrochemicalPotential.electrochem_shift_phi": {
+    "en": "Shifting the electrostatic potential phi of a phase by a constant c adds z*F*c to the electrochemical potential of a species with charge number z.",
+    "zh": "将某一相的静电势 phi 平移常数 c，会使电荷数为 z 的物种的电化学势增加 z*F*c。"
+  },
+  "ChemPaperLib.Electrochemistry.ElectrochemicalPotential.electrochem_difference_shift_invariant": {
+    "en": "The electrochemical potential difference between two phases is unchanged when the electrostatic potential of both phases is shifted by the same constant c.",
+    "zh": "将两相的静电势同时平移相同常数 c，不改变两相之间的电化学势差。"
+  },
+  "ChemPaperLib.Electrochemistry.ElectrochemicalPotential.galvaniDrop_antisymm": {
+    "en": "Exchanging the two phases negates the Galvani potential difference between them.",
+    "zh": "交换两相顺序会使它们之间的伽伐尼电位差反号。"
+  },
+  "ChemPaperLib.Electrochemistry.ElectrochemicalPotential.galvaniDrop_add": {
+    "en": "Across three phases, the Galvani potential difference from the first phase to the third equals the sum of the drops from the first to the second and from the second to the third.",
+    "zh": "跨三相的伽伐尼电位差满足可加性，即第一相到第三相的电位差等于第一相到第二相与第二相到第三相的电位差之和。"
+  },
+  "ChemPaperLib.Electrochemistry.ElectrochemicalPotential.galvaniDrop_unique": {
+    "en": "Whenever z*F is nonzero, any potential difference d satisfying z*F*d = mu1 - mu2 must equal the Galvani potential difference between the two phases.",
+    "zh": "只要 z*F 非零，任何满足 z*F*d = mu1 - mu2 的电位差 d 都必然等于两相间的伽伐尼电位差。"
+  },
+  "ChemPaperLib.Electrochemistry.ElectrochemicalPotential.equilibrium_galvani": {
+    "en": "When z*F is nonzero and a species has equal electrochemical potentials in two phases, the electrostatic potential difference phi2 - phi1 equals the Galvani potential difference (mu1 - mu2)/(z*F).",
+    "zh": "当 z*F 非零且某物种在两相中的电化学势相等时，静电势差 phi2 - phi1 等于伽伐尼电位差 (mu1 - mu2)/(z*F)。"
+  },
+  "ChemPaperLib.Electrochemistry.ElectrochemicalPotential.electrochem_eq_iff_galvani": {
+    "en": "Whenever z*F is nonzero, equality of a species' electrochemical potentials across two phases holds if and only if phi2 - phi1 equals the Galvani potential difference.",
+    "zh": "只要 z*F 非零，某物种在两相间电化学势相等当且仅当 phi2 - phi1 等于对应的伽伐尼电位差。"
+  },
+  "ChemPaperLib.Electrochemistry.ElectrochemicalPotential.uniform_of_zero_gradient": {
+    "en": "For differentiable chemical and electrostatic potential profiles, if the spatial derivative of the electrochemical potential vanishes everywhere, then the electrochemical potential is equal at every pair of points.",
+    "zh": "对可微的化学势与静电势分布，若电化学势的空间导数处处为零，则电化学势在任意两点处取值相同。"
+  },
+  "ChemPaperLib.Electrochemistry.ElectrochemicalPotential.uniform_iff_chemical_compensation": {
+    "en": "Having equal electrochemical potentials at two positions is equivalent to the chemical potential difference mu(q) - mu(p) being exactly balanced by -z*F*(phi(q) - phi(p)).",
+    "zh": "两点处电化学势相等当且仅当化学势差 mu(q) - mu(p) 恰好被 -z*F*(phi(q) - phi(p)) 抵消。"
+  },
+  "ChemPaperLib.Electrochemistry.ElectrochemicalPotential.uniform_at_constant_phi": {
+    "en": "If two positions share the same electrostatic potential and the same electrochemical potential, then their chemical potentials are equal.",
+    "zh": "若两点处的静电势和电化学势均相等，则两点的化学势也必然相等。"
+  },
+  "ChemPaperLib.Electrochemistry.ElectrochemicalPotential.electrochemFun_hasDerivAt": {
+    "en": "At any point where both the chemical potential and electrostatic potential are differentiable, the spatial derivative of the electrochemical potential equals mu' + z*F*phi'.",
+    "zh": "在化学势与静电势均可微的任意点处，电化学势的空间导数等于 mu' + z*F*phi'。"
+  },
+  "ChemPaperLib.Electrochemistry.ElectrochemicalPotential.equilibrium_gradient_balance": {
+    "en": "At a point where the chemical and electrostatic potentials are differentiable and the electrochemical potential has zero derivative, the chemical and electric driving forces balance so that mu' + z*F*phi' = 0.",
+    "zh": "在化学势与静电势可微且电化学势导数为零的点处，化学驱动力与电场驱动力相互平衡，满足 mu' + z*F*phi' = 0。"
+  },
+  "ChemPaperLib.Electrochemistry.ElectrochemicalPotential.donnan_log_ratio": {
+    "en": "For positive gas constant R, temperature T, and positive activities a1 and a2 at ideal-solution electrochemical equilibrium across two phases, log(a2/a1) equals z*F*(phi1 - phi2)/(R*T).",
+    "zh": "对正的气体常数 R、温度 T 以及在理想溶液两相电化学平衡下的正活度 a1 和 a2，活度比的对数 log(a2/a1) 等于 z*F*(phi1 - phi2)/(R*T)。"
+  },
+  "ChemPaperLib.Electrochemistry.ElectrochemicalPotential.donnan_equilibrium_composition": {
+    "en": "Under positive R, T, and activities at ideal-solution electrochemical equilibrium across two phases, the second-phase activity a2 equals a1 times the Donnan exponential factor.",
+    "zh": "在正的 R、T 与活度满足理想溶液两相电化学平衡时，第二相活度 a2 等于 a1 乘以 Donnan 指数分布因子。"
+  },
+  "ChemPaperLib.Electrochemistry.ElectrochemicalPotential.donnanRatio_shift_invariant": {
+    "en": "Adding the same constant c to the electrostatic potential of both phases leaves the Donnan activity ratio unchanged.",
+    "zh": "将两相的静电势同时加上相同常数 c，不改变 Donnan 活度比。"
+  },
+  "ChemPaperLib.Electrochemistry.CellEfficiency.drivenVoltage_nernst_eq_gibbs_add_loss": {
+    "en": "When the reversible voltage is evaluated from the Nernst equation with standard potential -dG0/(n*F), the driven electrolysis voltage equals the Gibbs-based operating cell potential plus the polarization loss.",
+    "zh": "当可逆电压由标准电位为 -dG0/(n*F) 的能斯特方程给出时，电解驱动电压等于基于工作组成吉布斯自由能的电池电位加上极化损失。"
+  },
+  "ChemPaperLib.Electrochemistry.CellEfficiency.faradaicEfficiency_mem_unitInterval": {
+    "en": "When target and side currents are nonnegative and sum to a positive total current, the faradaic efficiency lies in the closed unit interval from 0 to 1.",
+    "zh": "当目标电流与副反应电流均非负且之和为正的总电流时，法拉第效率落在闭区间 [0, 1] 内。"
+  },
+  "ChemPaperLib.Electrochemistry.CellEfficiency.faradaicEfficiency_eq_one_iff": {
+    "en": "For a positive total current equal to the sum of target and side currents, the faradaic efficiency equals 1 if and only if the side current is zero.",
+    "zh": "对等于目标电流与副反应电流之和的正总电流，法拉第效率等于 1 当且仅当副反应电流为零。"
+  },
+  "ChemPaperLib.Electrochemistry.CellEfficiency.driven_voltageEfficiency_mem_unitInterval": {
+    "en": "For a positive reversible voltage and nonnegative polarization loss, the voltage efficiency of a driven electrolytic cell lies in the closed interval from 0 to 1.",
+    "zh": "对正的可逆电压与非负极化损失，电解驱动电池的电压效率落在闭区间 [0, 1] 内。"
+  },
+  "ChemPaperLib.Electrochemistry.CellEfficiency.energyEfficiency_eq_voltage_mul_faradaic": {
+    "en": "The overall energy efficiency of the cell factors identically as the product of its voltage efficiency and its faradaic efficiency.",
+    "zh": "电池的总能量效率恒等于其电压效率与法拉第效率之积。"
+  },
+  "ChemPaperLib.Electrochemistry.CellEfficiency.driven_energyEfficiency_mem_unitInterval": {
+    "en": "For a positive reversible voltage, nonnegative polarization loss, and nonnegative target and side currents summing to a positive total current, the driven-cell energy efficiency lies in the closed interval from 0 to 1.",
+    "zh": "当可逆电压为正、极化损失非负且非负的目标与副反应电流之和为正总电流时，电解驱动电池的能量效率落在闭区间 [0, 1] 内。"
+  },
+  "ChemPaperLib.Electrochemistry.CellEfficiency.polarization_power_balance": {
+    "en": "At a given current, the excess of terminal electrical power over reversible power in a driven cell equals the current times the sum of activation, ohmic, and concentration overpotentials.",
+    "zh": "在给定电流下，电解驱动电池的端功率超出可逆功率的部分等于电流乘以活化、欧姆与浓差过电位之和。"
+  },
+  "ChemPaperLib.Electrochemistry.CellEfficiency.input_sub_useful_power": {
+    "en": "When total current equals target plus side current, the difference between driven input power and useful reversible product power equals total current times polarization loss plus reversible voltage times side current.",
+    "zh": "当总电流等于目标电流与副反应电流之和时，驱动输入功率减去目标产物的可逆有用功率等于总电流乘以极化损失加上可逆电压乘以副反应电流。"
+  },
+  "ChemPaperLib.Electrochemistry.CellEfficiency.driven_energyEfficiency_eq_one_iff": {
+    "en": "For a positive reversible voltage, nonnegative polarization loss, nonnegative side current, and positive total current equal to target plus side current, driven-cell energy efficiency equals 1 if and only if both polarization loss and side current vanish.",
+    "zh": "当可逆电压为正、极化损失与副反应电流非负且总电流为正并等于目标与副反应电流之和时，电解电池能量效率等于 1 当且仅当极化损失与副反应电流同时为零。"
+  },
+  "ChemPaperLib.Electrochemistry.CellEfficiency.energyEfficiency_strictAntiOn_overpotential": {
+    "en": "For fixed positive reversible voltage, target current, and total current, driven-cell energy efficiency is strictly decreasing with respect to nonnegative overpotential loss.",
+    "zh": "在正的可逆电压、目标电流与总电流固定时，电解驱动电池的能量效率随非负过电位损失严格递减。"
+  },
+  "ChemPaperLib.Electrochemistry.CellEfficiency.energyEfficiency_strictMonoOn_reversibleVoltage": {
+    "en": "For fixed positive polarization loss, target current, and total current, driven-cell energy efficiency is strictly increasing with respect to positive reversible voltage.",
+    "zh": "在正的极化损失、目标电流与总电流固定时，电解驱动电池的能量效率随正可逆电压严格递增。"
+  },
+  "ChemPaperLib.Electrochemistry.CellEfficiency.discharge_voltageEfficiency_mem_unitInterval": {
+    "en": "For a positive reversible voltage and nonnegative polarization loss not exceeding the reversible voltage, the discharge voltage efficiency lies in the closed interval from 0 to 1.",
+    "zh": "当可逆电压为正且非负极化损失不超过可逆电压时，放电电池的电压效率落在闭区间 [0, 1] 内。"
+  },
+  "ChemPaperLib.Electrochemistry.CellEfficiency.ohmicPower_peak_gap": {
+    "en": "For a positive internal resistance R, the deficit of ohmic discharge power below its peak value E^2/(4*R) equals R times the squared deviation of the current from E/(2*R).",
+    "zh": "对正内阻 R，欧姆放电功率低于其峰值 E^2/(4*R) 的差值等于 R 乘以电流偏离 E/(2*R) 的平方。"
+  },
+  "ChemPaperLib.Electrochemistry.CellEfficiency.ohmicPower_le_peak": {
+    "en": "For any positive internal resistance R, the ohmic discharge power never exceeds the peak load power E^2/(4*R).",
+    "zh": "对任意正内阻 R，欧姆放电功率始终不超过最大负载功率 E^2/(4*R)。"
+  },
+  "ChemPaperLib.Electrochemistry.CellEfficiency.ohmicPower_eq_peak_iff": {
+    "en": "For positive reversible voltage E and positive internal resistance R, the current E/(2*R) is positive, keeps the discharge voltage positive, and is the unique current attaining peak ohmic power E^2/(4*R).",
+    "zh": "对正可逆电压 E 与正内阻 R，电流 E/(2*R) 为正且保持放电端电压为正，同时是使欧姆放电功率达到峰值 E^2/(4*R) 的唯一电流。"
+  },
+  "ChemPaperLib.Electrochemistry.FaradayLaws.electronRate_eq_stoich": {
+    "en": "Any reaction rate vector lying in the stoichiometric subspace of an electrode reaction with electron number z satisfies electron consumption rate equal to z times the product formation rate.",
+    "zh": "位于电子数为 z 的电极反应化学计量空间中的任意速率向量，其电子消耗速率必等于 z 倍产物生成速率。"
+  },
+  "ChemPaperLib.Electrochemistry.FaradayLaws.passedCharge_add_adjacent": {
+    "en": "If the current is integrable on adjacent intervals from a to b and from b to c, the total charge passed from a to c equals the sum of the charges passed on the two subintervals.",
+    "zh": "若电流在相邻区间 [a, b] 与 [b, c] 上均可积，则从 a 到 c 通过的总电量等于两段子区间上通过电量之和。"
+  },
+  "ChemPaperLib.Electrochemistry.FaradayLaws.passedCharge_constant": {
+    "en": "For a constant current over the time interval from a to b, the total passed charge equals (b - a) times that current.",
+    "zh": "在时间区间 [a, b] 上施加恒定电流时，通过的总电量等于 (b - a) 乘以该电流。"
+  },
+  "ChemPaperLib.Electrochemistry.FaradayLaws.current_eq_faraday_mul_rate": {
+    "en": "Under the single-pathway electrolysis model assumptions, the instantaneous current equals z times the Faraday constant times the product formation rate at every time in the interval.",
+    "zh": "在单路径电解模型假设下，区间内任意时刻的瞬时电流都等于 z 乘以法拉第常数再乘以产物生成速率。"
+  },
+  "ChemPaperLib.Electrochemistry.FaradayLaws.charge_eq_faraday_mul_extent": {
+    "en": "Under the single-pathway electrolysis model assumptions, the passed charge over the interval equals z times the Faraday constant times the integrated reaction extent.",
+    "zh": "在单路径电解模型假设下，时间区间内通过的总电量等于 z 乘以法拉第常数再乘以积分反应进度。"
+  },
+  "ChemPaperLib.Electrochemistry.FaradayLaws.faradayFirstLaw": {
+    "en": "Under the single-pathway model assumptions, Faraday's first law holds: the deposited mass equals molar mass M times passed charge divided by z times the Faraday constant.",
+    "zh": "在单路径模型假设下，法拉第第一定律成立：析出质量等于摩尔质量 M 乘以通过电量再除以 z 与法拉第常数之积。"
+  },
+  "ChemPaperLib.Electrochemistry.FaradayLaws.depositedMass_scales_with_charge": {
+    "en": "For two single-pathway electrolysis runs of the same species and electron number, scaling the passed charge by a factor k scales the deposited mass by the same factor k.",
+    "zh": "对相同物种与电子数的两次单路径电解过程，若第二次通过的电量是第一次的 k 倍，则其析出质量也是第一次的 k 倍。"
+  },
+  "ChemPaperLib.Electrochemistry.FaradayLaws.depositedMass_lt_of_charge_lt": {
+    "en": "For two single-pathway electrolysis runs of the same species and electron number, strictly smaller passed charge yields strictly smaller deposited mass.",
+    "zh": "对相同物种与电子数的两次单路径电解过程，通过的电量严格更小时，析出质量也严格更小。"
+  },
+  "ChemPaperLib.Electrochemistry.FaradayLaws.equalCharge_mass_cross_mul": {
+    "en": "When two single-pathway electrolysis runs pass the same net charge, the first deposited mass times the second equivalent mass N/w equals the second deposited mass times the first equivalent mass M/z.",
+    "zh": "当两次单路径电解过程通过相同的净电量时，第一次析出质量乘以第二次的当量质量 N/w 等于第二次析出质量乘以第一次的当量质量 M/z。"
+  },
+  "ChemPaperLib.Electrochemistry.FaradayLaws.faradaySecondLaw": {
+    "en": "Under Faraday's second law, when two single-pathway electrolysis runs pass equal positive charge, the ratio of their deposited masses equals the ratio of their equivalent masses (M/z)/(N/w).",
+    "zh": "根据法拉第第二定律，当两次单路径电解过程通过相等的正电量时，两者析出质量之比等于其化学当量质量之比 (M/z)/(N/w)。"
+  },
+  "ChemPaperLib.Electrochemistry.FaradayLaws.series_charge_eq": {
+    "en": "If two cells connected in series carry equal currents at every time on an interval, they pass identical integrated charges over that interval.",
+    "zh": "若串联的两个电解池在时间区间内每时刻的电流相等，则它们在该区间内通过的总积分电量相同。"
+  },
+  "ChemPaperLib.Electrochemistry.FaradayLaws.series_electron_amount_eq": {
+    "en": "For two single-pathway cells connected in series with equal currents over a time interval, the total moles of electrons transferred z*extent are equal in both cells.",
+    "zh": "对时间区间内电流相等的两个串联单路径电解池，两者转移的电子总物质的量 z*extent 相等。"
+  },
+  "ChemPaperLib.Electrochemistry.FaradayLaws.efficiency_mem_unitInterval": {
+    "en": "Whenever the total passed charge is positive and the reaction charge is nonnegative and does not exceed the total charge, the faradaic efficiency lies in the closed interval from 0 to 1.",
+    "zh": "当通过的总电量为正且反应电量非负且不超过总电量时，法拉第效率落在闭区间 [0, 1] 内。"
+  },
+  "ChemPaperLib.Electrochemistry.FaradayLaws.efficiency_eq_one_iff": {
+    "en": "For a positive total passed charge, the faradaic efficiency equals 1 if and only if the reaction charge equals the total charge.",
+    "zh": "对正的总通过电量，法拉第效率等于 1 当且仅当反应电量等于总电量。"
+  },
+  "ChemPaperLib.Electrochemistry.FaradayLaws.efficiency_singlePathway": {
+    "en": "Under the single-pathway electrolysis model assumptions with positive passed charge, the faradaic efficiency equals 1.",
+    "zh": "在通过正电量的单路径电解模型假设下，法拉第效率恒等于 1。"
+  },
+  "ChemPaperLib.Electrochemistry.DebyeHuckelActivity.ionicStrength_nonneg": {
+    "en": "Whenever every ionic species has a nonnegative concentration, the ionic strength of the solution is nonnegative.",
+    "zh": "只要溶液中各离子物种的浓度均非负，溶液的离子强度就非负。"
+  },
+  "ChemPaperLib.Electrochemistry.DebyeHuckelActivity.ionicStrength_linear": {
+    "en": "For fixed ionic charge numbers, the ionic strength is a linear functional of the species concentration vector.",
+    "zh": "在各离子电荷数固定时，离子强度是物种浓度分布的线性泛函。"
+  },
+  "ChemPaperLib.Electrochemistry.DebyeHuckelActivity.neutralComponents_add": {
+    "en": "Adding two electrically neutral ionic concentration profiles preserves electroneutrality and gives an ionic strength equal to the sum of their individual ionic strengths.",
+    "zh": "将两个电中性离子浓度分布逐点相加仍保持电中性，且总离子强度等于两者各自离子强度之和。"
+  },
+  "ChemPaperLib.Electrochemistry.DebyeHuckelActivity.ionicStrength_one_one": {
+    "en": "For a 1:1 binary electrolyte at formula-unit concentration c, the ionic strength equals c.",
+    "zh": "对化学式单元浓度为 c 的 1:1 型二元电解质，其离子强度等于 c。"
+  },
+  "ChemPaperLib.Electrochemistry.DebyeHuckelActivity.ionicStrength_one_two": {
+    "en": "For either a 1:2 or a 2:1 binary electrolyte at formula-unit concentration c, the ionic strength equals 3*c.",
+    "zh": "对化学式单元浓度为 c 的 1:2 型或 2:1 型二元电解质，其离子强度均等于 3*c。"
+  },
+  "ChemPaperLib.Electrochemistry.DebyeHuckelActivity.ionicStrength_two_two": {
+    "en": "For a 2:2 binary electrolyte at formula-unit concentration c, the ionic strength equals 4*c.",
+    "zh": "对化学式单元浓度为 c 的 2:2 型二元电解质，其离子强度等于 4*c。"
+  },
+  "ChemPaperLib.Electrochemistry.DebyeHuckelActivity.atmospherePotential_tendsto": {
+    "en": "As radial distance r approaches zero from above, the screened Debye-Huckel potential minus the bare Coulomb potential converges to the ionic-atmosphere potential -q*k/(4*pi*eps).",
+    "zh": "当径向距离 r 从正侧趋于零时，Debye-Huckel 屏蔽势减去裸库仑势收敛于离子氛势 -q*k/(4*pi*eps)。"
+  },
+  "ChemPaperLib.Electrochemistry.DebyeHuckelActivity.chargingEnergy_eq": {
+    "en": "The electrostatic charging work of a test ion of charge q in its fixed ionic atmosphere equals -q^2*k/(8*pi*eps).",
+    "zh": "电荷为 q 的测试离子在固定离子氛中的静电充电功等于 -q^2*k/(8*pi*eps)。"
+  },
+  "ChemPaperLib.Electrochemistry.DebyeHuckelActivity.inverseDebyeLength_eq": {
+    "en": "For positive permittivity and thermal energy, the inverse Debye screening length equals the screening scale factor times the square root of the ionic strength.",
+    "zh": "当介电常数与热能均为正时，逆 Debye 屏蔽长度等于屏蔽标度因子乘以离子强度的平方根。"
+  },
+  "ChemPaperLib.Electrochemistry.DebyeHuckelActivity.log_singleIonActivity": {
+    "en": "In the Debye-Huckel limiting law, the natural logarithm of a single ion's activity coefficient equals minus the limiting coefficient times z^2 times the square root of the ionic strength.",
+    "zh": "在 Debye-Huckel 极限公式中，单离子活度系数的自然对数等于负极限系数乘以 z^2 再乘以离子强度的平方根。"
+  },
+  "ChemPaperLib.Electrochemistry.DebyeHuckelActivity.log_meanActivity": {
+    "en": "For an electrically neutral binary salt whose cation and anion obey the single-ion Debye-Huckel limiting law, the natural logarithm of the mean activity coefficient equals -A*|zp*zm|*sqrt(I).",
+    "zh": "对阴阳离子均满足单离子 Debye-Huckel 极限公式的电中性二元盐，平均活度系数的自然对数等于 -A*|zp*zm|*sqrt(I)。"
+  },
+  "ChemPaperLib.Electrochemistry.DebyeHuckelActivity.log10_meanActivity": {
+    "en": "Under the same electroneutral binary-salt limiting-law hypotheses, the base-10 logarithm of the mean activity coefficient equals -(A/ln 10)*|zp*zm|*sqrt(I).",
+    "zh": "在相同的电中性二元盐极限公式假设下，平均活度系数的常用对数等于 -(A/ln 10)*|zp*zm|*sqrt(I)。"
+  },
+  "ChemPaperLib.Electrochemistry.DebyeHuckelActivity.meanActivityAt_eq_exp": {
+    "en": "The Debye-Huckel mean activity coefficient at ionic strength I equals exp(-limitingCoefficient * |zp*zm| * sqrt(I)).",
+    "zh": "离子强度为 I 时的 Debye-Huckel 平均活度系数等于 exp(-极限系数 * |zp*zm| * sqrt(I))。"
+  },
+  "ChemPaperLib.Electrochemistry.DebyeHuckelActivity.meanActivityAt_tendsto_one": {
+    "en": "As ionic strength approaches zero from above, the Debye-Huckel mean activity coefficient converges to 1.",
+    "zh": "当离子强度从正侧趋于零时，Debye-Huckel 平均活度系数趋于 1。"
+  },
+  "ChemPaperLib.Electrochemistry.DebyeHuckelActivity.meanActivityAt_strictAntiOn": {
+    "en": "When the Debye-Huckel limiting coefficient is positive, the mean activity coefficient is strictly decreasing on the nonnegative ionic-strength half-line.",
+    "zh": "当 Debye-Huckel 极限系数为正时，平均活度系数在非负离子强度半直线上严格递减。"
+  },
+  "ChemPaperLib.Electrochemistry.OverpotentialDecomposition.activation_inverse": {
+    "en": "For any Butler-Volmer kinetics model, the activation overpotential map and the net anodic current map are two-sided inverses of each other on the real line.",
+    "zh": "对任意 Butler-Volmer 动力学模型，活化过电位函数与净阳极电流函数在实数轴上互为双侧逆映射。"
+  },
+  "ChemPaperLib.Electrochemistry.OverpotentialDecomposition.activation_nonneg_iff": {
+    "en": "The activation overpotential is nonnegative if and only if the net anodic current is nonnegative.",
+    "zh": "活化过电位非负当且仅当净阳极电流非负。"
+  },
+  "ChemPaperLib.Electrochemistry.OverpotentialDecomposition.concentration_drop_eq_log_ratio": {
+    "en": "For positive surface and bulk activities, the difference between surface and bulk equilibrium potentials equals the Nernst scale factor times log(surface/bulk).",
+    "zh": "对正的表面活度与体相活度，表面与体相平衡电位之差等于能斯特标度因子乘以 log(surface/bulk)。"
+  },
+  "ChemPaperLib.Electrochemistry.OverpotentialDecomposition.ohmic_drop_linear": {
+    "en": "For an electrolyte slab of positive length and positive conductivity, a uniform current flux produces a linear ohmic potential drop equal to current times length divided by conductivity.",
+    "zh": "对长度与电导率均为正的电解质层，均匀电流通量产生的欧姆电位降等于电流乘以长度再除以电导率。"
+  },
+  "ChemPaperLib.Electrochemistry.OverpotentialDecomposition.voltage_decomposition": {
+    "en": "Combining Butler-Volmer interfacial kinetics and Ohm's law across the electrolyte decomposes the terminal electrode potential into bulk equilibrium potential plus activation, concentration, and ohmic overpotentials.",
+    "zh": "结合界面的 Butler-Volmer 动力学与电解质中的欧姆定律，电极端电位可分解为体相平衡电位加上活化、浓差与欧姆三项过电位。"
+  },
+  "ChemPaperLib.Electrochemistry.OverpotentialDecomposition.driven_losses_nonneg": {
+    "en": "Under nonnegative anodic current, surface product enrichment, nonnegative Nernst scale, and nonnegative resistance, the activation, concentration, and ohmic voltage losses are each nonnegative.",
+    "zh": "在非负阳极电流、表面产物富集、非负能斯特标度与非负电阻条件下，活化、浓差与欧姆三项电压损失各自非负。"
+  },
+  "ChemPaperLib.Electrochemistry.OverpotentialDecomposition.driven_cell_voltage_decomposition": {
+    "en": "For a two-electrode series cell with nonnegative driven current, anode enrichment, and cathode depletion, the cell voltage equals open-circuit potential plus nonnegative cell-level activation, concentration, and ohmic drops, while the opposite-polarity delivered voltage never exceeds the open-circuit value.",
+    "zh": "对串联双电极电池，在非负驱动电流、阳极表面富集与阴极表面贫化条件下，全电池电压等于开路电位加上非负的全电池活化、浓差与欧姆压降，且反向输出端电压不超过开路电压。"
+  },
+  "ChemPaperLib.Electrochemistry.OverpotentialDecomposition.interior_min_marginal_balance": {
+    "en": "At an interior local minimum of total loss a(i) + c(i) + i*R where activation and concentration losses are differentiable, the marginal activation slope equals minus the marginal concentration slope minus R.",
+    "zh": "在总损失 a(i) + c(i) + i*R 的内部局部极小点处，若活化与浓差损失均可微，则活化损失的边际斜率等于负浓差损失边际斜率再减去 R。"
+  },
+  "ChemPaperLib.Electrochemistry.OverpotentialDecomposition.constrained_min_counterexample": {
+    "en": "With positive resistance, the sum of activation and ohmic losses attains its minimum on nonnegative currents at zero and on any singleton current set at that current, even though its derivative is strictly positive everywhere.",
+    "zh": "对正电阻，活化与欧姆损失之和在非负电流上于零点取极小，在任意单点电流集合上于该点取极小，尽管其导数处处严格为正。"
+  },
+  "ChemPaperLib.Electrochemistry.OverpotentialDecomposition.low_current_activation_slope": {
+    "en": "As current approaches zero from above, the ratio of activation overpotential to current converges to the charge-transfer resistance 1/(i0*f).",
+    "zh": "当电流从正侧趋于零时，活化过电位与电流之比收敛于电荷转移电阻 1/(i0*f)。"
+  },
+  "ChemPaperLib.Electrochemistry.OverpotentialDecomposition.low_current_activation_dominates": {
+    "en": "Whenever the ohmic resistance R is strictly less than the charge-transfer resistance 1/(i0*f), activation overpotential strictly exceeds ohmic drop for all sufficiently small positive currents.",
+    "zh": "只要欧姆电阻 R 严格小于电荷转移电阻 1/(i0*f)，对所有充分小的正电流，活化过电位都严格大于欧姆压降。"
+  },
+  "ChemPaperLib.Electrochemistry.OverpotentialDecomposition.low_current_ohmic_dominates": {
+    "en": "Whenever the ohmic resistance R is strictly greater than the charge-transfer resistance 1/(i0*f), ohmic drop strictly exceeds activation overpotential for all sufficiently small positive currents.",
+    "zh": "只要欧姆电阻 R 严格大于电荷转移电阻 1/(i0*f)，对所有充分小的正电流，欧姆压降都严格大于活化过电位。"
+  },
+  "ChemPaperLib.Electrochemistry.OverpotentialDecomposition.high_current_tafel_limit": {
+    "en": "As anodic current tends to infinity, the activation overpotential approaches the Tafel voltage log(i/i0)/(alpha*f) with absolute error converging to zero.",
+    "zh": "当阳极电流趋于无穷大时，活化过电位趋近于 Tafel 电压 log(i/i0)/(alpha*f)，且绝对误差趋于零。"
+  },
+  "ChemPaperLib.Electrochemistry.OverpotentialDecomposition.high_current_activation_to_ohmic_ratio": {
+    "en": "For any positive ohmic resistance, the ratio of activation overpotential to ohmic drop converges to zero as current tends to infinity.",
+    "zh": "对任意正欧姆电阻，当电流趋于无穷大时，活化过电位与欧姆压降之比趋于零。"
+  },
+  "ChemPaperLib.Electrochemistry.OverpotentialDecomposition.high_current_ohmic_dominates": {
+    "en": "For any positive ohmic resistance, the ohmic drop strictly exceeds the activation overpotential for all sufficiently large currents.",
+    "zh": "对任意正欧姆电阻，当电流充分大时，欧姆压降严格超过活化过电位。"
+  },
+  "ChemPaperLib.Electrochemistry.BatteryThermodynamics.voltage_of_work_balance": {
+    "en": "When n*F is nonzero and the reaction Gibbs energy g plus reversible electrical work n*F*E sums to zero, the cell voltage E equals -g/(n*F).",
+    "zh": "当 n*F 非零且反应吉布斯自由能 g 与可逆电功 n*F*E 之和为零时，电池电压 E 等于 -g/(n*F)。"
+  },
+  "ChemPaperLib.Electrochemistry.BatteryThermodynamics.gibbs_temperature_derivative": {
+    "en": "If enthalpy H and entropy S are differentiable at temperature T with dH/dT = T*(dS/dT), then the temperature derivative of the Gibbs energy H - T*S at T equals -S(T).",
+    "zh": "若焓 H 与熵 S 在温度 T 处可微且满足 dH/dT = T*(dS/dT)，则吉布斯自由能 H - T*S 在 T 处对温度的导数等于 -S(T)。"
+  },
+  "ChemPaperLib.Electrochemistry.BatteryThermodynamics.voltage_temperature_derivative": {
+    "en": "When n*F is nonzero, reversible work balance holds at all temperatures, and dH/dT = T*(dS/dT) at T, the temperature derivative of the open-circuit voltage E at T equals S(T)/(n*F).",
+    "zh": "当 n*F 非零、可逆功平衡对所有温度成立且在 T 处满足 dH/dT = T*(dS/dT) 时，开路电压 E 在 T 处对温度的导数等于 S(T)/(n*F)。"
+  },
+  "ChemPaperLib.Electrochemistry.BatteryThermodynamics.reversible_molar_heat": {
+    "en": "Eliminating electrical work between the first-law balance H = q - w and the Gibbs balance H - T*S + w = 0 yields the reversible molar heat q = T*S.",
+    "zh": "在热力学第一定律平衡 H = q - w 与吉布斯平衡 H - T*S + w = 0 之间消去电功，可得可逆摩尔热量 q = T*S。"
+  },
+  "ChemPaperLib.Electrochemistry.BatteryThermodynamics.reversible_heat_rate": {
+    "en": "Multiplying the reversible molar heat relation by a signed reaction rate v shows that the reversible heat flow rate v*q equals v*T*S.",
+    "zh": "将可逆摩尔热量关系乘以带符号的反应速率 v，即得可逆热流速率 v*q 等于 v*T*S。"
+  },
+  "ChemPaperLib.Electrochemistry.BatteryThermodynamics.heat_rate_at_open_circuit": {
+    "en": "For a single reaction with nonzero n*F, zero electrical current n*F*v = 0 forces the reversible heat flow rate v*q to vanish.",
+    "zh": "对 n*F 非零的单一反应，零电流条件 n*F*v = 0 必然导致可逆热流速率 v*q 为零。"
+  },
+  "ChemPaperLib.Electrochemistry.BatteryThermodynamics.entropy_zero_iff_stationary": {
+    "en": "When n*F is nonzero and the open-circuit voltage has temperature derivative S/(n*F) at T, the reaction entropy S vanishes if and only if dE/dT = 0 at T.",
+    "zh": "当 n*F 非零且开路电压在 T 处对温度的导数为 S/(n*F) 时，反应熵 S 为零当且仅当该温度处 dE/dT = 0。"
+  },
+  "ChemPaperLib.Electrochemistry.BatteryThermodynamics.heat_zero_iff_stationary": {
+    "en": "At nonzero temperature T with nonzero n*F and reversible thermodynamic balance, the reversible molar heat q vanishes if and only if the open-circuit voltage has zero temperature derivative at T.",
+    "zh": "在非零温度 T 与非零 n*F 且满足可逆热力学平衡时，可逆摩尔热量 q 为零当且仅当开路电压在 T 处对温度的导数为零。"
+  },
+  "ChemPaperLib.Electrochemistry.BatteryThermodynamics.heat_at_voltage_extremum": {
+    "en": "Whenever the open-circuit voltage attains a local extremum in temperature under reversible thermodynamic balance with nonzero n*F, the reversible molar heat q vanishes.",
+    "zh": "在 n*F 非零且满足可逆热力学平衡时，只要开路电压在某温度处取局部极值，该处的可逆摩尔热量 q 就必为零。"
+  },
+  "ChemPaperLib.Electrochemistry.BatteryThermodynamics.insertion_voltage_per_mole": {
+    "en": "When host free energy G is differentiable and total host-plus-reservoir energy G(y) + n*F*E*y attains a local minimum at insertion amount x with nonzero n*F, the equilibrium insertion voltage equals -(dG/dx)/(n*F).",
+    "zh": "当主体自由能 G 可微且总能量 G(y) + n*F*E*y 在嵌入量 x 处取局部极小（n*F 非零）时，平衡嵌入电压等于 -(dG/dx)/(n*F)。"
+  },
+  "ChemPaperLib.Electrochemistry.BatteryThermodynamics.insertion_voltage_per_charge": {
+    "en": "When host free energy G is parameterized by transferred charge and G(y) + E*y attains a local minimum at x, the equilibrium insertion voltage equals -dG/dx.",
+    "zh": "当主体自由能 G 以转移电荷为坐标且 G(y) + E*y 在 x 处取局部极小时，平衡嵌入电压等于 -dG/dx。"
+  },
+  "ChemPaperLib.Electrochemistry.BatteryThermodynamics.maximum_of_entropy_sign_change": {
+    "en": "If open-circuit voltage E is continuous at T with derivative S(x)/q for positive q on an open interval containing T, and entropy S is nonnegative below T and nonpositive above T, then E has a local maximum at T.",
+    "zh": "若开路电压 E 在 T 处连续、在含 T 的开区间上导数为 S(x)/q（q 为正），且反应熵 S 在 T 左侧非负、右侧非正，则 E 在 T 处取局部极大值。"
+  },
+  "ChemPaperLib.Electrochemistry.BatteryThermodynamics.minimum_of_entropy_sign_change": {
+    "en": "If open-circuit voltage E is continuous at T with derivative S(x)/q for positive q on an open interval containing T, and entropy S is nonpositive below T and nonnegative above T, then E has a local minimum at T.",
+    "zh": "若开路电压 E 在 T 处连续、在含 T 的开区间上导数为 S(x)/q（q 为正），且反应熵 S 在 T 左侧非正、右侧非负，则 E 在 T 处取局部极小值。"
+  },
+  "ChemPaperLib.Electrochemistry.BatteryThermodynamics.plateau_counterexample": {
+    "en": "A constant voltage plateau attains both a local maximum and a local minimum at every temperature while its temperature derivative is identically zero everywhere.",
+    "zh": "恒定电压平台在任意温度处同时取得局部极大与局部极小，而其对温度的导数处处恒为零。"
+  },
+  "ChemPaperLib.Electrochemistry.BatteryThermodynamics.model_realizable": {
+    "en": "There exists an explicit cell satisfying the reversible battery thermodynamics model assumptions with nonzero molar heat q = 1.",
+    "zh": "存在满足可逆电池热力学模型假设且可逆摩尔热量 q = 1 的显式电池实例。"
+  },
+  "ChemPaperLib.Electrochemistry.CorrosionMixedPotential.partialCurrent_pos": {
+    "en": "Whenever the exchange current density ia is positive, the Tafel partial current is strictly positive at every potential.",
+    "zh": "只要交换电流密度 ia 为正，Tafel 分电流在任意电位下都严格为正。"
+  },
+  "ChemPaperLib.Electrochemistry.CorrosionMixedPotential.partialCurrent_log_ratio": {
+    "en": "For positive exchange current density ia and positive reference current r, the Tafel logarithm of the partial current relative to r equals log(ia/r) + E/a.",
+    "zh": "对正的交换电流密度 ia 与正参考电流 r，分电流相对 r 的 Tafel 对数等于 log(ia/r) + E/a。"
+  },
+  "ChemPaperLib.Electrochemistry.CorrosionMixedPotential.netCurrent_zero_iff": {
+    "en": "The net corrosion current vanishes if and only if the anodic partial current equals the cathodic partial current magnitude.",
+    "zh": "净腐蚀电流为零当且仅当阳极溶解分电流等于阴极还原分电流的幅值。"
+  },
+  "ChemPaperLib.Electrochemistry.CorrosionMixedPotential.corrosionCurrent_eq_common": {
+    "en": "At a mixed potential where net current vanishes and ia is positive, the dissolution current is strictly positive and equals the common magnitude of both the anodic and cathodic partial currents.",
+    "zh": "当 ia 为正且净电流为零时，混合电位处的腐蚀溶解电流严格为正，并等于阳极与阴极分电流的共同幅值。"
+  },
+  "ChemPaperLib.Electrochemistry.CorrosionMixedPotential.mixedPotential_iff": {
+    "en": "For positive exchange current densities and positive Tafel slopes, the net current vanishes if and only if the potential equals ea + a*((ec - ea) + b*log(ic/ia))/(a + b).",
+    "zh": "对正的交换电流密度与正 Tafel 斜率，净电流为零当且仅当电位等于 ea + a*((ec - ea) + b*log(ic/ia))/(a + b)。"
+  },
+  "ChemPaperLib.Electrochemistry.CorrosionMixedPotential.mixedPotential_existsUnique": {
+    "en": "For any positive anodic and cathodic exchange current densities and positive Tafel slopes, there exists a unique mixed potential where the net current vanishes.",
+    "zh": "对任意正的阴阳极交换电流密度与正 Tafel 斜率，使净电流为零的混合电位存在且唯一。"
+  },
+  "ChemPaperLib.Electrochemistry.CorrosionMixedPotential.mixedPotential_inverse_slope_formula": {
+    "en": "At the mixed potential of two positive-parameter Tafel reactions, the potential equals (ea/a + ec/b + log(ic/ia))/(1/a + 1/b).",
+    "zh": "对两个正参数 Tafel 反应，其混合电位等于 (ea/a + ec/b + log(ic/ia))/(1/a + 1/b)。"
+  },
+  "ChemPaperLib.Electrochemistry.CorrosionMixedPotential.mixedPotential_weightedMean_iff": {
+    "en": "The mixed potential equals the pure inverse-slope-weighted mean of ea and ec if and only if the two exchange current densities ic and ia are equal.",
+    "zh": "混合电位等于 ea 与 ec 的纯逆斜率加权平均，当且仅当两反应的交换电流密度 ic 与 ia 相等。"
+  },
+  "ChemPaperLib.Electrochemistry.CorrosionMixedPotential.mixedPotential_between_iff": {
+    "en": "The mixed potential lies in the closed interval from ea to ec if and only if log(ic/ia) lies between -(ec - ea)/b and (ec - ea)/a.",
+    "zh": "混合电位落在闭区间 [ea, ec] 内，当且仅当 log(ic/ia) 介于 -(ec - ea)/b 与 (ec - ea)/a 之间。"
+  },
+  "ChemPaperLib.Electrochemistry.CorrosionMixedPotential.equal_exchange_strictly_between": {
+    "en": "When the anodic and cathodic exchange current densities are equal and ea is strictly less than ec, the mixed potential lies strictly between ea and ec.",
+    "zh": "当阴阳极交换电流密度相等且 ea 严格小于 ec 时，混合电位严格介于 ea 与 ec 之间。"
+  },
+  "ChemPaperLib.Electrochemistry.CorrosionMixedPotential.mixedPotential_outside_example": {
+    "en": "An explicit parameter choice with large cathodic exchange current gives a mixed potential at E = 2 that lies strictly above the cathodic equilibrium potential ec = 1.",
+    "zh": "存在显式参数实例（具有较大的阴极交换电流），使混合电位 E = 2 严格高于阴极平衡电位 ec = 1。"
+  },
+  "ChemPaperLib.Electrochemistry.CorrosionMixedPotential.corrosionCurrent_formula": {
+    "en": "At the mixed potential for positive exchange currents and positive Tafel slopes, the corrosion dissolution current equals ia * exp(((ec - ea) + b*log(ic/ia))/(a + b)).",
+    "zh": "对正交换电流密度与正 Tafel 斜率，混合电位处的腐蚀溶解电流等于 ia * exp(((ec - ea) + b*log(ic/ia))/(a + b))。"
+  },
+  "ChemPaperLib.Electrochemistry.CorrosionMixedPotential.corrosionCurrent_increases_exchange": {
+    "en": "Strictly increasing the cathodic exchange current density while holding the other parameters fixed strictly increases the corrosion dissolution current.",
+    "zh": "在其余参数不变时，严格增大阴极交换电流密度会使腐蚀溶解电流严格增大。"
+  },
+  "ChemPaperLib.Electrochemistry.CorrosionMixedPotential.corrosionCurrent_decreases_slope_iff": {
+    "en": "Strictly increasing the anodic Tafel slope from a to a' strictly decreases the corrosion dissolution current if and only if (ec - ea) + b*log(ic/ia) is strictly positive.",
+    "zh": "将阳极 Tafel 斜率从 a 严格增大到 a' 会使腐蚀溶解电流严格减小，当且仅当 (ec - ea) + b*log(ic/ia) 严格为正。"
+  },
+  "ChemPaperLib.Electrochemistry.CorrosionMixedPotential.corrosionCurrent_slope_reversal": {
+    "en": "There exists an explicit parameter set where increasing the anodic Tafel slope from 1 to 2 strictly increases rather than decreases the corrosion dissolution current.",
+    "zh": "存在显式参数实例，当阳极 Tafel 斜率从 1 增大到 2 时，腐蚀溶解电流反而严格增大而非减小。"
+  },
+  "ChemPaperLib.Electrochemistry.RandlesSevcik.nernst_linear_ramp": {
+    "en": "Evaluating the Nernst equation at the surface concentration ratio defined by the dimensionless reduced potential z = (v/thermal)*t recovers the linear potential sweep E0 - v*t.",
+    "zh": "将无量纲约化电位 z = (v/thermal)*t 对应的表面浓度比代入能斯特方程，恰好还原线性电位扫描 E0 - v*t。"
+  },
+  "ChemPaperLib.Electrochemistry.RandlesSevcik.nernst_coverage_bounds": {
+    "en": "For every positive reduced potential z, the centered Nernst surface occupancy 2*occupancy(z) - 1 lies strictly between 0 and z/2.",
+    "zh": "对任意正约化电位 z，中心化的能斯特表面占据度 2*occupancy(z) - 1 严格介于 0 与 z/2 之间。"
+  },
+  "ChemPaperLib.Electrochemistry.RandlesSevcik.planar_step_diffusion": {
+    "en": "For positive diffusivity D and positive time t, the planar half-space step response solves the one-dimensional heat equation, equals 1 at the surface, and has surface Fick flux sqrt(D)/(sqrt(pi)*sqrt(t)).",
+    "zh": "对正扩散系数 D 与正时间 t，平面半空间阶跃响应满足一维热传导方程，在电极表面取值为 1，且表面 Fick 通量等于 sqrt(D)/(sqrt(pi)*sqrt(t))。"
+  },
+  "ChemPaperLib.Electrochemistry.RandlesSevcik.planar_step_limits": {
+    "en": "For positive diffusivity D, the planar step response vanishes as distance tends to infinity at any positive time and as time approaches zero from above at any positive distance.",
+    "zh": "对正扩散系数 D，平面阶跃响应在任意正时刻当距离趋于无穷大时趋于零，在任意正距离处当时间从正侧趋于零时也趋于零。"
+  },
+  "ChemPaperLib.Electrochemistry.RandlesSevcik.abel_current_similarity": {
+    "en": "For any positive scan rate v and loading profile b, the planar diffusion current factors as the scan-rate-dependent amplitude times the universal dimensionless Abel trace at (v/thermal)*t.",
+    "zh": "对任意正扫描速率 v 与加载函数 b，平面扩散电流可分解为依赖扫描速率的幅值因子乘以约化电位 (v/thermal)*t 处的普适无量纲 Abel 迹函数。"
+  },
+  "ChemPaperLib.Electrochemistry.RandlesSevcik.universal_peak_exists": {
+    "en": "The dimensionless forward linear-sweep voltammetry trace attains a strictly positive global maximum at some finite reduced potential.",
+    "zh": "正向线性扫描伏安的无量纲迹函数在某个有限约化电位处取得严格为正的全局极大值。"
+  },
+  "ChemPaperLib.Electrochemistry.RandlesSevcik.truncated_scan_counterexample": {
+    "en": "For any reduced potential at or below -log(10), the normalized forward trace divided by sqrt(pi) is at most 1/10, strictly below the standard 0.4463 peak coefficient and strictly below its value at z = 0.",
+    "zh": "对不大于 -log(10) 的任意约化电位，归一化正向迹函数除以 sqrt(pi) 不超过 1/10，既严格低于标准峰值系数 0.4463，也严格小于 z = 0 处的取值。"
+  },
+  "ChemPaperLib.Electrochemistry.RandlesSevcik.window_attains_peak_iff": {
+    "en": "For a positive scan rate, a reduced-potential window W captures the global forward Randles-Sevcik peak current if and only if W contains a point maximizing the universal dimensionless trace.",
+    "zh": "对正扫描速率，约化电位窗口 W 能采到全局正向 Randles-Sevcik 峰电流，当且仅当 W 包含使普适无量纲迹函数取极大值的点。"
+  },
+  "ChemPaperLib.Electrochemistry.RandlesSevcik.randles_sevcik_peak_current": {
+    "en": "At any positive scan rate v, the forward linear-sweep current attains its global maximum over all times at the universal peak coordinate and obeys the exact Randles-Sevcik scaling in n^(3/2), A, sqrt(D), C, and sqrt(v).",
+    "zh": "对任意正扫描速率 v，正向线性扫描电流在普适峰位坐标处取得全时间全局极大值，并严格服从按 n^(3/2)、A、sqrt(D)、C 与 sqrt(v) 标度的 Randles-Sevcik 峰电流公式。"
+  },
+  "ChemPaperLib.Electrochemistry.RandlesSevcik.peak_current_scan_rate_ratio": {
+    "en": "For any two positive scan rates v and w, the ratio of the corresponding forward Randles-Sevcik peak currents equals sqrt(w/v).",
+    "zh": "对任意两个正扫描速率 v 与 w，对应的正向 Randles-Sevcik 峰电流之比等于 sqrt(w/v)。"
+  },
+  "ChemPaperLib.Electrochemistry.RandlesSevcik.triangular_scan_extrema": {
+    "en": "On a triangular potential sweep with switching coordinate s between a and e, the Nernst occupancy has derivative equal to the cyclic loading away from s, and the dimensionless trace attains a maximum on [a, s] and a minimum on [s, e].",
+    "zh": "对折返坐标 s 介于 a 与 e 之间的三角波电位扫描，能斯特表面占据度在 s 以外处的导数等于循环加载函数，且无量纲迹函数在正向窗口 [a, s] 上取极大值、在回扫窗口 [s, e] 上取极小值。"
+  },
+  "ChemPaperLib.Electrochemistry.RandlesSevcik.peak_potentials_scan_rate_independent": {
+    "en": "For a triangular sweep with fixed reduced switching coordinate and branch windows, one fixed pair of reduced peak coordinates maximizes the forward current and minimizes the return current for every positive scan rate, making both peak potentials and their separation independent of scan rate.",
+    "zh": "对给定约化折返坐标与正回扫窗口的三角波扫描，存在一对与扫描速率无关的约化峰位坐标，对所有正扫描速率同时使正向电流取极大、回扫电流取极小，从而两个峰电位及其间距均不依赖扫描速率。"
+  },
+  "ChemPaperLib.Electrochemistry.RandlesSevcik.adsorption_peak_current": {
+    "en": "For a surface-confined reversible redox couple with positive coverage G and positive scan rate v, the adsorption current attains its global maximum at zero reduced potential with value n*F*A*G*v/(4*thermal).",
+    "zh": "对覆盖度 G 为正、扫描速率 v 为正的表面吸附可逆氧化还原电对，吸附电流在零约化电位处取得全局极大值，且峰值为 n*F*A*G*v/(4*thermal)。"
+  },
+  "ChemPaperLib.Electrochemistry.RandlesSevcik.scan_rate_discrimination": {
+    "en": "For two positive scan rates v and w, the planar-diffusion peak-current ratio equals the surface-adsorption peak-current ratio if and only if w = v, distinguishing diffusion control from adsorption control.",
+    "zh": "对两个正扫描速率 v 与 w，平面扩散峰电流比等于表面吸附峰电流比当且仅当 w = v，从而可通过改变扫描速率区分扩散控制与吸附控制。"
+  },
+  "ChemPaperLib.Electrochemistry.RandlesSevcik.modelAssumptions_nonempty": {
+    "en": "The Randles-Sevcik positive-parameter model assumptions structure is nonempty, confirming that its parameter positivity constraints are simultaneously satisfiable.",
+    "zh": "Randles-Sevcik 模型的正参数假设结构非空，表明其各项参数正性约束可同时满足。"
+  }
+}

@@ -1,0 +1,422 @@
+{
+  "ChemPaperLib.SurfaceAndCatalysis.DissociativeAdsorption.nSite_balance_iff": {
+    "en": "For an n-site dissociative adsorption event with positive integer n, nonnegative adsorption rate constant and pressure, positive desorption rate constant, and coverage in the closed unit interval, forward-reverse rate balance holds if and only if coverage equals the n-site Langmuir equilibrium coverage.",
+    "zh": "对需要正整数 n 个位点的解离吸附过程，当吸附速率常数与压强非负、脱附速率常数为正且覆盖度位于闭区间 [0, 1] 时，正逆速率平衡成立当且仅当覆盖度等于 n 位点朗缪尔平衡覆盖度。"
+  },
+  "ChemPaperLib.SurfaceAndCatalysis.DissociativeAdsorption.diatomic_balance_iff": {
+    "en": "For diatomic dissociative adsorption with nonnegative adsorption rate constant and pressure, positive desorption rate constant, and coverage in the closed unit interval, the quadratic rate balance holds if and only if coverage equals the square-root dissociative Langmuir isotherm, including at zero pressure.",
+    "zh": "对双原子分子的解离吸附，当吸附速率常数与压强非负、脱附速率常数为正且覆盖度位于闭区间 [0, 1] 时，二次速率平衡方程成立当且仅当覆盖度等于平方根形式的解离朗缪尔等温线（含零压情形）。"
+  },
+  "ChemPaperLib.SurfaceAndCatalysis.DissociativeAdsorption.coverage_strictMonoOn": {
+    "en": "At any positive equilibrium constant, the diatomic dissociative adsorption coverage is strictly increasing as a function of nonnegative pressure.",
+    "zh": "对任意正的平衡常数，双原子解离吸附的平衡覆盖度在非负压强轴上严格单调递增。"
+  },
+  "ChemPaperLib.SurfaceAndCatalysis.DissociativeAdsorption.coverage_tendsto_zero": {
+    "en": "For any equilibrium constant, the diatomic dissociative adsorption coverage approaches zero as pressure approaches zero from above.",
+    "zh": "对任意平衡常数，当压强从正侧趋于零时，双原子解离吸附的平衡覆盖度趋于零。"
+  },
+  "ChemPaperLib.SurfaceAndCatalysis.DissociativeAdsorption.coverage_tendsto_one": {
+    "en": "For any positive equilibrium constant, the diatomic dissociative adsorption coverage approaches full monolayer saturation of one as pressure grows without bound.",
+    "zh": "对任意正的平衡常数，当压强趋于正无穷时，双原子解离吸附的平衡覆盖度趋于满单层饱和值 1。"
+  },
+  "ChemPaperLib.SurfaceAndCatalysis.DissociativeAdsorption.nSite_molecular_comparison": {
+    "en": "For every multisite dissociative event requiring more than one site, multisite coverage exceeds molecular Langmuir coverage when the activity product K*p lies strictly between zero and one, falls below it when K*p exceeds one, and matches it when K*p equals zero or one.",
+    "zh": "对任何需要多于一个位点的解离吸附，当活度乘积 K*p 严格介于 0 与 1 之间时多点覆盖度高于分子朗缪尔覆盖度，当 K*p 大于 1 时低于分子朗缪尔覆盖度，而在 K*p 等于 0 或 1 时两者相等。"
+  },
+  "ChemPaperLib.SurfaceAndCatalysis.DissociativeAdsorption.molecular_lt_coverage": {
+    "en": "Whenever the dimensionless activity K*p lies strictly between zero and one, the molecular Langmuir coverage is strictly less than the diatomic dissociative coverage.",
+    "zh": "只要无量纲活度 K*p 严格介于 0 与 1 之间，分子朗缪尔覆盖度就严格小于双原子解离吸附覆盖度。"
+  },
+  "ChemPaperLib.SurfaceAndCatalysis.DissociativeAdsorption.coverage_lt_molecular": {
+    "en": "Whenever the dimensionless activity K*p is strictly greater than one, the diatomic dissociative coverage is strictly less than the molecular Langmuir coverage.",
+    "zh": "只要无量纲活度 K*p 严格大于 1，双原子解离吸附覆盖度就严格小于分子朗缪尔覆盖度。"
+  },
+  "ChemPaperLib.SurfaceAndCatalysis.DissociativeAdsorption.coverage_eq_molecular_iff": {
+    "en": "For nonnegative dimensionless activity K*p, diatomic dissociative coverage equals molecular Langmuir coverage if and only if K*p is zero or one.",
+    "zh": "当无量纲活度 K*p 非负时，双原子解离吸附覆盖度与分子朗缪尔覆盖度相等，当且仅当 K*p 等于 0 或 1。"
+  },
+  "ChemPaperLib.SurfaceAndCatalysis.DissociativeAdsorption.quarter_activity_counterexample": {
+    "en": "At unit equilibrium constant and pressure 1/4, the diatomic dissociative coverage is 1/3 whereas the molecular Langmuir coverage is 1/5, explicitly showing that dissociative coverage exceeds molecular coverage below unit activity.",
+    "zh": "当平衡常数为 1、压强为 1/4 时，双原子解离覆盖度为 1/3 而分子朗缪尔覆盖度为 1/5，显式表明在活度小于 1 时解离覆盖度高于分子覆盖度。"
+  },
+  "ChemPaperLib.SurfaceAndCatalysis.DissociativeAdsorption.sieverts_low_pressure": {
+    "en": "For any positive equilibrium constant, the ratio of diatomic dissociative coverage to the square root of K*p approaches one as pressure approaches zero from above, establishing Sieverts' law.",
+    "zh": "对任意正的平衡常数，当压强从正侧趋于零时，双原子解离吸附覆盖度与 K*p 平方根之比趋于 1，即建立低压强下的西弗茨定律。"
+  },
+  "ChemPaperLib.SurfaceAndCatalysis.DissociativeAdsorption.apparentOrder_eq": {
+    "en": "At every positive equilibrium constant and positive pressure, the apparent pressure order of diatomic dissociative coverage equals half of the vacant-site fraction.",
+    "zh": "对任意正的平衡常数与正压强，双原子解离吸附覆盖度的表观压强级数等于空位分数的一半。"
+  },
+  "ChemPaperLib.SurfaceAndCatalysis.DissociativeAdsorption.apparentOrder_tendsto_half": {
+    "en": "For any positive equilibrium constant, the apparent pressure order of diatomic dissociative adsorption approaches 1/2 as pressure approaches zero from above.",
+    "zh": "对任意正的平衡常数，当压强从正侧趋于零时，双原子解离吸附的表观压强级数趋于 1/2。"
+  },
+  "ChemPaperLib.SurfaceAndCatalysis.DissociativeAdsorption.apparentOrder_tendsto_zero": {
+    "en": "For any positive equilibrium constant, the apparent pressure order of diatomic dissociative adsorption approaches zero as pressure grows without bound.",
+    "zh": "对任意正的平衡常数，当压强趋于正无穷时，双原子解离吸附的表观压强级数趋于 0。"
+  },
+  "ChemPaperLib.SurfaceAndCatalysis.DissociativeAdsorption.modelAssumptions_nonempty": {
+    "en": "The parameter assumptions for the dissociative Langmuir adsorption model are mutually consistent and admit at least one valid realization.",
+    "zh": "解离朗缪尔吸附模型的参数假设彼此相容，至少存在一组满足条件的有效参数。"
+  },
+  "ChemPaperLib.SurfaceAndCatalysis.TemkinIsotherm.modelAssumptions_nonempty": {
+    "en": "The parameter assumptions for the energetically heterogeneous Temkin isotherm model are mutually consistent and admit at least one valid realization.",
+    "zh": "能量非均匀表面捷姆金等温线模型的参数假设彼此相容，至少存在一组满足条件的有效参数。"
+  },
+  "ChemPaperLib.SurfaceAndCatalysis.TemkinIsotherm.meanCoverage_eq_logRatio": {
+    "en": "For positive strongest-site affinity K, positive heterogeneity width a, and nonnegative pressure p, integrating local Langmuir occupancies over the uniform site-strength distribution yields mean coverage equal to (1/a) times the logarithm of (1 + K*p) divided by (1 + K*exp(-a)*p).",
+    "zh": "对正的最强位点亲和常数 K、正的能量宽度 a 与非负压强 p，在均匀分布的位点强度上对局域朗缪尔占据率积分所得平均覆盖度等于 (1/a) 乘以 (1 + K*p) 与 (1 + K*exp(-a)*p) 之比的自然对数。"
+  },
+  "ChemPaperLib.SurfaceAndCatalysis.TemkinIsotherm.meanCoverage_langmuir_bounds": {
+    "en": "For positive strongest-site affinity, nonnegative heterogeneity width, and positive pressure, the exact Temkin mean coverage is bracketed between the homogeneous Langmuir coverages of the weakest-site and strongest-site endpoints.",
+    "zh": "对正的最强位点亲和常数、非负能量宽度与正压强，精确的捷姆金平均覆盖度始终夹在最弱位点与最强位点对应的均匀朗缪尔覆盖度之间。"
+  },
+  "ChemPaperLib.SurfaceAndCatalysis.TemkinIsotherm.lowPressure_error": {
+    "en": "At positive strongest-site affinity K, heterogeneity width a, and pressure p, the linear Henry-law approximation d = (K*p - K_min*p)/a overestimates the exact Temkin mean coverage by a nonnegative error of at most d*K*p.",
+    "zh": "对正的最强位点亲和常数 K、能量宽度 a 与压强 p，低压强线性亨利近似 d = (K*p - K_min*p)/a 对精确捷姆金平均覆盖度的超额误差非负且不超过 d*K*p。"
+  },
+  "ChemPaperLib.SurfaceAndCatalysis.TemkinIsotherm.highPressure_error": {
+    "en": "At positive strongest-site affinity K, heterogeneity width a, and pressure p, the leading inverse-pressure vacancy approximation d = ((K_min*p)^(-1) - (K*p)^(-1))/a overestimates the true Temkin vacant fraction by a nonnegative error of at most d/(K_min*p).",
+    "zh": "对正的最强位点亲和常数 K、能量宽度 a 与压强 p，高压强反比压强主导空位近似 d = ((K_min*p)^(-1) - (K*p)^(-1))/a 对精确捷姆金空位分数的超额误差非负且不超过 d/(K_min*p)。"
+  },
+  "ChemPaperLib.SurfaceAndCatalysis.TemkinIsotherm.meanCoverage_tendsto_zero": {
+    "en": "For positive strongest-site affinity and nonnegative heterogeneity width, the exact Temkin mean coverage approaches zero as pressure approaches zero from above.",
+    "zh": "对正的最强位点亲和常数与非负能量宽度，当压强从正侧趋于零时，精确的捷姆金平均覆盖度趋于 0。"
+  },
+  "ChemPaperLib.SurfaceAndCatalysis.TemkinIsotherm.meanCoverage_tendsto_one": {
+    "en": "For positive strongest-site affinity and nonnegative heterogeneity width, the exact Temkin mean coverage approaches one as pressure grows without bound.",
+    "zh": "对正的最强位点亲和常数与非负能量宽度，当压强趋于正无穷时，精确的捷姆金平均覆盖度趋于 1。"
+  },
+  "ChemPaperLib.SurfaceAndCatalysis.TemkinIsotherm.homogeneous_limit": {
+    "en": "At fixed positive strongest-site affinity and positive pressure, setting the heterogeneity width to zero or taking its positive limit to zero recovers the homogeneous Langmuir coverage.",
+    "zh": "在固定的正最强位点亲和常数与正压强下，将能量宽度取为零或令其从正侧趋于零，均还原为均匀表面的朗缪尔覆盖度。"
+  },
+  "ChemPaperLib.SurfaceAndCatalysis.TemkinIsotherm.intermediate_error_identity": {
+    "en": "For positive strongest-site affinity K, heterogeneity width a, and pressure p, the signed difference between the exact Temkin integral and the logarithmic Temkin approximation equals (log(1 + (K*p)^(-1)) - log(1 + K_min*p)) / a.",
+    "zh": "对正的最强位点亲和常数 K、能量宽度 a 与压强 p，精确捷姆金积分覆盖度与对数近似公式之差精确等于 (log(1 + (K*p)^(-1)) - log(1 + K_min*p)) / a。"
+  },
+  "ChemPaperLib.SurfaceAndCatalysis.TemkinIsotherm.intermediate_error_bound": {
+    "en": "For positive strongest-site affinity K, heterogeneity width a, and pressure p, the absolute error between the exact Temkin mean coverage and the logarithmic Temkin approximation is at most max((K*p)^(-1), K_min*p) divided by a.",
+    "zh": "对正的最强位点亲和常数 K、能量宽度 a 与压强 p，精确捷姆金平均覆盖度与对数近似之绝对误差不超过 max((K*p)^(-1), K_min*p) 除以 a。"
+  },
+  "ChemPaperLib.SurfaceAndCatalysis.TemkinIsotherm.temkin_exact_iff": {
+    "en": "For positive strongest-site affinity, heterogeneity width, and pressure, the exact Temkin integral equals the logarithmic Temkin approximation if and only if the product of the strongest-site and weakest-site activities equals one.",
+    "zh": "对正的最强位点亲和常数、能量宽度与压强，精确捷姆金积分与对数近似公式完全相等，当且仅当最强位点活度与最弱位点活度之积等于 1。"
+  },
+  "ChemPaperLib.SurfaceAndCatalysis.TemkinIsotherm.temkin_admissible_iff": {
+    "en": "For positive strongest-site affinity K, heterogeneity width a, and pressure p, the logarithmic Temkin approximation lies strictly between zero and one if and only if p lies strictly between 1/K and exp(a)/K.",
+    "zh": "对正的最强位点亲和常数 K、能量宽度 a 与压强 p，对数捷姆金近似值严格位于区间 (0, 1) 内，当且仅当压强 p 严格介于 1/K 与 exp(a)/K 之间。"
+  },
+  "ChemPaperLib.SurfaceAndCatalysis.TemkinIsotherm.temkin_interior_counterexample": {
+    "en": "At K = 1, a = log 8, and pressure p = 2, the pressure lies strictly inside the admissible interval (1, 8) yet the exact Temkin mean coverage differs from the logarithmic Temkin approximation.",
+    "zh": "当 K = 1、a = log 8 且压强 p = 2 时，压强严格位于容许区间 (1, 8) 内部，但精确捷姆金平均覆盖度仍不等于对数捷姆金近似值。"
+  },
+  "ChemPaperLib.SurfaceAndCatalysis.TemkinIsotherm.temkin_logPressure_affine": {
+    "en": "For positive strongest-site affinity K, evaluating the logarithmic Temkin formula at pressure exp(x) gives the affine function (log K + x) / a of the log-pressure coordinate x.",
+    "zh": "对正的最强位点亲和常数 K，在对数压强坐标 x（即压强为 exp(x)）处，对数捷姆金公式化为关于 x 的仿射函数 (log K + x) / a。"
+  },
+  "ChemPaperLib.SurfaceAndCatalysis.TemkinIsotherm.temkin_logPressure_shape": {
+    "en": "For positive strongest-site affinity and positive heterogeneity width, the logarithmic Temkin coverage is strictly increasing and concave as a function of log-pressure over the entire real line.",
+    "zh": "对正的最强位点亲和常数与正能量宽度，对数捷姆金覆盖度作为对数压强的函数在整个实数轴上严格单调递增且为凹函数。"
+  },
+  "ChemPaperLib.SurfaceAndCatalysis.MarsVanKrevelen.modelAssumptions_nonempty": {
+    "en": "The parameter assumptions for the Mars-van Krevelen lattice-oxygen redox kinetic model are mutually consistent and admit at least one valid realization.",
+    "zh": "马斯-范克雷弗伦晶格氧氧化还原动力学模型的参数假设彼此相容，至少存在一组满足条件的有效参数。"
+  },
+  "ChemPaperLib.SurfaceAndCatalysis.MarsVanKrevelen.equilibrium_unique": {
+    "en": "When the effective reduction frequency a and oxidation frequency b are nonnegative with strictly positive sum, the steady-state oxidized lattice-oxygen fraction lies in the closed unit interval and is the unique zero of the site-balance rate.",
+    "zh": "当有效还原频率 a 与氧化频率 b 非负且之和严格为正时，稳态氧化晶格氧分数位于闭区间 [0, 1] 内，且是位点平衡速率的唯一零点。"
+  },
+  "ChemPaperLib.SurfaceAndCatalysis.MarsVanKrevelen.trajectory_isGlobalForwardSolution": {
+    "en": "Whenever the combined redox relaxation frequency a + b is strictly positive, the explicit exponential Mars-van Krevelen trajectory is a global forward solution of the site-balance differential equation for every initial state.",
+    "zh": "只要总氧化还原弛豫频率 a + b 严格为正，对任意初始状态，显式指数形式的马斯-范克雷弗伦轨线都是位点平衡微分方程的全局正向解。"
+  },
+  "ChemPaperLib.SurfaceAndCatalysis.MarsVanKrevelen.forward_exponential_relaxation": {
+    "en": "Whenever the combined redox frequency a + b is strictly positive, the deviation of any global forward Mars-van Krevelen trajectory from the steady-state oxidized fraction decays exponentially at rate a + b for all nonnegative times.",
+    "zh": "只要总氧化还原频率 a + b 严格为正，任何全局正向马斯-范克雷弗伦轨线偏离稳态氧化分数的差值在所有非负时刻均以速率 a + b 按指数衰减。"
+  },
+  "ChemPaperLib.SurfaceAndCatalysis.MarsVanKrevelen.physicalSites_forward_invariant": {
+    "en": "For nonnegative reduction and oxidation frequencies, including when both steps vanish, any global forward Mars-van Krevelen trajectory starting inside the physical unit-interval site domain remains inside it for all nonnegative times.",
+    "zh": "对非负的还原与氧化频率（包括两步均停止的情形），凡是从物理单位区间位点域内出发的全局正向马斯-范克雷弗伦轨线，在所有非负时刻都保持在该物理域内。"
+  },
+  "ChemPaperLib.SurfaceAndCatalysis.MarsVanKrevelen.physicalSites_globally_converges": {
+    "en": "For nonnegative reduction and oxidation frequencies with positive sum, every physical Mars-van Krevelen trajectory extends uniquely on the nonnegative time half-line and converges globally to the steady-state oxidized site coverage.",
+    "zh": "对非负且之和为正的还原与氧化频率，每条物理马斯-范克雷弗伦轨线在非负时间半轴上唯一延拓，并全局收敛到稳态氧化位点覆盖度。"
+  },
+  "ChemPaperLib.SurfaceAndCatalysis.MarsVanKrevelen.steady_flux_law": {
+    "en": "Whenever a + b is nonzero, site conservation together with equality of the elementary reduction and oxidation fluxes uniquely determines the oxidized coverage and equates both elementary fluxes to the Mars-van Krevelen turnover rate.",
+    "zh": "当 a + b 非零时，位点守恒与还原、氧化两基元通量相等共同唯一确定氧化态覆盖度，并使两基元通量均等于马斯-范克雷弗伦稳态周转速率。"
+  },
+  "ChemPaperLib.SurfaceAndCatalysis.MarsVanKrevelen.rate_resistance_and_bounds": {
+    "en": "For strictly positive reduction and oxidation frequencies a and b, the reciprocal of the Mars-van Krevelen steady turnover rate equals the sum of the two reciprocal frequencies, and the rate is positive and bounded above by both a and b.",
+    "zh": "对严格为正的还原频率 a 与氧化频率 b，马斯-范克雷弗伦稳态速率的倒数等于两频率倒数之和，且该速率为正并同时以 a 和 b 为上界。"
+  },
+  "ChemPaperLib.SurfaceAndCatalysis.MarsVanKrevelen.pressureRate_strictMono": {
+    "en": "With positive reduction and oxidation rate constants and nonnegative feed pressures, the Mars-van Krevelen turnover rate is strictly increasing in either reactant pressure across the nonnegative axis if and only if the opposite feed pressure is strictly positive.",
+    "zh": "在还原与氧化速率常数为正、进料压强非负的条件下，马斯-范克雷弗伦速率对任一反应物压强在非负轴上严格单调递增，当且仅当另一反应物进料压强严格为正。"
+  },
+  "ChemPaperLib.SurfaceAndCatalysis.MarsVanKrevelen.apparentOrders_eq": {
+    "en": "At positive rate constants and positive feed pressures, the apparent reaction order with respect to the reductant equals the steady-state oxidized site fraction, and the apparent order with respect to oxygen equals the steady-state reduced site fraction.",
+    "zh": "当速率常数与两种进料压强均为正时，对还原剂的表观反应级数等于稳态氧化位点分数，对氧气的表观反应级数等于稳态还原位点分数。"
+  },
+  "ChemPaperLib.SurfaceAndCatalysis.MarsVanKrevelen.apparentOrders_range_sum": {
+    "en": "Under the Mars-van Krevelen model assumptions, the apparent reaction orders in reductant and oxygen each lie strictly between zero and one and sum to exactly one.",
+    "zh": "在马斯-范克雷弗伦模型假设下，对还原剂与对氧气的表观反应级数均严格介于 0 与 1 之间，且两者之和恰等于 1。"
+  },
+  "ChemPaperLib.SurfaceAndCatalysis.MarsVanKrevelen.reduction_limited": {
+    "en": "At fixed positive reduction frequency a and arbitrarily large oxidation frequency, the Mars-van Krevelen rate approaches a while the apparent orders in reductant and oxygen approach one and zero, respectively.",
+    "zh": "在固定正还原频率 a 而氧化频率趋于无穷的富氧极限下，马斯-范克雷弗伦速率趋于 a，且对还原剂与氧气的表观级数分别趋于 1 和 0。"
+  },
+  "ChemPaperLib.SurfaceAndCatalysis.MarsVanKrevelen.oxidation_limited": {
+    "en": "At fixed positive oxidation frequency b and arbitrarily large reduction frequency, the Mars-van Krevelen rate approaches b while the apparent orders in oxygen and reductant approach one and zero, respectively.",
+    "zh": "在固定正氧化频率 b 而还原频率趋于无穷的富还原剂极限下，马斯-范克雷弗伦速率趋于 b，且对氧气与还原剂的表观级数分别趋于 1 和 0。"
+  },
+  "ChemPaperLib.SurfaceAndCatalysis.MarsVanKrevelen.low_oxygen_limit": {
+    "en": "At fixed positive reduction frequency a as the oxidation frequency b approaches zero from above, the Mars-van Krevelen rate is asymptotic to b, the oxidized coverage approaches zero, and the reduced coverage approaches one.",
+    "zh": "在固定正还原频率 a 且氧化频率 b 从正侧趋于零的贫氧极限下，马斯-范克雷弗伦速率与 b 渐近等价，氧化态覆盖度趋于 0，还原态覆盖度趋于 1。"
+  },
+  "ChemPaperLib.SurfaceAndCatalysis.MarsVanKrevelen.zero_feed_counterexamples": {
+    "en": "When both redox frequencies vanish, every coverage in the unit interval is stationary, and whenever either feed pressure is zero the Mars-van Krevelen rate stays zero at distinct pressures of the other reactant.",
+    "zh": "当还原与氧化频率均为零时，闭区间 [0, 1] 内的任意覆盖度都是定态；而只要任一反应物进料压强为零，另一反应物在不同压强下的马斯-范克雷弗伦速率都恒为零。"
+  },
+  "ChemPaperLib.SurfaceAndCatalysis.MetalDispersion.sphereArea_div_volume": {
+    "en": "For a spherical crystallite of any positive diameter d, the ratio of its surface area to its volume equals 6/d.",
+    "zh": "对任意正直径 d 的球形金属晶粒，其表面积与体积之比等于 6/d。"
+  },
+  "ChemPaperLib.SurfaceAndCatalysis.MetalDispersion.dispersion_eq": {
+    "en": "For positive atomic volume v, surface-atom footprint area a, and spherical crystallite diameter d, the continuous metal dispersion equals 6*v/(a*d).",
+    "zh": "对正的原子体积 v、表面原子占位面积 a 与球形晶粒直径 d，连续金属分散度等于 6*v/(a*d)。"
+  },
+  "ChemPaperLib.SurfaceAndCatalysis.MetalDispersion.dispersion_strictAntiOn": {
+    "en": "For positive atomic volume and surface-atom footprint area, spherical metal dispersion is strictly decreasing as a function of positive crystallite diameter.",
+    "zh": "对正的原子体积与表面原子占位面积，球形金属分散度随正晶粒直径严格单调递减。"
+  },
+  "ChemPaperLib.SurfaceAndCatalysis.MetalDispersion.dispersion_le_one_iff": {
+    "en": "For positive atomic volume, surface-atom footprint area, and crystallite diameter, the continuous metal dispersion does not exceed one if and only if the diameter is at least the critical diameter 6*v/a.",
+    "zh": "对正的原子体积、表面原子占位面积与晶粒直径，连续金属分散度不超过 1 当且仅当晶粒直径不小于临界直径 6*v/a。"
+  },
+  "ChemPaperLib.SurfaceAndCatalysis.MetalDispersion.dispersion_tendsto_one_iff": {
+    "en": "For positive atomic volume, surface-atom footprint area, and positive threshold diameter b, the metal dispersion approaches one as crystallite diameter approaches b from above if and only if b equals the critical diameter 6*v/a.",
+    "zh": "对正的原子体积、表面原子占位面积与正阈值直径 b，当晶粒直径从上方趋近 b 时金属分散度趋于 1，当且仅当 b 等于临界直径 6*v/a。"
+  },
+  "ChemPaperLib.SurfaceAndCatalysis.MetalDispersion.dispersion_tendsto_zero": {
+    "en": "For positive atomic volume and surface-atom footprint area, the spherical metal dispersion approaches zero as the crystallite diameter grows without bound.",
+    "zh": "对正的原子体积与表面原子占位面积，当晶粒直径趋于正无穷时，球形金属分散度趋于 0。"
+  },
+  "ChemPaperLib.SurfaceAndCatalysis.MetalDispersion.singleAtomVolume_counterexample": {
+    "en": "A sphere of unit diameter with atomic volume pi/6 and surface-atom footprint area 2*pi has total atomic volume count equal to one while its continuous dispersion is only 1/2.",
+    "zh": "直径为 1、原子体积为 pi/6、表面原子占位面积为 2*pi 的球形晶粒，按体积计恰含 1 个原子，但其连续分散度仅为 1/2。"
+  },
+  "ChemPaperLib.SurfaceAndCatalysis.MetalDispersion.specificSurfaceArea_eq": {
+    "en": "For a spherical crystallite of density rho and positive diameter d, the specific surface area per unit mass equals 6/(rho*d).",
+    "zh": "对密度为 rho、直径为正值 d 的球形金属晶粒，其单位质量比表面积等于 6/(rho*d)。"
+  },
+  "ChemPaperLib.SurfaceAndCatalysis.MetalDispersion.exposedPerMass_eq": {
+    "en": "The number of exposed metal surface atoms per unit catalyst mass equals dispersion times metal mass loading divided by metal molar mass, multiplied by Avogadro's constant.",
+    "zh": "单位质量催化剂上暴露的金属表面原子数等于分散度乘以金属质量负载量、除以金属摩尔质量，再乘以阿伏伽德罗常数。"
+  },
+  "ChemPaperLib.SurfaceAndCatalysis.MetalDispersion.avogadro_division_iff": {
+    "en": "For positive metal molar mass, mistakenly dividing instead of multiplying by Avogadro's constant agrees with the exposed surface-atom count per catalyst mass if and only if the product of dispersion and metal loading is zero.",
+    "zh": "对正的金属摩尔质量，将阿伏伽德罗常数误作除数而非乘数所得公式与单位质量暴露原子数一致，当且仅当分散度与金属负载量之积为零。"
+  },
+  "ChemPaperLib.SurfaceAndCatalysis.MetalDispersion.dispersion_from_chemisorption": {
+    "en": "For positive adsorbate-to-site stoichiometry, positive metal loading, and positive metal molar mass, dividing saturated chemisorption uptake by the stoichiometry and by total metal atoms per catalyst mass recovers the metal dispersion.",
+    "zh": "对正的吸附化学计量比、正金属负载量与正金属摩尔质量，将饱和化学吸附量除以计量比与单位质量催化剂的总金属原子数，即可还原金属分散度。"
+  },
+  "ChemPaperLib.SurfaceAndCatalysis.MetalDispersion.structureInsensitive_rate": {
+    "en": "For a structure-insensitive reaction with constant per-site turnover frequency k, fixed loading, and positive atomic volume, footprint area, and diameter d, the catalyst-mass reaction rate is inversely proportional to d.",
+    "zh": "对单活性位周转频率恒为 k 的结构不敏感反应，在固定负载量及正的原子体积、占位面积与晶粒直径 d 下，单位质量催化剂反应速率与直径 d 成反比。"
+  },
+  "ChemPaperLib.SurfaceAndCatalysis.MetalDispersion.structureSensitive_rate_scaling": {
+    "en": "At fixed loading and positive atomic volume, footprint area, and diameters d1 and d2, the diameter-weighted catalyst-mass reaction rates scale in direct proportion to the corresponding per-site turnover frequencies.",
+    "zh": "在固定负载量及正的原子体积、占位面积与两晶粒直径 d1、d2 下，经直径加权的单位质量催化剂反应速率与对应单活性位周转频率成正比。"
+  },
+  "ChemPaperLib.SurfaceAndCatalysis.MetalDispersion.structureSensitive_powerLaw": {
+    "en": "When the per-site turnover frequency follows a power law k/d^n in crystallite diameter d, the resulting catalyst-mass reaction rate scales inversely with d^(n+1).",
+    "zh": "当单活性位周转频率随晶粒直径 d 满足幂律 k/d^n 时，单位质量催化剂反应速率与 d^(n+1) 成反比。"
+  },
+  "ChemPaperLib.SurfaceAndCatalysis.MetalDispersion.modelAssumptions_nonempty": {
+    "en": "The parameter assumptions for the spherical metal dispersion and chemisorption model are mutually consistent and admit at least one valid realization.",
+    "zh": "球形金属分散度与化学吸附模型的参数假设彼此相容，至少存在一组满足条件的有效参数。"
+  },
+  "ChemPaperLib.SurfaceAndCatalysis.BETIsotherm.modelAssumptions_nonempty": {
+    "en": "The parameter assumptions for the BET multilayer adsorption model are mutually consistent and admit at least one valid realization.",
+    "zh": "BET 多层吸附模型的参数假设彼此相容，至少存在一组满足条件的有效参数。"
+  },
+  "ChemPaperLib.SurfaceAndCatalysis.BETIsotherm.layerFractions_of_balance": {
+    "en": "If the first-layer occupancy equals a times the vacant-site fraction v and each higher layer fraction is r times the preceding layer, then the (n+1)-layer site fraction equals a*v*r^n for every natural number n.",
+    "zh": "若第一层占据分数等于空位分数 v 的 a 倍，且此后每高一层的占据分数都是前一层分数的 r 倍，则对任意自然数 n，恰好吸附 n+1 层的位点分数等于 a*v*r^n。"
+  },
+  "ChemPaperLib.SurfaceAndCatalysis.BETIsotherm.coverage_of_layer_balance": {
+    "en": "Under the BET multilayer detailed-balance assumptions, the infinite weighted sum of layer number times layer-occupancy fraction converges to the closed-form BET monolayer-normalized coverage.",
+    "zh": "在 BET 多层吸附细致平衡假设下，层数与各层位点分数乘积的无穷级数收敛于闭式 BET 单层归一化覆盖度。"
+  },
+  "ChemPaperLib.SurfaceAndCatalysis.BETIsotherm.betOrdinate_affine": {
+    "en": "For positive monolayer capacity m, positive BET constant c, and relative pressure x strictly between zero and one, the BET transform of the adsorbed amount m*coverage(c, x) is the linear function 1/(m*c) + ((c - 1)/(m*c))*x.",
+    "zh": "对正的单层容量 m、正的 BET 常数 c 及严格介于 0 与 1 之间的相对压强 x，吸附量 m*coverage(c, x) 的 BET 线性化纵坐标等于 1/(m*c) + ((c - 1)/(m*c))*x。"
+  },
+  "ChemPaperLib.SurfaceAndCatalysis.BETIsotherm.parameters_of_affine": {
+    "en": "If a straight line b + s*x matches the BET ordinate of the adsorbed amount over the open unit relative-pressure interval, then the monolayer capacity is 1/(b + s) and the BET constant is 1 + s/b.",
+    "zh": "若直线 b + s*x 在相对压强开区间 (0, 1) 上与吸附量的 BET 纵坐标一致，则单层容量由 1/(b + s) 唯一确定，BET 常数由 1 + s/b 唯一确定。"
+  },
+  "ChemPaperLib.SurfaceAndCatalysis.BETIsotherm.coverage_tendsto_zero": {
+    "en": "For any BET constant c, the BET multilayer coverage approaches zero as relative pressure approaches zero from above.",
+    "zh": "对任意 BET 常数 c，当相对压强从正侧趋于零时，BET 多层覆盖度趋于 0。"
+  },
+  "ChemPaperLib.SurfaceAndCatalysis.BETIsotherm.coverage_tendsto_atTop": {
+    "en": "For any positive BET constant c, the BET multilayer coverage diverges to positive infinity as relative pressure approaches saturation at one from below.",
+    "zh": "对任意正的 BET 常数 c，当相对压强从下方趋近饱和值 1 时，BET 多层覆盖度趋于正无穷。"
+  },
+  "ChemPaperLib.SurfaceAndCatalysis.BETIsotherm.coverage_strictMonoOn": {
+    "en": "For any positive BET constant c, the BET multilayer coverage is strictly increasing on the open unit relative-pressure interval.",
+    "zh": "对任意正的 BET 常数 c，BET 多层覆盖度在相对压强开区间 (0, 1) 上严格单调递增。"
+  },
+  "ChemPaperLib.SurfaceAndCatalysis.BETIsotherm.monolayer_langmuir_limit": {
+    "en": "For positive first-layer equilibrium constant K and positive pressure p, turning off upper-layer condensation or taking its activity limit to zero recovers the Langmuir monolayer coverage, which lies strictly between zero and one.",
+    "zh": "对正的第一层平衡常数 K 与正压强 p，在固定第一层活度下关闭上层凝聚或令上层活度从正侧趋于零，均还原为严格介于 0 与 1 之间的朗缪尔单层覆盖度。"
+  },
+  "ChemPaperLib.SurfaceAndCatalysis.BETIsotherm.coverage_eq_one_iff": {
+    "en": "For positive BET constant c and relative pressure x strictly between zero and one, the BET coverage equals one monolayer if and only if x equals 1/(1 + sqrt(c)).",
+    "zh": "对正的 BET 常数 c 与严格介于 0 与 1 之间的相对压强 x，BET 覆盖度恰等于单层值 1，当且仅当 x 等于 1/(1 + sqrt(c))。"
+  },
+  "ChemPaperLib.SurfaceAndCatalysis.BETIsotherm.normalized_ordinate_conditions": {
+    "en": "For positive BET constant c and relative pressure x in the open unit interval, the normalized BET ordinate equals one if and only if c equals one, evaluates to 1/sqrt(c) at unit coverage, and is invariant under dividing the measured amount by any positive monolayer capacity.",
+    "zh": "对正的 BET 常数 c 与开区间 (0, 1) 内的相对压强 x，归一化 BET 纵坐标等于 1 当且仅当 c = 1；在单位覆盖度处该纵坐标等于 1/sqrt(c)；且将吸附量除以任意正单层容量不改变归一化纵坐标。"
+  },
+  "ChemPaperLib.SurfaceAndCatalysis.BETIsotherm.coverage_second_derivative": {
+    "en": "For positive BET constant c and relative pressure x strictly between zero and one, the second derivative of BET coverage equals 2*c times the curvature polynomial divided by ((1 - x)*(1 + (c - 1)*x))^3.",
+    "zh": "对正的 BET 常数 c 与开区间 (0, 1) 内的相对压强 x，BET 覆盖度的二阶导数等于 2*c 乘以曲率多项式再除以 ((1 - x)*(1 + (c - 1)*x))^3。"
+  },
+  "ChemPaperLib.SurfaceAndCatalysis.BETIsotherm.coverage_inflection_iff": {
+    "en": "For positive BET constant c, the BET isotherm has a unique interior inflection point where its second derivative changes sign from negative to positive if and only if c is strictly greater than 2.",
+    "zh": "对正的 BET 常数 c，BET 等温线在开区间 (0, 1) 内存在唯一拐点（其二阶导数在该点由负变正），当且仅当 c 严格大于 2。"
+  },
+  "ChemPaperLib.SurfaceAndCatalysis.BETIsotherm.coverage_convexOn_iff": {
+    "en": "For positive BET constant c, the BET coverage is convex across the open unit relative-pressure interval if and only if c is at most 2.",
+    "zh": "对正的 BET 常数 c，BET 覆盖度在相对压强开区间 (0, 1) 上为凸函数，当且仅当 c 不超过 2。"
+  },
+  "ChemPaperLib.SurfaceAndCatalysis.BETIsotherm.catalog_counterexample": {
+    "en": "At BET constant c = 4, the BET coverage fails to be convex on the open unit interval, attains unit monolayer coverage at relative pressure 1/3, and has normalized BET ordinate equal to 1/2 there.",
+    "zh": "当 BET 常数 c = 4 时，BET 覆盖度在开区间 (0, 1) 上不是凸函数，在相对压强 1/3 处达到单位单层覆盖度 1，且该处的归一化 BET 纵坐标为 1/2。"
+  },
+  "ChemPaperLib.SurfaceAndCatalysis.FowlerGuggenheim.modelAssumptions_nonempty": {
+    "en": "The parameter assumptions for the Fowler-Guggenheim mean-field lattice-gas isotherm are mutually consistent and admit at least one valid realization.",
+    "zh": "福勒-古根海姆平均场晶格气等温线模型的参数假设彼此相容，至少存在一组满足条件的有效参数。"
+  },
+  "ChemPaperLib.SurfaceAndCatalysis.FowlerGuggenheim.freeEnergy_hasDerivAt": {
+    "en": "At any interior coverage x in the open unit interval, the Bragg-Williams Helmholtz free energy per site has derivative t*log(x/(1 - x)) + W*x with respect to coverage.",
+    "zh": "在开区间 (0, 1) 内的任意覆盖度 x 处，布拉格-威廉姆斯单格点亥姆霍兹自由能对覆盖度的导数为 t*log(x/(1 - x)) + W*x。"
+  },
+  "ChemPaperLib.SurfaceAndCatalysis.FowlerGuggenheim.stationary_iff_isotherm": {
+    "en": "For positive thermal energy t and interior coverage x, stationarity of the grand-potential functional with respect to coverage holds if and only if log(p/p0) equals log(x/(1 - x)) + (W/t)*x.",
+    "zh": "对正的热能 t 与开区间 (0, 1) 内的覆盖度 x，巨势泛函关于覆盖度的驻点条件成立，当且仅当 log(p/p0) 等于 log(x/(1 - x)) + (W/t)*x。"
+  },
+  "ChemPaperLib.SurfaceAndCatalysis.FowlerGuggenheim.frumkin_iff": {
+    "en": "For positive gas activity q and interior coverage x, the logarithmic Fowler-Guggenheim isotherm is equivalent to the Frumkin form stating that occupation odds x/(1 - x) equal q*exp(-a*x).",
+    "zh": "对正的气体活度 q 与开区间 (0, 1) 内的覆盖度 x，对数形式的福勒-古根海姆等温线等价于弗鲁姆金形式，即占据几率比 x/(1 - x) 等于 q*exp(-a*x)。"
+  },
+  "ChemPaperLib.SurfaceAndCatalysis.FowlerGuggenheim.boltzmann_site_odds": {
+    "en": "For positive thermal energy t and positive gas activity q, the single-site Boltzmann occupancy-to-vacancy ratio with effective occupied energy W*x - t*log(q) equals q*exp(-(W/t)*x).",
+    "zh": "对正的热能 t 与正气体活度 q，当单格点占据态有效能量为 W*x - t*log(q) 而空态能量为零时，玻尔兹曼占据与空位概率之比等于 q*exp(-(W/t)*x)。"
+  },
+  "ChemPaperLib.SurfaceAndCatalysis.FowlerGuggenheim.zero_interaction_iff_langmuir": {
+    "en": "For positive pressures p and p0 and interior coverage x, the zero-interaction Fowler-Guggenheim isotherm holds if and only if x equals the Langmuir coverage with equilibrium constant 1/p0.",
+    "zh": "对正压强 p、p0 与开区间 (0, 1) 内的覆盖度 x，无侧向相互作用的福勒-古根海姆等温线成立，当且仅当 x 等于平衡常数为 1/p0 的朗缪尔覆盖度。"
+  },
+  "ChemPaperLib.SurfaceAndCatalysis.FowlerGuggenheim.logActivity_hasDerivAt": {
+    "en": "At every interior coverage x in the open unit interval, the Fowler-Guggenheim log-activity function is differentiable with derivative equal to the mean-field slope function.",
+    "zh": "在开区间 (0, 1) 内的任意覆盖度 x 处，福勒-古根海姆对数活度函数可微，其导数等于平均场斜率函数。"
+  },
+  "ChemPaperLib.SurfaceAndCatalysis.FowlerGuggenheim.critical_point_iff": {
+    "en": "For interior coverage x in the open unit interval, the Fowler-Guggenheim log-activity slope and its derivative vanish simultaneously if and only if the reduced interaction parameter a equals -4 and x equals 1/2.",
+    "zh": "在开区间 (0, 1) 内，福勒-古根海姆对数活度的斜率与曲率同时为零，当且仅当无量纲相互作用参数 a 等于 -4 且覆盖度 x 等于 1/2。"
+  },
+  "ChemPaperLib.SurfaceAndCatalysis.FowlerGuggenheim.subcritical_branches": {
+    "en": "Whenever the reduced interaction parameter a is strictly below -4, two symmetric spinodal coverages l and 1 - l satisfying (1 - 2*l)^2 = 1 + 4/a split the open unit interval into strictly increasing, strictly decreasing, and strictly increasing log-activity branches.",
+    "zh": "当无量纲相互作用参数 a 严格小于 -4 时，存在一对满足 (1 - 2*l)^2 = 1 + 4/a 的对称旋节覆盖度 l 与 1 - l，将开区间 (0, 1) 依次划分为严格递增、严格递减与严格递增三支对数活度曲线。"
+  },
+  "ChemPaperLib.SurfaceAndCatalysis.FowlerGuggenheim.strictMonoOn_iff": {
+    "en": "The Fowler-Guggenheim log-activity function is strictly increasing on the open unit coverage interval if and only if the reduced interaction parameter a is at least -4.",
+    "zh": "福勒-古根海姆对数活度函数在覆盖度开区间 (0, 1) 上严格单调递增，当且仅当无量纲相互作用参数 a 不小于 -4。"
+  },
+  "ChemPaperLib.SurfaceAndCatalysis.FowlerGuggenheim.repulsive_strictMonoOn": {
+    "en": "For positive thermal energy t and nonnegative (repulsive or zero) effective lateral interaction W, the Fowler-Guggenheim log-activity function is strictly increasing across the open unit coverage interval.",
+    "zh": "对正热能 t 与非负（排斥或零）有效侧向相互作用 W，福勒-古根海姆对数活度函数在覆盖度开区间 (0, 1) 上严格单调递增。"
+  },
+  "ChemPaperLib.SurfaceAndCatalysis.FowlerGuggenheim.loop_temperature_iff": {
+    "en": "For positive thermal constant k and positive temperature T, the Fowler-Guggenheim isotherm fails to be strictly increasing and develops a van der Waals loop if and only if T is strictly below -W/(4*k).",
+    "zh": "对正的热常数 k 与正温度 T，福勒-古根海姆等温线丧失严格单调性并出现相变回环，当且仅当温度 T 严格低于 -W/(4*k)。"
+  },
+  "ChemPaperLib.SurfaceAndCatalysis.FowlerGuggenheim.factor_two_counterexample": {
+    "en": "At k = 1, T = 1, and W = -3, the temperature lies below -W/(2*k) = 3/2 yet the Fowler-Guggenheim log-activity function remains strictly increasing, refuting a factor-of-two threshold.",
+    "zh": "当 k = 1、T = 1 且 W = -3 时，温度低于 -W/(2*k) = 3/2，但福勒-古根海姆对数活度函数仍严格单调递增，从而否定了分母为 2 的临界温度判据。"
+  },
+  "ChemPaperLib.SurfaceAndCatalysis.FowlerGuggenheim.critical_interaction_iff": {
+    "en": "For positive thermal constant k, positive temperature T, and interior coverage x, simultaneous vanishing of slope and curvature in physical units occurs if and only if W equals -4*k*T and x equals 1/2.",
+    "zh": "对正的热常数 k、正温度 T 与开区间 (0, 1) 内的覆盖度 x，物理单位下的水平切线与零曲率同时出现，当且仅当 W = -4*k*T 且 x = 1/2。"
+  },
+  "ChemPaperLib.SurfaceAndCatalysis.FowlerGuggenheim.subcritical_three_coverages": {
+    "en": "Whenever the reduced interaction parameter a is strictly below -4, there exists a nondegenerate open interval of log-activities on which each value corresponds to exactly three ordered interior coverages, one on each branch.",
+    "zh": "当无量纲相互作用参数 a 严格小于 -4 时，存在非退化的对数活度开区间，其内每个取值都恰对应三个严格递增的内部覆盖度解，分别位于三个分支上。"
+  },
+  "ChemPaperLib.SurfaceAndCatalysis.EyringTST.quasiEquilibrium_partitionRatio": {
+    "en": "For nonempty activated-complex states and positive inverse temperature beta, the canonical quasi-equilibrium population ratio factors into the transverse partition-function ratio multiplied by exp(-beta*E0).",
+    "zh": "对非空活化络合物态空间与正的逆温度 beta，正则准平衡布居比可分解为横向配分函数之比乘以玻尔兹曼因子 exp(-beta*E0)。"
+  },
+  "ChemPaperLib.SurfaceAndCatalysis.EyringTST.oscillatorPartition_eq": {
+    "en": "For any positive dimensionless vibrational energy x, the quantum harmonic-oscillator partition sum equals (1 - exp(-x))^(-1).",
+    "zh": "对任意正的无量纲振动能量 x，量子谐振子配分函数之和等于 (1 - exp(-x))^(-1)。"
+  },
+  "ChemPaperLib.SurfaceAndCatalysis.EyringTST.softMode_flux_limit": {
+    "en": "For positive thermal energy u and positive Planck constant h, the crossing-mode flux approaches the universal prefactor u/h as the mode frequency approaches zero from above.",
+    "zh": "对正的热能 u 与正的普朗克常数 h，当反应坐标振动频率从正侧趋于零时，越垒模式通量趋于普适前置因子 u/h。"
+  },
+  "ChemPaperLib.SurfaceAndCatalysis.EyringTST.finiteFrequency_flux_gt": {
+    "en": "For positive thermal energy u, positive Planck constant h, and any positive crossing-mode frequency nu, the finite-frequency harmonic mode flux strictly exceeds its soft-mode limit u/h.",
+    "zh": "对正的热能 u、正的普朗克常数 h 及任意正频率 nu，有限频率下的谐振越垒通量严格大于其软模极限 u/h。"
+  },
+  "ChemPaperLib.SurfaceAndCatalysis.EyringTST.highFrequency_flux_asymptote": {
+    "en": "For positive thermal energy u and positive Planck constant h, the ratio of the crossing-mode flux to frequency nu approaches one as nu grows without bound.",
+    "zh": "对正的热能 u 与正的普朗克常数 h，当越垒模式频率 nu 趋于正无穷时，模式通量与频率 nu 之比趋于 1。"
+  },
+  "ChemPaperLib.SurfaceAndCatalysis.EyringTST.eyringPolanyi_limit": {
+    "en": "For nonempty activated-complex states and positive Boltzmann constant, temperature, and Planck constant, the product of crossing-mode flux and quasi-equilibrium population ratio converges in the soft-mode limit to the Eyring-Polanyi rate expression (kB*T/h) times the transverse partition ratio times exp(-E0/(kB*T)).",
+    "zh": "对非空活化络合物态空间及正的玻尔兹曼常数、温度与普朗克常数，越垒模式通量与准平衡布居比之积在软模极限下收敛于艾林-波兰尼速率公式 (kB*T/h) 乘以横向配分函数比再乘以 exp(-E0/(kB*T))。"
+  },
+  "ChemPaperLib.SurfaceAndCatalysis.EyringTST.eyring_gibbs": {
+    "en": "For nonempty reactant and activated-complex state spaces and positive kB, h, R, and T, the soft-mode limit of the canonical Eyring transition-state flux equals the thermodynamic Gibbs-energy rate expression evaluated at the activation Gibbs free energy -R*T*log(K).",
+    "zh": "对非空的反应物与活化络合物态空间及正的 kB、h、R、T，正则艾林过渡态通量的软模极限等于以活化吉布斯自由能 -R*T*log(K) 代入的热力学吉布斯速率公式。"
+  },
+  "ChemPaperLib.SurfaceAndCatalysis.EyringTST.eyring_plot": {
+    "en": "For positive kB, h, R, and T and given activation enthalpy H and activation entropy Sact, the Eyring plot quantity log(k/T) is linear in 1/T with intercept log(kB/h) + Sact/R and slope -H/R.",
+    "zh": "对正的 kB、h、R、T 以及给定的活化焓 H 与活化熵 Sact，艾林图纵坐标 log(k/T) 是 1/T 的线性函数，其截距为 log(kB/h) + Sact/R、斜率为 -H/R。"
+  },
+  "ChemPaperLib.SurfaceAndCatalysis.EyringTST.apparentEnergy_partition": {
+    "en": "For positive prefactor C, thermal constant c, temperature T, and positive differentiable transverse partition ratio Q with derivative q' at T, the apparent Arrhenius activation energy equals E0 + c*T + c*T^2*q'/Q(T).",
+    "zh": "对正的前置系数 C、热常数 c、温度 T 以及在 T 处为正且导数为 q' 的横向配分函数比 Q，表观阿伦尼乌斯活化能等于 E0 + c*T + c*T^2*q'/Q(T)。"
+  },
+  "ChemPaperLib.SurfaceAndCatalysis.EyringTST.apparentEnergy_eq_bare_iff": {
+    "en": "Under the same positivity and differentiability hypotheses on Q at temperature T, the apparent Arrhenius activation energy reduces to E0 + c*T if and only if the temperature derivative of Q vanishes at T.",
+    "zh": "在横向配分函数比 Q 于温度 T 处为正且可微的条件下，表观阿伦尼乌斯活化能简化为 E0 + c*T，当且仅当 Q 在 T 处对温度的导数为零。"
+  },
+  "ChemPaperLib.SurfaceAndCatalysis.EyringTST.twoLevel_apparentEnergy_gt": {
+    "en": "In unit constants kB = h = T = 1, a single-level reactant paired with a two-level activated complex at energies 0 and 1 has apparent activation energy strictly greater than E0 + 1.",
+    "zh": "在 kB = h = T = 1 的单位制下，单能级反应物与能级为 0 和 1 的二能级活化络合物所构成的体系，其表观活化能严格大于 E0 + 1。"
+  },
+  "ChemPaperLib.SurfaceAndCatalysis.EyringTST.apparentEnergy_enthalpy": {
+    "en": "For positive kB, h, R, and T and temperature-independent activation enthalpy H and entropy Sact, the apparent Arrhenius activation energy of the Gibbs-form Eyring rate equals H + R*T.",
+    "zh": "对正的 kB、h、R、T 及与温度无关的活化焓 H 与活化熵 Sact，吉布斯形式艾林速率的表观阿伦尼乌斯活化能等于 H + R*T。"
+  },
+  "ChemPaperLib.SurfaceAndCatalysis.EyringTST.isotope_rate_ratio": {
+    "en": "For positive kB, h, T, and R, the ratio of light-isotope to heavy-isotope Eyring rates equals exp((heavy - light)/(R*T)), and this kinetic isotope effect exceeds one if and only if the light isotopologue has a strictly lower activation barrier.",
+    "zh": "对正的 kB、h、T、R，轻重同位素的艾林速率之比等于 exp((heavy - light)/(R*T))，且该动力学同位素效应大于 1 当且仅当轻同位素的活化能垒严格更低。"
+  },
+  "ChemPaperLib.SurfaceAndCatalysis.EyringTST.detailed_balance": {
+    "en": "For positive kB, h, T, and R, the ratio of forward and reverse Eyring rates sharing a common transition-state saddle energy equals the thermodynamic equilibrium constant exp(-(product - reactant)/(R*T)).",
+    "zh": "对正的 kB、h、T、R，共用同一过渡态鞍点能量的正逆艾林速率之比等于热力学平衡常数 exp(-(product - reactant)/(R*T))。"
+  },
+  "ChemPaperLib.SurfaceAndCatalysis.EyringTST.variational_rate_bound": {
+    "en": "For any nonzero trial state psi of a finite-dimensional Hermitian activated-complex Hamiltonian H at fixed reactant reference and positive transverse partition factor, evaluating the Eyring rate at the Rayleigh quotient bounds the true ground-state activated-complex rate from below.",
+    "zh": "对有限维厄米活化络合物哈密顿量 H 的任意非零试探态 psi，在固定反应物参考能量与正横向配分因子的条件下，以瑞利商代替基态能量算得的艾林速率不大于真实基态对应的速率。"
+  }
+}

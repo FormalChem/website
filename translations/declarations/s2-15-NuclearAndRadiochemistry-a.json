@@ -1,0 +1,542 @@
+{
+  "ChemPaperLib.NuclearAndRadiochemistry.PositronAnnihilationPairProduction.mass_shell": {
+    "en": "For a massive particle of mass m and spatial momentum p with speed of light c, the squared relativistic energy equals (c * |p|)^2 + (m * c^2)^2.",
+    "zh": "对质量为 m、空间动量为 p、光速为 c 的有质量粒子，其相对论能量的平方等于 (c * |p|)^2 + (m * c^2)^2。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.PositronAnnihilationPairProduction.massive_pair_timelike": {
+    "en": "For any two free particles with positive rest energies a and b and spatial momenta p and q, the magnitude of their total spatial momentum is strictly less than the sum of their relativistic energies, so the pair has timelike total four-momentum.",
+    "zh": "对任意两个静能量 a、b 均为正、空间动量为 p 和 q 的自由粒子，其总空间动量的模严格小于两者相对论能量之和，因此该粒子对的总四动量为类时向量。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.PositronAnnihilationPairProduction.no_single_photon_annihilation": {
+    "en": "An isolated free particle-antiparticle pair of positive rest energy r cannot annihilate into a single on-shell photon while conserving both momentum and energy.",
+    "zh": "孤立的、静能量 r 为正的自由正反粒子对无法在同时守恒动量与能量的条件下湮灭为单个在壳光子。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.PositronAnnihilationPairProduction.no_vacuum_pair_production": {
+    "en": "A single photon in vacuum cannot create a free electron-positron pair of positive rest energy r while conserving both momentum and energy.",
+    "zh": "真空中的单个光子无法在同时守恒动量与能量的条件下产生静能量 r 为正的自由正负电子对。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.PositronAnnihilationPairProduction.rest_photon_energies": {
+    "en": "When a stationary electron-positron pair of rest energy r annihilates into two photons, each photon carries energy exactly equal to r.",
+    "zh": "当静能量为 r 的静止正负电子对湮灭为两个光子时，每个光子携带的能量都恰等于 r。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.PositronAnnihilationPairProduction.rest_photons_back_to_back": {
+    "en": "When a stationary electron-positron pair of positive rest energy r annihilates into two photons, both photon momenta are nonzero and point in exactly opposite directions.",
+    "zh": "当静能量 r 为正的静止正负电子对湮灭为两个光子时，两个光子的动量均非零且方向严格相反。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.PositronAnnihilationPairProduction.annihilation_line_keV": {
+    "en": "Using the rounded 511 keV electron rest energy, two-photon annihilation at rest produces two photons each at 511 keV.",
+    "zh": "采用取整后的 511 keV 电子静能量时，静止双光子湮灭产生的两个光子能量均为 511 keV。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.PositronAnnihilationPairProduction.photon_target_invariant": {
+    "en": "For a photon of energy k traveling along a unit direction u onto a stationary target of rest energy R, the squared incoming invariant energy equals R^2 + 2*R*k.",
+    "zh": "对沿单位方向 u 入射、能量为 k 的光子与静能量为 R 的静止靶，入射系统的不变能量平方等于 R^2 + 2*R*k。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.PositronAnnihilationPairProduction.final_invariant_lower_bound": {
+    "en": "For any kinematically allowed pair-production photon energy k on a stationary target of rest energy R producing two leptons of rest energy r, the incoming squared invariant energy is at least (r + r + R)^2.",
+    "zh": "对在静能量为 R 的静止靶上产生两个静能量为 r 的轻子且运动学允许的任意入射光子能量 k，入射不变能量平方至少为 (r + r + R)^2。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.PositronAnnihilationPairProduction.nuclear_pair_threshold": {
+    "en": "For positive lepton mass m, positive target nucleus mass M, positive speed of light c, and unit beam direction u, the exact minimum photon energy for pair production including nuclear recoil is 2*m*c^2*(1 + m/M).",
+    "zh": "对正的轻子质量 m、正的靶核质量 M、正光速 c 及单位束流方向 u，计入原子核反冲后的电子对产生精确最小光子能量阈值为 2*m*c^2*(1 + m/M)。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.PositronAnnihilationPairProduction.no_pair_below_1_022_MeV": {
+    "en": "With the rounded 0.511 MeV electron rest energy and any stationary target of positive rest energy R, a photon with energy strictly below 1.022 MeV cannot kinematically produce an electron-positron pair.",
+    "zh": "在电子静能量取整为 0.511 MeV、靶静能量 R 为正的条件下，能量严格低于 1.022 MeV 的光子在运动学上无法产生正负电子对。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.PositronAnnihilationPairProduction.free_electron_triplet_threshold": {
+    "en": "When a photon produces a pair by recoiling against a free stationary electron of positive mass m, the exact minimum photon energy for triplet production is 4*m*c^2.",
+    "zh": "当光子在质量为正值 m 的静止自由电子上发生反冲并产生电子对时，三粒子产生的精确最小光子能量阈值为 4*m*c^2。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.PositronAnnihilationPairProduction.longitudinal_doppler_shift": {
+    "en": "In a longitudinal two-photon annihilation event with electron rest energy r and signed axial electron momentum p, the detected photon energy E is shifted from r by c*p/2.",
+    "zh": "在电子静能量为 r、沿探测器轴向有符号电子动量为 p 的纵向双光子湮灭事件中，测得的光子能量 E 相对中心能量 r 的多普勒频移为 c*p/2。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.PositronAnnihilationPairProduction.doppler_line_width": {
+    "en": "For positive speed of light c, the absolute energy separation between two longitudinal annihilation events equals c/2 times the absolute difference of their projected electron momenta.",
+    "zh": "当光速 c 为正时，两次纵向湮灭事件测得的光子能量差绝对值等于 c/2 乘以两者轴向电子动量差的绝对值。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.PositronAnnihilationPairProduction.momentum_width_from_line": {
+    "en": "For positive speed of light c, the longitudinal electron momentum width between two annihilation events equals twice their measured photon energy separation divided by c.",
+    "zh": "当光速 c 为正时，两次湮灭事件之间的纵向电子动量宽度等于测得的光子能量间隔的两倍除以 c。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.RadiationAttenuation.exponential_solves_balance": {
+    "en": "For positive linear attenuation coefficient mu and any incident intensity, the exponential profile incident*exp(-mu*x) matches the entrance value at depth zero and satisfies the narrow-beam local attenuation differential law at all nonnegative depths.",
+    "zh": "对正的线性衰减系数 mu 与任意入射强度，指数分布 incident*exp(-mu*x) 在零深度处等于入射强度，并在所有非负深度满足窄束局部衰减微分律。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.RadiationAttenuation.intensity_eq_exponential": {
+    "en": "Any narrow-beam intensity profile obeying the local attenuation balance with coefficient mu equals its entrance intensity times exp(-mu*x) at every nonnegative depth x.",
+    "zh": "任何满足系数为 mu 的局部衰减平衡律的窄束强度分布，在任意非负深度 x 处都等于其入射强度乘以 exp(-mu*x)。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.RadiationAttenuation.intensity_strictAntiOn": {
+    "en": "With a positive linear attenuation coefficient mu and positive entrance intensity, an attenuating narrow-beam intensity is strictly decreasing over all nonnegative depths.",
+    "zh": "当线性衰减系数 mu 为正且入射强度为正时，满足衰减律的窄束强度在所有非负深度上严格递减。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.RadiationAttenuation.reduction_depth_iff": {
+    "en": "For an attenuating beam with positive coefficient mu and positive entrance intensity, the intensity falls by a positive factor at nonnegative depth x if and only if x equals ln(factor)/mu.",
+    "zh": "对衰减系数 mu 为正、入射强度为正的衰减束流，其在非负深度 x 处衰减为入射强度的 1/factor，当且仅当深度 x 等于 ln(factor)/mu。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.RadiationAttenuation.half_value_layer_iff": {
+    "en": "For an attenuating beam with positive coefficient mu and positive entrance intensity, the intensity is halved at nonnegative depth x if and only if x equals the half-value layer ln(2)/mu.",
+    "zh": "对衰减系数 mu 为正、入射强度为正的衰减束流，其在非负深度 x 处强度减半，当且仅当 x 等于半值层厚度 ln(2)/mu。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.RadiationAttenuation.tenth_value_layer_iff": {
+    "en": "For an attenuating beam with positive coefficient mu and positive entrance intensity, the intensity drops to one tenth at nonnegative depth x if and only if x equals the tenth-value layer ln(10)/mu.",
+    "zh": "对衰减系数 mu 为正、入射强度为正的衰减束流，其在非负深度 x 处强度降至十分之一，当且仅当 x 等于十分之一值层厚度 ln(10)/mu。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.RadiationAttenuation.interaction_probability": {
+    "en": "For positive attenuation coefficient mu and nonnegative depth x, the cumulative distribution function of the exponential free-path measure equals 1 - exp(-mu*x), giving the first-interaction probability by depth x.",
+    "zh": "对正的衰减系数 mu 与非负深度 x，指数自由程测度的累积分布函数等于 1 - exp(-mu*x)，即光子在深度 x 之前发生首次相互作用的概率。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.RadiationAttenuation.interaction_probability_eq_loss": {
+    "en": "For an attenuating beam with positive coefficient mu and positive entrance intensity, the first-interaction probability by nonnegative depth x equals the normalized beam intensity loss 1 - beam(x)/beam(0).",
+    "zh": "对衰减系数 mu 为正、入射强度为正的衰减束流，光子在非负深度 x 前发生首次相互作用的概率等于归一化强度损失 1 - beam(x)/beam(0)。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.RadiationAttenuation.loss_hasDerivAt_density": {
+    "en": "For an attenuating beam with positive entrance intensity, the derivative of the normalized intensity loss 1 - beam(t)/beam(0) at any nonnegative depth x equals the exponential free-path probability density at x.",
+    "zh": "对入射强度为正的衰减束流，归一化强度损失 1 - beam(t)/beam(0) 在任意非负深度 x 处的导数等于指数自由程概率密度在该深度的值。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.RadiationAttenuation.free_path_density_first_moment": {
+    "en": "For positive attenuation coefficient mu, the first moment integral of x times mu*exp(-mu*x) over all positive depths equals 1/mu.",
+    "zh": "对正的衰减系数 mu，自由程密度 mu*exp(-mu*x) 在所有正深度上的一阶矩积分等于 1/mu。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.RadiationAttenuation.mean_free_path": {
+    "en": "Under the exponential free-path probability distribution with positive attenuation coefficient mu, the expected distance to a photon's first interaction equals the mean free path 1/mu.",
+    "zh": "在参数为正衰减系数 mu 的指数自由程概率分布下，光子到达首次相互作用的期望距离等于平均自由程 1/mu。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.RadiationAttenuation.mixture_coefficient_mass_weighted": {
+    "en": "For a homogeneous mixture of positive volume and shared positive density whose total mass and interaction area sum over its components, the mixture linear attenuation coefficient equals the mass-fraction-weighted mean of the pure component linear coefficients.",
+    "zh": "对体积为正、共享正密度的均匀混合物，若总质量与总作用面积均为各组分之和，则混合物的线性衰减系数等于各纯组分线性衰减系数的质量分数加权平均。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.RadiationAttenuation.homogeneous_layers": {
+    "en": "In a homogeneous absorber obeying the attenuation law with coefficient mu, traversing an additional nonnegative thickness y beyond nonnegative depth x multiplies the intensity at x by exp(-mu*y).",
+    "zh": "在满足衰减系数为 mu 的均匀吸收体中，束流在非负深度 x 之后再穿过非负厚度 y 时，强度会在深度 x 处强度基础上乘以 exp(-mu*y)。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.RadiationAttenuation.two_layer_intensity": {
+    "en": "Across two consecutive homogeneous absorbing layers with coefficients mu and nu and nonnegative thicknesses x and y where the first layer's exit intensity feeds the second layer's entrance, the final intensity equals the initial intensity times exp(-(mu*x + nu*y)).",
+    "zh": "当束流依次穿过衰减系数为 mu 和 nu、厚度为非负值 x 和 y 的两层均匀吸收体且前层出射强度衔接后层入射时，最终强度等于初始强度乘以 exp(-(mu*x + nu*y))。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.RadiationAttenuation.multilayer_optical_depth": {
+    "en": "Across a finite stack of n homogeneous absorbing layers with nonnegative thicknesses and continuous interface intensities, the transmitted intensity equals the initial entrance intensity times exp minus the sum of all layer optical depths mu_i*width_i.",
+    "zh": "对由 n 层非负厚度均匀吸收体组成的有限叠层，若相邻界面强度连续，则最终透射强度等于初始入射强度乘以各层光学厚度 mu_i*width_i 之和的负指数。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.RadiationDoseShielding.absorbedDose_of_energy_derivative": {
+    "en": "Whenever deposited radiation energy has derivative D with respect to irradiated mass at a given mass coordinate, the local absorbed dose at that point equals D.",
+    "zh": "只要沉积辐射能量在给定质量坐标处对受照质量的导数为 D，该处的局部吸收剂量就等于 D。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.RadiationDoseShielding.absorbedDose_uniform": {
+    "en": "For an affine deposited-energy profile offset + density*m with uniform deposition density, the local absorbed dose equals that constant density at every mass point.",
+    "zh": "对具有均匀沉积密度的仿射能量沉积分布 offset + density*m，任意质量微元处的局部吸收剂量都等于该常数密度。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.RadiationDoseShielding.equivalentDose_single": {
+    "en": "When a tissue is irradiated by a single radiation type i, its equivalent dose reduces to the radiation weighting factor weight(i) times the absorbed dose dose(i).",
+    "zh": "当组织仅受单一辐射类型 i 照射时，其当量剂量简化为该辐射权重因子 weight(i) 与吸收剂量 dose(i) 之积。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.RadiationDoseShielding.effectiveDose_uniform": {
+    "en": "When tissue weighting factors sum to 1 and every tissue receives the same equivalent dose H, the whole-body effective dose equals H.",
+    "zh": "当各组织权重因子之和为 1 且所有组织承受相同的当量剂量 H 时，全身有效剂量等于 H。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.RadiationDoseShielding.effectiveDose_bounds": {
+    "en": "With nonnegative tissue weighting factors summing to 1, if every tissue's equivalent dose lies between lo and hi, then the whole-body effective dose also lies between lo and hi.",
+    "zh": "当非负组织权重因子之和为 1 且每个组织的当量剂量均介于 lo 与 hi 之间时，全身有效剂量也必介于 lo 与 hi 之间。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.RadiationDoseShielding.fluence_of_sphere_balance": {
+    "en": "For a steady isotropic point source obeying spherical flux balance, the uncollided fluence at any positive radius r equals the source strength divided by the sphere surface area 4*pi*r^2.",
+    "zh": "对满足球面通量守恒的稳态各向同性点源，任意正半径 r 处的未碰撞注量等于源强除以球面积 4*pi*r^2。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.RadiationDoseShielding.fluence_inverse_square": {
+    "en": "Under spherical flux balance, the uncollided fluence at any positive radius r equals the fluence at a positive reference radius r0 multiplied by the inverse-square ratio (r0/r)^2.",
+    "zh": "在球面通量守恒下，任意正半径 r 处的未碰撞注量等于正参考半径 r0 处注量乘以平方反比因子 (r0/r)^2。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.RadiationDoseShielding.doseRate_inverse_square": {
+    "en": "Under spherical flux balance with a constant fluence-to-dose conversion factor, the uncollided dose rate at positive radius r equals the dose rate at positive reference radius r0 times (r0/r)^2.",
+    "zh": "在球面通量守恒及恒定注量-剂量转换系数下，正半径 r 处的未碰撞剂量率等于正参考半径 r0 处剂量率乘以 (r0/r)^2。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.RadiationDoseShielding.doseRate_double_distance": {
+    "en": "Under spherical flux balance, doubling any positive distance r from an isotropic point source reduces the uncollided dose rate to one quarter of its value at r.",
+    "zh": "在球面通量守恒下，将到各向同性点源的正距离 r 加倍会使未碰撞剂量率降为距离 r 处的四分之一。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.RadiationDoseShielding.transmission_of_removal": {
+    "en": "For a homogeneous shield with unit entrance transmission and constant fractional removal rate mu per unit path length, the uncollided transmission at nonnegative thickness x equals exp(-mu*x).",
+    "zh": "对入射透射率为 1 且单位路径长度按恒定比例 mu 移出未碰撞束流的均匀屏蔽层，非负厚度 x 处的未碰撞透射率等于 exp(-mu*x)。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.RadiationDoseShielding.transmission_bounds": {
+    "en": "For a homogeneous shield with nonnegative attenuation coefficient mu and nonnegative thickness x, the uncollided transmission is strictly positive and at most 1.",
+    "zh": "对衰减系数 mu 非负、厚度 x 非负的均匀屏蔽层，未碰撞透射率严格大于 0 且不超过 1。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.RadiationDoseShielding.shieldedRate_with_buildup": {
+    "en": "For a homogeneous shield of nonnegative thickness x with removal rate mu and relative scatter contribution, the shielded dose rate equals the incident dose rate times exp(-mu*x) times the buildup factor.",
+    "zh": "对衰减系数为 mu、厚度为非负值 x 并含相对散射贡献的均匀屏蔽层，屏蔽后剂量率等于入射剂量率乘以 exp(-mu*x) 再乘以积累因子。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.RadiationDoseShielding.primaryRate_le_shieldedRate": {
+    "en": "When incident dose rate, uncollided transmission, and relative scatter fraction are all nonnegative, the primary uncollided dose rate is at most the total shielded dose rate including scatter.",
+    "zh": "当入射剂量率、未碰撞透射率与相对散射份额均非负时，未碰撞主束剂量率不超过计入散射后的总屏蔽剂量率。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.RadiationDoseShielding.exposureDose_constant": {
+    "en": "Integrating a constant dose rate over an exposure duration yields the product of duration and dose rate.",
+    "zh": "将恒定剂量率在照射时长上积分，所得照射总剂量等于照射时长与剂量率之积。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.RadiationDoseShielding.time_distance_shielding": {
+    "en": "Combining spherical flux balance, homogeneous shield attenuation, buildup factor, and constant-rate exposure gives total exposure dose as duration times reference dose rate times (r0/r)^2 times exp(-mu*x) times the buildup factor.",
+    "zh": "综合球面通量守恒、均匀屏蔽衰减、积累因子与恒定剂量率照射，总照射剂量等于照射时长、参考距离剂量率、(r0/r)^2、exp(-mu*x) 与积累因子五者之积。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.RadiochemicalYield.trueActivity_of_measured": {
+    "en": "For positive chemical recovery and positive detector efficiency, dividing the observed count rate by both efficiency and recovery recovers the pre-separation activity at the assay time.",
+    "zh": "当化学回收率与探测器效率均为正时，将测得计数率依次除以探测效率与化学回收率，即可还原测定时刻分离前的真实活度。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.RadiochemicalYield.uncorrectedYield_eq": {
+    "en": "For positive initial activity and positive detector efficiency, the radiochemical yield referenced to the initial activity equals the chemical recovery multiplied by the decay factor exp(-rate*t).",
+    "zh": "当初始活度与探测器效率均为正时，以初始活度为基准的未校正放化回收率等于化学回收率乘以衰变因子 exp(-rate*t)。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.RadiochemicalYield.decayCorrectedYield_eq": {
+    "en": "For positive initial activity and positive detector efficiency, referencing the calibrated recovered activity to the surviving feed activity at assay time yields the exact chemical recovery.",
+    "zh": "当初始活度与探测器效率均为正时，将校准后的回收活度与测定时刻剩余的母体活度相比，恰得真实的化学回收率。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.RadiochemicalYield.decayCorrectedYield_of_uncorrected": {
+    "en": "For positive initial activity and positive detector efficiency, the decay-corrected radiochemical yield equals the uncorrected yield multiplied by the inverse survival factor exp(rate*t).",
+    "zh": "当初始活度与探测器效率均为正时，衰变校正后的放化回收率等于未校正回收率乘以逆存活因子 exp(rate*t)。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.RadiochemicalYield.rate_of_halfLife": {
+    "en": "For a nuclide with positive initial activity and positive decay constant whose activity halves at the half-life, the decay constant equals ln(2) divided by the half-life.",
+    "zh": "对初始活度与衰变常数均为正且在半衰期时刻活度减半的核素，其衰变常数等于 ln(2) 除以半衰期。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.RadiochemicalYield.activity_eq_mass_mul": {
+    "en": "The activity of a single-nuclide sample equals its radioactive mass multiplied by the pure-nuclide specific activity factor Avogadro's constant times decay constant divided by molar mass.",
+    "zh": "单核素样品的活度等于其放射性质量乘以纯核素比活度因子（阿伏伽德罗常数与衰变常数之积除以摩尔质量）。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.RadiochemicalYield.specificActivity_eq_massFraction": {
+    "en": "For a homogeneous mixture of radioactive nuclide and inactive carrier, the specific activity equals the pure carrier-free specific activity multiplied by the radioactive mass fraction.",
+    "zh": "对放射性核素与非活性载体的均匀混合物，其比活度等于无载体纯核素比活度乘以放射性质量分数。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.RadiochemicalYield.carrierFree_specificActivity": {
+    "en": "With zero inactive carrier and positive radioactive mass, the specific activity equals Avogadro's constant times the decay constant divided by the molar mass, independent of sample amount.",
+    "zh": "当无非活性载体且放射性质量为正时，比活度等于阿伏伽德罗常数乘以衰变常数再除以摩尔质量，与样品用量无关。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.RadiochemicalYield.specificActivity_le_carrierFree": {
+    "en": "Under positive decay constant, Avogadro's constant, molar mass, and radioactive mass with nonnegative carrier mass, adding inactive carrier never increases the specific activity above the carrier-free value.",
+    "zh": "在衰变常数、阿伏伽德罗常数、摩尔质量与放射性质量均为正且载体质量非负的条件下，混合物的比活度不超过无载体比活度。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.RadiochemicalYield.specificActivity_eq_max_iff": {
+    "en": "Under positive physical parameters and nonnegative carrier mass, a sample's specific activity attains the carrier-free upper bound if and only if the inactive carrier mass is zero.",
+    "zh": "在各项物理参数为正且载体质量非负的条件下，样品比活度达到纯核素无载体上限，当且仅当非活性载体质量为零。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.RadiochemicalYield.carrierFree_specificActivity_of_halfLife": {
+    "en": "For positive radioactive mass, initial activity, and decay constant, substituting the half-life gives the carrier-free specific activity as Avogadro's constant times ln(2) divided by molar mass times half-life.",
+    "zh": "在放射性质量、初始活度与衰变常数均为正的条件下，用半衰期表示衰变常数后，无载体比活度等于阿伏伽德罗常数乘以 ln(2) 再除以摩尔质量与半衰期之积。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.RadiochemicalYield.carrierFree_mass_of_activity_halfLife": {
+    "en": "For a carrier-free sample producing an observed activity under positive physical parameters, its radioactive mass equals observed activity times molar mass times half-life divided by Avogadro's constant times ln(2).",
+    "zh": "在各项物理参数为正的条件下，产生给定观测活度的无载体样品，其放射性质量等于观测活度、摩尔质量与半衰期之积除以阿伏伽德罗常数与 ln(2) 之积。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.RadiochemicalYield.mass_lt_of_specificActivity_gt": {
+    "en": "At a fixed positive observed activity, a carrier-free sample with strictly higher specific activity requires strictly less radioactive mass.",
+    "zh": "在固定的正观测活度下，比活度严格更高的无载体样品所需的放射性质量严格更小。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.RadiochemicalYield.aliquot_specificActivity": {
+    "en": "Because an isotope-independent recovery scales both activity and total mass by the same positive fraction, any homogeneously recovered aliquot has the same specific activity as the bulk mixture.",
+    "zh": "由于不区分同位素的化学回收会按同一正比例缩放活度与总质量，任意均匀回收的分取样都与整体混合物具有相同的比活度。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.RadiochemicalYield.isotopeDilution_unknownMass": {
+    "en": "In direct isotope dilution with positive spike mass, nonnegative unknown mass, positive measured aliquot specific activity, and positive recovery fraction, the unknown inactive mass equals spikeMass*(spikeSpecific/measured - 1).",
+    "zh": "在直接同位素稀释法中，当示踪剂质量为正、未知质量非负、分取样测得比活度与回收比例均为正时，未知非活性物质的质量等于 spikeMass*(spikeSpecific/measured - 1)。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.BetaDecayEnergetics.betaMinus_atomic": {
+    "en": "In beta-minus decay, the nuclear rest-energy release equals the parent neutral atom mass of atomic number z minus the daughter neutral atom mass of atomic number z+1.",
+    "zh": "在 beta 负衰变中，核静能量释放值等于原子序数为 z 的母体中性原子质量减去原子序数为 z+1 的子体中性原子质量。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.BetaDecayEnergetics.betaPlus_atomic": {
+    "en": "In beta-plus decay, the nuclear rest-energy release equals the parent neutral atom mass of atomic number z+1 minus the daughter neutral atom mass of atomic number z minus twice the electron rest energy.",
+    "zh": "在 beta 正衰变中，核静能量释放值等于原子序数为 z+1 的母体中性原子质量减去原子序数为 z 的子体中性原子质量，再减去两倍电子静能量。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.BetaDecayEnergetics.capture_atomic": {
+    "en": "In orbital electron capture, the rest-energy release equals the parent neutral atom mass of atomic number z+1 minus the daughter neutral atom mass of atomic number z.",
+    "zh": "在轨道电子俘获中，静能量释放值等于原子序数为 z+1 的母体中性原子质量减去原子序数为 z 的子体中性原子质量。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.BetaDecayEnergetics.betaMinus_open_iff": {
+    "en": "Beta-minus decay is energetically open if and only if the daughter neutral atom of atomic number z+1 has strictly smaller mass than the parent neutral atom of atomic number z.",
+    "zh": "beta 负衰变通道在能量上开放，当且仅当原子序数为 z+1 的子体中性原子质量严格小于原子序数为 z 的母体中性原子质量。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.BetaDecayEnergetics.capture_open_iff": {
+    "en": "Orbital electron capture is energetically open if and only if the daughter neutral atom of atomic number z has strictly smaller mass than the parent neutral atom of atomic number z+1.",
+    "zh": "轨道电子俘获通道在能量上开放，当且仅当原子序数为 z 的子体中性原子质量严格小于原子序数为 z+1 的母体中性原子质量。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.BetaDecayEnergetics.betaPlus_open_iff": {
+    "en": "Beta-plus decay is energetically open if and only if the parent-minus-daughter neutral atom mass difference strictly exceeds twice the electron rest energy.",
+    "zh": "beta 正衰变通道在能量上开放，当且仅当母体与子体中性原子质量之差严格大于两倍电子静能量。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.BetaDecayEnergetics.capture_only_iff": {
+    "en": "Electron capture is energetically open while beta-plus decay is closed if and only if the parent-minus-daughter neutral atom mass difference lies in the half-open interval (0, 2*m].",
+    "zh": "仅电子俘获开放而 beta 正衰变禁戒，当且仅当母体与子体中性原子质量之差落在半开区间 (0, 2*m] 内。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.BetaDecayEnergetics.betaPlus_implies_capture": {
+    "en": "For positive electron rest energy m, whenever beta-plus decay is energetically open, the competing electron-capture channel is necessarily open as well.",
+    "zh": "当电子静能量 m 为正时，只要 beta 正衰变通道在能量上开放，与之竞争的电子俘获通道必然也开放。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.BetaDecayEnergetics.energiesAtRecoil_interval": {
+    "en": "At fixed released energy q and fixed daughter recoil energy, the set of allowed charged-lepton kinetic energies sharing energy with a massless neutrino is the closed interval from 0 to q - recoil.",
+    "zh": "在给定释放能量 q 与子核反冲能量时，与无质量中微子分配能量后允许的带电轻子动能集合恰为闭区间 [0, q - recoil]。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.BetaDecayEnergetics.endpoint_at_recoil": {
+    "en": "Whenever the daughter recoil energy does not exceed the released energy q, the greatest allowed charged-lepton kinetic energy at that recoil is q - recoil.",
+    "zh": "只要子核反冲能量不超过释放能量 q，在该反冲条件下带电轻子允许达到的最大端点动能就是 q - recoil。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.BetaDecayEnergetics.endpoint_recoil_mass_shell": {
+    "en": "For a parent at rest with positive mass p and nonnegative daughter and lepton masses d and m satisfying d + m <= p, the maximum rest-frame lepton kinetic energy is q - r with recoil r = q*(q + 2*m)/(2*p), saturating the daughter mass shell so daughter and lepton carry equal squared momenta.",
+    "zh": "对静止母核质量 p 为正、子核与轻子质量 d 和 m 非负且满足 d + m <= p 的衰变，母核静止系中轻子的最大动能为 q - r（其中反冲能量 r = q*(q + 2*m)/(2*p)），并在端点处使子核与轻子动量平方相等以饱和子核质壳。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.BetaDecayEnergetics.meanEnergy_fixed_shape": {
+    "en": "Multiplying the kinetic energy profile by a constant endpoint scale e while keeping the spectral density fixed multiplies the mean beta kinetic energy by e.",
+    "zh": "在保持归一化能谱密度形状不变的情况下，将动能分布按常数端点能量 e 缩放会使平均 beta 动能同步缩放 e 倍。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.BetaDecayEnergetics.ultrarelativistic_mean": {
+    "en": "Under the allowed phase-space weight with positive normalization constant a and linear kinetic-energy dispersion in the ultrarelativistic limit, the mean beta kinetic energy equals e/2.",
+    "zh": "在正归一化常数 a 的允许相空间权重与极端相对论线性动能色散下，beta 粒子的平均动能等于端点能量 e 的二分之一。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.BetaDecayEnergetics.nonrelativistic_mean": {
+    "en": "Under the allowed phase-space weight with positive normalization constant a and quadratic kinetic-energy dispersion in the nonrelativistic limit, the mean beta kinetic energy equals e/3.",
+    "zh": "在正归一化常数 a 的允许相空间权重与非相对论二次动能色散下，beta 粒子的平均动能等于端点能量 e 的三分之一。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.BetaDecayEnergetics.no_common_mean_fraction": {
+    "en": "For positive endpoint energy e and positive phase-space constant a, no single constant fraction c simultaneously gives the mean-to-endpoint energy ratio in both the ultrarelativistic and nonrelativistic limits.",
+    "zh": "当端点能量 e 与相空间常数 a 均为正时，不存在同一个常数比例 c 同时满足极端相对论与非相对论极限下的平均动能与端点能量之比。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.ComptonScatteringKinematics.scattering_balance": {
+    "en": "Under relativistic energy-momentum conservation for Compton scattering from a free electron at rest, the scattered photon energy s(t) satisfies s(t)*(R + E*(1 - cos t)) = E*R at every scattering angle t.",
+    "zh": "在静止自由电子 Compton 散射的相对论能量-动量守恒条件下，散射光子能量 s(t) 在任意散射角 t 处均满足 s(t)*(R + E*(1 - cos t)) = E*R。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.ComptonScatteringKinematics.scattered_energy": {
+    "en": "Under the Compton scattering model assumptions, the scattered photon energy at angle t equals E / (1 + (E/R)*(1 - cos t)).",
+    "zh": "在 Compton 散射模型假设下，散射角 t 处的散射光子能量等于 E / (1 + (E/R)*(1 - cos t))。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.ComptonScatteringKinematics.scattered_energy_pos": {
+    "en": "Under the Compton scattering model assumptions, the scattered photon energy s(t) remains strictly positive at every scattering angle t.",
+    "zh": "在 Compton 散射模型假设下，散射光子能量 s(t) 在任意散射角 t 处都严格为正。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.ComptonScatteringKinematics.reciprocal_energy_shift": {
+    "en": "Under the Compton scattering model assumptions, the shift in reciprocal photon energy 1/s(t) - 1/E equals (1 - cos t)/R at every scattering angle t.",
+    "zh": "在 Compton 散射模型假设下，光子能量倒数之差 1/s(t) - 1/E 在任意散射角 t 处均等于 (1 - cos t)/R。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.ComptonScatteringKinematics.wavelength_shift": {
+    "en": "With conversion factor k = h*c, the Compton wavelength shift k/s(t) - k/E equals the electron Compton wavelength k/R multiplied by (1 - cos t).",
+    "zh": "取换算常数 k = h*c 时，Compton 散射的光子波长偏移 k/s(t) - k/E 等于电子 Compton 波长 k/R 乘以 (1 - cos t)。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.ComptonScatteringKinematics.forward_energy": {
+    "en": "At zero scattering angle (forward scattering), the scattered photon retains the full incident energy E.",
+    "zh": "在零散射角（前向散射）处，散射光子保持全部入射能量 E 不变。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.ComptonScatteringKinematics.backward_energy": {
+    "en": "At scattering angle pi (180-degree backscattering), the scattered photon energy equals E / (1 + 2*(E/R)).",
+    "zh": "在散射角为 pi（180 度背散射）处，散射光子能量等于 E / (1 + 2*(E/R))。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.ComptonScatteringKinematics.scattered_energy_strictAntiOn": {
+    "en": "Over scattering angles from 0 to pi, the scattered photon energy s(t) is strictly decreasing.",
+    "zh": "在散射角从 0 到 pi 的闭区间上，散射光子能量 s(t) 严格递减。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.ComptonScatteringKinematics.backward_minimum": {
+    "en": "For every scattering angle t in [0, pi], the scattered photon energy is at least its backscattering minimum s(pi).",
+    "zh": "对 [0, pi] 内的任意散射角 t，散射光子能量均不小于背散射时的最小值 s(pi)。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.ComptonScatteringKinematics.recoil_energy_transfer": {
+    "en": "By energy conservation in Compton scattering, the recoil electron kinetic energy u(t) - R equals the photon energy loss E - s(t) at every angle t.",
+    "zh": "由 Compton 散射的能量守恒可知，任意散射角 t 处反冲电子的动能 u(t) - R 等于光子损失的能量 E - s(t)。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.ComptonScatteringKinematics.recoil_strictMonoOn": {
+    "en": "Over scattering angles from 0 to pi, the recoil electron kinetic energy u(t) - R is strictly increasing.",
+    "zh": "在散射角从 0 到 pi 的闭区间上，反冲电子动能 u(t) - R 严格递增。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.ComptonScatteringKinematics.backward_maximum": {
+    "en": "For every scattering angle t in [0, pi], the recoil electron kinetic energy u(t) - R never exceeds its value at 180-degree backscattering.",
+    "zh": "对 [0, pi] 内的任意散射角 t，反冲电子动能 u(t) - R 均不超过 180 度背散射时的最大值。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.ComptonScatteringKinematics.recoil_edge": {
+    "en": "At 180-degree backscattering, the maximum recoil electron kinetic energy (the Compton edge) equals 2*E^2 / (R + 2*E).",
+    "zh": "在 180 度背散射处，反冲电子能获得的最大动能（即 Compton 边）等于 2*E^2 / (R + 2*E)。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.ComptonScatteringKinematics.recoil_nonneg": {
+    "en": "For every scattering angle t in [0, pi], the recoil electron kinetic energy u(t) - R is nonnegative.",
+    "zh": "对 [0, pi] 内的任意散射角 t，反冲电子动能 u(t) - R 恒为非负。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.ComptonScatteringKinematics.model_exists": {
+    "en": "For any positive incident photon energy E and positive electron rest energy R, there exist scattered-photon energy, electron energy, and momentum functions satisfying all Compton scattering model assumptions.",
+    "zh": "对任意正的入射光子能量 E 与正的电子静能量 R，都存在满足全部 Compton 散射守恒与质壳假设的散射光子能量、电子总能量及动量分量函数。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.NuclearFissionEnergetics.release_eq_binding_gain": {
+    "en": "In symmetric fission conserving proton and neutron numbers, the rest-energy release parent - 2*daughter equals twice each daughter's binding energy minus the parent's binding energy.",
+    "zh": "在保持质子数与中子数守恒的对称核裂变中，静能量释放值 parent - 2*daughter 等于两个子核结合能之和减去母核结合能。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.NuclearFissionEnergetics.fragment_surface_sum": {
+    "en": "Splitting a spherical liquid drop of radius R into two equal-volume daughters of radius R / 2^(1/3) multiplies the total surface energy by 2^(1/3).",
+    "zh": "将半径为 R 的球形液滴分裂为两个等体积、半径为 R / 2^(1/3) 的子液滴，会使总表面能增大为原来的 2^(1/3) 倍。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.NuclearFissionEnergetics.fragment_coulomb_sum": {
+    "en": "Splitting a uniformly charged spherical liquid drop into two equal-volume, equal-charge daughters scales the total Coulomb self-energy by 2^(1/3)/2.",
+    "zh": "将均匀带电球形液滴对称分裂为两个等体积、等电荷子液滴，会使总库仑自能缩放为原来的 2^(1/3)/2 倍。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.NuclearFissionEnergetics.symmetric_release": {
+    "en": "In the symmetric liquid-drop model, the net rest-energy release equals (1 - 2^(1/3)/2) times the parent Coulomb self-energy minus (2^(1/3) - 1) times the parent surface energy.",
+    "zh": "在对称液滴模型中，裂变净释放的静能量等于 (1 - 2^(1/3)/2) 倍母核库仑自能减去 (2^(1/3) - 1) 倍母核表面能。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.NuclearFissionEnergetics.exothermic_iff": {
+    "en": "Symmetric liquid-drop fission is exothermic if and only if the parent Coulomb self-energy strictly exceeds ((2^(1/3) - 1)/(1 - 2^(1/3)/2)) times the parent surface energy.",
+    "zh": "对称液滴裂变为放能过程，当且仅当母核库仑自能严格大于 ((2^(1/3) - 1)/(1 - 2^(1/3)/2)) 倍母核表面能。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.NuclearFissionEnergetics.endothermic_example": {
+    "en": "There exist positive surface and Coulomb coefficients for which symmetric splitting of a charged liquid drop is endothermic and requires net energy input.",
+    "zh": "存在正的表面能系数与正的库仑能系数，使得带电液滴的对称分裂为吸能过程而需要净输入能量。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.NuclearFissionEnergetics.fissility_eq_charge_mass_ratio": {
+    "en": "Under the nuclear volume relation R^3 = r0^3*A, the liquid-drop fissility parameter equals (c / (2*s*r0^3)) * (Z^2 / A).",
+    "zh": "在核体积标度关系 R^3 = r0^3*A 下，液滴裂变参数等于 (c / (2*s*r0^3)) * (Z^2 / A)。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.NuclearFissionEnergetics.saddle_maximizes": {
+    "en": "For any nonnegative fissility parameter x, the cubic quadrupole deformation energy over nonnegative prolate deformations achieves its global maximum at the saddle point.",
+    "zh": "对任意非负裂变参数 x，三次四极形变能在所有非负长椭球形变上的全局最大值恰在鞍点处取得。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.NuclearFissionEnergetics.barrier_eq_peak": {
+    "en": "For any nonnegative fissility parameter x, the model fission barrier equals the deformation energy evaluated at the saddle point.",
+    "zh": "对任意非负裂变参数 x，模型裂变势垒高度等于鞍点处的形变能。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.NuclearFissionEnergetics.barrier_antitone": {
+    "en": "The liquid-drop model fission barrier is nonincreasing as a function of the nonnegative fissility parameter x.",
+    "zh": "液滴模型的裂变势垒随非负裂变参数 x 增大而单调不增。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.NuclearFissionEnergetics.barrier_zero_iff": {
+    "en": "For nonnegative fissility parameter x, the model fission barrier vanishes if and only if x is at least 1.",
+    "zh": "对非负裂变参数 x，模型裂变势垒为零当且仅当 x 不小于 1。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.NuclearFissionEnergetics.rate_mono_charge_mass_ratio": {
+    "en": "With positive assault frequency, barrier-transmission constant k, and proportionality scale, the parabolic-barrier fission rate is nondecreasing in nonnegative Z^2/A and strictly increasing while fissility stays below 1.",
+    "zh": "当碰撞频率、势垒穿透常数 k 与比例因子均为正时，抛物势垒裂变速率随非负 Z^2/A 单调不减，且在裂变参数小于 1 的区间内严格递增。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.NuclearFissionEnergetics.kinetic_gain": {
+    "en": "When post-scission radial mechanical energy is conserved from separation d onward, the relative kinetic energy gain between d and any r >= d equals k*(Z/2)^2*(1/d - 1/r).",
+    "zh": "当断点分离后从间距 d 起径向机械能守恒时，碎片间距从 d 增至任意 r >= d 过程中获得的相对动能增量为 k*(Z/2)^2*(1/d - 1/r)。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.NuclearFissionEnergetics.kinetic_limit": {
+    "en": "Under post-scission mechanical energy conservation, as fragment separation tends to infinity, the relative kinetic energy converges to its scission value K(d) plus the scission Coulomb pair energy.",
+    "zh": "在断点后机械能守恒条件下，随着碎片间距趋于无穷大，碎片相对动能收敛到断点初动能 K(d) 与断点库仑相互作用能之和。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.NuclearFissionEnergetics.kinetic_limit_from_rest": {
+    "en": "Under post-scission mechanical energy conservation starting from rest at scission distance d, the asymptotic relative fragment kinetic energy converges to k*Z^2/(4*d).",
+    "zh": "在断点间距 d 处从静止出发且满足断点后机械能守恒时，碎片在无穷远处的渐近相对动能收敛于 k*Z^2/(4*d)。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.RadioactiveCountingStatistics.binomialSlotLimit": {
+    "en": "For any nonnegative count rate and acquisition time, the Poisson distribution with mean rate*time is the fine-partition limit of independent Bernoulli time-slot counts.",
+    "zh": "对任意非负计数率与测量时间，均值为 rate*time 的 Poisson 分布是独立 Bernoulli 时间槽计数在划分趋细时的极限。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.RadioactiveCountingStatistics.intervalCountLaw": {
+    "en": "Any finite count measure arising as the fine-partition Bernoulli slot limit for given rate and time must equal the Poisson distribution with parameter rate*time.",
+    "zh": "任何由给定计数率与测量时间的精细 Bernoulli 时间槽极限确定的有限计数测度，都必等于参数为 rate*time 的 Poisson 分布。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.RadioactiveCountingStatistics.intervalCountMean": {
+    "en": "For any finite count measure obeying the Bernoulli slot limit for given rate and time, the expected incident count equals rate*time.",
+    "zh": "对任意满足给定计数率与测量时间 Bernoulli 时间槽极限的有限计数测度，入射计数的数学期望等于 rate*time。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.RadioactiveCountingStatistics.intervalCountVariance": {
+    "en": "For any finite count measure obeying the Bernoulli slot limit for given rate and time, the variance of the incident count equals its mean rate*time.",
+    "zh": "对任意满足给定计数率与测量时间 Bernoulli 时间槽极限的有限计数测度，入射计数的方差等于其均值 rate*time。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.RadioactiveCountingStatistics.emptyWindowProbability": {
+    "en": "For any finite count measure obeying the Bernoulli slot limit for given rate and time, the probability of zero incident counts in the interval equals exp(-rate*time).",
+    "zh": "对任意满足给定计数率与测量时间 Bernoulli 时间槽极限的有限计数测度，区间内观测到零个入射事件的概率等于 exp(-rate*time)。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.RadioactiveCountingStatistics.paralysableRate": {
+    "en": "For an extending (paralysable) detector whose dead-time window obeys the slot-limit law, the observed count rate equals rate*exp(-rate*dead).",
+    "zh": "对死时间窗口满足时间槽极限律的可瘫痪（延伸型）探测器，观测计数率等于 rate*exp(-rate*dead)。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.RadioactiveCountingStatistics.nonparalysableRate": {
+    "en": "For nonnegative true rate r and dead time d, an observed rate m satisfies the non-extending live-time balance if and only if m = r / (1 + r*d).",
+    "zh": "对非负真实计数率 r 与非负死时间 d，观测计数率 m 满足非延伸型活时间平衡，当且仅当 m = r / (1 + r*d)。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.RadioactiveCountingStatistics.nonparalysableStrictMono": {
+    "en": "For any nonnegative dead time d, the nonparalysable observed count rate r / (1 + r*d) is strictly increasing over all nonnegative true rates r.",
+    "zh": "对任意非负死时间 d，非瘫痪探测器的观测计数率 r / (1 + r*d) 在所有非负真实计数率 r 上严格递增。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.RadioactiveCountingStatistics.nonparalysableCorrection": {
+    "en": "For nonnegative true rate r, positive dead time d, and observed rate m strictly below 1/d, the non-extending live-time balance holds if and only if r = m / (1 - m*d).",
+    "zh": "对非负真实计数率 r、正死时间 d 以及严格小于 1/d 的观测计数率 m，非延伸型活时间平衡成立当且仅当 r = m / (1 - m*d)。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.RadioactiveCountingStatistics.nonparalysableRange": {
+    "en": "For positive dead time d, an observed rate m is attained by some nonnegative true rate in a nonparalysable detector if and only if m lies in the half-open interval [0, 1/d).",
+    "zh": "对正死时间 d，非瘫痪探测器中某个观测计数率 m 可由非负真实计数率实现，当且仅当 m 落在半开区间 [0, 1/d) 内。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.RadioactiveCountingStatistics.nonparalysableCorrectionStrictMono": {
+    "en": "For positive dead time d, the nonparalysable dead-time correction formula m / (1 - m*d) is strictly increasing on the physical observed-rate interval [0, 1/d).",
+    "zh": "对正死时间 d，非瘫痪探测器的死时间校正公式 m / (1 - m*d) 在物理观测计数率区间 [0, 1/d) 上严格递增。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.RadioactiveCountingStatistics.paralysableIncreasing": {
+    "en": "For positive dead time d, the paralysable observed count rate r*exp(-r*d) is strictly increasing for true rates r in [0, 1/d].",
+    "zh": "对正死时间 d，可瘫痪探测器的观测计数率 r*exp(-r*d) 在真实计数率区间 [0, 1/d] 上严格递增。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.RadioactiveCountingStatistics.paralysableDecreasing": {
+    "en": "For positive dead time d, the paralysable observed count rate r*exp(-r*d) is strictly decreasing for true rates r at or above 1/d.",
+    "zh": "对正死时间 d，可瘫痪探测器的观测计数率 r*exp(-r*d) 在真实计数率 r >= 1/d 的区间上严格递减。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.RadioactiveCountingStatistics.paralysableUniquePeak": {
+    "en": "For positive dead time d, the paralysable observed count rate attains its unique global maximum exp(-1)/d at r = 1/d and is strictly lower at every other nonnegative true rate.",
+    "zh": "对正死时间 d，可瘫痪探测器的观测计数率在 r = 1/d 处取得唯一全局最大值 exp(-1)/d，且在其余所有非负真实计数率处严格更小。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.RadioactiveCountingStatistics.paralysableTwoRates": {
+    "en": "For positive dead time d and any observed rate m strictly between 0 and exp(-1)/d, exactly two nonnegative true rates produce m in a paralysable detector, one in (0, 1/d) and one strictly above 1/d.",
+    "zh": "对正死时间 d 及严格介于 0 与 exp(-1)/d 之间的任意观测计数率 m，可瘫痪探测器恰有两个非负真实计数率能产生 m，一个位于 (0, 1/d)，另一个严格大于 1/d。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.ReactionQValueThreshold.releasedEnergy_eq_massDifference": {
+    "en": "For initial mass mInit, final mass mFinal, and speed of light c, the nuclear reaction Q value equals (mInit - mFinal)*c^2.",
+    "zh": "对初态总质量 mInit、末态总质量 mFinal 与光速 c，核反应释放的 Q 值等于 (mInit - mFinal)*c^2。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.ReactionQValueThreshold.releasedEnergy_pos_iff_exothermic": {
+    "en": "For nonzero speed of light c, a nuclear reaction has strictly positive Q value (exothermic) if and only if the final total mass is strictly less than the initial total mass.",
+    "zh": "当光速 c 非零时，核反应 Q 值严格为正（放能反应）当且仅当末态总质量严格小于初态总质量。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.ReactionQValueThreshold.releasedEnergy_neg_iff_endothermic": {
+    "en": "For nonzero speed of light c, a nuclear reaction has strictly negative Q value (endothermic) if and only if the final total mass strictly exceeds the initial total mass.",
+    "zh": "当光速 c 非零时，核反应 Q 值严格为负（吸能反应）当且仅当末态总质量严格大于初态总质量。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.ReactionQValueThreshold.releasedEnergy_strictAnti_finalMass": {
+    "en": "For fixed initial mass and nonzero speed of light c, the reaction Q value is strictly decreasing as a function of the final total mass.",
+    "zh": "在初态总质量固定且光速 c 非零时，核反应 Q 值随末态总质量增大而严格递减。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.ReactionQValueThreshold.availableEnergy_eq_comKineticEnergy": {
+    "en": "For positive projectile mass ma and stationary target mass mA, the Galilean kinetic energy available in the centre-of-mass frame equals the laboratory kinetic energy multiplied by mA / (ma + mA).",
+    "zh": "对正入射粒子质量 ma 与正静止靶质量 mA，伽利略分解得到的质心系可用动能等于实验室系动能乘以质量比 mA / (ma + mA)。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.ReactionQValueThreshold.feasible_iff_physicalThreshold_le": {
+    "en": "For positive projectile and target masses and nonnegative laboratory kinetic energy Tlab, the reaction is energetically feasible in the centre-of-mass frame if and only if Tlab is at least the physical threshold.",
+    "zh": "对正入射粒子质量、正靶质量及非负实验室动能 Tlab，反应在质心系中能量可行当且仅当 Tlab 不小于物理阈值。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.ReactionQValueThreshold.physicalThreshold_eq_of_endothermic": {
+    "en": "For an endothermic reaction (Q < 0) with positive projectile mass ma and target mass mA, the physical laboratory threshold energy equals -Q*(1 + ma/mA).",
+    "zh": "对正入射粒子质量 ma 与正靶质量 mA 的吸能反应（Q < 0），实验室系物理阈值动能等于 -Q*(1 + ma/mA)。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.ReactionQValueThreshold.physicalThreshold_eq_zero_of_exothermic": {
+    "en": "For an exothermic or thermoneutral reaction (Q >= 0) with positive projectile and target masses, the physical laboratory threshold energy is zero.",
+    "zh": "对正入射粒子质量与正靶质量的放能或等能反应（Q >= 0），实验室系物理阈值动能为零。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.ReactionQValueThreshold.physicalThreshold_eq_max": {
+    "en": "For positive projectile and target masses, the physical laboratory threshold energy equals the maximum of zero and the algebraic centre-of-mass root.",
+    "zh": "对正入射粒子质量与正靶质量，实验室系物理阈值动能等于零与质心系条件代数根两者中的较大值。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.ReactionQValueThreshold.physicalThreshold_nonneg": {
+    "en": "For any reaction Q value and any projectile and target masses, the physical laboratory threshold energy is always nonnegative.",
+    "zh": "对任意反应 Q 值以及任意入射粒子与靶质量，实验室系物理阈值动能恒为非负。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.ReactionQValueThreshold.comKineticEnergy_at_physicalThreshold": {
+    "en": "For positive projectile and target masses, the available centre-of-mass kinetic energy evaluated at the physical threshold plus Q is nonnegative, so the reaction is feasible at threshold.",
+    "zh": "对正入射粒子质量与正靶质量，在物理阈值处计算的质心系可用动能与 Q 值之和非负，因而反应在阈值处可行。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.ReactionQValueThreshold.comKineticEnergy_le_lab": {
+    "en": "For nonnegative laboratory kinetic energy, nonnegative projectile mass, and positive target mass, the available centre-of-mass kinetic energy never exceeds the laboratory kinetic energy.",
+    "zh": "当实验室动能非负、入射粒子质量非负且靶质量为正时，质心系可用动能不超过实验室动能。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.ReactionQValueThreshold.comKineticEnergy_ratio": {
+    "en": "For nonzero laboratory kinetic energy and positive projectile and target masses, the ratio of available centre-of-mass kinetic energy to laboratory kinetic energy equals mA / (ma + mA).",
+    "zh": "当实验室动能非零且入射粒子与靶质量均为正时，质心系可用动能与实验室动能之比等于 mA / (ma + mA)。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.ReactionQValueThreshold.comKineticEnergy_strictMono_lab": {
+    "en": "For positive projectile and target masses, the available centre-of-mass kinetic energy is strictly increasing as a function of the laboratory kinetic energy.",
+    "zh": "对正入射粒子质量与正靶质量，质心系可用动能随实验室动能增大而严格递增。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.ReactionQValueThreshold.comKineticEnergy_pos": {
+    "en": "For strictly positive laboratory kinetic energy and positive projectile and target masses, the available centre-of-mass kinetic energy is strictly positive.",
+    "zh": "当实验室动能、入射粒子质量与靶质量均严格为正时，质心系可用动能也严格为正。"
+  }
+}

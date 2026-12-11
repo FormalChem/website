@@ -1,0 +1,602 @@
+{
+  "ChemPaperLib.PolymerAndSoftMatter.OsmoticVirial.solventPotential_eq_freeEnergy_sub": {
+    "en": "For positive chain length N and polymer volume fraction phi strictly between 0 and 1, the dimensionless solvent chemical potential equals the Flory-Huggins mixing free energy minus phi times its derivative with respect to phi.",
+    "zh": "对正链长 N 以及严格介于 0 与 1 之间的聚合物体积分数 phi，无量纲溶剂化学势等于 Flory-Huggins 混合自由能减去 phi 乘以它对 phi 的导数。"
+  },
+  "ChemPaperLib.PolymerAndSoftMatter.OsmoticVirial.solventPotential_hasDerivAt_totalFreeEnergy": {
+    "en": "For positive chain length N and polymer volume fraction phi strictly between 0 and 1, the derivative of the extensive Flory-Huggins mixing free energy x * f(phi / x) with respect to total lattice volume x at x = 1 equals the solvent chemical potential.",
+    "zh": "对正链长 N 及严格介于 0 与 1 之间的体积分数 phi，固定聚合物含量时广延 Flory-Huggins 混合自由能 x * f(phi / x) 对总格点体积 x 在 x = 1 处的导数等于溶剂化学势。"
+  },
+  "ChemPaperLib.PolymerAndSoftMatter.OsmoticVirial.osmoticPressure_eq_iff_equilibrium": {
+    "en": "A pressure p equals the polymer solution's osmotic pressure at mass concentration c if and only if the pressure-volume work V1 * p balances the thermal solvent chemical potential R * T * mu1 to zero.",
+    "zh": "压力 p 等于质量浓度 c 下聚合物溶液的渗透压，当且仅当压力体积功 V1 * p 与热溶剂化学势 R * T * mu1 之和为零。"
+  },
+  "ChemPaperLib.PolymerAndSoftMatter.OsmoticVirial.osmoticPressure_zero": {
+    "en": "The osmotic pressure of the Flory-Huggins polymer solution vanishes at zero polymer mass concentration.",
+    "zh": "Flory-Huggins 聚合物溶液在聚合物质量浓度为零时渗透压为零。"
+  },
+  "ChemPaperLib.PolymerAndSoftMatter.OsmoticVirial.logTail_abs_le": {
+    "en": "Whenever the magnitude of the volume fraction phi is strictly less than 1, the cubic-and-higher logarithmic remainder in the osmotic expansion is bounded in absolute value by |phi|^3 / (1 - |phi|).",
+    "zh": "只要体积分数 phi 的绝对值严格小于 1，渗透压展开中三次及以上对数余项的绝对值就不超过 |phi|^3 / (1 - |phi|)。"
+  },
+  "ChemPaperLib.PolymerAndSoftMatter.OsmoticVirial.osmoticPressure_virial": {
+    "en": "At any polymer mass concentration c, the exact osmotic pressure splits into the ideal van 't Hoff term, the quadratic second-virial term R * T * A2 * c^2, and the scaled logarithmic tail (R * T / V1) * logTail(vBar * c).",
+    "zh": "在任意聚合物质量浓度 c 下，精确渗透压分解为理想 van 't Hoff 项、二次第二维里项 R * T * A2 * c^2 以及按 R * T / V1 缩放的对数余项之和。"
+  },
+  "ChemPaperLib.PolymerAndSoftMatter.OsmoticVirial.osmoticPressure_virial_factored": {
+    "en": "For strictly positive polymer concentration c, the osmotic pressure factors as the ideal pressure times one plus the dimensionless second-virial correction A2 * Mn * c plus the scaled logarithmic remainder.",
+    "zh": "对严格为正的聚合物浓度 c，渗透压可因式分解为理想渗透压乘以 1 加上无量纲第二维里修正项 A2 * Mn * c 与缩放对数余项之和。"
+  },
+  "ChemPaperLib.PolymerAndSoftMatter.OsmoticVirial.osmoticPressure_remainder_bound": {
+    "en": "For nonnegative concentration c with volume fraction vBar * c strictly below 1, the deviation of the osmotic pressure from its ideal plus second-virial truncation is bounded by (R * T / V1) * (vBar * c)^3 / (1 - vBar * c).",
+    "zh": "对非负浓度 c 且体积分数 vBar * c 严格小于 1 时，渗透压与其理想项加第二维里截断之间的偏差绝对值不超过 (R * T / V1) * (vBar * c)^3 / (1 - vBar * c)。"
+  },
+  "ChemPaperLib.PolymerAndSoftMatter.OsmoticVirial.secondVirial_pos_iff": {
+    "en": "The second virial coefficient of the polymer solution is strictly positive if and only if the Flory-Huggins interaction parameter chi is strictly less than 1/2 (good-solvent regime).",
+    "zh": "聚合物溶液的第二维里系数严格为正，当且仅当 Flory-Huggins 相互作用参数 chi 严格小于 1/2（良溶剂区间）。"
+  },
+  "ChemPaperLib.PolymerAndSoftMatter.OsmoticVirial.secondVirial_zero_iff": {
+    "en": "The second virial coefficient vanishes if and only if the Flory-Huggins interaction parameter chi equals 1/2 (theta-solvent condition).",
+    "zh": "聚合物溶液的第二维里系数为零，当且仅当 Flory-Huggins 相互作用参数 chi 等于 1/2（theta 溶剂条件）。"
+  },
+  "ChemPaperLib.PolymerAndSoftMatter.OsmoticVirial.secondVirial_neg_iff": {
+    "en": "The second virial coefficient is strictly negative if and only if the Flory-Huggins interaction parameter chi is strictly greater than 1/2 (poor-solvent regime).",
+    "zh": "聚合物溶液的第二维里系数严格为负，当且仅当 Flory-Huggins 相互作用参数 chi 严格大于 1/2（不良溶剂区间）。"
+  },
+  "ChemPaperLib.PolymerAndSoftMatter.OsmoticVirial.idealPressure_strictMono": {
+    "en": "The ideal osmotic pressure of the polymer solution is strictly increasing as a function of mass concentration.",
+    "zh": "聚合物溶液的理想渗透压随质量浓度严格单调递增。"
+  },
+  "ChemPaperLib.PolymerAndSoftMatter.OsmoticVirial.osmoticPressure_hasDerivAt_zero": {
+    "en": "The osmotic pressure is differentiable at zero concentration with initial slope R * T / Mn.",
+    "zh": "渗透压在零浓度处可微，其初始斜率为 R * T / Mn。"
+  },
+  "ChemPaperLib.PolymerAndSoftMatter.OsmoticVirial.reducedPressure_tendsto_inv_molarMass": {
+    "en": "As polymer concentration approaches zero from above, the reduced osmotic pressure Pi / (R * T * c) converges to the reciprocal number-average molar mass 1 / Mn.",
+    "zh": "当聚合物浓度从正侧趋于零时，约化渗透压 Pi / (R * T * c) 收敛到数均摩尔质量的倒数 1 / Mn。"
+  },
+  "ChemPaperLib.PolymerAndSoftMatter.OsmoticVirial.osmoticPressure_div_ideal_tendsto_one": {
+    "en": "As polymer concentration approaches zero from above, the ratio of the exact lattice osmotic pressure to the ideal osmotic pressure converges to 1.",
+    "zh": "当聚合物浓度从正侧趋于零时，精确格点渗透压与理想渗透压之比收敛于 1。"
+  },
+  "ChemPaperLib.PolymerAndSoftMatter.SmoluchowskiCoagulation.absorbingKernel_eq": {
+    "en": "For a positive contact radius R and diffusivity D, the steady absorbing-sphere encounter kernel equals 4 * pi * D * R.",
+    "zh": "对正接触半径 R 与扩散系数 D，稳态吸收球相遇核等于 4 * pi * D * R。"
+  },
+  "ChemPaperLib.PolymerAndSoftMatter.SmoluchowskiCoagulation.equalSphereKernel_eq": {
+    "en": "For positive viscosity eta, sphere radius r, and trap parameter, combining Stokes-Einstein diffusion with absorbing contact gives the equal-sphere Smoluchowski coagulation kernel 8 * kB * T / (3 * eta).",
+    "zh": "对正黏度 eta、球半径 r 及势阱参数，将 Stokes-Einstein 扩散与吸收接触结合可得等球 Smoluchowski 聚并核 8 * kB * T / (3 * eta)。"
+  },
+  "ChemPaperLib.PolymerAndSoftMatter.SmoluchowskiCoagulation.equalSphereKernel_radius_independent": {
+    "en": "For positive viscosity eta and trap parameter, the equal-sphere Brownian coagulation kernel takes the same value for any two positive particle radii r and r'.",
+    "zh": "在正黏度 eta 与正势阱参数下，等球布朗聚并核对任意两个正颗粒半径 r 与 r' 取相同的值。"
+  },
+  "ChemPaperLib.PolymerAndSoftMatter.SmoluchowskiCoagulation.stickingRate_bound": {
+    "en": "For a positive encounter kernel K and a sticking probability p in the closed interval from 0 to 1, the effective coagulation rate p * K lies between 0 and K and attains K if and only if p = 1.",
+    "zh": "对正相遇核 K 及闭区间 0 到 1 内的粘附概率 p，有效聚并速率 p * K 介于 0 与 K 之间，且达到 K 当且仅当 p = 1。"
+  },
+  "ChemPaperLib.PolymerAndSoftMatter.SmoluchowskiCoagulation.number_hasDerivAt": {
+    "en": "Along any regular solution of the constant-kernel Smoluchowski hierarchy on an open connected time set s, the total cluster number decays with derivative -(K / 2) times its square at every time t in s.",
+    "zh": "沿常数核 Smoluchowski 方程组在开连通时间集 s 上的任意正则解，总团簇数在 s 中每个时刻 t 的时间导数等于 -(K / 2) 乘以总团簇数的平方。"
+  },
+  "ChemPaperLib.PolymerAndSoftMatter.SmoluchowskiCoagulation.mass_conserved": {
+    "en": "Along any regular solution of the constant-kernel Smoluchowski hierarchy on a time set s containing 0, the total monomer mass at every time t in s remains equal to its initial value M0.",
+    "zh": "沿常数核 Smoluchowski 方程组在包含 0 的时间集 s 上的任意正则解，s 中任意时刻 t 的总单体质量都保持等于初始值 M0。"
+  },
+  "ChemPaperLib.PolymerAndSoftMatter.SmoluchowskiCoagulation.numberProfile_hasDerivAt": {
+    "en": "For nonnegative kernel K, initial count N0, and time t, the closed-form hyperbolic number profile satisfies the second-order decay equation with derivative -(K / 2) times its square.",
+    "zh": "对非负聚并核 K、初始粒子数 N0 与时刻 t，解析双曲型粒子数轮廓满足导数等于 -(K / 2) 乘以自身平方的二阶衰减方程。"
+  },
+  "ChemPaperLib.PolymerAndSoftMatter.SmoluchowskiCoagulation.numberSolution_unique": {
+    "en": "For strictly positive kernel K and initial count N0, any solution N starting at N0 with derivative -(K / 2) * N^2 for all nonnegative times uniquely equals N0 / (1 + t / halfTime).",
+    "zh": "对严格为正的聚并核 K 与初始粒子数 N0，任何从 N0 出发并在所有非负时刻满足导数为 -(K / 2) * N^2 的解 N 都唯一等于 N0 / (1 + t / halfTime)。"
+  },
+  "ChemPaperLib.PolymerAndSoftMatter.SmoluchowskiCoagulation.halfTime_characterization": {
+    "en": "For positive kernel K, positive initial count N0, and nonnegative time t, the coagulation half-time equals 1 / ((K / 2) * N0) and is the unique time at which the total number drops to N0 / 2.",
+    "zh": "对正聚并核 K、正初始粒子数 N0 与非负时刻 t，聚并半衰期等于 1 / ((K / 2) * N0)，且是总粒子数降为 N0 / 2 的唯一时刻。"
+  },
+  "ChemPaperLib.PolymerAndSoftMatter.SmoluchowskiCoagulation.monodisperse_initial": {
+    "en": "At time zero, the exact monodisperse Smoluchowski distribution places all N0 particles in the monomer class (index 0) and zero in every larger cluster size.",
+    "zh": "在零时刻，精确单分散 Smoluchowski 分布将全部 N0 个粒子置于单体尺寸类（下标 0），所有更大团簇尺寸类的浓度均为零。"
+  },
+  "ChemPaperLib.PolymerAndSoftMatter.SmoluchowskiCoagulation.monodisperse_number": {
+    "en": "For nonnegative kernel K, initial count N0, and time t, the cluster concentrations of the exact monodisperse distribution sum over all sizes to the hyperbolic total number profile.",
+    "zh": "对非负聚并核 K、初始粒子数 N0 与时刻 t，精确单分散分布对所有团簇尺寸求和收敛到双曲型总粒子数轮廓。"
+  },
+  "ChemPaperLib.PolymerAndSoftMatter.SmoluchowskiCoagulation.monodisperse_mass": {
+    "en": "For nonnegative kernel K, initial count N0, and time t, weighting the monodisperse cluster concentrations by cluster size n + 1 and summing over all n recovers the conserved total mass N0.",
+    "zh": "对非负聚并核 K、初始粒子数 N0 与时刻 t，将单分散团簇浓度按团簇尺寸 n + 1 加权并对所有 n 求和，恰好还原守恒的总质量 N0。"
+  },
+  "ChemPaperLib.PolymerAndSoftMatter.SmoluchowskiCoagulation.monodisperse_solves": {
+    "en": "For nonnegative kernel K, initial count N0, and time t, every size class n of the explicit monodisperse distribution satisfies the constant-kernel Smoluchowski differential equation.",
+    "zh": "对非负聚并核 K、初始粒子数 N0 与时刻 t，显式单分散分布的每个尺寸类 n 都满足常数核 Smoluchowski 微分方程。"
+  },
+  "ChemPaperLib.PolymerAndSoftMatter.SmoluchowskiCoagulation.monodisperse_unique": {
+    "en": "For nonnegative kernel K and initial count N0, any globally regular solution of the constant-kernel Smoluchowski hierarchy starting from monodisperse monomers uniquely coincides with the explicit monodisperse distribution at every size and nonnegative time.",
+    "zh": "对非负聚并核 K 与初始粒子数 N0，任何从单分散单体出发且在所有非负时刻局部正则的常数核 Smoluchowski 解，在所有尺寸与非负时刻都唯一重合于显式单分散分布。"
+  },
+  "ChemPaperLib.PolymerAndSoftMatter.SmoluchowskiCoagulation.meanSize_linear": {
+    "en": "For nonnegative kernel K, positive initial count N0, and nonnegative time t, the mean cluster size (mass divided by number) of the monodisperse solution grows linearly as 1 + (K * N0 / 2) * t.",
+    "zh": "对非负聚并核 K、正初始粒子数 N0 与非负时刻 t，单分散解的平均团簇尺寸（总质量除以总粒子数）随时间线性增长为 1 + (K * N0 / 2) * t。"
+  },
+  "ChemPaperLib.PolymerAndSoftMatter.WettingCapillarity.contactEnergy_firstVariation": {
+    "en": "If the liquid-vapor interfacial area changes at rate cos(theta) per unit advance of the contact line at zero displacement, then the first variation of the contact energy is sl - sv + lv * cos(theta).",
+    "zh": "若接触线在零位移处单位推进时液气界面面积的变化率为 cos(theta)，则接触能的一阶变分为 sl - sv + lv * cos(theta)。"
+  },
+  "ChemPaperLib.PolymerAndSoftMatter.WettingCapillarity.youngEquation_of_localMin": {
+    "en": "When the liquid-vapor area has derivative cos(theta) at zero displacement and the contact energy attains a local minimum there, the interfacial tensions satisfy Young's equation sv - sl = lv * cos(theta).",
+    "zh": "当液气界面面积在零位移处的导数为 cos(theta) 且接触能在此取局部极小时，各界面张力满足杨氏方程 sv - sl = lv * cos(theta)。"
+  },
+  "ChemPaperLib.PolymerAndSoftMatter.WettingCapillarity.contactAngle_of_localMin": {
+    "en": "For positive liquid-vapor tension lv and an angle theta between 0 and pi, if the contact energy has a local minimum with area slope cos(theta), then the equilibrium contactAngle function equals theta.",
+    "zh": "对正液气界面张力 lv 及 0 到 pi 之间的角度 theta，若接触能在面积斜率为 cos(theta) 处取局部极小，则平衡接触角函数值恰好等于 theta。"
+  },
+  "ChemPaperLib.PolymerAndSoftMatter.WettingCapillarity.filmEnergyChange_eq": {
+    "en": "The interfacial free-energy change for covering a solid area A with a liquid film equals minus the spreading coefficient times A.",
+    "zh": "用液膜覆盖面积为 A 的固体表面所引起的界面自由能变化等于负的铺展系数乘以 A。"
+  },
+  "ChemPaperLib.PolymerAndSoftMatter.WettingCapillarity.completeWetting_iff": {
+    "en": "Complete wetting holds if and only if the spreading coefficient is nonnegative, or equivalently if and only if the sum of solid-liquid and liquid-vapor tensions does not exceed the solid-vapor tension.",
+    "zh": "完全润湿成立当且仅当铺展系数非负，也等价于固液张力与液气张力之和不超过固气张力。"
+  },
+  "ChemPaperLib.PolymerAndSoftMatter.WettingCapillarity.completeWetting_iff_angle_zero": {
+    "en": "For positive liquid-vapor tension lv, complete wetting holds if and only if the equilibrium contact angle is zero.",
+    "zh": "在正液气界面张力 lv 下，完全润湿成立当且仅当平衡接触角为零。"
+  },
+  "ChemPaperLib.PolymerAndSoftMatter.WettingCapillarity.partialWetting_iff": {
+    "en": "For positive liquid-vapor tension lv, the equilibrium contact angle lies strictly between 0 and pi (partial wetting) if and only if the spreading coefficient is negative and sl is strictly less than sv + lv.",
+    "zh": "在正液气界面张力 lv 下，平衡接触角严格介于 0 与 pi 之间（部分润湿）当且仅当铺展系数为负且 sl 严格小于 sv + lv。"
+  },
+  "ChemPaperLib.PolymerAndSoftMatter.WettingCapillarity.youngEquation_of_partialWetting": {
+    "en": "Under positive liquid-vapor tension lv and the partial-wetting inequalities (negative spreading coefficient and sl < sv + lv), Young's equation sv - sl = lv * cos(contactAngle) holds.",
+    "zh": "在正液气张力 lv 以及部分润湿条件（铺展系数为负且 sl < sv + lv）下，杨氏方程 sv - sl = lv * cos(contactAngle) 成立。"
+  },
+  "ChemPaperLib.PolymerAndSoftMatter.WettingCapillarity.parallelArea_firstVariation": {
+    "en": "For a surface patch with principal curvatures k1 and k2, the parallel-surface area has derivative k1 + k2 at zero normal displacement.",
+    "zh": "对主曲率为 k1 与 k2 的曲面微元，平行曲面的面积在零法向位移处的导数为 k1 + k2。"
+  },
+  "ChemPaperLib.PolymerAndSoftMatter.WettingCapillarity.sweptVolume_hasDerivAt": {
+    "en": "At any normal displacement t, the derivative of the volume swept by a parallel surface with principal curvatures k1 and k2 equals the parallel surface area at t.",
+    "zh": "在任意法向位移 t 处，主曲率为 k1 与 k2 的平行曲面扫过体积的导数等于 t 处的平行曲面面积。"
+  },
+  "ChemPaperLib.PolymerAndSoftMatter.WettingCapillarity.normalEnergy_firstVariation": {
+    "en": "For liquid-vapor tension lv, pressure jump dp, and principal curvatures k1 and k2, the normal displacement energy has first variation lv * (k1 + k2) - dp at zero displacement.",
+    "zh": "对液气张力 lv、压强跃变 dp 与主曲率 k1、k2，法向位移能量在零位移处的一阶变分为 lv * (k1 + k2) - dp。"
+  },
+  "ChemPaperLib.PolymerAndSoftMatter.WettingCapillarity.youngLaplace_iff_stationary": {
+    "en": "The normal displacement energy is stationary at zero displacement if and only if the pressure jump dp satisfies the Young-Laplace law dp = lv * (k1 + k2).",
+    "zh": "法向位移能量在零位移处驻定，当且仅当压强跃变 dp 满足 Young-Laplace 定律 dp = lv * (k1 + k2)。"
+  },
+  "ChemPaperLib.PolymerAndSoftMatter.WettingCapillarity.youngLaplace_principalRadii": {
+    "en": "When the normal energy is stationary and the principal radii R1 and R2 are reciprocals of the principal curvatures k1 and k2, the capillary pressure jump equals lv * (1 / R1 + 1 / R2).",
+    "zh": "当法向能量驻定且主曲率半径 R1、R2 与主曲率 k1、k2 互为倒数时，毛细压强跃变等于 lv * (1 / R1 + 1 / R2)。"
+  },
+  "ChemPaperLib.PolymerAndSoftMatter.WettingCapillarity.youngLaplace_sphere": {
+    "en": "For a spherical interface of positive radius R at normal-energy stationarity, the Young-Laplace pressure jump simplifies to 2 * lv / R.",
+    "zh": "对半径 R 为正且法向能量驻定的球形界面，Young-Laplace 压强跃变简化为 2 * lv / R。"
+  },
+  "ChemPaperLib.PolymerAndSoftMatter.WettingCapillarity.jurin_height": {
+    "en": "In a narrow circular capillary tube with positive density rho, gravity g, and radius r, combining normal-energy stationarity of a spherical meniscus, wall projection r * k = cos(theta), and hydrostatic balance yields Jurin's height h = 2 * lv * cos(theta) / (rho * g * r).",
+    "zh": "在密度 rho、重力加速度 g 与管半径 r 均为正的细圆毛细管中，结合球形弯液面的法向能量驻定、壁面投影 r * k = cos(theta) 及静水压平衡，可得 Jurin 上升高度 h = 2 * lv * cos(theta) / (rho * g * r)。"
+  },
+  "ChemPaperLib.PolymerAndSoftMatter.FreelyJointedChain.bond_squaredLength": {
+    "en": "Every lattice bond vector of step size b in any of the six cubic directions has squared Euclidean length b^2.",
+    "zh": "六个立方坐标方向上步长为 b 的任意键矢量，其欧氏长度平方都等于 b^2。"
+  },
+  "ChemPaperLib.PolymerAndSoftMatter.FreelyJointedChain.independent_product": {
+    "en": "Over a field of characteristic zero, the ensemble average of a product of single-bond observables on an N-bond freely jointed chain factors into the product of the individual single-bond means.",
+    "zh": "在零特征域上，N 键自由连接链上各单键观测量乘积的系综平均等于各个单键均值的乘积。"
+  },
+  "ChemPaperLib.PolymerAndSoftMatter.FreelyJointedChain.cross_moment_zero": {
+    "en": "For any two distinct bond indices i and j and any Cartesian coordinate components a and c, the cross-correlation between bond i and bond j vanishes on the freely jointed chain.",
+    "zh": "在自由连接链上，对任意两个不同键下标 i 与 j 及任意笛卡尔坐标分量 a 与 c，两键对应分量乘积的交叉矩为零。"
+  },
+  "ChemPaperLib.PolymerAndSoftMatter.FreelyJointedChain.endpoint_mean_zero": {
+    "en": "The average end-to-end vector of an N-bond freely jointed chain with bond length b is identically zero in every Cartesian coordinate.",
+    "zh": "键长为 b 的 N 键自由连接链，其末端矢量在每个笛卡尔坐标分量上的均值恒为零。"
+  },
+  "ChemPaperLib.PolymerAndSoftMatter.FreelyJointedChain.component_second_moment": {
+    "en": "Each Cartesian component of the end-to-end vector of an N-bond freely jointed chain has mean square N * b^2 / 3.",
+    "zh": "N 键自由连接链末端矢量的每个笛卡尔坐标分量的均方值都等于 N * b^2 / 3。"
+  },
+  "ChemPaperLib.PolymerAndSoftMatter.FreelyJointedChain.endpoint_mean_square": {
+    "en": "The mean-square end-to-end distance of an N-bond freely jointed chain with bond length b equals N * b^2.",
+    "zh": "键长为 b 的 N 键自由连接链的均方末端距等于 N * b^2。"
+  },
+  "ChemPaperLib.PolymerAndSoftMatter.FreelyJointedChain.rms_eq": {
+    "en": "For nonnegative bond length b, the root-mean-square end-to-end distance of an N-bond freely jointed chain equals sqrt(N) * b.",
+    "zh": "对非负键长 b，N 键自由连接链的均方根末端距等于 sqrt(N) * b。"
+  },
+  "ChemPaperLib.PolymerAndSoftMatter.FreelyJointedChain.endpoint_characteristic": {
+    "en": "At any wave vector k, the exact characteristic function of the end-to-end vector of an N-bond freely jointed chain equals the N-th power of the single-bond joint Fourier factor.",
+    "zh": "在任意波矢 k 处，N 键自由连接链末端矢量的精确特征函数等于单键联合傅里叶因子的 N 次幂。"
+  },
+  "ChemPaperLib.PolymerAndSoftMatter.FreelyJointedChain.joint_gaussian_limit": {
+    "en": "Under diffusive wave-vector rescaling k / sqrt(n), the characteristic function of the freely jointed chain converges as n tends to infinity to the isotropic Gaussian characteristic function exp(-(b^2 / 6) * |k|^2).",
+    "zh": "在波矢按 k / sqrt(n) 缩放时，自由连接链的特征函数当 n 趋于无穷时收敛到各向同性高斯特征函数 exp(-(b^2 / 6) * |k|^2)。"
+  },
+  "ChemPaperLib.PolymerAndSoftMatter.FreelyJointedChain.component_gaussian_limit": {
+    "en": "For a single Cartesian coordinate rescaled by 1 / sqrt(n), the characteristic function of the freely jointed chain converges as n tends to infinity to exp(-(b^2 / 6) * k^2).",
+    "zh": "对按 1 / sqrt(n) 缩放的单个笛卡尔坐标分量，自由连接链的特征函数当 n 趋于无穷时收敛到 exp(-(b^2 / 6) * k^2)。"
+  },
+  "ChemPaperLib.PolymerAndSoftMatter.FreelyJointedChain.component_characteristic": {
+    "en": "For any Cartesian coordinate a and Fourier frequency t, the exact characteristic function of that end-to-end component equals the N-th power of the single-bond component factor.",
+    "zh": "对任意笛卡尔坐标分量 a 与傅里叶频率 t，该末端分量的精确特征函数等于单键分量因子的 N 次幂。"
+  },
+  "ChemPaperLib.PolymerAndSoftMatter.FreelyJointedChain.radialDensity_hasDerivAt": {
+    "en": "The limiting Gaussian radial end-to-end probability density is differentiable at every radius r with derivative proportional to r * exp(-radialRate * r^2) * (1 - radialRate * r^2).",
+    "zh": "极限高斯径向末端距概率密度在任意半径 r 处可微，其导数正比于 r * exp(-radialRate * r^2) * (1 - radialRate * r^2)。"
+  },
+  "ChemPaperLib.PolymerAndSoftMatter.FreelyJointedChain.radialMode_stationary": {
+    "en": "For positive chain length N and positive bond length b, the Gaussian radial probability density has zero derivative at the radial mode.",
+    "zh": "对正链长 N 与正键长 b，高斯径向概率密度在最概然径向距离处导数为零。"
+  },
+  "ChemPaperLib.PolymerAndSoftMatter.FreelyJointedChain.radialMode_unique_max": {
+    "en": "For positive chain length N and positive bond length b, the radial mode is the unique strict global maximizer of the Gaussian radial density among all nonnegative radii.",
+    "zh": "对正链长 N 与正键长 b，最概然径向距离是高斯径向概率密度在所有非负半径上的唯一严格全局极大值点。"
+  },
+  "ChemPaperLib.PolymerAndSoftMatter.FreelyJointedChain.radialMode_lt_rms": {
+    "en": "For positive chain length N and positive bond length b, the most probable Gaussian end-to-end radius is strictly smaller than the root-mean-square end-to-end distance.",
+    "zh": "对正链长 N 与正键长 b，高斯链的最概然末端半径严格小于均方根末端距。"
+  },
+  "ChemPaperLib.PolymerAndSoftMatter.MaierSaupeNematic.modelAssumptions_satisfiable": {
+    "en": "The Maier-Saupe model assumptions of strictly positive aligning attraction and thermal energy are satisfiable, witnessed by setting both parameters to 1.",
+    "zh": "Maier-Saupe 模型关于正取向吸引耦合与正热能的假设是可满足的，取两参数均为 1 即为见证。"
+  },
+  "ChemPaperLib.PolymerAndSoftMatter.MaierSaupeNematic.finite_grid_weights": {
+    "en": "On any nonempty finite angular grid, the Boltzmann weights exp(x * P2(u_i)) normalized by the canonical partition function at unit inverse temperature sum to 1.",
+    "zh": "在任意非空有限角度网格上，以单位逆温正则配分函数归一化的 Boltzmann 权重 exp(x * P2(u_i)) 之和等于 1。"
+  },
+  "ChemPaperLib.PolymerAndSoftMatter.MaierSaupeNematic.exponential_self_consistency": {
+    "en": "At reduced temperature t, the dimensionless Maier-Saupe potential is stationary at mean field x if and only if the self-consistency equation t * x = orderMean(x) holds.",
+    "zh": "在约化温度 t 下，无量纲 Maier-Saupe 势在平均场 x 处驻定，当且仅当自洽方程 t * x = orderMean(x) 成立。"
+  },
+  "ChemPaperLib.PolymerAndSoftMatter.MaierSaupeNematic.isotropic_stationary": {
+    "en": "The disordered isotropic state x = 0 is a stationary point of the Maier-Saupe potential at every reduced temperature t.",
+    "zh": "无序各向同性态 x = 0 在任意约化温度 t 下都是 Maier-Saupe 势的驻点。"
+  },
+  "ChemPaperLib.PolymerAndSoftMatter.MaierSaupeNematic.isotropic_moments": {
+    "en": "Under the uniform axis measure on the unit interval, the first three moments of the second Legendre polynomial P2(u) are 0, 1/5, and 2/35.",
+    "zh": "在单位区间上的均匀取向轴测度下，二阶勒让德多项式 P2(u) 的前三阶矩依次为 0、1/5 与 2/35。"
+  },
+  "ChemPaperLib.PolymerAndSoftMatter.MaierSaupeNematic.spinodal_sign": {
+    "en": "The second derivative of the Maier-Saupe potential at the isotropic state x = 0 equals t - 1/5, so it is negative below the spinodal t = 1/5, zero at t = 1/5, and positive above 1/5.",
+    "zh": "Maier-Saupe 势在各向同性态 x = 0 处的二阶导数等于 t - 1/5，因此在旋节线 t = 1/5 以下为负、在 1/5 处为零、在 1/5 以上为正。"
+  },
+  "ChemPaperLib.PolymerAndSoftMatter.MaierSaupeNematic.landau_expansion": {
+    "en": "Near x = 0, the Maier-Saupe potential agrees with its cubic Landau expansion (t - 1/5) * x^2 / 2 - x^3 / 105 up to a remainder of order little-o of x^3.",
+    "zh": "在 x = 0 附近，Maier-Saupe 势与其三次 Landau 展开 (t - 1/5) * x^2 / 2 - x^3 / 105 的差为 x^3 的高阶无穷小。"
+  },
+  "ChemPaperLib.PolymerAndSoftMatter.MaierSaupeNematic.orientational_order": {
+    "en": "At any mean field x, the Maier-Saupe orientational probability density integrates to 1 over the axis measure and its order mean equals (3/2) * (mean(u^2) - 1/3).",
+    "zh": "对任意平均场 x，Maier-Saupe 取向概率密度关于轴测度的积分为 1，且其序参量均值等于 (3/2) * (mean(u^2) - 1/3)。"
+  },
+  "ChemPaperLib.PolymerAndSoftMatter.MaierSaupeNematic.prolate_preferred": {
+    "en": "For every strictly positive mean field x, the log-partition function at +x strictly exceeds its value at -x, showing that prolate alignment is thermodynamically favored over oblate alignment.",
+    "zh": "对任意严格为正的平均场 x，+x 处的对数配分函数严格大于 -x 处的值，表明长椭球取向在热力学上优于扁椭球取向。"
+  },
+  "ChemPaperLib.PolymerAndSoftMatter.MaierSaupeNematic.transition_spec": {
+    "en": "The nematic-isotropic coexistence point has strictly positive transition field, a transition temperature strictly above the spinodal value 1/5, and maximizes the crossing-temperature quotient over all fields x.",
+    "zh": "向列相-各向同性相共存点具有严格为正的转变场与严格高于旋节线值 1/5 的转变温度，且在所有场 x 上使交叉温度商取最大值。"
+  },
+  "ChemPaperLib.PolymerAndSoftMatter.MaierSaupeNematic.coexistence": {
+    "en": "At the transition temperature, the Maier-Saupe potential equals 0 at both the isotropic state x = 0 and the ordered transition field, stays nonnegative everywhere, and yields a strictly positive physical order parameter.",
+    "zh": "在转变温度处，Maier-Saupe 势在各向同性态 x = 0 与有序转变场处均为 0、处处非负，且对应的物理序参量严格为正。"
+  },
+  "ChemPaperLib.PolymerAndSoftMatter.MaierSaupeNematic.above_transition": {
+    "en": "At any reduced temperature strictly above the transition temperature, the isotropic state x = 0 is the unique strict global minimizer of the Maier-Saupe potential.",
+    "zh": "在严格高于转变温度的任意约化温度下，各向同性态 x = 0 是 Maier-Saupe 势的唯一严格全局极小值点。"
+  },
+  "ChemPaperLib.PolymerAndSoftMatter.MaierSaupeNematic.below_transition": {
+    "en": "At any positive reduced temperature strictly below the transition temperature, there exists a strictly positive ordered field a that achieves the global minimum of the potential strictly below the isotropic value.",
+    "zh": "在严格低于转变温度的任意正约化温度下，存在严格为正的有序场 a，使势能达到全局极小且严格低于各向同性态的势能。"
+  },
+  "ChemPaperLib.PolymerAndSoftMatter.MaierSaupeNematic.equilibrium_jump": {
+    "en": "Below the transition temperature, any nonnegative global minimizer a of the Maier-Saupe potential is bounded below by the positive transition field, certifying a discontinuous first-order jump in nematic order.",
+    "zh": "在转变温度以下，Maier-Saupe 势的任何非负全局极小值点 a 都不小于正转变场，证明向列序参量发生不连续的一级相变跃迁。"
+  },
+  "ChemPaperLib.PolymerAndSoftMatter.MaierSaupeNematic.zero_coupling_flat": {
+    "en": "When the aligning coupling constant U is zero, the physical Maier-Saupe free energy vanishes identically for all thermal energies and order parameters S.",
+    "zh": "当取向吸引耦合常数 U 为零时，物理 Maier-Saupe 自由能对所有热能与序参量 S 恒为零。"
+  },
+  "ChemPaperLib.StatisticalMechanics.MicrocanonicalEnsemble.mem_energyShell": {
+    "en": "A microstate x belongs to the energy shell at energy E if and only if x is in the finite state set and has energy equal to E.",
+    "zh": "微观态 x 属于能量 E 处的能壳，当且仅当 x 位于有限状态集中且其能量等于 E。"
+  },
+  "ChemPaperLib.StatisticalMechanics.MicrocanonicalEnsemble.singleton_probability": {
+    "en": "For any microstate x inside a finite energy shell s, the microcanonical probability of the single microstate x equals the reciprocal of the shell cardinality.",
+    "zh": "对有限能壳 s 内的任意微观态 x，该单个微观态的微正则概率等于能壳基数的倒数。"
+  },
+  "ChemPaperLib.StatisticalMechanics.MicrocanonicalEnsemble.probability_outside_shell": {
+    "en": "Any microstate x outside a finite energy shell s has zero microcanonical probability.",
+    "zh": "位于有限能壳 s 之外的任意微观态 x 的微正则概率均为零。"
+  },
+  "ChemPaperLib.StatisticalMechanics.MicrocanonicalEnsemble.equal_a_priori": {
+    "en": "Any two microstates x and y belonging to the same finite energy shell s have identical microcanonical probabilities (the postulate of equal a priori probabilities).",
+    "zh": "属于同一有限能壳 s 的任意两个微观态 x 与 y 具有相同的微正则概率（等先验概率原理）。"
+  },
+  "ChemPaperLib.StatisticalMechanics.MicrocanonicalEnsemble.shell_probability_normalized": {
+    "en": "For any nonempty finite energy shell s, the microcanonical probabilities of all microstates in s sum to 1.",
+    "zh": "对任意非空有限能壳 s，壳内所有微观态的微正则概率之和等于 1。"
+  },
+  "ChemPaperLib.StatisticalMechanics.MicrocanonicalEnsemble.boltzmann_entropy": {
+    "en": "For any nonempty finite energy shell s and constant k, the Gibbs entropy of the microcanonical distribution equals Boltzmann's formula k * log(|s|).",
+    "zh": "对任意非空有限能壳 s 与常数 k，微正则分布的 Gibbs 熵等于 Boltzmann 公式 k * log(|s|)。"
+  },
+  "ChemPaperLib.StatisticalMechanics.MicrocanonicalEnsemble.independent_probability_mul": {
+    "en": "On the Cartesian product of two finite energy shells s and t, the microcanonical probability of a product event a x b factors as the product of the individual shell probabilities.",
+    "zh": "在两个有限能壳 s 与 t 的笛卡尔积上，乘积事件 a x b 的微正则概率等于各自能壳概率的乘积。"
+  },
+  "ChemPaperLib.StatisticalMechanics.MicrocanonicalEnsemble.independent_entropy_add": {
+    "en": "For two nonempty finite energy shells s and t, the microcanonical entropy of the combined product shell equals the sum of the two individual entropies.",
+    "zh": "对两个非空有限能壳 s 与 t，组合乘积能壳的微正则熵等于两个独立能壳熵之和。"
+  },
+  "ChemPaperLib.StatisticalMechanics.MicrocanonicalEnsemble.entropyProfile_hasDerivAt": {
+    "en": "If a smooth state-count interpolation is positive at energy E with derivative slope, then the interpolated entropy profile k * log(count) has derivative k * (slope / count(E)) at E.",
+    "zh": "若光滑态数插值函数在能量 E 处为正且导数为 slope，则插值熵轮廓 k * log(count) 在 E 处的导数为 k * (slope / count(E))。"
+  },
+  "ChemPaperLib.StatisticalMechanics.MicrocanonicalEnsemble.temperature_eq_inv_entropy_deriv": {
+    "en": "Whenever energy U and entropy S are differentiable and U locally inverts S near energy E, the microcanonical temperature dU/dS at S(E) equals the reciprocal of the entropy derivative dS/dE at E.",
+    "zh": "当能量 U 与熵 S 可微且 U 在能量 E 附近局部为 S 的逆函数时，S(E) 处的微正则温度 dU/dS 等于 E 处熵导数 dS/dE 的倒数。"
+  },
+  "ChemPaperLib.StatisticalMechanics.MicrocanonicalEnsemble.temperature_pos_of_count_growth": {
+    "en": "For positive Boltzmann constant k and a locally invertible entropy profile whose smooth state count is positive and strictly increasing at energy E, the microcanonical temperature is strictly positive.",
+    "zh": "对正 Boltzmann 常数 k 以及在能量 E 处态数为正且严格增长的局部可逆熵轮廓，微正则温度严格为正。"
+  },
+  "ChemPaperLib.StatisticalMechanics.MicrocanonicalEnsemble.oscillator_spectrum_unbounded": {
+    "en": "For every real bound B, the two-oscillator microcanonical model possesses an energy level n strictly exceeding B with a valid nonnegative integer pair in its energy shell.",
+    "zh": "对任意实数上界 B，双谐振子微正则模型都存在严格大于 B 的能级 n 及其能壳内的合法非负整数态对。"
+  },
+  "ChemPaperLib.StatisticalMechanics.MicrocanonicalEnsemble.oscillator_shell_card": {
+    "en": "For every nonnegative integer total energy n, the two-oscillator energy shell contains exactly n + 1 microstates.",
+    "zh": "对任意非负整数总能级 n，双谐振子能壳恰包含 n + 1 个微观态。"
+  },
+  "ChemPaperLib.StatisticalMechanics.MicrocanonicalEnsemble.oscillator_entropy_interpolation": {
+    "en": "At every discrete energy level n, the exact microcanonical shell entropy of the two-oscillator system agrees with the smooth interpolated entropy profile for count E + 1.",
+    "zh": "在每个离散能级 n 处，双谐振子系统的精确微正则能壳熵与态数函数 E + 1 对应的光滑插值熵轮廓完全一致。"
+  },
+  "ChemPaperLib.StatisticalMechanics.MicrocanonicalEnsemble.oscillator_temperature": {
+    "en": "For positive constant k and nonnegative energy E, the interpolated microcanonical temperature of the two-oscillator system equals (E + 1) / k and is strictly positive.",
+    "zh": "对正定常数 k 与非负能量 E，双谐振子系统的插值微正则温度等于 (E + 1) / k 且严格为正。"
+  },
+  "ChemPaperLib.StatisticalMechanics.RandomWalkDiffusion.rightCount_hasLaw": {
+    "en": "Under the fair coin-toss product path measure, the number of rightward steps in the first n steps follows the symmetric binomial distribution with parameters n and 1/2.",
+    "zh": "在均匀抛硬币乘积路径测度下，前 n 步中向右步数服从参数为 n 与 1/2 的对称二项分布。"
+  },
+  "ChemPaperLib.StatisticalMechanics.RandomWalkDiffusion.displacement_eq_count": {
+    "en": "For step size a and n steps along any walk path w, the net displacement equals a times twice the number of right steps minus n.",
+    "zh": "对步长 a 与任意行走路径 w 的前 n 步，净位移等于 a 乘以两倍向右步数减去 n。"
+  },
+  "ChemPaperLib.StatisticalMechanics.RandomWalkDiffusion.displacement_probability": {
+    "en": "For any nonzero step size a, step count n, and integer k, the probability that the walk lands at a * (2 * k - n) equals C(n, k) / 2^n.",
+    "zh": "对任意非零步长 a、步数 n 与自然数 k，随机行走落在位置 a * (2 * k - n) 的概率等于组合数 C(n, k) 除以 2^n。"
+  },
+  "ChemPaperLib.StatisticalMechanics.RandomWalkDiffusion.step_mean": {
+    "en": "Every individual symmetric lattice step of length a has expectation zero under the path measure.",
+    "zh": "在路径测度下，步长为 a 的每一个对称格点单步位移的期望都为零。"
+  },
+  "ChemPaperLib.StatisticalMechanics.RandomWalkDiffusion.step_variance": {
+    "en": "Every individual symmetric lattice step of length a has variance equal to a^2 under the path measure.",
+    "zh": "在路径测度下，步长为 a 的每一个对称格点单步位移的方差都等于 a^2。"
+  },
+  "ChemPaperLib.StatisticalMechanics.RandomWalkDiffusion.displacement_mean": {
+    "en": "After n symmetric steps of length a, the expected net displacement of the random walk is zero.",
+    "zh": "经过 n 步长度为 a 的对称随机行走后，净位移的数学期望为零。"
+  },
+  "ChemPaperLib.StatisticalMechanics.RandomWalkDiffusion.displacement_variance": {
+    "en": "After n independent symmetric steps of length a, the variance of the net displacement equals n * a^2.",
+    "zh": "经过 n 步独立对称、步长为 a 的随机行走后，净位移的方差等于 n * a^2。"
+  },
+  "ChemPaperLib.StatisticalMechanics.RandomWalkDiffusion.meanSquareDisplacement": {
+    "en": "The mean-square displacement after n symmetric steps of length a equals n * a^2.",
+    "zh": "经过 n 步步长为 a 的对称随机行走后，均方位移等于 n * a^2。"
+  },
+  "ChemPaperLib.StatisticalMechanics.RandomWalkDiffusion.diffusivity_eq": {
+    "en": "The one-dimensional lattice diffusion coefficient for step length a and step duration tau equals a^2 / (2 * tau).",
+    "zh": "步长为 a、单步时间为 tau 的一维格点扩散系数等于 a^2 / (2 * tau)。"
+  },
+  "ChemPaperLib.StatisticalMechanics.RandomWalkDiffusion.meanSquareDisplacement_time": {
+    "en": "For positive step duration tau, the mean-square displacement after n steps satisfies Einstein's relation 2 * D * (n * tau).",
+    "zh": "对正单步时间 tau，经过 n 步后的均方位移满足爱因斯坦关系 2 * D * (n * tau)。"
+  },
+  "ChemPaperLib.StatisticalMechanics.RandomWalkDiffusion.diffusionLimit": {
+    "en": "For positive step time tau and nonnegative observation time t, diffusively rescaling n steps of size a * sqrt(t / tau) / sqrt(n) converges in distribution to a centered Gaussian law with variance 2 * D * t.",
+    "zh": "对正单步时间 tau 与非负观测时间 t，将 n 步步长为 a * sqrt(t / tau) / sqrt(n) 的位移按扩散标度缩放后，依分布收敛到均值为 0、方差为 2 * D * t 的高斯分布。"
+  },
+  "ChemPaperLib.StatisticalMechanics.RandomWalkDiffusion.heatKernel_eq_gaussianPDF": {
+    "en": "For positive diffusivity D and positive time t, the one-dimensional heat kernel at position x coincides with the centered Gaussian probability density of variance 2 * D * t.",
+    "zh": "对正扩散系数 D 与正时刻 t，位置 x 处的一维热核与均值为 0、方差为 2 * D * t 的高斯概率密度完全一致。"
+  },
+  "ChemPaperLib.StatisticalMechanics.RandomWalkDiffusion.heatKernel_integral": {
+    "en": "For positive diffusivity D and positive time t, the one-dimensional heat kernel integrates over all real positions to 1.",
+    "zh": "对正扩散系数 D 与正时刻 t，一维热核在整个实数轴上的积分等于 1。"
+  },
+  "ChemPaperLib.StatisticalMechanics.RandomWalkDiffusion.heatKernel_spaceDerivative": {
+    "en": "The spatial derivative of the heat kernel at position x equals the heat kernel itself multiplied by -(2 * x) / (4 * D * t).",
+    "zh": "热核在位置 x 处对空间的导数等于热核自身乘以 -(2 * x) / (4 * D * t)。"
+  },
+  "ChemPaperLib.StatisticalMechanics.RandomWalkDiffusion.heatKernel_diffusionEquation": {
+    "en": "For every positive diffusivity D, positive time t, and position x, the heat kernel solves the one-dimensional diffusion equation equating its time derivative to D times its second spatial derivative.",
+    "zh": "对任意正扩散系数 D、正时刻 t 与位置 x，热核满足一维扩散方程，即其时间导数等于 D 乘以二阶空间导数。"
+  },
+  "ChemPaperLib.StatisticalMechanics.DensityOfStates.kineticSublevel_eq_ball": {
+    "en": "For positive mass m and any energy E, the d-dimensional momentum sublevel set where kinetic energy |p|^2 / (2 * m) is strictly less than E equals the open Euclidean ball centered at the origin of radius sqrt(2 * m * E).",
+    "zh": "对正质量 m 与任意能量 E，d 维动量空间中动能 |p|^2 / (2 * m) 严格小于 E 的下水平集等于以原点为中心、半径为 sqrt(2 * m * E) 的开欧氏球。"
+  },
+  "ChemPaperLib.StatisticalMechanics.DensityOfStates.freeParticleCount_eq": {
+    "en": "For positive mass m and positive energy E in d dimensions, the cumulative continuum state count of a free particle in a box scales as a prefactor times E^(d / 2).",
+    "zh": "对 d 维盒中正质量 m 与正能量 E 的自由粒子，连续近似下的累积态数等于常数前因子乘以 E^(d / 2)。"
+  },
+  "ChemPaperLib.StatisticalMechanics.DensityOfStates.freeParticleDensity_eq": {
+    "en": "For positive mass m and positive energy E in d dimensions, the free-particle density of states equals the count prefactor times (d / 2) * E^(d / 2 - 1).",
+    "zh": "对 d 维盒中正质量 m 与正能量 E 的自由粒子，态密度等于态数前因子乘以 (d / 2) * E^(d / 2 - 1)。"
+  },
+  "ChemPaperLib.StatisticalMechanics.DensityOfStates.freeParticleDensity_three": {
+    "en": "In three spatial dimensions, for positive mass m and positive energy E, the free-particle density of states is proportional to sqrt(E) with coefficient (3 / 2) times the three-dimensional count prefactor.",
+    "zh": "在三维空间中，对正质量 m 与正能量 E 的自由粒子，态密度正比于 sqrt(E)，比例系数为三维态数前因子的 3 / 2 倍。"
+  },
+  "ChemPaperLib.StatisticalMechanics.DensityOfStates.canonicalPartition_eq_laplace": {
+    "en": "For any measurable density of states g that is nonnegative on positive energies, the canonical partition function equals the Laplace transform (moment generating function of -E) of the state measure induced by g.",
+    "zh": "对正能量上非负的任意可测态密度 g，正则配分函数等于由 g 诱导的态测度的 Laplace 变换（即 -E 的矩母函数）。"
+  },
+  "ChemPaperLib.StatisticalMechanics.DensityOfStates.partition_convolution": {
+    "en": "Whenever two densities of states g and h have integrable Boltzmann-weighted tails at inverse temperature b, the partition function of their energy convolution equals the product of their individual partition functions.",
+    "zh": "当两个态密度 g 与 h 在逆温 b 下的 Boltzmann 加权函数均可积时，它们能量卷积的配分函数等于各自配分函数的乘积。"
+  },
+  "ChemPaperLib.StatisticalMechanics.DensityOfStates.partition_pos": {
+    "en": "Whenever the state measure induced by g is nonzero and inverse temperature b lies in its temperature domain, the canonical partition function is strictly positive.",
+    "zh": "只要由 g 诱导的态测度非零且逆温 b 位于其温度定义域内，正则配分函数就严格为正。"
+  },
+  "ChemPaperLib.StatisticalMechanics.DensityOfStates.partition_hasDerivAt": {
+    "en": "At any inverse temperature b inside the temperature domain of g, the partition function is differentiable with derivative equal to minus the integral of E * exp(-b * E) against the state measure.",
+    "zh": "在态密度 g 的温度定义域内任意逆温 b 处，配分函数可微，其导数等于 E * exp(-b * E) 关于态测度积分的相反数。"
+  },
+  "ChemPaperLib.StatisticalMechanics.DensityOfStates.meanEnergy_eq_neg_deriv_logPartition": {
+    "en": "At any inverse temperature b in the temperature domain of g, the canonical mean energy equals minus the derivative of log(Z) with respect to b.",
+    "zh": "在态密度 g 的温度定义域内任意逆温 b 处，正则平均能量等于对数配分函数对逆温 b 导数的相反数。"
+  },
+  "ChemPaperLib.StatisticalMechanics.DensityOfStates.energyVariance_eq_second_deriv_logPartition": {
+    "en": "At any inverse temperature b in the temperature domain of g, the canonical energy variance equals the second derivative of log(Z) with respect to b.",
+    "zh": "在态密度 g 的温度定义域内任意逆温 b 处，正则能量方差等于对数配分函数对逆温 b 的二阶导数。"
+  },
+  "ChemPaperLib.StatisticalMechanics.DensityOfStates.logPartition_second_deriv_nonneg": {
+    "en": "At any inverse temperature b in the temperature domain of g, the second derivative of the log-partition function with respect to b is nonnegative.",
+    "zh": "在态密度 g 的温度定义域内任意逆温 b 处，对数配分函数对逆温 b 的二阶导数非负。"
+  },
+  "ChemPaperLib.StatisticalMechanics.DensityOfStates.logPartition_convexOn": {
+    "en": "The logarithm of the canonical partition function is a convex function of inverse temperature across the temperature domain of g.",
+    "zh": "对数正则配分函数在态密度 g 的温度定义域上是关于逆温的凸函数。"
+  },
+  "ChemPaperLib.StatisticalMechanics.DensityOfStates.powerLawPartition_eq": {
+    "en": "For a power-law density of states c * E^(a - 1) with positive exponent a and positive inverse temperature b, the canonical partition function evaluates to c * b^(-a) * Gamma(a).",
+    "zh": "对幂律态密度 c * E^(a - 1)，当指数 a 与逆温 b 均为正时，正则配分函数等于 c * b^(-a) * Gamma(a)。"
+  },
+  "ChemPaperLib.StatisticalMechanics.DensityOfStates.powerLawPartition_pos": {
+    "en": "For positive prefactor c, positive exponent a, and positive inverse temperature b, the partition function of the power-law density c * E^(a - 1) is strictly positive.",
+    "zh": "当系数 c、指数 a 与逆温 b 均严格为正时，幂律态密度 c * E^(a - 1) 对应的配分函数严格为正。"
+  },
+  "ChemPaperLib.StatisticalMechanics.DensityOfStates.freeParticlePartition_eq": {
+    "en": "In positive dimension d with positive mass m and positive inverse temperature b, the continuum free-particle partition function evaluates to the density prefactor times b^(-d / 2) * Gamma(d / 2).",
+    "zh": "在正维度 d、正质量 m 与正逆温 b 下，连续自由粒子的正则配分函数等于态密度前因子乘以 b^(-d / 2) * Gamma(d / 2)。"
+  },
+  "ChemPaperLib.StatisticalMechanics.KineticTheory.radial_reduction": {
+    "en": "Integrating any radial function g(|v|) against the three-dimensional Maxwell velocity density reduces to integrating g(r) against the Maxwell speed density over positive radii r.",
+    "zh": "任意径向函数 g(|v|) 关于三维 Maxwell 速度密度的积分，可约化为 g(r) 关于正速率轴上 Maxwell 速率密度的积分。"
+  },
+  "ChemPaperLib.StatisticalMechanics.KineticTheory.speedDensity_normalized": {
+    "en": "For any positive thermal parameter b, the Maxwell speed probability density integrates over all positive speeds to 1.",
+    "zh": "对任意正热参数 b，Maxwell 速率概率密度在正速率区间上的积分等于 1。"
+  },
+  "ChemPaperLib.StatisticalMechanics.KineticTheory.velocityDensity_normalized": {
+    "en": "For any positive thermal parameter b, the three-dimensional Maxwell velocity probability density integrates over all velocity space to 1.",
+    "zh": "对任意正热参数 b，三维 Maxwell 速度概率密度在整个速度空间上的积分等于 1。"
+  },
+  "ChemPaperLib.StatisticalMechanics.KineticTheory.maxwell_stationary": {
+    "en": "For any binary collision law whose scattering map conserves total kinetic energy |v|^2 + |w|^2, the Maxwell velocity density makes the Boltzmann collision operator vanish identically.",
+    "zh": "对任意满足弹性动能守恒 |v|^2 + |w|^2 不变的二体碰撞散射律，Maxwell 速度密度使 Boltzmann 碰撞算子恒为零。"
+  },
+  "ChemPaperLib.StatisticalMechanics.KineticTheory.meanSpeed_eq": {
+    "en": "For positive Boltzmann constant k, temperature T, and molecular mass m, the Maxwell mean molecular speed equals sqrt(8 * k * T / (pi * m)).",
+    "zh": "对正 Boltzmann 常数 k、温度 T 与分子质量 m，Maxwell 平均分子速率等于 sqrt(8 * k * T / (pi * m))。"
+  },
+  "ChemPaperLib.StatisticalMechanics.KineticTheory.meanSquareSpeed_eq": {
+    "en": "For positive Boltzmann constant k, temperature T, and molecular mass m, the mean-square molecular speed equals 3 * k * T / m.",
+    "zh": "对正 Boltzmann 常数 k、温度 T 与分子质量 m，分子均方速率等于 3 * k * T / m。"
+  },
+  "ChemPaperLib.StatisticalMechanics.KineticTheory.rmsSpeed_eq": {
+    "en": "For positive Boltzmann constant k, temperature T, and molecular mass m, the root-mean-square molecular speed equals sqrt(3 * k * T / m).",
+    "zh": "对正 Boltzmann 常数 k、温度 T 与分子质量 m，分子均方根速率等于 sqrt(3 * k * T / m)。"
+  },
+  "ChemPaperLib.StatisticalMechanics.KineticTheory.speedDensity_hasDerivAt": {
+    "en": "The Maxwell speed density is differentiable at every speed r with derivative factored as (4 * pi * amplitude) * (2 * r * exp(-b * r^2)) * (1 - b * r^2).",
+    "zh": "Maxwell 速率密度在任意速率 r 处可微，其导数可分解为 (4 * pi * amplitude) * (2 * r * exp(-b * r^2)) * (1 - b * r^2)。"
+  },
+  "ChemPaperLib.StatisticalMechanics.KineticTheory.mostProbableSpeed_unique": {
+    "en": "For positive k, T, and m, the speed sqrt(2 * k * T / m) is a stationary point and the unique strict global maximizer of the Maxwell speed density over all nonnegative speeds.",
+    "zh": "对正参数 k、T 与 m，速率 sqrt(2 * k * T / m) 是 Maxwell 速率密度的驻点，也是所有非负速率上的唯一严格全局极大值点。"
+  },
+  "ChemPaperLib.StatisticalMechanics.KineticTheory.meanToMode_ratio": {
+    "en": "For positive k, T, and m, the Maxwell mean speed equals (2 / sqrt(pi)) times the most probable speed sqrt(2 * k * T / m).",
+    "zh": "对正参数 k、T 与 m，Maxwell 平均速率等于最概然速率 sqrt(2 * k * T / m) 的 2 / sqrt(pi) 倍。"
+  },
+  "ChemPaperLib.StatisticalMechanics.KineticTheory.characteristicSpeeds_ordered": {
+    "en": "For positive k, T, and m, the three Maxwell characteristic speeds are strictly ordered as most probable speed < mean speed < root-mean-square speed.",
+    "zh": "对正参数 k、T 与 m，三个 Maxwell 特征速率严格满足顺序：最概然速率小于平均速率，平均速率小于均方根速率。"
+  },
+  "ChemPaperLib.StatisticalMechanics.KineticTheory.entropy_maximal": {
+    "en": "Among all integrable nonnegative velocity probability densities with prescribed mean kinetic energy 3 / (2 * b) and finite entropy integral, the Maxwell velocity density maximizes the Gibbs entropy.",
+    "zh": "在所有给定平均动能 3 / (2 * b) 且熵积分有限的可积非负速度概率密度中，Maxwell 速度密度使 Gibbs 熵取得最大值。"
+  },
+  "ChemPaperLib.StatisticalMechanics.KineticTheory.relativeVelocityDensity_eq": {
+    "en": "For positive thermal parameter b, the probability density of the relative velocity between two independent identical Maxwell molecules is a Maxwell velocity density with halved parameter b / 2.",
+    "zh": "对正热参数 b，两个独立同种 Maxwell 分子之间相对速度的概率密度仍为 Maxwell 速度分布，其热参数减半为 b / 2。"
+  },
+  "ChemPaperLib.StatisticalMechanics.KineticTheory.collisionFrequency_eq": {
+    "en": "For positive thermal parameter b, number densities nA and nB, and nonnegative hard-sphere collision diameter, the binary collision rate equals nA * nB * (pi * diameter^2) times the mean relative speed.",
+    "zh": "对正热参数 b、数密度 nA 与 nB 以及非负硬球碰撞直径，二体碰撞速率等于 nA * nB * (pi * diameter^2) 乘以平均相对速率。"
+  },
+  "ChemPaperLib.StatisticalMechanics.KineticTheory.meanFreePath_eq": {
+    "en": "For positive thermal parameter b, number density n, and hard-sphere diameter, the mean free path of a gas molecule equals 1 / (sqrt(2) * n * pi * diameter^2).",
+    "zh": "对正热参数 b、分子数密度 n 与硬球直径，气体分子的平均自由程等于 1 / (sqrt(2) * n * pi * diameter^2)。"
+  },
+  "ChemPaperLib.StatisticalMechanics.ChemicalEquilibriumStatMech.grandPartition_eq_exp": {
+    "en": "For an ideal gas of indistinguishable molecules with Gibbs factorial weights, the grand canonical partition function at activity parameter x equals exp(x).",
+    "zh": "对带有 Gibbs 阶乘权重的全同理想气体分子，活度参数 x 处的巨正则配分函数等于 exp(x)。"
+  },
+  "ChemPaperLib.StatisticalMechanics.ChemicalEquilibriumStatMech.meanOccupation_eq": {
+    "en": "In the ideal-gas grand canonical ensemble, the mean occupation number at activity parameter x equals x.",
+    "zh": "在理想气体巨正则系综中，活度参数 x 处的平均占据数等于 x。"
+  },
+  "ChemPaperLib.StatisticalMechanics.ChemicalEquilibriumStatMech.density_eq": {
+    "en": "The equilibrium number density of an ideal-gas species with volume V, inverse temperature beta, single-molecule partition function q, ground energy E, and chemical potential mu equals (q / V) * exp(beta * mu - beta * E).",
+    "zh": "体积为 V、逆温为 beta、单分子配分函数为 q、基态能量为 E 且化学势为 mu 的理想气体物种，其平衡数密度等于 (q / V) * exp(beta * mu - beta * E)。"
+  },
+  "ChemPaperLib.StatisticalMechanics.ChemicalEquilibriumStatMech.equilibrium_density_product": {
+    "en": "When the stoichiometric sum of chemical potentials vanishes (zero reaction affinity), the equilibrium product of species number densities raised to their stoichiometric coefficients equals the matching product of q_i / V times exp(-beta * deltaE).",
+    "zh": "当各物种化学势按化学计量系数加权之和为零（反应亲和势为零）时，各物种平衡数密度的化学计量幂次乘积等于对应 q_i / V 的幂次乘积再乘以 exp(-beta * deltaE)。"
+  },
+  "ChemPaperLib.StatisticalMechanics.ChemicalEquilibriumStatMech.translation_gaussian": {
+    "en": "For positive inverse temperature beta and mass m, the three-dimensional translational partition function in volume V with Planck constant h equals V * (sqrt(2 * pi * m / beta) / h)^3.",
+    "zh": "对正逆温 beta 与正质量 m，体积 V、普朗克常数 h 下的三维平动配分函数等于 V * (sqrt(2 * pi * m / beta) / h)^3。"
+  },
+  "ChemPaperLib.StatisticalMechanics.ChemicalEquilibriumStatMech.translation_wavelength": {
+    "en": "For positive inverse temperature beta and mass m, the translational partition function equals the volume V divided by the cube of the thermal de Broglie wavelength.",
+    "zh": "对正逆温 beta 与正质量 m，平动配分函数等于体积 V 除以热德布罗意波长的立方。"
+  },
+  "ChemPaperLib.StatisticalMechanics.ChemicalEquilibriumStatMech.wavelength_ratio_cubed": {
+    "en": "For positive V, h, beta, and molecular masses a and b, the ratio of translational partition functions for masses a and b equals the cube of the inverse ratio of their thermal wavelengths.",
+    "zh": "对正参数 V、h、beta 及分子质量 a 与 b，质量为 a 与 b 的平动配分函数之比等于二者热波长反比的立方。"
+  },
+  "ChemPaperLib.StatisticalMechanics.ChemicalEquilibriumStatMech.translation_mass_ratio": {
+    "en": "For positive V, h, beta, and molecular masses a and b, the ratio of their translational partition functions scales with mass as (a / b)^(3 / 2).",
+    "zh": "对正参数 V、h、beta 及分子质量 a 与 b，二者的平动配分函数之比按质量比标度为 (a / b)^(3 / 2)。"
+  },
+  "ChemPaperLib.StatisticalMechanics.ChemicalEquilibriumStatMech.wavelength_exponent_counterexample": {
+    "en": "An explicit numerical evaluation at masses 16 and 1 proves that the translational partition ratio does not equal the 3/2 power of the inverse thermal wavelength ratio (the true exponent is 3).",
+    "zh": "在质量 16 与 1 处的显式数值反例表明，平动配分函数之比不等于热波长反比的 3/2 次幂（正确指数为 3）。"
+  },
+  "ChemPaperLib.StatisticalMechanics.ChemicalEquilibriumStatMech.separable_state_sum": {
+    "en": "When molecular weights factor across independent rotational, vibrational, and electronic finite state sets with an overall translational factor t, the triple state sum factors into t times the product of the three mode sums.",
+    "zh": "当分子权重按彼此独立的有限转动、振动与电子态集合因式分解并带有平动因子 t 时，三重态和分解为 t 乘以三个模式配分函数之和的乘积。"
+  },
+  "ChemPaperLib.StatisticalMechanics.ChemicalEquilibriumStatMech.exchange_partition_ratio": {
+    "en": "In a two-for-two chemical exchange reaction with positive volume V, positive reactant partition functions, and balanced chemical potentials, the product-to-reactant density ratio equals the partition-function ratio times exp(-beta * deltaE).",
+    "zh": "在体积 V 为正、反应物配分函数为正且化学势平衡的二对二化学交换反应中，产物与反应物数密度乘积之比等于单分子配分函数乘积之比乘以 exp(-beta * deltaE)。"
+  },
+  "ChemPaperLib.StatisticalMechanics.ChemicalEquilibriumStatMech.rotorMolecule_factors": {
+    "en": "For positive inverse temperature beta and positive molecular mass, the partition function of a classical linear rotor molecule factors into a species-independent thermal prefactor, the mechanical factor sqrt(mass)^3 * inertia / symmetry, and the vibrational-electronic product.",
+    "zh": "对正逆温 beta 与正分子质量，经典线性转子分子的配分函数分解为与物种无关的热前因子、力学因子 sqrt(mass)^3 * inertia / symmetry 以及振动-电子配分函数乘积。"
+  },
+  "ChemPaperLib.StatisticalMechanics.ChemicalEquilibriumStatMech.isotope_mechanical_reduction": {
+    "en": "In a two-for-two exchange of classical linear rotors with positive parameters and equal nonzero vibrational-electronic products on both sides, the ratio of total molecular partition functions reduces to the ratio of their mechanical factors.",
+    "zh": "在所有参数为正且两侧非零振动-电子配分函数乘积相等的二对二经典线性转子交换反应中，总分子配分函数之比约化为两侧力学因子乘积之比。"
+  },
+  "ChemPaperLib.StatisticalMechanics.ChemicalEquilibriumStatMech.diatomic_mass_factor": {
+    "en": "For a diatomic linear rotor of atomic masses a and b and bond length, substituting total mass a + b and moment of inertia (a * b / (a + b)) * length^2 expresses its mechanical factor explicitly in terms of a, b, bond length, and symmetry number.",
+    "zh": "对原子质量为 a 与 b、键长为 length 的双原子线性转子，代入总质量 a + b 与转动惯量 (a * b / (a + b)) * length^2 可将其力学因子显式表示为 a、b、键长与对称数的函数。"
+  },
+  "ChemPaperLib.StatisticalMechanics.ChemicalEquilibriumStatMech.ground_energy_cancels": {
+    "en": "For strictly positive inverse temperature beta, the ground-energy Boltzmann factor exp(-beta * (ep - er)) equals 1 if and only if the product and reactant ground energies are equal.",
+    "zh": "对严格为正的逆温 beta，基态能量 Boltzmann 因子 exp(-beta * (ep - er)) 等于 1 当且仅当产物与反应物的基态能量相等。"
+  }
+}

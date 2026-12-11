@@ -1,0 +1,482 @@
+{
+  "ChemPaperLib.OrganicAndInorganic.E2AntiPeriplanarElimination.orbitalOverlap_rotation": {
+    "en": "In the angular overlap model for E2 elimination, the overlap between a donor orbital at front angle and an acceptor orbital at back angle with invariant weight s and transverse weight p equals s - p * cos(back - front).",
+    "zh": "在 E2 消除的角重叠模型中，前键角度处的给体轨道与后键角度处具有旋转不变权重 s 和横向权重 p 的受体轨道之间的重叠等于 s - p * cos(back - front)。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.E2AntiPeriplanarElimination.orbitalOverlap_anti": {
+    "en": "When the acceptor orbital is rotated by pi radians relative to the donor orbital in an anti-periplanar geometry, their orbital overlap attains the sum s + p.",
+    "zh": "当受体轨道相对给体轨道旋转 pi 弧度形成反式共平面构型时，二者的轨道重叠达到 s + p。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.E2AntiPeriplanarElimination.overlapStrength_deficit": {
+    "en": "The reduction in squared orbital coupling from the anti-periplanar angle pi to an arbitrary dihedral angle theta factors explicitly as p * (1 + cos theta) * (2 * s + p * (1 - cos theta)).",
+    "zh": "轨道耦合平方强度从反式共平面角 pi 到任意二面角 theta 的降幅可显式分解为 p * (1 + cos theta) * (2 * s + p * (1 - cos theta))。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.E2AntiPeriplanarElimination.overlapStrength_globalMaximum": {
+    "en": "Whenever both the invariant weight s and the transverse weight p are nonnegative, the squared orbital coupling at any dihedral angle theta never exceeds its anti-periplanar value at pi.",
+    "zh": "只要旋转不变权重 s 与横向权重 p 均非负，任意二面角 theta 处的轨道耦合平方强度都不超过反式共平面角 pi 处的值。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.E2AntiPeriplanarElimination.overlapStrength_maximal_iff": {
+    "en": "For strictly positive invariant and transverse weights s and p, the squared orbital coupling attains its global maximum at theta if and only if theta is anti-periplanar (congruent to pi modulo 2*pi).",
+    "zh": "当旋转不变权重 s 与横向权重 p 均严格为正时，二面角 theta 处的轨道耦合平方强度达到全局最大值，当且仅当 theta 为反式共平面角（模 2*pi 同余于 pi）。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.E2AntiPeriplanarElimination.syn_anti_tie_without_invariant_channel": {
+    "en": "When the rotationally invariant channel vanishes (s = 0), syn-periplanar alignment at angle 0 and anti-periplanar alignment at angle pi yield the exact same squared orbital coupling.",
+    "zh": "当旋转不变通道消失（s = 0）时，0 度处的顺式共平面排列与 pi 处的反式共平面排列给出完全相同的轨道耦合平方强度。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.E2AntiPeriplanarElimination.anti_energy_shift_strict": {
+    "en": "For strictly positive orbital weights s and p and a positive excitation gap, any non-anti-periplanar dihedral angle theta gives a strictly less negative second-order stabilization energy than the anti-periplanar alignment.",
+    "zh": "对严格为正的轨道权重 s、p 以及正的激发能隙，任何非反式共平面二面角 theta 产生的二阶能量稳定化位移都严格高于（即负得更少于）反式共平面排列。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.E2AntiPeriplanarElimination.chair_axial_dihedral": {
+    "en": "In the ideal cyclohexane chair model, placing both reacting non-ring bonds in axial positions produces a dihedral angle of exactly pi.",
+    "zh": "在理想环己烷椅式构象模型中，相邻碳上的两个非环反应键均处于直立键位时，其二面角恰为 pi。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.E2AntiPeriplanarElimination.chair_nonaxial_gauche": {
+    "en": "For any adjacent pair of chair sites that is not trans-diaxial, the cosine of the chair dihedral angle equals 1/2, corresponding to a gauche arrangement.",
+    "zh": "在椅式构象中，只要相邻碳上的两个键位不同时为直立键，其二面角的余弦就等于 1/2，对应邻位交叉排布。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.E2AntiPeriplanarElimination.chair_anti_iff_transDiaxial": {
+    "en": "Two adjacent non-ring bonds on an ideal cyclohexane chair are anti-periplanar if and only if both occupy axial sites.",
+    "zh": "理想环己烷椅式构象上相邻的两个非环键呈反式共平面，当且仅当二者均为直立键。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.E2AntiPeriplanarElimination.chair_overlap_maximal_iff_transDiaxial": {
+    "en": "With strictly positive invariant and transverse weights, the E2 orbital overlap strength between adjacent chair sites reaches its maximum if and only if both sites are axial.",
+    "zh": "当旋转不变权重与横向权重均严格为正时，椅式构象相邻键位间的 E2 轨道重叠强度达到最大值，当且仅当两个键位均为直立键。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.E2AntiPeriplanarElimination.rigid_product_iff": {
+    "en": "Because retained substituents move continuously without crossing the plane of the breaking bonds during flattening, an alkene geometry g is realized as an anti-elimination product if and only if the initial signed lateral coordinates u and v already match g.",
+    "zh": "由于保留取代基在平面化过程中连续移动且不穿越断裂键所在平面，烯烃几何构型 g 可作为反式消除产物实现，当且仅当初始有符号侧向坐标 u 与 v 本身已匹配构型 g。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.E2AntiPeriplanarElimination.rigid_product_existsUnique": {
+    "en": "Whenever both higher-priority surviving ligands have nonzero lateral displacements u and v from the departure plane, anti-periplanar elimination yields a unique E or Z alkene geometry.",
+    "zh": "只要两个高优先度保留配体偏离离去平面的侧向坐标 u 与 v 均非零，反式共平面消除就唯一确定一个 E 或 Z 型烯烃构型。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.E2AntiPeriplanarElimination.chair_product_geometry": {
+    "en": "After trans-diaxial elimination on a cyclohexane chair, the resulting alkene has Z geometry if the higher-priority surviving ligands at both ends are of the same type (both ring or both exocyclic) and E geometry if they differ.",
+    "zh": "环己烷椅式构象经反式双直立消除后，若两端高优先度保留配体同属环内或同属环外则生成 Z 型烯烃，若一端在环内一端在环外则生成 E 型烯烃。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.E2AntiPeriplanarElimination.rigid_product_degenerate_iff": {
+    "en": "No definite E or Z alkene geometry can be assigned to the anti-elimination product if and only if at least one of the two initial lateral coordinates u or v is zero.",
+    "zh": "反式消除产物无法确定 E 或 Z 烯烃构型，当且仅当两个初始侧向坐标 u 或 v 中至少有一个为零。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.GrunwaldWinsteinSolventScale.rate_pos": {
+    "en": "For any reaction with a positive prefactor, any thermal energy rt, and any solvent s, the solvolysis rate constant is strictly positive.",
+    "zh": "对任意具有正指前因子的反应、任意热能 rt 与任意溶剂 s，其溶剂解速率常数都严格为正。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.GrunwaldWinsteinSolventScale.logRateRatio_of_state_energies": {
+    "en": "In the linear free-energy solvent model, the base-10 logarithm of the rate ratio between solvent s and reference solvent o cancels the prefactor and intrinsic energies, leaving the differential ionising and specific solvent work divided by rt * ln 10.",
+    "zh": "在线性自由能溶剂模型中，溶剂 s 相对参考溶剂 o 的速率比以 10 为底的对数消去了指前因子和本征能量，只剩电离与特定溶剂坐标的差示功除以 rt * ln 10。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.GrunwaldWinsteinSolventScale.ionisingPower_at_standard": {
+    "en": "Evaluated at the standard reference solvent o itself, the Grunwald-Winstein solvent ionising power Y equals zero.",
+    "zh": "在标准参考溶剂 o 自身处求值时，Grunwald-Winstein 溶剂电离能力 Y 等于零。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.GrunwaldWinsteinSolventScale.ionisingPower_of_reference": {
+    "en": "Because the calibration reaction has zero specific solvent response, the ionising power Y of solvent s relative to o equals the reference reaction's charge separation times the ionising-field difference divided by RT * ln 10.",
+    "zh": "由于标定反应对第二溶剂坐标的特定响应为零，溶剂 s 相对 o 的电离能力 Y 等于参考反应的电荷分离度乘以电离场差再除以 RT * ln 10。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.GrunwaldWinsteinSolventScale.reference_unit_sensitivity": {
+    "en": "By normalization against itself, the calibration reference reaction has a Grunwald-Winstein sensitivity m equal to 1.",
+    "zh": "经自身归一化后，标定参考反应的 Grunwald-Winstein 敏感度 m 等于 1。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.GrunwaldWinsteinSolventScale.two_parameter_relation": {
+    "en": "For any reaction and solvent pair, the base-10 log rate ratio decomposes into the sensitivity m times the ionising power Y plus a second term proportional to the reaction's specific response and the difference in the second solvent coordinate.",
+    "zh": "对任意反应和溶剂对，以 10 为底的对数速率比可分解为敏感度 m 与电离能力 Y 的乘积，加上正比于反应特定响应与第二溶剂坐标差的第二项。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.GrunwaldWinsteinSolventScale.grunwaldWinstein_relation": {
+    "en": "The single-parameter Grunwald-Winstein equation log(k/k0) = m * Y holds exactly for a reaction and solvent if and only if either the reaction has zero specific response or the solvent matches the standard solvent in the second coordinate.",
+    "zh": "单参数 Grunwald-Winstein 方程 log(k/k0) = m * Y 对某反应和溶剂精确成立，当且仅当该反应的特定响应为零，或该溶剂在第二坐标上与标准溶剂相同。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.GrunwaldWinsteinSolventScale.sensitivity_from_solvent_pair": {
+    "en": "When the second solvent coordinate contributes no differential work for two solvents a and b with distinct ionising powers, the ratio of their log rate-ratio difference to their ionising-power difference recovers the reaction's sensitivity m.",
+    "zh": "当第二溶剂坐标对两种电离能力不同的溶剂 a 和 b 均不产生差示功时，二者对数速率比之差与电离能力之差的比值即还原出反应的敏感度 m。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.GrunwaldWinsteinSolventScale.sensitivity_eq_iff_charge_separation_eq": {
+    "en": "Under a fixed calibration model, two reactions share the same Grunwald-Winstein sensitivity if and only if they have the same effective charge separation.",
+    "zh": "在固定的标定模型下，两个反应具有相同的 Grunwald-Winstein 敏感度，当且仅当它们具有相同的有效电荷分离度。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.GrunwaldWinsteinSolventScale.equal_sensitivity_rate_ratio": {
+    "en": "If two reactions have equal sensitivity m and either identical specific responses or no change in the second solvent coordinate, then their relative rate ratio is invariant between solvent s and standard solvent o.",
+    "zh": "若两个反应具有相同的敏感度 m，且要么特定响应相同、要么第二溶剂坐标未变，则二者在溶剂 s 与标准溶剂 o 中的相对速率比保持不变。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.GrunwaldWinsteinSolventScale.common_slope_iff": {
+    "en": "Observed log rate ratios across a sampled solvent family lie on a single line through the origin against ionising power Y if and only if either the reaction's specific response is zero or the second solvent coordinate shift is proportional to Y across the sample.",
+    "zh": "一组采样溶剂上的对数速率比关于电离能力 Y 落在同一条过原点的直线上，当且仅当反应的特定响应为零，或者样本中第二溶剂坐标的偏移与 Y 成正比。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.GrunwaldWinsteinSolventScale.scatter_iff_observable_witness": {
+    "en": "A dataset of pairs (Y_i, L_i) fails to fit any proportional line L = m * Y if and only if either some point has Y_i = 0 with L_i nonzero, or some pair of points violates cross-multiplication L_i * Y_j = L_j * Y_i.",
+    "zh": "一组观测数据对 (Y_i, L_i) 无法被任何过原点直线 L = m * Y 拟合，当且仅当存在某个 Y_i = 0 而 L_i 非零的点，或存在一对点不满足交叉乘积等式 L_i * Y_j = L_j * Y_i。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.GrunwaldWinsteinSolventScale.matched_power_scatter": {
+    "en": "For a reaction with nonzero specific response, two solvents that have the same ionising power Y but different values of the second coordinate necessarily produce distinct log rate ratios.",
+    "zh": "对特定响应非零的反应，两种电离能力 Y 相同但第二溶剂坐标不同的溶剂必然给出不同的对数速率比。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.GrunwaldWinsteinSolventScale.proportional_second_coordinate_fit": {
+    "en": "If a reaction has nonzero specific response and a solvent series has its second-coordinate shift strictly proportional to Y with a nonzero factor c, the data fit an exact straight line with zero scatter whose apparent slope differs from the true sensitivity m.",
+    "zh": "若反应的特定响应非零，且某溶剂系列的第二坐标偏移以非零系数 c 严格正比于 Y，则数据无离散地精确落在一条直线上，但其表观斜率不等于真实敏感度 m。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.GrunwaldWinsteinSolventScale.collinear_series_counterexample": {
+    "en": "There exists a valid calibration model, a reaction with true sensitivity 1 and nonzero specific response, and a collinear solvent family with Y = t and specific shift t whose observed log rate ratio is 2*t, showing that scatter-free linearity does not guarantee an unbiased slope.",
+    "zh": "存在满足全部模型假设的标定体系、真实敏感度为 1 且特定响应非零的反应以及共线溶剂系列（Y = t 且第二坐标偏移为 t），其观测对数速率比为 2*t，从而证明无离散线性不能保证斜率无偏。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.BellEvansPolanyiRelation.barrier_deriv": {
+    "en": "For a positive reorganization energy lam, the derivative of the Marcus crossing barrier with respect to reaction free energy g equals (lam + g) / (2 * lam).",
+    "zh": "对正的重组能 lam，Marcus 交叉势垒关于反应自由能 g 的导数等于 (lam + g) / (2 * lam)。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.BellEvansPolanyiRelation.normal_slope_iff": {
+    "en": "With positive reorganization energy lam, the local Bell-Evans-Polanyi transfer coefficient lies strictly between 0 and 1 if and only if the reaction free energy g lies strictly inside the normal region (-lam, lam).",
+    "zh": "当重组能 lam 为正时，局部 Bell-Evans-Polanyi 传递系数严格介于 0 与 1 之间，当且仅当反应自由能 g 严格落在正常区 (-lam, lam) 内。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.BellEvansPolanyiRelation.endpoint_slopes": {
+    "en": "For positive reorganization energy lam, the transfer coefficient reaches 0 at the lower normal-region boundary g = -lam and 1 at the upper boundary g = lam.",
+    "zh": "对正的重组能 lam，传递系数在正常区下边界 g = -lam 处等于 0，在上边界 g = lam 处等于 1。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.BellEvansPolanyiRelation.local_affine_approximation": {
+    "en": "Near any reference reaction free energy g0, the first-order Bell-Evans-Polanyi tangent approximation to the Marcus barrier has error of strictly smaller order than g - g0 as g approaches g0.",
+    "zh": "在任意参考反应自由能 g0 附近，Marcus 势垒的一阶 Bell-Evans-Polanyi 切线近似在 g 趋于 g0 时的误差是关于 g - g0 的高阶无穷小。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.BellEvansPolanyiRelation.tangent_remainder": {
+    "en": "For positive reorganization energy lam, the Marcus barrier exceeds its first-order tangent expansion at g0 by the exact quadratic remainder (g - g0)^2 / (4 * lam).",
+    "zh": "对正的重组能 lam，Marcus 势垒与其在 g0 处一阶切线展开之差精确等于二次余项 (g - g0)^2 / (4 * lam)。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.BellEvansPolanyiRelation.tangent_le_barrier": {
+    "en": "For positive reorganization energy lam, every first-order tangent line at any reference free energy g0 lies globally at or below the Marcus barrier.",
+    "zh": "对正的重组能 lam，任意参考自由能 g0 处的一阶切线在所有反应自由能处都位于 Marcus 势垒的下方或与之重合。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.BellEvansPolanyiRelation.tangent_exact_iff": {
+    "en": "With positive reorganization energy lam, the first-order tangent approximation at g0 agrees with the Marcus barrier at g if and only if g equals g0.",
+    "zh": "当重组能 lam 为正时，g0 处的一阶切线近似在 g 处与 Marcus 势垒相等，当且仅当 g 等于 g0。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.BellEvansPolanyiRelation.tangent_error_bound": {
+    "en": "Whenever the reaction free energy stays within a given radius of g0, the error of the local Bell-Evans-Polanyi tangent approximation is uniformly bounded above by radius^2 / (4 * lam).",
+    "zh": "只要反应自由能与 g0 的距离不超过给定半径 radius，局部 Bell-Evans-Polanyi 切线近似的误差就一致不超过 radius^2 / (4 * lam)。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.BellEvansPolanyiRelation.no_global_affine_barrier": {
+    "en": "For any positive reorganization energy lam, no single global affine function a * g + b can match the quadratic Marcus barrier for all reaction free energies g.",
+    "zh": "对任意正的重组能 lam，不存在全局仿射函数 a * g + b 能在全部反应自由能 g 上与二次 Marcus 势垒重合。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.BellEvansPolanyiRelation.secant_slope_at_midpoint": {
+    "en": "For positive reorganization energy lam, the secant slope of the Marcus barrier between any two distinct reaction free energies x and y equals the local transfer coefficient evaluated at their midpoint (x + y) / 2.",
+    "zh": "对正的重组能 lam，Marcus 势垒在任意两个不同反应自由能 x 与 y 间的割线斜率等于二者中点 (x + y) / 2 处的局部传递系数。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.BellEvansPolanyiRelation.marcus_reverse_barrier": {
+    "en": "Reversing the reaction free energy from g to -g shifts the Marcus barrier by -g, matching the microscopic reversibility difference between reverse and forward barriers.",
+    "zh": "将反应自由能从 g 反向为 -g 会使 Marcus 势垒平移 -g，与正逆反应势垒之差满足微观可逆性一致。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.BellEvansPolanyiRelation.marcus_reverse_slope": {
+    "en": "The Marcus transfer coefficient for the reverse reaction at free energy -g is complementary to the forward slope, equaling 1 minus the forward transfer coefficient at g.",
+    "zh": "自由能为 -g 的逆反应 Marcus 传递系数与正反应斜率互补，等于 1 减去 g 处的正反应传递系数。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.BellEvansPolanyiRelation.barrier_difference": {
+    "en": "For any reactant, product, and shared transition-state saddle energies, the forward activation barrier minus the reverse activation barrier equals the product energy minus the reactant energy.",
+    "zh": "对任意反应物、产物与共享过渡态鞍点能量，正反应活化势垒减去逆反应活化势垒等于产物能量减去反应物能量。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.BellEvansPolanyiRelation.reverse_affine_series": {
+    "en": "If an empirical reaction series satisfies a forward affine Bell-Evans-Polanyi law with slope a in (0, 1) and intercept b across a shared transition state, then the reverse barriers obey a complementary affine law with slope 1 - a in (0, 1) and the same intercept b.",
+    "zh": "若一组共享过渡态的经验反应系列满足斜率 a 位于 (0, 1)、截距为 b 的正向仿射 Bell-Evans-Polanyi 关系，则其逆反应势垒满足斜率为 1 - a（同样位于 (0, 1)）且截距仍为 b 的互补仿射关系。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.BellEvansPolanyiRelation.affine_enthalpy_iff": {
+    "en": "At fixed entropic contribution tDeltaS, expressing an activation barrier as an affine function of reaction free energy (enthalpy - tDeltaS) is equivalent to an affine function of reaction enthalpy with the same slope a and intercept shifted by -a * tDeltaS.",
+    "zh": "在固定熵项贡献 tDeltaS 下，活化势垒关于反应自由能（焓减 tDeltaS）呈仿射关系，等价于其关于反应焓呈斜率 a 不变而截距平移 -a * tDeltaS 的仿射关系。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.RadicalHalogenationSelectivity.product_fractions": {
+    "en": "Under positive common radical exposure e and positive total production s*k + t*l, the exposure cancels from both product mole fractions, leaving s*k / (s*k + t*l) and t*l / (s*k + t*l) whose sum is 1.",
+    "zh": "在正的共同自由基暴露量 e 与正的总产量 s*k + t*l 下，暴露量从两个产物的摩尔分数中消去，分别得到 s*k / (s*k + t*l) 与 t*l / (s*k + t*l)，且二者之和为 1。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.RadicalHalogenationSelectivity.product_ratio_with_sites": {
+    "en": "Under a positive common radical exposure e, the bulk ratio of two halogenation products equals the site-abundance ratio s/t multiplied by the per-site rate-constant ratio k/l.",
+    "zh": "在正的共同自由基暴露量 e 下，两种卤化产物的宏观产量比等于可反应位点丰度比 s/t 乘以单位点速率常数比 k/l。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.RadicalHalogenationSelectivity.product_ratio_eq_rate_ratio_iff": {
+    "en": "For positive radical exposure, positive second-site abundance, and positive per-site rate constants, the bulk product ratio equals the per-site rate ratio if and only if both site types have equal abundance.",
+    "zh": "当自由基暴露量、第二类位点丰度及两个单位点速率常数均为正时，宏观产物比等于单位点速率比，当且仅当两类位点的丰度相等。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.RadicalHalogenationSelectivity.selectivity_eq_exp": {
+    "en": "For a halogen with positive common Arrhenius prefactor, the per-site selectivity between C-H bonds of dissociation energies b and d simplifies to exp(alpha * (d - b) / (R * T)), canceling both the prefactor and early-barrier intercept.",
+    "zh": "对具有正的共同 Arrhenius 指前因子的卤素，键解离能为 b 与 d 的两个 C-H 键之间的单位点选择性化简为 exp(alpha * (d - b) / (R * T))，消去了指前因子和早期势垒截距。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.RadicalHalogenationSelectivity.product_ratio_eq_weighted_exp": {
+    "en": "With positive prefactor and positive common exposure, the bulk product ratio between two competing C-H sites equals the site-multiplicity ratio s/t times the Boltzmann selectivity factor exp(alpha * (d - b) / (R * T)).",
+    "zh": "在正的指前因子与正的共同暴露量下，两类竞争 C-H 位点的宏观产物比等于位点多重度比 s/t 乘以玻尔兹曼选择性因子 exp(alpha * (d - b) / (R * T))。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.RadicalHalogenationSelectivity.hammond_log": {
+    "en": "For a halogen with positive prefactor, the natural logarithm of the per-site selectivity equals alpha * (d - b) / (R * T), directly exposing the Hammond interpolation coefficient alpha.",
+    "zh": "对具有正指前因子的卤素，单位点选择性的自然对数等于 alpha * (d - b) / (R * T)，直接体现 Hammond 插值系数 alpha。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.RadicalHalogenationSelectivity.hammond_log10": {
+    "en": "Expressed as a base-10 logarithm, the per-site selectivity for a halogen with positive prefactor equals alpha * (d - b) / (R * T * ln 10).",
+    "zh": "对具有正指前因子的卤素，以 10 为底的单位点选择性对数等于 alpha * (d - b) / (R * T * ln 10)。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.RadicalHalogenationSelectivity.uncorrected_log10_iff": {
+    "en": "For positive prefactor, sensitivity alpha, gas constant R, and temperature T, dropping the ln 10 base-conversion factor in the base-10 log selectivity formula is exact if and only if the two bond dissociation energies b and d are equal.",
+    "zh": "当指前因子、敏感度 alpha、气体常数 R 与温度 T 均为正时，在以 10 为底的对数选择性公式中省去换底因子 ln 10 恰好精确，当且仅当两个键解离能 b 与 d 相等。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.RadicalHalogenationSelectivity.partial_barrier_shift": {
+    "en": "For an interior transition state with sensitivity alpha strictly between 0 and 1 and bond energies b < d, the activation barrier difference between the two sites is strictly positive and strictly smaller than the full bond-dissociation-energy difference d - b.",
+    "zh": "对敏感度 alpha 严格介于 0 与 1 之间的中间型过渡态及满足 b < d 的键解离能，两类位点的活化势垒之差严格为正且严格小于完整的键解离能之差 d - b。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.RadicalHalogenationSelectivity.tertiary_secondary_primary_rates": {
+    "en": "With positive prefactor, positive Hammond sensitivity alpha, and positive thermal energy R*T, bond dissociation energies ordered tertiary < secondary < primary reverse the per-site abstraction rates to primary < secondary < tertiary.",
+    "zh": "当指前因子、Hammond 敏感度 alpha 与热能 R*T 均为正时，按叔 < 仲 < 伯排列的键解离能会使单位点抽氢速率呈伯 < 仲 < 叔的相反次序。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.RadicalHalogenationSelectivity.selectivity_strictMono": {
+    "en": "For positive prefactor, positive R*T, and a weaker bond b < d, the per-site selectivity for the weaker bond over the stronger bond is a strictly increasing function of the Hammond sensitivity alpha.",
+    "zh": "当指前因子与 R*T 均为正且满足 b < d 时，较弱键相对较强键的单位点选择性是 Hammond 敏感度 alpha 的严格递增函数。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.RadicalHalogenationSelectivity.selectivity_limit_zero": {
+    "en": "As the Hammond sensitivity alpha approaches 0 (an infinitely early transition state), the per-site selectivity for any halogen with positive prefactor tends to 1.",
+    "zh": "当 Hammond 敏感度 alpha 趋近于 0（极限早期过渡态）时，任意具有正指前因子的卤素的单位点选择性趋于 1。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.RadicalHalogenationSelectivity.selectivity_limit_one": {
+    "en": "As the Hammond sensitivity alpha approaches 1 (a fully late transition state), the per-site selectivity tends to the full bond-energy Boltzmann factor exp((d - b) / (R * T)).",
+    "zh": "当 Hammond 敏感度 alpha 趋近于 1（完全晚期过渡态）时，单位点选择性趋于完整键能差对应的玻尔兹曼因子 exp((d - b) / (R * T))。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.RadicalHalogenationSelectivity.selectivity_bounds": {
+    "en": "For positive prefactor, positive R*T, weaker bond b < d, and interior sensitivity alpha in (0, 1), the per-site selectivity lies strictly between 1 and exp((d - b) / (R * T)).",
+    "zh": "当指前因子与 R*T 均为正、b < d 且敏感度 alpha 位于 (0, 1) 内时，单位点选择性严格介于 1 与 exp((d - b) / (R * T)) 之间。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.RadicalHalogenationSelectivity.bromination_more_selective": {
+    "en": "When bromination has a strictly larger Hammond sensitivity than chlorination (aCl < aBr) at positive R*T and ordered bond energies tertiary < secondary < primary, bromination is strictly more selective than chlorination on all three site pairs (secondary/primary, tertiary/secondary, and tertiary/primary).",
+    "zh": "在正热能 R*T 与叔 < 仲 < 伯的键能次序下，若溴化的 Hammond 敏感度严格大于氯化（aCl < aBr），则溴化在仲/伯、叔/仲与叔/伯全部三组位点对上的选择性都严格高于氯化。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.ChelateEffect.uniform_entropy_eq_log_card": {
+    "en": "For any nonempty finite state space A and gas constant R, the molar Gibbs entropy of the uniform distribution on A equals R * ln(|A|).",
+    "zh": "对任意非空有限态空间 A 与气体常数 R，A 上均匀分布的摩尔吉布斯熵等于 R * ln(|A|)。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.ChelateEffect.released_water_entropy": {
+    "en": "When n site-labelled water molecules are independently released into q > 0 translational cells, their uniform translational entropy equals R * n * ln q.",
+    "zh": "当 n 个带位点标记的水分子独立释放到 q > 0 个平动格室中时，它们的均匀平动熵等于 R * n * ln q。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.ChelateEffect.net_translation_entropy": {
+    "en": "Displacing n coordinated water molecules by one free polydentate ligand with q > 0 translational cells per free particle produces a net translational entropy change of R * (n - 1) * ln q.",
+    "zh": "一个游离多齿配体置换 n 个配位水分子且每个游离粒子拥有 q > 0 个平动格室时，净平动熵变等于 R * (n - 1) * ln q。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.ChelateEffect.net_translation_pos_iff": {
+    "en": "For positive gas constant R and positive integers n and q, the net translational entropy change of ligand exchange is strictly positive if and only if more than one water is released (n > 1) and there is more than one translational cell (q > 1).",
+    "zh": "对正气体常数 R 以及正整数 n 和 q，配体交换的净平动熵变严格为正，当且仅当释放的水分子数超过 1 个（n > 1）且平动格室数超过 1 个（q > 1）。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.ChelateEffect.exchange_entropy_balance": {
+    "en": "For positive cell count q, bound closure-mode count sigma, and free conformer count c, the total exchange entropy decomposes additively into net translational entropy plus R * ln sigma minus R * ln c.",
+    "zh": "对正的格室数 q、配位闭环模式数 sigma 与游离构象数 c，总交换熵可加和分解为净平动熵加上 R * ln sigma 再减去 R * ln c。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.ChelateEffect.ring_closure_entropy_gain": {
+    "en": "Having sigma > 0 equivalent bound ring-closure modes rather than a single mode increases the exchange entropy by exactly R * ln sigma.",
+    "zh": "与仅有单一闭环模式相比，拥有 sigma > 0 种等价配位闭环模式会使交换熵恰好增加 R * ln sigma。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.ChelateEffect.ring_closure_entropy_favored": {
+    "en": "For positive R, q, sigma, and c, multiple equivalent ring-closure modes never decrease the exchange entropy relative to a single mode, and strictly increase it if and only if sigma > 1.",
+    "zh": "对正的 R、q、sigma 和 c，多种等价闭环模式相对单一模式从不降低交换熵，且严格提高交换熵当且仅当 sigma > 1。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.ChelateEffect.exchange_gibbs_balance": {
+    "en": "Subtracting the reactant Gibbs energy from the product Gibbs energy yields the standard thermodynamic identity exchangeGibbs = (Hbound - Hfree) - T * exchangeEntropy.",
+    "zh": "用产物吉布斯自由能减去反应物吉布斯自由能，即得标准热力学恒等式 exchangeGibbs = (Hbound - Hfree) - T * exchangeEntropy。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.ChelateEffect.translation_dominates_iff": {
+    "en": "For positive q, sigma, and c, ligand exchange is thermodynamically favorable (exchangeGibbs < 0) if and only if the binding enthalpy change plus the conformational-versus-closure entropic penalty T * R * (ln c - ln sigma) is strictly less than the translational entropy drive T * R * (n - 1) * ln q.",
+    "zh": "对正的 q、sigma 和 c，配体交换热力学自发（exchangeGibbs < 0）当且仅当结合焓变加上构象损失与闭环简并之差的熵罚项 T * R * (ln c - ln sigma) 严格小于平动熵驱动项 T * R * (n - 1) * ln q。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.ChelateEffect.favorable_of_translation": {
+    "en": "For positive R and T, a chelating ligand (n > 1) with q > 1 translational cells, thermoneutral or exothermic binding (Hbound <= Hfree), and at least as many bound closure modes as free conformers (c <= sigma) always gives a strictly negative exchange Gibbs energy.",
+    "zh": "对正的 R 与 T，若螯合配体满足 n > 1、平动格室数 q > 1、结合为热中性或放热（Hbound <= Hfree）且闭环模式数不少于游离构象数（c <= sigma），则交换吉布斯自由能必严格为负。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.ChelateEffect.unfavorable_enthalpy_exists": {
+    "en": "For any temperature, gas constant, initial enthalpy, and state counts, there always exists a sufficiently large bound enthalpy Hbound that makes the exchange Gibbs energy strictly positive.",
+    "zh": "对任意温度、气体常数、初始焓与态计数，总存在足够大的结合态焓 Hbound，使交换吉布斯自由能严格为正。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.ChelateEffect.macrocycle_entropy_gain": {
+    "en": "Comparing a cyclic ligand with cyclic > 0 free conformers to an open linear analog with linear > 0 free conformers that shares the same bound states cancels all bound-state terms, giving an extra exchange entropy of R * ln(linear / cyclic).",
+    "zh": "将具有 cyclic > 0 个游离构象的大环配体与共享相同配位态、具有 linear > 0 个游离构象的开链类似物相比，所有配位态项均消去，额外交换熵增益为 R * ln(linear / cyclic)。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.ChelateEffect.macrocycle_entropy_gt_iff": {
+    "en": "For positive R, q, sigma, linear, and cyclic, the macrocyclic ligand has a strictly larger exchange entropy than its open-chain analog if and only if the macrocycle is more preorganized with fewer free conformers (cyclic < linear).",
+    "zh": "对正的 R、q、sigma、linear 与 cyclic，大环配体的交换熵严格大于其开链类似物，当且仅当大环预组织程度更高、游离构象数更少（cyclic < linear）。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.ChelateEffect.macrocycle_gibbs_gain": {
+    "en": "At common binding enthalpy and bound states, the macrocyclic preorganization lowers the exchange Gibbs energy relative to the open-chain ligand by T * R * ln(linear / cyclic).",
+    "zh": "在相同结合焓与配位态下，大环预组织相对开链配体使交换吉布斯自由能降低 T * R * ln(linear / cyclic)。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.ChelateEffect.macrocycle_gibbs_lt_iff": {
+    "en": "At positive R and T with shared binding enthalpy and bound states, the macrocycle binds with a strictly more negative Gibbs energy than the open-chain analog if and only if it has fewer free conformers (cyclic < linear).",
+    "zh": "在正的 R 与 T 且共享结合焓与配位态的条件下，大环配体的交换吉布斯自由能严格低于开链类似物，当且仅当其游离构象数更少（cyclic < linear）。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.LigandSubstitutionMechanisms.observed_affine": {
+    "en": "At any positive complex concentration c, the observed pseudo-first-order disappearance rate constant equals the affine two-term law d + a * y in the entering-ligand concentration y.",
+    "zh": "在任意正的配合物浓度 c 下，表观准一级消失速率常数等于关于进入配体浓度 y 的仿射两项式 d + a * y。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.LigandSubstitutionMechanisms.ligandOrder_formula": {
+    "en": "At positive complex concentration c, the local reaction order with respect to entering-ligand concentration y equals the associative channel's share a * y / (d + a * y).",
+    "zh": "在正的配合物浓度 c 下，关于进入配体浓度 y 的局部反应级数等于缔合通道的速率占比 a * y / (d + a * y)。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.LigandSubstitutionMechanisms.zero_order_iff": {
+    "en": "For an active nonnegative two-channel mechanism at positive complex and entering-ligand concentrations, the local reaction order in the entering ligand is 0 if and only if the ligand-dependent constant a is 0.",
+    "zh": "对处于正配合物与正进入配体浓度下的活跃非负双通道机理，关于进入配体的局部反应级数为 0，当且仅当配体相关速率常数 a 为 0。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.LigandSubstitutionMechanisms.mixed_order_iff": {
+    "en": "For an active two-channel mechanism at positive concentrations, the local reaction order in the entering ligand lies strictly between 0 and 1 if and only if both the solvent/dissociative constant d and the associative constant a are strictly positive.",
+    "zh": "在正浓度下的活跃双通道机理中，关于进入配体的局部反应级数严格介于 0 与 1 之间，当且仅当配体无关常数 d 与缔合常数 a 均严格为正。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.LigandSubstitutionMechanisms.first_order_iff": {
+    "en": "For an active two-channel mechanism at positive concentrations, the local reaction order in the entering ligand equals 1 if and only if the ligand-independent constant d vanishes.",
+    "zh": "在正浓度下的活跃双通道机理中，关于进入配体的局部反应级数等于 1，当且仅当配体无关速率常数 d 为零。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.LigandSubstitutionMechanisms.kinetic_order_trichotomy": {
+    "en": "In any positive-concentration experiment with an active two-channel rate law, the local reaction order in the entering ligand must be either 0, strictly between 0 and 1, or 1.",
+    "zh": "在活跃双通道速率定律的任意正浓度实验中，关于进入配体的局部反应级数必为 0、严格介于 0 与 1 之间或 1 三者之一。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.LigandSubstitutionMechanisms.dissociative_independence_iff": {
+    "en": "At positive complex concentration c, the observed disappearance rate is invariant across all positive entering-ligand concentrations if and only if the ligand-dependent channel constant a equals 0.",
+    "zh": "在正的配合物浓度 c 下，表观消失速率在所有正的进入配体浓度下保持不变，当且仅当配体相关通道常数 a 等于 0。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.LigandSubstitutionMechanisms.two_concentrations_identify": {
+    "en": "At positive complex concentration c, measuring the observed rate at any two distinct entering-ligand concentrations u and v uniquely identifies both the ligand-independent constant d and the associative constant a.",
+    "zh": "在正的配合物浓度 c 下，在任意两个不同的进入配体浓度 u 和 v 处测得表观速率，即可唯一确定配体无关常数 d 与缔合常数 a。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.LigandSubstitutionMechanisms.interchange_second_order": {
+    "en": "Along the one-step interchange route with an initially absent five-coordinate adduct, the adduct remains identically zero and the product-formation rate divided by S(t) * y equals the bimolecular constant a whenever S(t) and y are positive.",
+    "zh": "在初始无五配位加合物的单步交换路径中，该加合物浓度恒为零，且只要母体浓度 S(t) 与配体浓度 y 为正，产物生成速率除以 S(t) * y 即等于双分子常数 a。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.LigandSubstitutionMechanisms.parent_loss_both_routes": {
+    "en": "For both the one-step interchange route and the stepwise associative route, the relative parent-complex disappearance rate -S'(t)/S(t) equals a * y at any time with positive parent concentration, regardless of intermediate accumulation.",
+    "zh": "无论是单步交换路径还是分步缔合路径，只要母体配合物浓度为正，其相对消失速率 -S'(t)/S(t) 均等于 a * y，与中间体积累与否无关。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.LigandSubstitutionMechanisms.intermediate_detection_counterexample": {
+    "en": "With unit rate constants and unit buffered entering ligand starting from unit parent complex, the interchange and stepwise mechanisms produce identical parent-decay curves while the stepwise five-coordinate adduct exceeds the positive detection threshold exp(-1)/2 at t = 1.",
+    "zh": "在单位速率常数、单位缓冲配体浓度及单位初始母体配合物条件下，单步交换与分步机理给出完全相同的母体衰减曲线，而分步路径的五配位加合物在 t = 1 时超过正检测阈值 exp(-1)/2。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.LigandSubstitutionMechanisms.trans_capture_ratio": {
+    "en": "For two trans ligands sharing a positive prefactor and thermal energy, the ratio of their bimolecular capture constants equals exp((barrier p - barrier q) / thermal).",
+    "zh": "对共享正指前因子与热能的两个反位配体，其双分子捕获速率常数之比等于 exp((barrier p - barrier q) / thermal)。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.LigandSubstitutionMechanisms.trans_rate_lt_iff": {
+    "en": "At positive prefactor, thermal energy, complex concentration, and entering-ligand concentration with a common solvent channel d, trans ligand q gives a strictly faster observed substitution rate than p if and only if q has a strictly lower activation barrier.",
+    "zh": "在正的指前因子、热能、配合物浓度与进入配体浓度及共同溶剂通道 d 下，反位配体 q 的表观取代速率严格快于 p，当且仅当 q 的活化势垒严格更低。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.LigandSubstitutionMechanisms.trans_series_strictMono": {
+    "en": "Across any preordered trans-ligand series where advancing in rank raises the activated-state energy by strictly less than it raises the reactant-state energy, the observed substitution rate is strictly increasing along the series.",
+    "zh": "在任意预序反位配体系列中，只要顺位升高时活化态能量的升幅严格小于反应物态能量的升幅，表观取代速率就沿该系列严格递增。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.LigandSubstitutionMechanisms.ground_state_order_counterexample": {
+    "en": "There exist two trans-ligand energy profiles with positive barriers and a shared dissociation asymptote where the ligand with the weaker ground-state bond (smaller dissociation energy) nevertheless exhibits a strictly smaller substitution rate.",
+    "zh": "存在两个具有正势垒且共享解离渐近线的反位配体能量剖面，其中基态键更弱（解离能更小）的配体反而具有严格更慢的取代速率。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.HundsRulesTermSymbols.microstate_count": {
+    "en": "The number of Pauli-allowed n-electron microstates in an orbital subshell of angular momentum l equals the binomial coefficient (capacity l) choose n, where capacity l is 2 * (2 * l + 1).",
+    "zh": "角动量为 l 的电子亚层中满足泡利不相容原理的 n 电子微观态数目等于二项式系数 (capacity l) 选 n，其中亚层容量 capacity l 为 2 * (2 * l + 1)。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.HundsRulesTermSymbols.shell_generating_function": {
+    "en": "Over any commutative semiring R with electron-count variable z and multiplicative weight character chi, the product over all spin-orbitals in subshell l of (1 + z * chi(weight)) expands as a polynomial in z whose degree-n coefficient is the full n-electron projection character.",
+    "zh": "在任意交换半环 R 上，以电子数变量 z 与乘法权重特征 chi 构造的亚层 l 全体自旋轨道乘积 ∏ (1 + z * chi(weight)) 展开为 z 的多项式，其 n 次项系数即为完整的 n 电子投影特征。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.HundsRulesTermSymbols.term_dimension": {
+    "en": "The number of microstates in a single Russell-Saunders term t = (L, 2S) equals its degeneracy (2 * L + 1) * (2S + 1).",
+    "zh": "单个 Russell-Saunders 谱项 t = (L, 2S) 所含的微观态数目等于其简并度 (2 * L + 1) * (2S + 1)。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.HundsRulesTermSymbols.particle_hole_weights": {
+    "en": "For any subshell l and electron count n at most the shell capacity, the multiset of (M_L, 2*M_S) projection weights for n electrons equals that for capacity(l) - n electrons by particle-hole and time-reversal symmetry.",
+    "zh": "对任意亚层 l 及不超过亚层容量的电子数 n，由粒子-空穴与时间反演对称性，n 个电子的 (M_L, 2*M_S) 投影权重多重集与 capacity(l) - n 个电子的完全相同。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.HundsRulesTermSymbols.particle_hole_terms": {
+    "en": "For any subshell l and electron count n up to shell capacity, a list of Russell-Saunders terms matches the projection character of the l^n configuration if and only if it matches that of the complementary l^(capacity l - n) configuration.",
+    "zh": "对任意亚层 l 与不超过容量的电子数 n，一组 Russell-Saunders 谱项列表匹配 l^n 组态的投影特征，当且仅当它匹配互补组态 l^(capacity l - n) 的投影特征。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.HundsRulesTermSymbols.russell_saunders_decomposition": {
+    "en": "For every p-shell (l = 1) or d-shell (l = 2) configuration with n electrons up to shell capacity, the multiset of microstate projection weights decomposes exactly into the character of the tabulated term list shellTerms l n.",
+    "zh": "对任意电子数不超过亚层容量的 p 亚层（l = 1）或 d 亚层（l = 2）组态，其微观态投影权重多重集精确分解为列表 shellTerms l n 的谱项特征之和。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.HundsRulesTermSymbols.total_term_dimension": {
+    "en": "For every p-shell or d-shell configuration with n electrons up to shell capacity, the sum of degeneracies (2 * L + 1) * (2S + 1) over all terms in shellTerms l n equals the total microstate count (capacity l) choose n.",
+    "zh": "对任意不超过亚层容量的 p 或 d 亚层 n 电子组态，shellTerms l n 中全部谱项的简并度 (2 * L + 1) * (2S + 1) 之和等于总微观态数 (capacity l) 选 n。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.HundsRulesTermSymbols.hund_term_occurs": {
+    "en": "For every p-shell or d-shell configuration with n at most the shell capacity, the formula-defined Hund ground term hundTerm l n actually appears in the Russell-Saunders decomposition shellTerms l n.",
+    "zh": "对任意不超过亚层容量的 p 或 d 亚层 n 电子组态，由公式给出的 Hund 基态谱项 hundTerm l n 确实出现在 Russell-Saunders 分解 shellTerms l n 中。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.HundsRulesTermSymbols.hund_first_rule": {
+    "en": "For every p-shell or d-shell configuration up to shell capacity, every allowed Russell-Saunders term has doubled spin 2S at most that of hundTerm l n, confirming Hund's first rule of maximum spin multiplicity.",
+    "zh": "对任意不超过亚层容量的 p 或 d 亚层组态，所有允许的 Russell-Saunders 谱项的二倍自旋 2S 都不超过 hundTerm l n 的相应值，从而确立 Hund 第一规则（最大自旋多重度）。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.HundsRulesTermSymbols.hund_second_rule": {
+    "en": "Among all allowed Russell-Saunders terms of a p-shell or d-shell configuration that attain the maximum spin of hundTerm l n, none has a larger orbital angular momentum L than hundTerm l n, establishing Hund's second rule.",
+    "zh": "在 p 或 d 亚层组态中所有达到 hundTerm l n 最大自旋的允许 Russell-Saunders 谱项里，没有任何谱项的轨道角动量 L 超过 hundTerm l n，从而确立 Hund 第二规则。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.HundsRulesTermSymbols.lande_interval_rule": {
+    "en": "In doubled total angular momentum units j = 2J, the Lande spin-orbit energy spacing between adjacent fine-structure levels j + 2 and j equals a * (j + 2) / 2.",
+    "zh": "在二倍总角动量单位 j = 2J 下，相邻精细结构能级 j + 2 与 j 之间的 Lande 自旋-轨道分裂间距等于 a * (j + 2) / 2。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.HundsRulesTermSymbols.hund_third_below": {
+    "en": "Under the LS-coupling model assumptions for a less-than-half-filled shell (n < 2 * l + 1), the unique lowest-energy fine-structure level of hundTerm l n is the minimum allowed angular momentum lowerJ.",
+    "zh": "在未半满亚层（n < 2 * l + 1）的 LS 耦合模型假设下，hundTerm l n 的唯一最低能量精细结构能级是最小允许总角动量 lowerJ。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.HundsRulesTermSymbols.hund_third_above": {
+    "en": "Under the LS-coupling model assumptions for a more-than-half-filled shell (n > 2 * l + 1), the unique lowest-energy fine-structure level of hundTerm l n is the maximum allowed angular momentum upperJ.",
+    "zh": "在超过半满亚层（n > 2 * l + 1）的 LS 耦合模型假设下，hundTerm l n 的唯一最低能量精细结构能级是最大允许总角动量 upperJ。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.HundsRulesTermSymbols.half_filled_level": {
+    "en": "For a half-filled p-shell or d-shell (n = 2 * l + 1), the high-spin Hund term has L = 0 and admits only the single doubled total angular momentum level j = 2 * l + 1 (that is, J = S).",
+    "zh": "对半满的 p 或 d 亚层（n = 2 * l + 1），高自旋 Hund 谱项满足 L = 0，且仅允许唯一的二倍总角动量能级 j = 2 * l + 1（即 J = S）。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.HundsRulesTermSymbols.modelAssumptions_satisfiable": {
+    "en": "For every subshell l and electron count n, there exist a spin-orbit coupling constant a, an energy origin, and a level-energy function satisfying the LS-coupling ModelAssumptions.",
+    "zh": "对任意亚层 l 与电子数 n，总存在满足 LS 耦合模型假设 ModelAssumptions 的自旋-轨道耦合常数 a、能量零点与能级函数。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.KineticIsotopeEffect.harmonic_forceLaw": {
+    "en": "For a shared harmonic potential with positive force constant k and positive isotope mass m, the second derivative of the potential equals k everywhere and the oscillator frequency satisfies m * frequency^2 = k.",
+    "zh": "对具有正力常数 k 的共享谐振势与正同位素质量 m，势能的二阶导数处处等于 k，且振子频率满足 m * frequency^2 = k。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.KineticIsotopeEffect.harmonic_partition_sum": {
+    "en": "For positive zero-point energy e and positive temperature T, the infinite Boltzmann sum over harmonic oscillator levels (2n + 1) * e converges to the closed-form vibrational partition function partition e T.",
+    "zh": "对正的零点能 e 与正温度 T，谐振子能级 (2n + 1) * e 的无穷玻尔兹曼权重级数收敛到闭式振动配分函数 partition e T。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.KineticIsotopeEffect.bigeleisenMayer_rateRatio": {
+    "en": "Because both isotopes share the same positive prefactor and electronic barrier, the full harmonic rate ratio equals the Bigeleisen-Mayer vibrational quotient kie and the ground-state rate ratio equals the zero-point-energy factor zpeKIE.",
+    "zh": "由于两种同位素共享相同的正指前因子与电子势垒，完整谐振速率比等于 Bigeleisen-Mayer 振动商 kie，而基态速率比等于零点能近似因子 zpeKIE。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.KineticIsotopeEffect.retained_normal_iff": {
+    "en": "For a retained real transition-state mode with positive reactant curvature r, positive transition-state curvature s, ordered masses 0 < H < D, and positive temperature T, the full kinetic isotope effect is normal (greater than 1) if and only if the mode softens at the transition state (s < r).",
+    "zh": "对保留的实过渡态振动模式，在正反应物曲率 r、正过渡态曲率 s、质量满足 0 < H < D 与正温度 T 下，完整动力学同位素效应为正常效应（大于 1）当且仅当该模式在过渡态软化（s < r）。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.KineticIsotopeEffect.stiffening_inverse": {
+    "en": "With reactant force constant 1, stiffened transition-state force constant 4, and masses H = 1 and D = 4, the full kinetic isotope effect is strictly inverse (less than 1) at every positive temperature T.",
+    "zh": "当反应物力常数为 1、硬化后的过渡态力常数为 4 且质量取 H = 1 与 D = 4 时，完整动力学同位素效应在所有正温度 T 下均为严格反常效应（小于 1）。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.KineticIsotopeEffect.kie_zpe_factorization": {
+    "en": "For any reactant curvature r, optional transition-state curvature s, masses H and D, and temperature T, the full Bigeleisen-Mayer kinetic isotope effect factors exactly as the zero-point-energy factor zpeKIE times the ratio of reactant and transition-state thermal excitation factors.",
+    "zh": "对任意反应物曲率 r、可选过渡态曲率 s、质量 H 与 D 及温度 T，完整 Bigeleisen-Mayer 动力学同位素效应精确分解为零点能因子 zpeKIE 与反应物/过渡态热激发修正因子之比的乘积。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.KineticIsotopeEffect.removed_exceeds_zpe": {
+    "en": "For a reaction coordinate lost at the transition state (s = none) with positive curvature r, masses 0 < H < D, and positive temperature T, the zero-point-energy approximation is strictly greater than 1 yet strictly underestimates the full kinetic isotope effect.",
+    "zh": "对过渡态中消失的反应坐标（s = none），在正曲率 r、质量 0 < H < D 与正温度 T 下，零点能近似严格大于 1，但仍严格低估完整的动力学同位素效应。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.KineticIsotopeEffect.lowTemperature_zpe_limit": {
+    "en": "For positive reactant curvature r, a stable (or removed) transition-state mode s, and positive masses H and D, the ratio of the full kinetic isotope effect to the zero-point-energy prediction tends to 1 as temperature approaches 0 from above.",
+    "zh": "对正反应物曲率 r、稳定（或消失）的过渡态模式 s 及正质量 H 和 D，当温度从正方向趋近于 0 时，完整动力学同位素效应与零点能预测值之比趋于 1。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.KineticIsotopeEffect.highFrequency_zpe_limit": {
+    "en": "Scaling all force constants by a^2 at fixed positive temperature T drives the ratio of the full kinetic isotope effect to its zero-point-energy approximation to 1 as the frequency scale factor a tends to infinity.",
+    "zh": "在固定正温度 T 下将全部力常数按 a^2 缩放，当频率缩放因子 a 趋于无穷大时，完整动力学同位素效应与零点能近似之比趋于 1。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.KineticIsotopeEffect.zpe_temperature_law": {
+    "en": "Whenever the net zero-point-energy gap is strictly positive, the ground-state approximation zpeKIE is strictly decreasing on positive temperatures, diverges to infinity as T approaches 0 from above, and converges to 1 as T tends to infinity.",
+    "zh": "只要净零点能差严格为正，基态近似 zpeKIE 在正温度上严格递减，在 T 从正方向趋于 0 时发散到正无穷，并在 T 趋于正无穷时收敛到 1。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.KineticIsotopeEffect.removed_classical_limit": {
+    "en": "For a removed reaction coordinate with positive curvature r and ordered masses 0 < H < D, the full kinetic isotope effect converges in the high-temperature classical limit to sqrt(D / H), which strictly exceeds 1.",
+    "zh": "对正曲率 r 与满足 0 < H < D 的消失反应坐标，完整动力学同位素效应在高温经典极限下收敛到严格大于 1 的 sqrt(D / H)。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.KineticIsotopeEffect.retained_classical_limit": {
+    "en": "For a retained stable transition-state mode with positive curvatures r and s and ordered masses 0 < H < D, the reactant and transition-state classical mass factors cancel so the full kinetic isotope effect converges to 1 as temperature tends to infinity.",
+    "zh": "对正曲率 r 与 s 及满足 0 < H < D 的保留稳定过渡态模式，反应物与过渡态的经典质量因子相互抵消，使完整动力学同位素效应在高温极限下收敛到 1。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.KineticIsotopeEffect.westheimer_symmetric_max": {
+    "en": "In the Westheimer hydrogen-transfer model with positive parameters r, b, c, masses 0 < H < D, and positive temperature T, the full kinetic isotope effect attains its maximum value—equal to the lost-mode KIE—at exact symmetry x = 0 and is strictly smaller for every nonzero imbalance x.",
+    "zh": "在具有正参数 r、b、c、质量 0 < H < D 与正温度 T 的 Westheimer 氢转移模型中，完整动力学同位素效应在完全对称点 x = 0 处达到等于消失模式 KIE 的最大值，并在任意非零失衡 x 处严格更小。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.KineticIsotopeEffect.symmetry_alone_counterexample": {
+    "en": "At every positive temperature T, the even positive curvature profile 2 / (1 + x^2) is reflection-symmetric about x = 0 yet yields a strictly larger kinetic isotope effect at x = 1 than at x = 0, showing that symmetry alone does not force a maximum at balance.",
+    "zh": "在任意正温度 T 下，偶函数正曲率剖面 2 / (1 + x^2) 关于 x = 0 完全反射对称，但在 x = 1 处给出比 x = 0 处严格更大的动力学同位素效应，表明仅凭对称性不足以保证平衡点取极大值。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.KineticIsotopeEffect.modelAssumptions_nonempty": {
+    "en": "The softened-mode primary kinetic isotope effect ModelAssumptions structure is nonempty, confirming that its positivity, mass-ordering, and softening hypotheses are mutually consistent.",
+    "zh": "软化模式伯动力学同位素效应的模型假设结构 ModelAssumptions 非空，确认其正性、质量次序与软化条件彼此相容。"
+  }
+}

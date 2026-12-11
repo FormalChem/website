@@ -1,0 +1,542 @@
+{
+  "ChemPaperLib.NuclearAndRadiochemistry.NeutronActivationAnalysis.activity_of_balance": {
+    "en": "For any activation product governed by a constant production rate and first-order decay from nonnegative time onward, its activity relaxes exponentially from its initial activity toward the source rate.",
+    "zh": "对于在非负时间上受恒定产生速率与一级衰变支配的活化产物，其放射性活度从初始活度按指数规律弛豫至源产生速率。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.NeutronActivationAnalysis.irradiation_activity": {
+    "en": "Starting from zero initial inventory under a constant neutron flux on a thin target, the induced activity at any nonnegative irradiation time equals the target-cross-section-flux production rate times one minus the exponential decay factor.",
+    "zh": "在恒定中子通量辐照薄靶且产物初始存量为零时，任意非负辐照时刻的感生活度等于靶核数、反应截面与通量的乘积再乘以一减去指数衰减因子。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.NeutronActivationAnalysis.saturationFactor_eq": {
+    "en": "The neutron activation saturation factor for decay constant lambda and irradiation time t equals one minus exp(-lambda*t).",
+    "zh": "衰变常数为 lambda、辐照时间为 t 时的中子活化饱和因子等于 1 - exp(-lambda*t)。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.NeutronActivationAnalysis.saturationFactor_bounds": {
+    "en": "For any nonnegative decay constant and nonnegative irradiation time, the saturation factor is at least zero and strictly less than one.",
+    "zh": "对任意非负衰变常数和非负辐照时间，饱和因子不小于零且严格小于一。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.NeutronActivationAnalysis.saturationFactor_strictMono": {
+    "en": "For any positive decay constant, the saturation factor is strictly increasing with irradiation time.",
+    "zh": "对任意正衰变常数，饱和因子随辐照时间严格单调递增。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.NeutronActivationAnalysis.saturationFactor_at_halfLives": {
+    "en": "After n half-lives of irradiation at a positive decay constant, the saturation factor reaches one minus two to the minus n, leaving an unfilled fraction of (1/2)^n.",
+    "zh": "在正衰变常数下辐照 n 个半衰期后，饱和因子达到 1 - (1/2)^n，未饱和剩余份额恰好为 2 的负 n 次幂。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.NeutronActivationAnalysis.saturationFactor_tendsto_one": {
+    "en": "For any positive decay constant, the saturation factor approaches one as the irradiation duration grows without bound.",
+    "zh": "对任意正衰变常数，当辐照时间趋于无穷大时，饱和因子趋近于一。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.NeutronActivationAnalysis.activity_tendsto_source": {
+    "en": "Under constant production and a positive decay constant, the product activity approaches the constant production rate in the long-irradiation limit regardless of its starting inventory.",
+    "zh": "在恒定产生速率与正衰变常数下，无论初始存量如何，活化产物活度在长时间辐照极限下都趋近于该产生速率。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.NeutronActivationAnalysis.marginal_gain": {
+    "en": "Starting from zero initial product, the right-hand rate of increase of induced activity at any nonnegative irradiation time equals the decay constant times the production rate times exp(-lambda*t).",
+    "zh": "当产物初始存量为零时，任意非负辐照时刻感生活度随时间的右导数等于衰变常数、产生速率与 exp(-lambda*t) 的乘积。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.NeutronActivationAnalysis.marginal_gain_tendsto_zero": {
+    "en": "Starting from zero initial product with a positive decay constant, the marginal gain in induced activity per unit additional irradiation time approaches zero at long irradiation times.",
+    "zh": "当产物初始存量为零且衰变常数为正时，继续延长辐照所带来的单位时间活度边际增益在长时间极限下趋于零。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.NeutronActivationAnalysis.cooling_activity": {
+    "en": "After irradiation ceases and production drops to zero, the product activity decays exponentially by exp(-lambda*d) over any nonnegative cooling delay d.",
+    "zh": "辐照停止且产生速率归零后，产物活度在任意非负冷却时间 d 内按初始活度乘以 exp(-lambda*d) 指数衰减。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.NeutronActivationAnalysis.delayed_activity": {
+    "en": "When an initially absent target is irradiated for time t and then cooled for time d starting from the shutdown inventory, the measured activity equals the production rate times the saturation factor times the cooling decay factor.",
+    "zh": "初始存量为零的靶材经时间 t 辐照、再从停堆存量起冷却时间 d 后，测得的活度等于产生速率、饱和因子与冷却衰减因子三者之积。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.NeutronActivationAnalysis.delayed_activity_lt_cooled_saturation": {
+    "en": "For a positive production rate, any finite irradiation followed by cooling yields an activity strictly below the cooled saturation limit given by the source rate times exp(-lambda*d).",
+    "zh": "当产生速率为正时，任何有限时间辐照后再冷却所得的活度都严格小于冷却后的饱和极限（即产生速率乘以 exp(-lambda*d)）。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.NeutronActivationAnalysis.delayed_activity_tendsto": {
+    "en": "At any fixed nonnegative cooling delay and positive decay constant, the post-cooling activity converges to the cooled saturation limit as the prior irradiation time tends to infinity.",
+    "zh": "在任意固定的非负冷却时间和正衰变常数下，随着先前辐照时间趋于无穷大，冷却后的活度收敛于冷却饱和极限。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.NeutronActivationAnalysis.modelAssumptions_exists": {
+    "en": "For any nonnegative target count, cross section, and neutron flux together with a positive decay constant, there exist irradiation and cooling histories satisfying all neutron activation model assumptions.",
+    "zh": "对任意非负靶核数、反应截面、中子通量及正衰变常数，都存在满足中子活化分析全部模型假设的辐照与冷却演化历史。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.IsochronDating.parent_at_closure": {
+    "en": "Integrating the closed-system parent decay law reconstructs the parent isotope inventory at closure as its present inventory multiplied by exp(rate*t) for any nonnegative elapsed time t.",
+    "zh": "对封闭体系母体衰变方程积分可得，对任意非负经过时间 t，封闭时刻的母体同位素存量等于当前存量乘以 exp(rate*t)。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.IsochronDating.total_inventory_conserved": {
+    "en": "In a closed sample after closure, the sum of parent and radiogenic daughter isotope inventories remains constant and equal to its closure value at every nonnegative time.",
+    "zh": "在封闭后的封闭样品体系中，任意非负时刻母体与放射成因子体同位素的存量之和保持守恒，等于封闭时刻的总存量。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.IsochronDating.daughter_ingrowth": {
+    "en": "After closure, the radiogenic daughter inventory accumulated by any nonnegative time t equals the surviving parent inventory times exp(rate*t) - 1.",
+    "zh": "封闭之后，截至任意非负时刻 t 积累的放射成因子体增量等于当时剩余母体存量乘以 exp(rate*t) - 1。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.IsochronDating.isotope_ratio_affine": {
+    "en": "Normalizing by the stable reference isotope turns the closed-system ingrowth equation into an affine relation where the current daughter ratio equals the initial daughter ratio plus exp(rate*t) - 1 times the current parent ratio.",
+    "zh": "除以稳定参考同位素存量后，封闭体系增长方程化为仿射关系：当前子体比等于初始子体比加上 exp(rate*t) - 1 乘以当前母体比。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.IsochronDating.suite_isochron_iff": {
+    "en": "A suite of closed samples shares a common initial daughter isotope ratio b at closure if and only if their measured ratios at nonnegative time t all lie on the isochron line with intercept b and slope exp(rate*t) - 1.",
+    "zh": "一组封闭样品在封闭时刻具有共同初始子体同位素比 b，当且仅当它们在非负时刻 t 测得的同位素比全部落在截距为 b、斜率为 exp(rate*t) - 1 的等时线上。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.IsochronDating.common_intercept_iff": {
+    "en": "A suite of closed samples had a common initial daughter ratio b if and only if the lines of physical slope exp(rate*t) - 1 drawn through each measured point all intercept the vertical axis at b.",
+    "zh": "一组封闭样品具有共同初始子体比 b，当且仅当过各实测点且斜率为物理斜率 exp(rate*t) - 1 的直线在横坐标为零处都截于 b。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.IsochronDating.slope_from_two_samples": {
+    "en": "For two closed samples sharing the same initial daughter ratio and having distinct present parent ratios at nonnegative time t, the secant slope between their measured points equals exp(rate*t) - 1.",
+    "zh": "对两个初始子体比相同且在非负时刻 t 具有不同当前母体比的封闭样品，其两个实测点连线的割线斜率等于 exp(rate*t) - 1。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.IsochronDating.slope_nonneg_iff": {
+    "en": "For a positive decay rate, the physical isochron slope exp(rate*t) - 1 is nonnegative if and only if the elapsed time t is nonnegative.",
+    "zh": "当衰变速率为正时，物理等时线斜率 exp(rate*t) - 1 非负当且仅当经过时间 t 非负。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.IsochronDating.age_from_slope_iff": {
+    "en": "Given a positive decay rate and a slope m with 1 + m positive, the isochron slope equation exp(rate*t) - 1 = m holds if and only if the age equals ln(1 + m) divided by the decay rate.",
+    "zh": "给定正衰变速率及满足 1 + m 为正的斜率 m，等时线斜率方程 exp(rate*t) - 1 = m 成立当且仅当年纪 t 等于 ln(1 + m) 除以衰变速率。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.IsochronDating.age_from_two_samples": {
+    "en": "For two closed cogenetic samples with positive decay rate and distinct present parent ratios, the sample age equals ln(1 + slope) divided by the decay rate, where the slope is the ratio of their daughter-ratio difference to their parent-ratio difference.",
+    "zh": "对两个衰变速率为正、同源封闭且当前母体比不同的样品，其年龄等于 ln(1 + 斜率) 除以衰变速率，其中斜率为两样品子体比之差与母体比之差的比值。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.IsochronDating.age_hasDerivAt": {
+    "en": "For a positive decay rate and any slope m with 1 + m positive, the age function ln(1 + x)/rate is differentiable at m with derivative 1/(rate*(1 + m)).",
+    "zh": "对正衰变速率与任意满足 1 + m 为正的斜率 m，年龄函数 ln(1 + x)/rate 在 m 处可微，其导数为 1/(rate*(1 + m))。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.IsochronDating.first_order_age_uncertainty": {
+    "en": "For a positive decay rate, valid slope m, and nonnegative slope uncertainty sigma, first-order linear error propagation gives an absolute age uncertainty of sigma/(rate*(1 + m)).",
+    "zh": "对正衰变速率、满足 1 + m 为正的斜率 m 及非负斜率不确定度 sigma，一阶线性误差传递给出的绝对年龄不确定度等于 sigma/(rate*(1 + m))。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.IsochronDating.finite_age_change": {
+    "en": "When both 1 + m and 1 + m + delta are positive, the exact age change caused by shifting the isochron slope by delta equals ln((1 + m + delta)/(1 + m)) divided by the decay rate.",
+    "zh": "当 1 + m 与 1 + m + delta 均为正时，等时线斜率改变 delta 所引起的精确年龄变化量等于 ln((1 + m + delta)/(1 + m)) 除以衰变速率。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.IsochronDating.finite_age_change_lt_linear": {
+    "en": "Because the logarithm is strictly concave, every strictly positive finite slope increment produces an exact age increase strictly smaller than its first-order tangent approximation.",
+    "zh": "由于对数函数严格凹，任何严格为正的有限斜率增量所导致的精确年龄增量都严格小于其一阶切线线性近似值。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.IsochronDating.collinearity_without_common_initial": {
+    "en": "There exists an infinite family of samples with distinct parent ratios whose closure points already lie on a line of slope one, showing that exact collinearity alone does not imply a common initial daughter ratio.",
+    "zh": "存在一族母体比两两不同、在封闭时刻便已落在斜率为一的直线上的无穷多样品，说明仅凭数据点精确共线不能推出它们具有共同的初始子体比。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.DecayHeat.inventory_after_shutdown": {
+    "en": "In a post-shutdown ensemble of independently decaying nuclide channels, each channel's inventory at any nonnegative cooling time equals its shutdown inventory multiplied by exp(-rate_i*t).",
+    "zh": "在停堆后各通道独立衰变的核素集合中，每个通道在任意非负冷却时刻的存量都等于其停堆时刻存量乘以 exp(-rate_i*t)。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.DecayHeat.heatPower_exponential_sum": {
+    "en": "At any nonnegative time after shutdown, the total decay heat power equals the finite sum over channels of deposited energy per decay times initial activity times the channel's exponential decay factor.",
+    "zh": "在停堆后的任意非负时刻，总衰变热功率等于各通道单次衰变沉积能量、停堆初始活度与各自指数衰减因子乘积的有限和。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.DecayHeat.finite_inventory_scaled_limit": {
+    "en": "For any finite collection of channels with strictly positive decay rates and any real exponent a, multiplying the total decay heat power by t^a still tends to zero as cooling time grows without bound, ruling out a persistent power-law tail.",
+    "zh": "对任意有限个具有严格正衰变速率的通道集合和任意实指数 a，将总衰变热功率乘以 t^a 后在冷却时间趋于无穷时仍趋于零，因此有限通道体系不存在持久的幂律拖尾。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.DecayHeat.constant_production_buildup": {
+    "en": "Integrating the surviving cohort density r*exp(-r*s) over an irradiation period from 0 to T yields the channel buildup factor 1 - exp(-r*T).",
+    "zh": "将单通道存活产物份额密度 r*exp(-r*s) 在 0 到 T 的辐照时间上积分，即得该通道的积累因子 1 - exp(-r*T)。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.DecayHeat.integrated_heat_inventory_loss": {
+    "en": "The total decay heat energy released from shutdown up to any nonnegative cooling time T equals the sum over all channels of deposited energy per decay times the number of nuclei depleted during that interval.",
+    "zh": "从停堆到任意非负冷却时刻 T 释放的总衰变热能量，等于各通道单次衰变沉积能量与该时段内消耗核素数目之积的总和。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.DecayHeat.firstHour_fraction_bounds": {
+    "en": "Under the decay-heat model assumptions and positive operating power P, the first-hour integrated decay energy divided by an hour of operating energy lies between the decay-power-to-operating-power ratios at 3600 seconds and at shutdown.",
+    "zh": "在衰变热模型假设与正运行功率 P 下，停堆首小时释放的总衰变能与满功率运行一小时能量之比，介于第 3600 秒与停堆瞬时的衰变热功率占运行功率之比之间。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.DecayHeat.firstHour_fraction_arbitrary": {
+    "en": "Without constraining initial inventories or decay-energy normalization, constant-rate exponential depletion alone can realize every strictly positive value for the first-hour average decay heat power.",
+    "zh": "在不限制初始存量与能量归一化的情况下，仅靠恒速率指数耗尽模型便可以取到任意严格为正的首小时平均衰变热份额。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.DecayHeat.firstHour_removal_required": {
+    "en": "If the thermal energy stored in the system changes at the rate of decay heat minus cooling removal and cannot rise by more than a given storage capacity over the first hour, then the integrated heat removed over 3600 seconds must be at least the total released decay energy minus that capacity.",
+    "zh": "若系统储热的变化率等于衰变热功率减去排热功率，且首小时内储热增量不超过给定热容上限，则 3600 秒内累计排出的热量至少等于释放的总衰变热减去该储热上限。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.DecayHeat.equilibrium_spectrum_power_law": {
+    "en": "For any positive exponent a and positive cooling time t, integrating the scale-free continuum spectral kernel r^(a-1)*exp(-t*r) over all positive decay rates yields the exact power law Gamma(a)*t^(-a).",
+    "zh": "对任意正指数 a 与正冷却时间 t，将无标度连续谱核 r^(a-1)*exp(-t*r) 在全部正衰变速率上积分，恰好得到幂律 Gamma(a)*t^(-a)。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.DecayHeat.binned_spectrum_bounds": {
+    "en": "Discretizing the continuum decay-rate spectrum on the finite band from 0 to n*d by evaluating each bin's exponential at its upper rate endpoint produces a binned power bounded above by the band integral and below by that integral times exp(-t*d).",
+    "zh": "将 0 到 n*d 有限频带上的连续衰变速率谱离散分箱，并在每箱上端速率处取指数因子时，所得分箱功率上界为该频带积分、下界为该积分乘以 exp(-t*d)。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.DecayHeat.binned_spectrum_power_law_limit": {
+    "en": "For any positive exponent a and positive cooling time t, a single sequence of finite positive-rate binned spectra with bin width 1/(n+1) and (n+1)^2 bins converges to the continuum power law Gamma(a)*t^(-a).",
+    "zh": "对任意正指数 a 与正冷却时间 t，按箱宽 1/(n+1) 且取 (n+1)^2 个箱构造的有限正速率离散谱序列，在 n 趋于无穷时收敛至连续谱幂律 Gamma(a)*t^(-a)。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.DecayHeat.finite_irradiation_power_law": {
+    "en": "For a positive exponent a, positive cooling time t, and nonnegative irradiation duration T, weighting the continuum spectrum by each channel's buildup factor gives the finite-irradiation Way-Wigner difference Gamma(a)*(t^(-a) - (t+T)^(-a)).",
+    "zh": "对正指数 a、正冷却时间 t 和非负辐照时间 T，用各通道积累因子加权连续谱积分，恰好得到有限辐照下的 Way-Wigner 差式 Gamma(a)*(t^(-a) - (t+T)^(-a))。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.DecayHeat.long_irradiation_limit": {
+    "en": "At any positive exponent a and positive cooling time t, the finite-irradiation continuum decay heat converges to the equilibrium power law Gamma(a)*t^(-a) as the irradiation duration T tends to infinity.",
+    "zh": "对任意正指数 a 和正冷却时间 t，当辐照时间 T 趋于无穷大时，有限辐照连续谱衰变热收敛于平衡幂律 Gamma(a)*t^(-a)。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.DecayHeat.wayWigner_measured_samples": {
+    "en": "At the three benchmark cooling times of 32.9, 402.1, and 3636.7 seconds after 35 days of U-235 irradiation, the calibrated finite-irradiation Way-Wigner formula with exponent 1/5 predicts between 73 and 84 percent of the measured total decay heat per fission.",
+    "zh": "对铀-235 经 35 天辐照后的三个基准冷却时刻（32.9、402.1 与 3636.7 秒），取指数 1/5 标定的有限辐照 Way-Wigner 公式预测值均落在实测单次裂变总衰变热的 73% 至 84% 之间。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.DecayHeat.wayWigner_firstHour_fraction": {
+    "en": "Integrating the calibrated equilibrium Way-Wigner continuum model over the first 3600 seconds after shutdown yields a first-hour average decay heat fraction strictly between 1.5 and 1.7 percent of operating power.",
+    "zh": "将标定后的平衡态 Way-Wigner 连续谱模型在停堆后首 3600 秒内求平均，所得首小时平均衰变热份额严格介于运行功率的 1.5% 与 1.7% 之间。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.FissionProductYields.massYield_nonneg": {
+    "en": "Whenever every binary fission event in a finite sample carries a nonnegative weight, the resulting mass yield in every mass-number bin is nonnegative.",
+    "zh": "只要有限样本中每个二分裂变事件的权重非负，所得任意质量数分箱中的裂变产物质量产额就非负。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.FissionProductYields.sum_massYield": {
+    "en": "When normalized binary fission event weights sum to one and every event's two fragment masses lie in the chosen set of mass bins, the mass yields across those bins sum to two.",
+    "zh": "当归一化的二分裂变事件权重之和为一且每个事件的两个碎片质量均落入给定质量分箱集合时，这些分箱上的质量产额之和恰好为二。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.FissionProductYields.massMoment_eq_parent_sub_emission": {
+    "en": "For normalized binary fission events satisfying mass-number conservation with prompt neutron emission, the first mass moment of the fragment yield distribution equals the parent mass number minus the mean number of emitted neutrons.",
+    "zh": "对满足含瞬发中子发射的质量数守恒的归一化二分裂变事件，碎片质量产额分布的一阶质量矩等于母核质量数减去平均发射中子数。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.FissionProductYields.massMoment_eq_parent_iff": {
+    "en": "Under nonnegative normalized event weights and mass-number balance, the first mass moment of the fragment yield equals the parent mass number if and only if every positively weighted fission event emits zero neutrons.",
+    "zh": "在非负归一化事件权重与质量数守恒条件下，碎片产额的一阶质量矩等于母核质量数，当且仅当每个具有正权重的裂变事件都不发射中子。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.FissionProductYields.complementaryYield_light": {
+    "en": "For an even-mass complementary yield curve with midpoint c, the yield at any mass number strictly below c equals the light-fragment event probability at that mass number.",
+    "zh": "对中点为 c 的偶数质量互补产额曲线，任意严格小于 c 的质量数处的产额等于该质量数对应的轻碎片事件概率。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.FissionProductYields.complementaryYield_reflect": {
+    "en": "The complementary binary fission yield distribution for parent mass 2*c is symmetric under reflection across the midpoint c, assigning equal yield to mass numbers a and 2*c - a.",
+    "zh": "母核质量为 2*c 的互补二分裂变产额分布关于中点 c 对称，质量数 a 与 2*c - a 处的产额相等。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.FissionProductYields.complementaryYield_center": {
+    "en": "At the exact symmetric-split mass number c of an even parent, the complementary yield equals twice the equal-split event probability because both fragments land in the same bin.",
+    "zh": "对偶数质量母核，在精确对称分裂的质量数 c 处，由于两个碎片落入同一分箱，互补产额等于对称分裂事件概率的两倍。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.FissionProductYields.symmetricSplit_counterexample": {
+    "en": "A single unit-weight symmetric split into two fragments of mass c gives a normalized mass-conserving binary yield that sums to two, has mass moment 2*c, and has a unique peak of height two at c.",
+    "zh": "单个权重为一且精确对半分裂为两个质量为 c 碎片的样本，满足产额和为二与一阶质量矩为 2*c，且在 c 处形成唯一的高度为二的单峰。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.FissionProductYields.empirical_bimodal": {
+    "en": "If light-fragment probabilities rise strictly to an off-center mode k below c, fall strictly from k to c - 1, and satisfy 2*p(c) < p(c - 1), then the complementary yield is bimodal with twin global maxima at k and 2*c - k and a central valley at c of depth p(k) - 2*p(c).",
+    "zh": "若轻碎片概率在偏心众数 k（小于 c）之前严格递增、在 k 到 c - 1 上严格递减，且满足 2*p(c) < p(c - 1)，则互补产额呈双峰分布，在 k 与 2*c - k 处取得等高全局极大值，在 c 处形成深度为 p(k) - 2*p(c) 的中心谷。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.FissionProductYields.oddParent_bimodal": {
+    "en": "For an odd parent mass 2*c + 1 whose light-fragment probabilities rise strictly to k < c and fall strictly from k to c, the binary yield has twin global maxima at k and 2*c + 1 - k and a flat two-bin central valley at c and c + 1 of depth p(k) - p(c).",
+    "zh": "对奇数母核质量 2*c + 1，若轻碎片概率在 k（小于 c）前严格递增、在 k 到 c 上严格递减，则二分裂变产额在 k 与 2*c + 1 - k 处取得双全局极大，并在 c 与 c + 1 处形成等高两箱中心谷，谷深为 p(k) - p(c)。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.FissionProductYields.stableYield_path_sum": {
+    "en": "At step n of a linear beta-decay isobaric chain, the cumulative yield equals the sum over all upstream precursors of each precursor's independent yield multiplied by the product of intervening branching fractions.",
+    "zh": "在等量异位素线性衰变链的第 n 步，累积产额等于所有上游前驱核的独立产额分别乘以其间各步分支比连乘积的总和。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.FissionProductYields.stableYield_ge_direct": {
+    "en": "When all upstream independent yields and intervening branching fractions are nonnegative, the cumulative yield at step n is at least the direct independent yield at n.",
+    "zh": "当所有上游独立产额与中间各步分支比均非负时，第 n 步的累积产额不小于该核自身的直接独立产额。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.FissionProductYields.stableYield_le_independent_sum": {
+    "en": "When upstream independent yields are nonnegative and every intervening branching fraction lies between zero and one, the cumulative yield at step n cannot exceed the sum of independent yields up to step n.",
+    "zh": "当上游独立产额非负且每一步中间分支比均介于零和一之间时，第 n 步的累积产额不超过截至第 n 步所有独立产额之和。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.FissionProductYields.stableYield_eq_sum_of_unit_branches": {
+    "en": "When every intervening beta-decay branching fraction along the chain equals one, the cumulative yield at step n equals the exact sum of all independent yields from 0 through n.",
+    "zh": "当衰变链上每一步中间分支比均为一时，第 n 步的累积产额恰好等于从第 0 步到第 n 步所有独立产额之和。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.FissionProductYields.modelAssumptions_satisfiable": {
+    "en": "There exist normalized light-fragment probabilities, independent yields, and branching fractions satisfying all fission-yield model assumptions with positive symmetric-split probability and strictly partial chain transfer.",
+    "zh": "存在满足裂变产额模型全部假设的归一化轻碎片概率、独立产额与分支比配置，且其对称分裂概率为正、衰变链转移分支比严格介于零和一之间。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.BetheWeizsackerMassFormula.modelAssumptions_satisfiable": {
+    "en": "There exists an admissible set of Bethe-Weizsacker liquid-drop coefficients satisfying all model positivity assumptions.",
+    "zh": "存在一组满足 Bethe-Weizsacker 液滴模型全部正性假设的合法系数。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.BetheWeizsackerMassFormula.massDefect_five_terms": {
+    "en": "Expanding the atomic mass defect recovers the five Bethe-Weizsacker liquid-drop contributions: volume, surface, smooth Coulomb, symmetry, and pairing terms.",
+    "zh": "展开原子质量亏损恰好还原 Bethe-Weizsacker 液滴公式的五项贡献：体积项、表面项、光滑库仑项、对称项与对能项。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.BetheWeizsackerMassFormula.smoothBinding_strictConcave": {
+    "en": "Under the liquid-drop model assumptions, for every positive mass number A, the smooth binding energy without pairing is strictly concave as a function of proton number Z.",
+    "zh": "在液滴模型假设下，对任意正质量数 A，不含对能项的光滑结合能关于质子数 Z 是严格凹函数。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.BetheWeizsackerMassFormula.smoothBinding_vertex_gap": {
+    "en": "At fixed positive mass number A, the drop in smooth binding energy below its continuous optimum equals the isobaric curvature times the squared distance of Z from the binding vertex.",
+    "zh": "在固定正质量数 A 下，光滑结合能相对于连续极值点的落差等于等量异位素曲率乘以质子数 Z 到结合能顶点的距离平方。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.BetheWeizsackerMassFormula.smoothBinding_integer_max_iff": {
+    "en": "Among physical integer proton numbers between 0 and A, a charge z maximizes the smooth binding energy if and only if z minimizes the distance to the continuous binding vertex.",
+    "zh": "在 0 到 A 之间的物理整数质子数中，某电荷数 z 使光滑结合能取最大值，当且仅当 z 到连续结合能顶点的距离最小。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.BetheWeizsackerMassFormula.pairing_isobar_branches": {
+    "en": "For any nucleus with proton number Z at most A, the pairing term is positive for even-even nuclei, negative of the same magnitude for odd-odd nuclei, and zero whenever the mass number A is odd.",
+    "zh": "对任意质子数 Z 不超过 A 的原子核，偶-偶核的对能项为正的 c.pairing/sqrt(A)，奇-奇核为其相反数，而当质量数 A 为奇数时对能项为零。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.BetheWeizsackerMassFormula.pairedBinding_integer_max_iff": {
+    "en": "Including pairing, an integer proton number z maximizes total binding energy among isobars of positive mass A if and only if for every competitor w the curvature-weighted squared-distance penalty does not exceed the pairing advantage of z over w.",
+    "zh": "计入对能后，整数质子数 z 在正质量数 A 的等量异位素中使总结合能最大，当且仅当对任意竞争电荷数 w，其曲率加权顶点偏离平方差不超过 z 相对 w 的对能优势。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.BetheWeizsackerMassFormula.evenEven_beats_oddOdd_iff": {
+    "en": "For an even mass number A, an even-even isobar has strictly higher total binding energy than an odd-odd isobar if and only if the odd-odd isobar's smooth binding advantage is strictly less than twice the pairing magnitude.",
+    "zh": "对偶数质量数 A，偶-偶等量异位素的总结合能严格高于奇-奇等量异位素，当且仅当奇-奇核在光滑结合能上的优势严格小于两倍对能幅值。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.BetheWeizsackerMassFormula.pairing_counterexample": {
+    "en": "An explicit admissible coefficient choice at mass number A = 8 with vertex at Z = 3 exhibits an even-mass chain where pairing makes Z = 3 lower in binding than both Z = 2 and Z = 4 while still beating the far even-even isobar Z = 8.",
+    "zh": "在质量数 A = 8、顶点位于 Z = 3 的一组显式合法系数下，对能使奇-奇核 Z = 3 的结合能同时低于 Z = 2 和 Z = 4，却仍高于较远的偶-偶核 Z = 8，从而反驳了整体凹性及偶-偶核无条件占优。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.BetheWeizsackerMassFormula.atomicMass_valley_difference": {
+    "en": "At fixed positive mass number A, the atomic mass difference between two isobars cancels volume and surface terms and equals the curvature times the difference of squared distances from the beta-stability mass vertex minus their pairing difference.",
+    "zh": "在固定正质量数 A 下，两个等量异位素的原子质量差消去了体积项与表面项，等于曲率乘以二者到 beta 稳定质量顶点的距离平方差再减去对能差。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.BetheWeizsackerMassFormula.specificBinding_eq": {
+    "en": "At fixed proton fraction x and positive mass number A, the smooth binding energy per nucleon equals the volume constant minus the surface term over A^(1/3), the Coulomb term proportional to x^2*A^(2/3), and the constant asymmetry penalty.",
+    "zh": "在固定质子分数 x 与正质量数 A 下，单核子光滑结合能等于体积常数减去与 A^(1/3) 成反比的表面项、与 x^2*A^(2/3) 成正比的库仑项以及常数对称能惩罚项。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.BetheWeizsackerMassFormula.specificBinding_strictMono_below_peak": {
+    "en": "At any fixed positive proton fraction, the smooth binding energy per nucleon is strictly increasing with mass number from zero up to the peak mass.",
+    "zh": "在任意固定正质子分数下，单核子光滑结合能在从零到峰值质量数的区间上随质量数严格单调递增。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.BetheWeizsackerMassFormula.specificBinding_strictAnti_above_peak": {
+    "en": "At any fixed positive proton fraction, the smooth binding energy per nucleon is strictly decreasing with mass number from the peak mass onward.",
+    "zh": "在任意固定正质子分数下，单核子光滑结合能从峰值质量数起随质量数严格单调递减。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.BetheWeizsackerMassFormula.specificBinding_unique_peak": {
+    "en": "At any fixed positive proton fraction, the smooth binding energy per nucleon attains its unique global maximum over all positive mass numbers at the peak mass.",
+    "zh": "在任意固定正质子分数下，单核子光滑结合能在全体正质量数上的唯一全局最大值恰在峰值质量数处取得。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.BetheWeizsackerMassFormula.fusion_fission_binding_trends": {
+    "en": "At a fixed positive proton fraction, fusing two nuclei strictly increases total smooth binding energy when their combined mass does not exceed the peak mass, whereas splitting a nucleus strictly increases binding energy when both fragments are at least the peak mass.",
+    "zh": "在固定正质子分数下，当合并后总质量不超过峰值质量数时聚变严格增加总光滑结合能，而当两个碎片质量均不低于峰值质量数时裂变严格增加总光滑结合能。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.AlphaDecayGamowTheory.coulomb_barrier_integral": {
+    "en": "For any positive outer turning radius c and nuclear radius R between 0 and c, the dimensionless Coulomb barrier integral of sqrt(c/r - 1) from R to c evaluates in closed form to c*(pi/2 - arcsin(sqrt(R/c)) - sqrt((R/c)*(1 - R/c))).",
+    "zh": "对任意正外转折半径 c 以及介于 0 和 c 之间的核半径 R，无量纲库仑势垒积分 sqrt(c/r - 1) 在 R 到 c 上的定积分具有闭合解 c*(pi/2 - arcsin(sqrt(R/c)) - sqrt((R/c)*(1 - R/c)))。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.AlphaDecayGamowTheory.turningRadius_potential": {
+    "en": "At the classical outer turning radius k/E for positive Coulomb coupling k and decay energy E, the repulsive Coulomb potential k/r equals the alpha-particle kinetic energy E.",
+    "zh": "对正库仑耦合常数 k 与正衰变能量 E，在外经典转折半径 k/E 处，库仑排斥势 k/r 恰好等于 alpha 粒子能量 E。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.AlphaDecayGamowTheory.gamowExponent_closed": {
+    "en": "For positive coupling k, decay energy E, and nuclear radius R up to the turning radius, the WKB Gamow tunnelling exponent factors as the action scale divided by sqrt(E) times pi/2 minus the finite-radius correction.",
+    "zh": "对正库仑耦合 k、正衰变能量 E 及不超过转折半径的非负核半径 R，WKB 伽莫夫隧穿指数可分解为作用量标度除以 sqrt(E) 再乘以 pi/2 减去有限半径修正项。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.AlphaDecayGamowTheory.transmission_closed": {
+    "en": "For an alpha particle with energy below the Coulomb barrier at nuclear radius R, the WKB barrier transmission probability equals the negative exponential of the closed-form Gamow exponent.",
+    "zh": "当 alpha 粒子能量低于核半径 R 处的库仑势垒时，WKB 势垒透射概率等于闭合形式伽莫夫指数的负指数。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.AlphaDecayGamowTheory.gamowExponent_point_velocity": {
+    "en": "In the point-nucleus limit R = 0 with positive parameters, the Gamow tunnelling exponent simplifies to 2*pi*k/(hbar*v), where v = sqrt(2*E/mu) is the asymptotic relative speed.",
+    "zh": "在各参数为正的点核极限 R = 0 下，伽莫夫隧穿指数化简为 2*pi*k/(hbar*v)，其中 v = sqrt(2*E/mu) 为渐近相对速度。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.AlphaDecayGamowTheory.transmission_between_zero_and_one": {
+    "en": "Whenever the nuclear radius is nonnegative and strictly below the classical turning radius with positive physical parameters, the WKB alpha-decay transmission probability lies strictly between zero and one.",
+    "zh": "当各物理参数为正且非负核半径严格小于经典转折半径时，WKB alpha 衰变透射概率严格介于零和一之间。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.AlphaDecayGamowTheory.survival_at_halfLife": {
+    "en": "For any positive attempt frequency, the exponential survival probability evaluated at the Gamow half-life equals exactly one half.",
+    "zh": "对任意正撞击频率，指数存活概率在伽莫夫半衰期处的值恰好等于二分之一。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.AlphaDecayGamowTheory.geigerNuttall_finiteRadius": {
+    "en": "For a finite nuclear radius up to the turning radius, the logarithm of the alpha-decay half-life equals ln(ln(2)/nu) plus the action scale divided by sqrt(E) times pi/2 minus the radius correction evaluated at R divided by the turning radius.",
+    "zh": "对不超过转折半径的有限核半径，alpha 衰变半衰期的自然对数等于 ln(ln(2)/nu) 加上作用量标度除以 sqrt(E) 乘以 pi/2 减去在 R 与转折半径之比处取值的半径修正项。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.AlphaDecayGamowTheory.geigerNuttall_point": {
+    "en": "In the point-nucleus limit R = 0, the logarithm of the alpha-decay half-life is an exact affine function of 1/sqrt(E), reproducing the classical Geiger-Nuttall law.",
+    "zh": "在点核极限 R = 0 下，alpha 衰变半衰期的对数是 1/sqrt(E) 的精确仿射函数，再现了经典的 Geiger-Nuttall 定律。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.AlphaDecayGamowTheory.geigerNuttall_radius_limit": {
+    "en": "As the nuclear radius R approaches zero from above at fixed decay energy, the finite-radius logarithmic half-life converges to the point-nucleus Geiger-Nuttall value.",
+    "zh": "在固定衰变能量下当核半径 R 从正侧趋于零时，有限核半径对应的半衰期对数收敛于点核 Geiger-Nuttall 表达式。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.AlphaDecayGamowTheory.finiteRadius_shortens_halfLife": {
+    "en": "Under the alpha-decay model assumptions with positive nuclear radius below the turning radius, the finite-radius barrier gives a strictly shorter half-life than the point-nucleus barrier at the same decay energy.",
+    "zh": "在核半径为正且低于转折半径的模型假设下，相同衰变能量处有限核半径势垒给出的半衰期严格短于点核势垒的半衰期。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.AlphaDecayGamowTheory.finiteRadius_nonaffine": {
+    "en": "At a fixed positive nuclear radius, no choice of slope and intercept makes the logarithm of the alpha-decay half-life an exact affine function of 1/sqrt(E) across the entire sub-barrier energy interval.",
+    "zh": "在固定正核半径下，无论如何选取斜率与截距，半衰期的对数都不可能在势垒下方的整个能量开区间上与 1/sqrt(E) 构成精确仿射关系。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.AlphaDecayGamowTheory.halfLife_decades_iff": {
+    "en": "For a positive attempt frequency, the half-life ratio between two decay energies reaches at least 10^n if and only if the difference of their Gamow exponents is at least n*ln(10).",
+    "zh": "在正撞击频率下，两个衰变能量对应的半衰期之比达到至少 10^n，当且仅当二者的伽莫夫指数之差至少为 n*ln(10)。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.AlphaDecayGamowTheory.three_MeV_twenty_decades": {
+    "en": "For a representative heavy nucleus at fixed nuclear radius 10 fm, increasing the alpha emission energy from 1 MeV to 4 MeV shortens the predicted half-life by at least twenty orders of magnitude.",
+    "zh": "对核半径固定为 10 fm 的典型重核参数，将 alpha 发射能量从 1 MeV 提高到 4 MeV 会使预测半衰期至少缩短二十个数量级。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.AlphaDecayGamowTheory.model_exists": {
+    "en": "There exists a common set of positive alpha-decay parameters for which both 1 MeV and 4 MeV lie below the Coulomb barrier and differ in predicted half-life by at least twenty orders of magnitude.",
+    "zh": "存在一组共同的正 alpha 衰变物理参数，使 1 MeV 与 4 MeV 均位于库仑势垒之下，且两者预测半衰期相差至少二十个数量级。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.DeuteronBoundState.regular_interior": {
+    "en": "For the interior S-wave radial equation on the interval from 0 to R with positive wave number k and zero boundary value at the origin, the reduced radial wave function and its slope equal (v(0)/k)*sin(k*r) and v(0)*cos(k*r) throughout the well.",
+    "zh": "对于 0 到 R 区间上正波数 k 且原点处函数值为零的阱内 S 波径向微分方程，约化径向波函数及其斜率在阱内处处分别为 (v(0)/k)*sin(k*r) 与 v(0)*cos(k*r)。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.DeuteronBoundState.decaying_exterior": {
+    "en": "Any solution to the exterior S-wave radial equation with positive decay constant kappa that vanishes at infinity satisfies v(0) = -kappa*u(0) at the well edge and decays purely as u(0)*exp(-kappa*t).",
+    "zh": "阱外正衰减常数 kappa 的径向方程凡在无穷远处趋于零的解，在势阱边界处必满足 v(0) = -kappa*u(0)，并在阱外严格按 u(0)*exp(-kappa*t) 指数衰减。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.DeuteronBoundState.mode_iff_matching": {
+    "en": "For nonnegative well radius R and positive interior and exterior wave numbers k and kappa, a nontrivial matched radial bound mode exists if and only if k*cos(k*R) = -kappa*sin(k*R).",
+    "zh": "对非负势阱半径 R 及正阱内波数 k、正阱外衰减常数 kappa，存在非平凡匹配径向束缚模当且仅当满足匹配条件 k*cos(k*R) = -kappa*sin(k*R)。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.DeuteronBoundState.cotangent_matching": {
+    "en": "Every nontrivial matched deuteron square-well mode has nonzero sin(k*R) at the well boundary and satisfies the logarithmic-derivative matching equation k*cot(k*R) = -kappa.",
+    "zh": "每一个非平凡匹配的氘核方势阱束缚模在势阱边界处都满足 sin(k*R) 非零，并服从对数导数匹配方程 k*cot(k*R) = -kappa。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.DeuteronBoundState.no_bound_state": {
+    "en": "A spherical square well with nonnegative dimensionless depth parameter q has no S-wave bound state if and only if q is at most pi/2.",
+    "zh": "非负无量纲深度参数为 q 的球形方势阱不存在 S 波束缚态，当且仅当 q 不超过 pi/2。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.DeuteronBoundState.unique_bound_state": {
+    "en": "A spherical square well with nonnegative depth parameter q supports a unique S-wave bound state if and only if q lies strictly above pi/2 and at most 3*pi/2.",
+    "zh": "非负深度参数为 q 的球形方势阱存在唯一 S 波束缚态，当且仅当 q 严格大于 pi/2 且不超过 3*pi/2。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.DeuteronBoundState.no_excited_radial_level": {
+    "en": "Whenever the dimensionless well depth q lies in the single-level window from pi/2 to 3*pi/2, its bound state is unique and its interior reduced radial wave function sin(x*r) stays strictly positive on the open-closed interval (0, 1], with no radial nodes.",
+    "zh": "当无量纲阱深 q 位于单能级窗口 (pi/2, 3*pi/2] 内时，其束缚态唯一且阱内约化径向波函数 sin(x*r) 在 (0, 1] 上恒严格为正，不存在径向激发节点。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.DeuteronBoundState.physical_level_iff": {
+    "en": "For any positive well radius R, a dimensional interior wave number k admits a matching exterior decay constant forming a physical bound level if and only if the scaled product k*R is a dimensionless bound level for depth parameter k0*R.",
+    "zh": "对任意正势阱半径 R，有量纲阱内波数 k 存在与之匹配的阱外衰减常数以构成物理束缚能级，当且仅当无量纲乘积 k*R 是深度参数 k0*R 对应的无量纲束缚能级。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.DeuteronBoundState.binding_energy_range": {
+    "en": "For positive reduced mass, reduced Planck constant, and decay constant kappa, the deuteron binding energy is strictly positive and satisfies sqrt(2*mu*B)/hbar = kappa.",
+    "zh": "对正约化质量、正约化普朗克常数与正衰减常数 kappa，氘核结合能严格为正，且满足 sqrt(2*mu*B)/hbar = kappa。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.DeuteronBoundState.tail_moments": {
+    "en": "For any positive decay constant kappa and natural number n, the n-th exterior tail moment integral of t^n*exp(-2*kappa*t) over positive distance from the well edge equals n!/(2*kappa)^(n+1).",
+    "zh": "对任意正衰减常数 kappa 与自然数 n，阱外距离势阱边缘的 n 阶尾矩积分 t^n*exp(-2*kappa*t) 在正半轴上等于 n!/(2*kappa)^(n+1)。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.DeuteronBoundState.rms_radius_binding_energy": {
+    "en": "For any matched deuteron square-well mode with positive parameters, the normalization factor is strictly positive and the root-mean-square neutron-proton separation equals the square root of the second-moment factor divided by the norm factor expressed in terms of R, k, and the binding-energy decay parameter.",
+    "zh": "对任意正参数下的匹配氘核方势阱束缚模，归一化因子严格为正，且均方根中子-质子间距等于由势阱半径 R、阱内波数 k 及结合能衰减参数表示的二阶矩因子与归一化因子之比的平方根。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.DeuteronBoundState.deuteron_quantum_numbers": {
+    "en": "For a spin-triplet two-nucleon state containing an S-wave component under angular momentum coupling and Pauli antisymmetry, total angular momentum is J = 1, isospin is T = 0, and the only positive-parity orbital angular momenta allowed are S (l = 0) and D (l = 2).",
+    "zh": "在角动量耦合与费米子泡利反对称约束下，含 S 波成分的自旋三重态双核子体系必有总角动量 J = 1、同位旋 T = 0，且允许的正宇称轨道角动量只能为 S 波（l = 0）或 D 波（l = 2）。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.DeuteronBoundState.pure_s_quadrupole_zero": {
+    "en": "Any spherically symmetric nuclear density whose value depends only on radius has identically zero electric quadrupole moment.",
+    "zh": "任何仅依赖于径向距离的球对称核密度分布，其电四极矩恒等于零。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.DeuteronBoundState.nonzero_quadrupole_requires_d": {
+    "en": "In a positive-parity spin-triplet partial-wave expansion where each S-wave spin component is spherically symmetric, a nonzero electric quadrupole moment forces the D-wave (l = 2) to be present with a nonzero amplitude.",
+    "zh": "在每个 S 波自旋分量均球对称的正宇称自旋三重态分波展开中，只要电四极矩非零，就必然包含 D 波（l = 2）且其振幅在某处非零。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.DeuteronBoundState.model_exists": {
+    "en": "For any positive reduced mass and reduced Planck constant, there exist square-well parameters and a matched physical bound mode satisfying the single-level model assumptions with binding energy equal to 2.224 MeV.",
+    "zh": "对任意正约化质量与正约化普朗克常数，都存在满足单能级模型假设的球形方势阱参数及匹配物理束缚模，使其结合能恰好等于 2.224 MeV。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.NuclearShellModel.oscillator_degeneracy": {
+    "en": "In the three-dimensional spherical harmonic oscillator for one nucleon species, major shell N has total spin-orbital degeneracy (N + 1)*(N + 2).",
+    "zh": "对单一核子种类的三维球形谐振子势，第 N 个主壳层的自旋-轨道总简并度为 (N + 1)*(N + 2)。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.NuclearShellModel.oscillator_closures": {
+    "en": "Summing spherical harmonic oscillator shell degeneracies over the first seven major shells yields the cumulative closure numbers 2, 8, 20, 40, 70, 112, and 168.",
+    "zh": "将球形谐振子前七个主壳层的简并度依次累加，得到的累积闭合数依次为 2、8、20、40、70、112 和 168。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.NuclearShellModel.subshell_capacity": {
+    "en": "A spin-orbit coupled subshell labeled by doubled total angular momentum twoJ contains exactly twoJ + 1 magnetic substates.",
+    "zh": "由两倍总角动量 twoJ 标记的自旋-轨道耦合子壳层恰好包含 twoJ + 1 个磁子态。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.NuclearShellModel.aligned_eigenvalue": {
+    "en": "For the aligned spin-orbit partner with total angular momentum j = l + 1/2, the L-dot-S eigenvalue equals l/2.",
+    "zh": "对于总角动量 j = l + 1/2 的自旋-轨道顺向耦合态，L 点乘 S 的本征值等于 l/2。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.NuclearShellModel.opposed_eigenvalue": {
+    "en": "For the opposed spin-orbit partner with orbital angular momentum l = k + 1 and total angular momentum j = l - 1/2, the L-dot-S eigenvalue equals -(k + 2)/2.",
+    "zh": "对于轨道角动量 l = k + 1 且总角动量 j = l - 1/2 的自旋-轨道反向耦合态，L 点乘 S 的本征值等于 -(k + 2)/2。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.NuclearShellModel.spinOrbit_splitting": {
+    "en": "For any positive orbital angular momentum l, the difference between the aligned and opposed L-dot-S eigenvalues equals (2*l + 1)/2.",
+    "zh": "对任意正轨道角动量 l，顺向与反向耦合态的 L 点乘 S 本征值之差等于 (2*l + 1)/2。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.NuclearShellModel.aligned_energy_lt": {
+    "en": "With a negative spin-orbit coupling constant and positive orbital angular momentum l, the aligned j = l + 1/2 subshell lies strictly lower in energy than its opposed j = l - 1/2 partner.",
+    "zh": "当自旋-轨道耦合常数为负且轨道角动量 l 为正时，顺向耦合子壳层 j = l + 1/2 的能量严格低于其反向耦合伙伴 j = l - 1/2。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.NuclearShellModel.intruder_shift_strictAnti": {
+    "en": "With a negative spin-orbit coupling constant, the energy shift of the highest-j aligned intruder orbital decreases strictly as the major shell index N increases.",
+    "zh": "当自旋-轨道耦合常数为负时，各主壳层最高总角动量顺向闯入轨道的能量下移随主壳层序号 N 严格单调递减。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.NuclearShellModel.orbital_energy_formula": {
+    "en": "The integer-encoded orbital energy of any modified-oscillator multiplet in shell N equals 80*N - 2*(l*(l + 1) - N*(N + 3)/2) - 10 times its L-dot-S eigenvalue.",
+    "zh": "修正谐振子模型中第 N 壳层任一多重态的整数编码轨道能量等于 80*N - 2*(l*(l + 1) - N*(N + 3)/2) 减去 10 倍的 L 点乘 S 本征值。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.NuclearShellModel.ordered_spectrum": {
+    "en": "The expanded single-particle energy slot sequence is monotonically nondecreasing across the entire finite modified-oscillator spectrum.",
+    "zh": "展开后的单粒子能级槽序列在有限修正谐振子的全部能谱上单调不减。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.NuclearShellModel.magic_numbers_exact": {
+    "en": "Filtering the modified-oscillator spectrum for adjacent single-particle gaps of at least 25 or at least 28 dimensionless units selects the exact nuclear magic numbers 2, 8, 20, 28, 50, 82, and 126.",
+    "zh": "在修正谐振子能谱中按相邻单粒子能隙不小于 25 或不小于 28 个无量纲单位筛选，均精确得到核幻数 2、8、20、28、50、82 和 126。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.NuclearShellModel.separation_energy_jump": {
+    "en": "For any single-particle energy sequence, the drop in nucleon separation energy from occupation i to occupation i + 1 equals the single-particle energy gap e(i + 1) - e(i).",
+    "zh": "对任意单粒子能量序列，核子分离能从占据数 i 到 i + 1 的骤降量恰好等于相邻单粒子能级差 e(i + 1) - e(i)。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.NuclearShellModel.first_excitation_gap": {
+    "en": "For a nondecreasing single-particle energy sequence, the minimum particle-hole excitation energy across Fermi index i is attained by the adjacent gap e(i + 1) - e(i).",
+    "zh": "对单调不减的单粒子能量序列，跨越费米下标 i 的最小粒子-空穴激发能由相邻能级间隙 e(i + 1) - e(i) 取得。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.NuclearShellModel.closed_shell_signatures": {
+    "en": "In the physically rescaled modified-oscillator spectrum up to occupation 126, the nucleon separation-energy drop across slot i equals the scaled integer slot gap and coincides with the least particle-hole excitation energy.",
+    "zh": "在物理标度化后的修正谐振子能谱（截至占据数 126）中，跨越第 i 个能级槽的核子分离能落差等于标度化后的整数能级差，并与最小粒子-空穴激发能完全一致。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.NuclearShellModel.model_exists": {
+    "en": "There exists a concrete shell-model parameter set with unit scale, origin -600, and gap resolution 26 in which removing the 126th nucleon costs 154 units and removing the 127th costs 126 units.",
+    "zh": "存在一组具体的壳模型参数（标度 1、原点 -600、能隙分辨率 26），满足模型假设且移去第 126 个核子的分离能为 154、移去第 127 个核子的分离能为 126。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.MossbauerRecoilFreeFraction.relativistic_recoil_of_conservation": {
+    "en": "When a nucleus of rest energy R recoils with momentum p = -E/c opposite to a photon of energy E and satisfies the relativistic mass-shell relation with nonnegative total energy, its kinetic energy equals sqrt(R^2 + E^2) - R.",
+    "zh": "当静止能量为 R 的原子核以与能量为 E 的光子相反的动量 p = -E/c 反冲并满足总能量非负的相对论质壳关系时，其反冲动能等于 sqrt(R^2 + E^2) - R。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.MossbauerRecoilFreeFraction.nonrelativistic_recoil_of_conservation": {
+    "en": "With positive speed of light c and recoil momentum p = -E/c, the nonrelativistic nuclear recoil kinetic energy p^2/(2*M) equals E^2/(2*M*c^2).",
+    "zh": "在正光速 c 与反冲动量 p = -E/c 条件下，非相对论核反冲动能 p^2/(2*M) 等于 E^2/(2*M*c^2)。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.MossbauerRecoilFreeFraction.nonrelativistic_recoil_error": {
+    "en": "For any positive rest energy R and photon energy E, the nonrelativistic recoil energy E^2/(2*R) never underestimates the exact relativistic recoil energy and exceeds it by at most (E^2/(2*R))^2/(2*R).",
+    "zh": "对任意正静止能量 R 与光子能量 E，非相对论反冲能 E^2/(2*R) 不低于精确相对论反冲能，且其高估误差不超过 (E^2/(2*R))^2/(2*R)。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.MossbauerRecoilFreeFraction.free_line_centers_of_conservation": {
+    "en": "Solving relativistic energy-momentum conservation for a free nucleus of ground-state rest energy R and level spacing Delta uniquely determines the recoil-shifted emission and absorption line centers.",
+    "zh": "对基态静止能量为 R、能级间距为 Delta 的自由原子核求解相对论能量-动量守恒方程，可唯一确定受反冲频移的发射线中心与吸收线中心。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.MossbauerRecoilFreeFraction.iron57_recoil_and_line_separation": {
+    "en": "For the 14.4 keV transition of free iron-57 with rest energy 53 GeV and natural linewidth 4.7 neV, the emission recoil shift exceeds 400,000 natural linewidths and the separation between absorption and emission centers exceeds 800,000 natural linewidths.",
+    "zh": "对静止能量 53 GeV、跃迁能 14.4 keV、自然线宽 4.7 neV 的自由铁-57 核，发射反冲频移超过 40 万倍自然线宽，吸收与发射谱线中心间距超过 80 万倍自然线宽。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.MossbauerRecoilFreeFraction.oscillator_mean_occupation": {
+    "en": "For any positive dimensionless mode energy u, the Gibbs thermal mean occupation number of a quantum harmonic oscillator equals 1/(exp(u) - 1).",
+    "zh": "对任意正无量纲模能量 u，量子谐振子的吉布斯热平均占据数等于 1/(exp(u) - 1)。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.MossbauerRecoilFreeFraction.gaussian_elastic_fraction": {
+    "en": "For a centered Gaussian nuclear displacement distribution of variance v and photon wave number k, the squared modulus of the characteristic function equals the Lamb-Mossbauer recoil-free fraction exp(-k^2*v).",
+    "zh": "对零均值、方差为 v 的高斯核位移分布与光子波数 k，其特征函数模的平方恰好等于 Lamb-Mossbauer 无反冲分数 exp(-k^2*v)。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.MossbauerRecoilFreeFraction.fraction_tendsto_one_of_variance_tendsto_zero": {
+    "en": "At any fixed photon wave number k, the recoil-free fraction approaches one whenever the mean-square nuclear displacement variance tends to zero.",
+    "zh": "对任意固定光子波数 k，只要原子核均方位移方差趋于零，无反冲分数就趋近于一。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.MossbauerRecoilFreeFraction.debye_spectral_decomposition": {
+    "en": "For positive Debye temperature theta and nonnegative temperature T, integrating the Debye phonon density separates the nuclear displacement variance into a temperature-independent zero-point term 3*A/2 plus a thermal occupation integral.",
+    "zh": "对正德拜温度 theta 与非负温度 T，按德拜声子态密度积分可将核位移方差分解为与温度无关的零点振动项 3*A/2 以及热激发占据积分项。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.MossbauerRecoilFreeFraction.debye_zero_point_variance": {
+    "en": "At absolute zero temperature with positive cutoff variance A and Debye temperature theta, the Debye nuclear displacement variance equals 3*A/2 and remains strictly positive due to zero-point motion.",
+    "zh": "在绝对零度及正截断方差 A、正德拜温度 theta 下，德拜核位移方差等于 3*A/2，因零点振动而保持严格为正。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.MossbauerRecoilFreeFraction.debye_variance_cold_limit": {
+    "en": "For any positive Debye temperature, the Debye nuclear displacement variance converges to its zero-point value 3*A/2 as temperature approaches zero from above.",
+    "zh": "对任意正德拜温度，当温度从正侧趋于零时，德拜核位移方差收敛于其零点振动值 3*A/2。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.MossbauerRecoilFreeFraction.debye_fraction_zero": {
+    "en": "At zero temperature with positive physical constants, the Debye Lamb-Mossbauer recoil-free fraction equals exp(-3*E_R/(2*kB*theta)), where E_R = (hbar*k)^2/(2*M) is the free recoil energy, and lies strictly between zero and one.",
+    "zh": "在绝对零度及各正物理常数下，德拜模型的 Lamb-Mossbauer 无反冲分数等于 exp(-3*E_R/(2*kB*theta))（其中 E_R = (hbar*k)^2/(2*M) 为自由反冲能），且严格介于零和一之间。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.MossbauerRecoilFreeFraction.debye_fraction_cold_limit": {
+    "en": "As temperature approaches zero from above at fixed photon wave number and positive Debye temperature, the Debye recoil-free fraction converges to its zero-point limit exp(-k^2*(3*A/2)).",
+    "zh": "在固定光子波数与正德拜温度下，当温度从正侧趋于零时，德拜无反冲分数收敛于其零点振动极限 exp(-k^2*(3*A/2))。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.MossbauerRecoilFreeFraction.debye_fraction_strictAntiOn": {
+    "en": "For positive photon wave number, cutoff variance, and Debye temperature, the Debye recoil-free fraction is strictly decreasing as a function of nonnegative temperature.",
+    "zh": "对正光子波数、正截断方差与正德拜温度，德拜无反冲分数在非负温度区间上随温度严格单调递减。"
+  },
+  "ChemPaperLib.NuclearAndRadiochemistry.MossbauerRecoilFreeFraction.model_exists": {
+    "en": "There exists an admissible Mossbauer parameter tuple with positive free recoil energy whose zero-temperature Debye recoil-free fraction lies strictly between zero and one.",
+    "zh": "存在一组满足 Mossbauer 模型假设的物理参数，其自由反冲能严格为正，且零温德拜无反冲分数严格介于零和一之间。"
+  }
+}

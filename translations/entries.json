@@ -293,5 +293,650 @@
  },
  "Conjecture-LowerEndotacticPersistence": {
   "title": "下内向反应网络在任意正维度下有界正轨迹的一致持久性"
+ },
+ "M4-W5-FickDiffusion": {
+  "title": "Fick 定律与稳态一维扩散"
+ },
+ "M4-W5-HenryLaw": {
+  "title": "Henry 定律与相分配系数"
+ },
+ "M4-W5-ReactionEnthalpy": {
+  "title": "反应焓的 Kirchhoff 定律与 Hess 定律"
+ },
+ "M4-W5-PetriNet": {
+  "title": "反应网络的 Petri 网语义：标识与发射"
+ },
+ "M4-W5-WiringDiagrams": {
+  "title": "接线图与 operad 互连"
+ },
+ "M4-W5-FirstIntegrals": {
+  "title": "首次积分与保守平面系统"
+ },
+ "M4-W5-LinearSystems": {
+  "title": "线性系统、矩阵指数与稳定性三分"
+ },
+ "M4-W5-ScalarFlows": {
+  "title": "标量自治流中平衡点的分类"
+ },
+ "M4-W5-ElectrochemicalPotential": {
+  "title": "电化学势与相平衡"
+ },
+ "M4-W5-DarcyFlow": {
+  "title": "Darcy 定律与一维地下水流动"
+ },
+ "M4-W5-CauchyBinet": {
+  "title": "Cauchy-Binet 公式与 Gram 行列式体积"
+ },
+ "M4-W5-Gershgorin": {
+  "title": "Gershgorin 圆盘定理与特征值定位"
+ },
+ "M4-W5-FirstOrderRateLaws": {
+  "title": "一阶速率定律、半衰期与指数衰减"
+ },
+ "M4-W5-DulongPetit": {
+  "title": "杜隆-珀蒂定律及其经典极限"
+ },
+ "M4-W5-LeverRule": {
+  "title": "二元合金共晶与先共晶微观组分的质量分数"
+ },
+ "M4-W5-AngularMomentum": {
+  "title": "角动量代数与升降算符"
+ },
+ "M4-W5-SlaterDeterminant": {
+  "title": "Slater 行列式与多电子态的反对称性"
+ },
+ "M4-W5-ChemicalShift": {
+  "title": "核屏蔽、化学位移与不依赖场强的 ppm 标度"
+ },
+ "M4-W5-KoopmansIonization": {
+  "title": "Koopmans 定理与由轨道能量得到的电离能"
+ },
+ "M4-W5-MicrocanonicalEnsemble": {
+  "title": "微正则系综、等先验概率与 Boltzmann 熵"
+ },
+ "M4-W5-DegreeSequences": {
+  "title": "Erdos-Gallai 度序列刻画"
+ },
+ "M4-W5-ArrheniusLaw": {
+  "title": "表观催化活化能与温度敏感性比值"
+ },
+ "M4-W5-ClausiusInequality": {
+  "title": "Clausius 不等式与孤立系统的熵增"
+ },
+ "M4-W5-MaxwellRelations": {
+  "title": "由热力学微分恰当性导出的 Maxwell 关系"
+ },
+ "M4-W6-ConductometricTitration": {
+  "title": "电导滴定与拐点识别"
+ },
+ "M4-W6-DetectionLimitsFiguresOfMerit": {
+  "title": "线性校准的检测限与品质因数"
+ },
+ "M4-W6-KineticMethodsOfAnalysis": {
+  "title": "动力学分析法：初速率法与定时法"
+ },
+ "M4-W7-QualityControlCharts": {
+  "title": "分析测量的统计质量控制图"
+ },
+ "M4-W7-RedoxIndicatorTransition": {
+  "title": "氧化还原指示剂的变色范围与终点检测"
+ },
+ "M4-W6-DegreeOfReductionBalance": {
+  "title": "还原度与理论生物量产率"
+ },
+ "M4-W6-OsmoticVirial": {
+  "title": "蛋白质溶液的渗透维里展开"
+ },
+ "M4-W7-ProteinChargeIsoelectricPoint": {
+  "title": "蛋白质净电荷、缓冲与等电点"
+ },
+ "M4-W6-ScatchardAnalysis": {
+  "title": "Scatchard 变换及其统计局限"
+ },
+ "M4-W6-ConversionSelectivity": {
+  "title": "转化率、产率与选择性关系"
+ },
+ "M4-W6-MolecularMechanicsForceField": {
+  "title": "分子力学力场与成键拓扑"
+ },
+ "M4-W6-CellEfficiency": {
+  "title": "电化学池的电压效率、法拉第效率与能量效率"
+ },
+ "M4-W6-FaradayLaws": {
+  "title": "法拉第电解定律"
+ },
+ "M4-W7-SolubilityProduct": {
+  "title": "溶度积与同离子沉淀"
+ },
+ "M4-W7-BirkhoffVonNeumann": {
+  "title": "双随机矩阵的 Birkhoff-von Neumann 定理"
+ },
+ "M4-W7-LatticeClosureIteration": {
+  "title": "有限高格的不动点迭代与化学闭包算子"
+ },
+ "M4-W7-SylvesterInertia": {
+  "title": "Sylvester 惯性定律与二次型分类"
+ },
+ "M4-W7-PositronAnnihilationPairProduction": {
+  "title": "正电子湮灭与电子对产生阈值"
+ },
+ "M4-W7-RadiationAttenuation": {
+  "title": "指数衰减、半值层与平均自由程"
+ },
+ "M4-W7-RadiationDoseShielding": {
+  "title": "辐射剂量量与屏蔽估计"
+ },
+ "M4-W7-RadiochemicalYield": {
+  "title": "放化回收率、载体与比活度"
+ },
+ "M4-W7-AlkaneConformationalAnalysis": {
+  "title": "烷烃旋转异构体的扭转势与玻尔兹曼布居"
+ },
+ "M4-W6-RandomWalkDiffusion": {
+  "title": "随机行走、高斯扩散极限与扩散方程"
+ },
+ "M4-W6-FirstLawCycle": {
+  "title": "第一定律、循环过程与内能的路径无关性"
+ },
+ "M4-W10-MethodValidationStatistics": {
+  "title": "分析方法的统计比较：偏倚、精密度与离群值"
+ },
+ "M4-W10-PhotometricErrorPropagation": {
+  "title": "光度误差传递与最佳透射比"
+ },
+ "M4-W10-StandardAdditionAndInternalStandard": {
+  "title": "标准加入法与内标法"
+ },
+ "M4-W10-WeightedCalibrationRegression": {
+  "title": "异方差校准的加权最小二乘"
+ },
+ "M4-W10-PhotolysisRate": {
+  "title": "由光化通量与量子产率确定的光解速率"
+ },
+ "M4-W10-RadiativeForcing": {
+  "title": "温室气体的对数辐射强迫"
+ },
+ "M4-W10-DiffusionControlled": {
+  "title": "扩散控制反应速率与 Smoluchowski 遭遇速率"
+ },
+ "M4-W10-AvramiKinetics": {
+  "title": "约翰逊-梅尔-阿夫拉米-柯尔莫哥洛夫相变动力学"
+ },
+ "M4-W10-BornLandeLattice": {
+  "title": "玻恩-朗德晶格能与体积模量"
+ },
+ "M4-W8-BensonGroupAdditivity": {
+  "title": "理想气体热化学的 Benson 基团加和法"
+ },
+ "M4-W8-CarbocationHyperconjugationStability": {
+  "title": "碳正离子稳定性、超共轭与取代基排序"
+ },
+ "M4-W8-VSEPRGeometryPrediction": {
+  "title": "价层电子对互斥：位阻数分类与孤对电子排序"
+ },
+ "M4-W10-OsmoticVirial": {
+  "title": "聚合物溶液的渗透压与第二维里系数"
+ },
+ "M4-W10-SmoluchowskiCoagulation": {
+  "title": "布朗颗粒的斯莫卢霍夫斯基聚并"
+ },
+ "M4-W10-WettingCapillarity": {
+  "title": "杨氏方程与毛细压力"
+ },
+ "M4-W10-DopplerBroadening": {
+  "title": "多普勒展宽、高斯线型与 Voigt 轮廓"
+ },
+ "M4-W8-DensityOfStates": {
+  "title": "态密度及其与配分函数的 Laplace 变换关系"
+ },
+ "M4-W8-KineticTheory": {
+  "title": "气体分子运动论、Maxwell 速度分布与碰撞频率"
+ },
+ "M4-W8-CayleyPrufer": {
+  "title": "树的 Cayley 公式与 Prufer 序列"
+ },
+ "M4-W8-WienerIndex": {
+  "title": "树的 Wiener 指标与极值"
+ },
+ "M4-W8-AdsorptionRelaxation": {
+  "title": "吸附-脱附弛豫动力学"
+ },
+ "M4-W8-AdsorptionVanHoff": {
+  "title": "吸附平衡温度依赖的范特霍夫关系"
+ },
+ "M4-W10-CatalyticCycle": {
+  "title": "稳态催化循环与细致平衡"
+ },
+ "M4-W8-Deactivation": {
+  "title": "一阶催化剂失活与在线时间"
+ },
+ "M4-W10-EleyRideal": {
+  "title": "吸附态物种与气相物种之间的伊来-里迪尔动力学"
+ },
+ "M4-W10-LangmuirHinshelwood": {
+  "title": "朗缪尔-欣谢尔伍德双分子表面动力学"
+ },
+ "M4-W8-SiteBlocking": {
+  "title": "毒物与助剂对位点的封堵"
+ },
+ "M4-W8-Thermochemistry": {
+  "title": "反应焓的 Hess 定律与 Kirchhoff 定律"
+ },
+ "M4-W9-ResidenceTimeDistribution": {
+  "title": "理想反应器的停留时间分布"
+ },
+ "M4-W9-OpenNetworks": {
+  "title": "作为有限集 cospan 的开放反应网络"
+ },
+ "M4-W9-PopulationAnalysis": {
+  "title": "布居分析与电荷划分"
+ },
+ "M4-W9-DebyeHuckelActivity": {
+  "title": "Debye-Huckel 活度系数与离子强度"
+ },
+ "M4-W9-GeothermalConduction": {
+  "title": "稳态地热传导"
+ },
+ "M4-W13-LiebigMinimum": {
+  "title": "Liebig 最小因子定律"
+ },
+ "M4-W9-MetalSpeciation": {
+  "title": "金属-配体形态分布与条件形成常数"
+ },
+ "M4-W13-PhaseBoundaryClapeyron": {
+  "title": "相边界的 Clapeyron 方程"
+ },
+ "M4-W9-CourantFischer": {
+  "title": "Courant-Fischer 极小极大原理与特征值交错"
+ },
+ "M4-W13-KKTDuality": {
+  "title": "Karush-Kuhn-Tucker 条件与 Lagrange 对偶"
+ },
+ "M4-W13-Majorization": {
+  "title": "Karamata 控制不等式与 Schur 凸性"
+ },
+ "M4-W13-MatrixInversionUpdate": {
+  "title": "Sherman-Morrison-Woodbury 秩一更新恒等式"
+ },
+ "M4-W9-MatrixTree": {
+  "title": "矩阵-树定理与生成树计数"
+ },
+ "M4-W9-PerronFrobenius": {
+  "title": "非负矩阵的 Perron-Frobenius 定理"
+ },
+ "M4-W13-SchurComplement": {
+  "title": "分块半正定性的 Schur 补判据"
+ },
+ "M4-W13-SeparationAndTangent": {
+  "title": "分离超平面定理与 Gibbs 切线构造"
+ },
+ "M4-W13-AcidBaseCatalysis": {
+  "title": "一般酸碱催化与 Bronsted 关系"
+ },
+ "M4-W13-RadicalPolymerization": {
+  "title": "自由基聚合动力学与动力学链长"
+ },
+ "M4-W13-CurieWeiss": {
+  "title": "居里-外斯定律与平均场铁磁性"
+ },
+ "M4-W9-EinsteinHeatCapacity": {
+  "title": "晶格热容的爱因斯坦模型"
+ },
+ "M4-W13-GriffithFracture": {
+  "title": "脆性断裂的格里菲斯判据"
+ },
+ "M4-W13-VoigtReussBounds": {
+  "title": "弹性复合材料的沃伊特与罗伊斯界"
+ },
+ "M4-W13-BetaDecayEnergetics": {
+  "title": "beta 衰变能量学及其与电子俘获的竞争"
+ },
+ "M4-W13-ComptonScatteringKinematics": {
+  "title": "Compton 散射运动学与能量转移"
+ },
+ "M4-W13-NuclearFissionEnergetics": {
+  "title": "裂变能量学与裂变参数"
+ },
+ "M4-W13-RadioactiveCountingStatistics": {
+  "title": "放射性测量中的计数统计与死时间模型"
+ },
+ "M4-W9-FreelyJointedChain": {
+  "title": "自由连接链统计"
+ },
+ "M4-W9-EinsteinCoefficients": {
+  "title": "爱因斯坦系数、受激发射与普朗克定律"
+ },
+ "M4-W9-VibrationalNormalModes": {
+  "title": "多原子分子的简正模与 GF 本征值问题"
+ },
+ "M4-W9-PolyaEnumeration": {
+  "title": "Polya 枚举定理与循环指标多项式"
+ },
+ "M4-W9-ActivityCoefficients": {
+  "title": "非理想混合物中的活度、活度系数与 Henry 定律"
+ },
+ "M4-W9-VanDerWaals": {
+  "title": "van der Waals 方程、临界点与对应态"
+ },
+ "M4-W4-Gronwall": {
+  "title": "化学 ODE 的积分型 Gronwall 与 Bihari-LaSalle 比较界"
+ },
+ "M4-W4-DimensionalAnalysis": {
+  "title": "量纲分析与 Buckingham pi 定理"
+ },
+ "M4-W4-ReactionQValueThreshold": {
+  "title": "反应 Q 值、阈值与质心能量"
+ },
+ "M4-W4-CurtinHammettPrinciple": {
+  "title": "Curtin-Hammett 原理：构象预平衡与产物比"
+ },
+ "M4-W4-AutomorphismActions": {
+  "title": "自同构群、轨道-稳定子与分子轨道"
+ },
+ "M4-W11-ComplexometricAndRedoxTitration": {
+  "title": "配位滴定与氧化还原滴定的可行性"
+ },
+ "M4-W11-IonSelectiveElectrodeSelectivity": {
+  "title": "离子选择性电极响应与 Nikolsky-Eisenman 选择性"
+ },
+ "M4-W11-SolventExtractionDistribution": {
+  "title": "溶剂萃取、分配比与多级萃取"
+ },
+ "M4-W11-IsotopeDilutionMassSpectrometry": {
+  "title": "同位素稀释质谱法与最优混合同位素比"
+ },
+ "M4-W11-SignalAveragingAndFiltering": {
+  "title": "信号平均、滤波与匹配滤波器"
+ },
+ "M4-W11-CoulometricAnalysis": {
+  "title": "库仑分析与法拉第定律"
+ },
+ "M4-W11-ProteinLigandBindingAdair": {
+  "title": "结合多项式、Adair 方程与 Hill 系数"
+ },
+ "M4-W11-EnergyChargeCoupling": {
+  "title": "腺苷酸能荷与热力学耦合"
+ },
+ "M4-W11-NucleicAcidMelting": {
+  "title": "核酸熔解、最近邻加和性与杂交"
+ },
+ "M4-W11-ProtonMotiveForce": {
+  "title": "化学渗透耦合与质子动力势"
+ },
+ "M4-W11-SequenceAlignmentOptimality": {
+  "title": "动态规划对序列比对的最优性"
+ },
+ "M4-W11-EnzymeTemperatureOptimum": {
+  "title": "由 Arrhenius 活化与热失活决定的酶温度最适值"
+ },
+ "M4-W11-PhotosyntheticQuantumRequirement": {
+  "title": "Z 型方案化学计量与光合作用的热力学光子需求"
+ },
+ "M4-W11-PHRateProfile": {
+  "title": "pH-速率曲线与活性位点电离"
+ },
+ "M4-W11-EffectivenessNTU": {
+  "title": "换热器的效能-NTU 关系"
+ },
+ "M4-W11-ErgunPackedBed": {
+  "title": "填充床流动的 Ergun 方程"
+ },
+ "M4-W12-ConsecutiveReactions": {
+  "title": "连串一级反应中的最优时间"
+ },
+ "M4-W12-EquilibriumConversion": {
+  "title": "可逆反应的平衡转化率"
+ },
+ "M4-W12-GeometryOptimization": {
+  "title": "势能面优化与 Hessian 分类"
+ },
+ "M4-W12-NormalModesThermochemistry": {
+  "title": "简正模、零点能与谐振热化学"
+ },
+ "M4-W12-MetropolisMonteCarlo": {
+  "title": "Metropolis 蒙特卡洛抽样与细致平衡"
+ },
+ "M4-W12-KernelMachineLearningPotentials": {
+  "title": "核回归与机器学习势能面"
+ },
+ "M4-W12-ImplicitSolvationContinuum": {
+  "title": "连续介质隐式溶剂化：Born 模型与广义 Born 模型"
+ },
+ "M4-W12-GraphCanonicalization": {
+  "title": "分子图规范化与颜色精化"
+ },
+ "M4-W12-DistanceGeometryEmbedding": {
+  "title": "距离几何与界限平滑用于构象生成"
+ },
+ "M4-W12-BasisSetSuperpositionError": {
+  "title": "基组叠加误差与均衡校正"
+ },
+ "M4-W12-NudgedElasticBand": {
+  "title": "微动弹性带与攀爬镜像过渡态搜索"
+ },
+ "M4-W12-QMMMEnergyPartitioning": {
+  "title": "量子力学/分子力学能量划分"
+ },
+ "M4-W12-NagumoTangency": {
+  "title": "Nagumo 切向条件与区域的正不变性"
+ },
+ "M4-W12-OverpotentialDecomposition": {
+  "title": "池过电位的分解"
+ },
+ "M4-W12-BatteryThermodynamics": {
+  "title": "电化学池的开路电压与熵"
+ },
+ "M4-W12-CorrosionMixedPotential": {
+  "title": "腐蚀的混合电位理论"
+ },
+ "M4-W14-NeutronActivationAnalysis": {
+  "title": "中子活化分析与饱和因子"
+ },
+ "M4-W14-IsochronDating": {
+  "title": "等时线定年与由同位素比提取年龄"
+ },
+ "M4-W14-DecayHeat": {
+  "title": "停堆后的衰变热与 Way-Wigner 近似"
+ },
+ "M4-W14-FissionProductYields": {
+  "title": "裂变产物产额：归一化与质量分布"
+ },
+ "M4-W14-CyclohexaneConformersAndAValues": {
+  "title": "环己烷构象、环翻转与直立-平伏自由能差"
+ },
+ "M4-W14-ProchiralityAndStereotopicFaces": {
+  "title": "由取代试验判定的立体异位关系与前手性"
+ },
+ "M4-W14-SN2WaldenInversion": {
+  "title": "双分子亲核取代：背面进攻与瓦尔登翻转"
+ },
+ "M4-W14-E2AntiPeriplanarElimination": {
+  "title": "反式共平面 E2 消除的立体电子要求"
+ },
+ "M4-W14-GrunwaldWinsteinSolventScale": {
+  "title": "Grunwald-Winstein 溶剂解相关与溶剂电离能力"
+ },
+ "M4-W14-BellEvansPolanyiRelation": {
+  "title": "Bell-Evans-Polanyi 局部线性自由能关系"
+ },
+ "M4-W14-RadicalHalogenationSelectivity": {
+  "title": "自由基卤化的选择性与 Hammond 假设"
+ },
+ "M4-W14-ChelateEffect": {
+  "title": "螯合效应与大环效应作为平动熵效应"
+ },
+ "M4-W14-LigandSubstitutionMechanisms": {
+  "title": "配体取代机理与平面四方铂(II) 中的反位效应"
+ },
+ "M4-W14-StarkEffect": {
+  "title": "刚性转子与极性分子的斯塔克效应"
+ },
+ "M4-W14-ChemicalEquilibriumStatMech": {
+  "title": "由分子配分函数导出的化学平衡统计力学"
+ },
+ "M4-W15-GaussianIntegrals": {
+  "title": "Gauss 基函数与解析积分求值"
+ },
+ "M4-W15-BetheWeizsackerMassFormula": {
+  "title": "Bethe-Weizsacker 半经验质量公式与 beta 稳定性"
+ },
+ "M4-W15-HundsRulesTermSymbols": {
+  "title": "Hund 规则与由微观态计数得到的谱项符号"
+ },
+ "M4-W15-DissociativeAdsorption": {
+  "title": "双原子分子的解离朗缪尔吸附"
+ },
+ "M4-W15-TemkinIsotherm": {
+  "title": "能量非均匀表面的捷姆金等温线"
+ },
+ "M4-W15-MarsVanKrevelen": {
+  "title": "马斯-范克雷弗伦晶格氧氧化还原动力学"
+ },
+ "M4-W15-MetalDispersion": {
+  "title": "金属分散度与晶粒尺寸"
+ },
+ "M4-W15-PolyproticSpeciationAndTitration": {
+  "title": "多元酸的物种分布、电荷平衡与滴定曲线"
+ },
+ "M4-W15-IsotopePatternMassSpectrometry": {
+  "title": "质谱中的同位素峰型"
+ },
+ "M4-W15-AllostericMWCModel": {
+  "title": "Monod-Wyman-Changeux 双态变构模型"
+ },
+ "M4-W15-MetabolicControlAnalysis": {
+  "title": "代谢控制分析：求和定理与连通性定理"
+ },
+ "M4-W15-MembranePotentialGHK": {
+  "title": "电化学势与 Goldman-Hodgkin-Katz 方程"
+ },
+ "M4-W15-ZeroOrderUltrasensitivity": {
+  "title": "共价修饰循环中的零级超敏感性"
+ },
+ "M4-W15-WymanLinkage": {
+  "title": "配体与效应物结合之间的 Wyman 连锁关系"
+ },
+ "M4-W15-KineticProofreading": {
+  "title": "动力学校对与保真度的能量代价"
+ },
+ "M4-W15-MotzkinTransposition": {
+  "title": "Motzkin 转置定理与严格多面体择一"
+ },
+ "M4-W16-BETIsotherm": {
+  "title": "BET 多层吸附与单层容量"
+ },
+ "M4-W16-FowlerGuggenheim": {
+  "title": "福勒-古根海姆平均场晶格气等温线"
+ },
+ "M4-W16-EyringTST": {
+  "title": "艾林过渡态理论速率表达式"
+ },
+ "M4-W16-TransitionStateTheory": {
+  "title": "Eyring 过渡态理论与活化参数"
+ },
+ "M4-W16-BisubstrateKinetics": {
+  "title": "双底物动力学与机理判别"
+ },
+ "M4-W16-PathwayThermodynamicFeasibility": {
+  "title": "稳态途径通量的热力学可行性"
+ },
+ "M4-W16-PinchAnalysis": {
+  "title": "换热网络的夹点分析目标"
+ },
+ "M4-W16-FourierTransformInstrumentation": {
+  "title": "傅里叶变换仪器：采样、分辨率与切趾"
+ },
+ "M4-W16-PrincipalComponentCalibration": {
+  "title": "主成分校准与低秩逼近"
+ },
+ "M4-W16-RandlesSevcik": {
+  "title": "可逆伏安的 Randles-Sevcik 峰电流"
+ },
+ "M4-W16-KramersDegeneracy": {
+  "title": "源自时间反演对称性的 Kramers 简并"
+ },
+ "M4-W16-KineticIsotopeEffect": {
+  "title": "由零点能差导出的伯动力学同位素效应"
+ },
+ "M4-W16-HSABHardness": {
+  "title": "绝对硬度、亲电性与 Parr-Pearson 电荷转移模型"
+ },
+ "M4-W16-WadeMingosClusterRules": {
+  "title": "多面体硼烷与碳硼烷的 Wade-Mingos 规则"
+ },
+ "M4-W16-IrvingWilliamsSeries": {
+  "title": "Irving-Williams 序列：双峰形的 3d 稳定性趋势"
+ },
+ "M4-W16-MaierSaupeNematic": {
+  "title": "向列相转变的迈耶-索佩理论"
+ },
+ "M4-W17-HartreeFockSCF": {
+  "title": "Hartree-Fock 理论与 Roothaan-Hall 自洽场方程"
+ },
+ "M4-W17-ConfigurationInteraction": {
+  "title": "组态相互作用与变分行列式展开"
+ },
+ "M4-W17-MollerPlessetPerturbation": {
+  "title": "二阶 Moller-Plesset 微扰理论"
+ },
+ "M4-W17-CoupledClusterExponential": {
+  "title": "耦合簇理论与指数拟设"
+ },
+ "M4-W17-KohnShamDensityFunctional": {
+  "title": "Kohn-Sham 密度泛函理论与 Janak 定理"
+ },
+ "M4-W17-AlchemicalFreeEnergy": {
+  "title": "炼金术自由能估计量：微扰、积分与 Jarzynski"
+ },
+ "M4-W17-UmbrellaSamplingWHAM": {
+  "title": "伞形抽样、加权直方图分析与最优重加权"
+ },
+ "M4-W17-PeriodicBoundaryEwald": {
+  "title": "周期性边界条件与 Ewald 求和"
+ },
+ "M4-W17-ThermostatsAndBarostats": {
+  "title": "恒温器、恒压器与正则抽样"
+ },
+ "M4-W17-VariationalQuantumMonteCarlo": {
+  "title": "变分量子蒙特卡洛与扩散量子蒙特卡洛"
+ },
+ "M4-W17-TensorNetworkDMRG": {
+  "title": "矩阵乘积态与密度矩阵重正化群"
+ },
+ "M4-W17-WulffConstruction": {
+  "title": "平衡晶体形状的伍尔夫构造"
+ },
+ "M4-W17-SommerfeldGas": {
+  "title": "索末菲自由电子气"
+ },
+ "M4-W17-BlochTheorem": {
+  "title": "周期势的布洛赫定理"
+ },
+ "M4-W17-FrontierOrbitalPerturbation": {
+  "title": "前线轨道微扰理论：能隙、电荷与电子转移控制"
+ },
+ "M4-W17-JahnTellerTheorem": {
+  "title": "Jahn-Teller 定理：轨道简并态的自发对称性破缺"
+ },
+ "M4-W18-AlphaDecayGamowTheory": {
+  "title": "alpha 衰变与 Gamow 隧穿理论"
+ },
+ "M4-W18-DeuteronBoundState": {
+  "title": "作为方势阱束缚态的氘核"
+ },
+ "M4-W18-NuclearShellModel": {
+  "title": "核壳模型与幻数"
+ },
+ "M4-W18-MossbauerRecoilFreeFraction": {
+  "title": "反冲能与 Mossbauer 无反冲分数"
+ },
+ "M4-W18-CycloadditionSigmatropicRules": {
+  "title": "环加成与 sigma 迁移的 Woodward-Hoffmann 规则"
+ },
+ "M4-W18-OrganometallicCatalyticCycle": {
+  "title": "催化循环的质量平衡、转换频率与热力学一致性"
+ },
+ "M4-W18-Planarity": {
+  "title": "组合平面性：Euler 界、细分障碍与直线嵌入"
  }
 }

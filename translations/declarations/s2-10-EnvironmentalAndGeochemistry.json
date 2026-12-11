@@ -1,0 +1,482 @@
+{
+  "ChemPaperLib.EnvironmentalAndGeochemistry.DarcyFlow.specificDischarge_pos_of_deriv_neg": {
+    "en": "In Darcy flow through a porous medium with positive hydraulic conductivity K, a strictly negative hydraulic-head derivative at x produces a strictly positive specific discharge.",
+    "zh": "在水力传导率 K 为正的多孔介质达西流中，若水头在 x 处的导数严格为负，则该处的比流量严格为正。"
+  },
+  "ChemPaperLib.EnvironmentalAndGeochemistry.DarcyFlow.specificDischarge_neg_of_deriv_pos": {
+    "en": "In Darcy flow with positive hydraulic conductivity K, a strictly positive hydraulic-head derivative at x produces a strictly negative specific discharge.",
+    "zh": "在水力传导率 K 为正的达西流中，若水头在 x 处的导数严格为正，则该处的比流量严格为负。"
+  },
+  "ChemPaperLib.EnvironmentalAndGeochemistry.DarcyFlow.specificDischarge_eq_zero_of_deriv_eq_zero": {
+    "en": "Whenever the hydraulic-head derivative vanishes at a point x, the Darcy specific discharge at x is zero.",
+    "zh": "只要水头在某点 x 处的导数为零，该处的达西比流量即为零。"
+  },
+  "ChemPaperLib.EnvironmentalAndGeochemistry.DarcyFlow.head_affine_of_steady_flow": {
+    "en": "Across a porous column of positive length L with nonzero hydraulic conductivity K, any head function that is continuous on the closed interval from 0 to L and maintains a constant Darcy discharge in the interior must coincide with the affine profile interpolating its endpoint heads.",
+    "zh": "在长度为正 L、水力传导率 K 非零的多孔柱中，任何在闭区间 0 到 L 上连续且在内部保持达西流量恒定的水头函数，必然等于连接两端水头的仿射剖面。"
+  },
+  "ChemPaperLib.EnvironmentalAndGeochemistry.DarcyFlow.headProfile_hasDerivAt": {
+    "en": "The affine hydraulic-head profile interpolating heads h1 and h2 across length L has constant spatial derivative equal to (h2 - h1) / L at every point x.",
+    "zh": "在长度 L 上连接水头 h1 与 h2 的仿射水头剖面，在任意位置 x 处都具有恒定的空间导数 (h2 - h1) / L。"
+  },
+  "ChemPaperLib.EnvironmentalAndGeochemistry.DarcyFlow.specificDischarge_headProfile": {
+    "en": "For a column of nonzero length L, evaluating Darcy's specific discharge on the affine head profile between h1 and h2 yields the position-independent column discharge K * (h1 - h2) / L.",
+    "zh": "对非零长度 L 的多孔柱，按连接 h1 与 h2 的仿射水头剖面计算的达西比流量与位置无关，恒等于柱流量 K * (h1 - h2) / L。"
+  },
+  "ChemPaperLib.EnvironmentalAndGeochemistry.DarcyFlow.columnDischarge_shift_invariant": {
+    "en": "Adding the same constant datum shift a to both endpoint heads h1 and h2 leaves the Darcy column discharge unchanged.",
+    "zh": "将两端水头 h1 和 h2 同时加上同一常数基准偏移 a，达西柱流量保持不变。"
+  },
+  "ChemPaperLib.EnvironmentalAndGeochemistry.DarcyFlow.columnDischarge_pos_iff": {
+    "en": "For a porous column with positive hydraulic conductivity K and positive length L, the column discharge is strictly positive if and only if the downstream head h2 is strictly lower than the upstream head h1.",
+    "zh": "对水力传导率 K 和长度 L 均为正的多孔柱，柱流量严格为正的充要条件是下游水头 h2 严格低于上游水头 h1。"
+  },
+  "ChemPaperLib.EnvironmentalAndGeochemistry.DarcyFlow.seepageVelocity_eq_discharge_mul_inv_porosity": {
+    "en": "Given a positive cross-sectional area A and positive porosity theta, the seepage velocity computed from specific discharge Q / A equals both Q / (theta * A) and (Q / A) divided by theta.",
+    "zh": "在总横截面积 A 和孔隙度 theta 均为正的条件下，由比流量 Q / A 计算得到的渗流速度既等于 Q / (theta * A)，也等于比流量 Q / A 除以 theta。"
+  },
+  "ChemPaperLib.EnvironmentalAndGeochemistry.DarcyFlow.seepageVelocity_gt_discharge": {
+    "en": "When the specific discharge q is strictly positive and the porosity theta lies strictly between 0 and 1, the pore seepage velocity strictly exceeds the specific discharge q.",
+    "zh": "当比流量 q 严格为正且孔隙度 theta 严格介于 0 与 1 之间时，孔隙渗流速度严格大于比流量 q。"
+  },
+  "ChemPaperLib.EnvironmentalAndGeochemistry.DarcyFlow.seriesDischarge_eq": {
+    "en": "For two porous layers in series with positive conductivities K1, K2 and positive thicknesses d1, d2 carrying a common discharge q, multiplying the series equivalent conductivity by the total head drop divided by d1 + d2 recovers q.",
+    "zh": "对串联的两个正水力传导率 K1、K2 及正厚度 d1、d2 的多孔层，在共同流量 q 下，将串联等效传导率乘以两层总水头降与总厚度 d1 + d2 之比恰好还原流量 q。"
+  },
+  "ChemPaperLib.EnvironmentalAndGeochemistry.DarcyFlow.lt_seriesConductivity_of_ne": {
+    "en": "For two series layers with distinct positive conductivities K1 and K2 and positive thicknesses d1 and d2, the series equivalent conductivity is strictly greater than the smaller of K1 and K2.",
+    "zh": "对两个具有不同正传导率 K1、K2 和正厚度 d1、d2 的串联土层，其串联等效传导率严格大于 K1 与 K2 中的较小者。"
+  },
+  "ChemPaperLib.EnvironmentalAndGeochemistry.DarcyFlow.parallelDischarge_eq": {
+    "en": "For two parallel layers whose widths w1 and w2 have a nonzero sum under a shared hydraulic gradient g, the parallel equivalent conductivity multiplied by (w1 + w2) * g equals the sum of their individual discharges K1 * w1 * g and K2 * w2 * g.",
+    "zh": "对宽度之和 w1 + w2 非零且共享同一水力梯度 g 的两个并联层，并联等效传导率乘以 (w1 + w2) * g 等于两层各自流量 K1 * w1 * g 与 K2 * w2 * g 之和。"
+  },
+  "ChemPaperLib.EnvironmentalAndGeochemistry.DarcyFlow.parallelConductivity_lt_max_of_ne": {
+    "en": "For two parallel layers of positive widths w1 and w2 with distinct conductivities K1 and K2, the parallel equivalent conductivity is strictly less than the larger of K1 and K2.",
+    "zh": "对两个宽度 w1、w2 均为正且传导率 K1、K2 不相等的并联层，其并联等效传导率严格小于 K1 与 K2 中的较大者。"
+  },
+  "ChemPaperLib.EnvironmentalAndGeochemistry.DarcyFlow.parallelConductivity_gt_seriesConductivity": {
+    "en": "For two distinct positive conductivities K1 and K2 combined with the same positive weights w1 and w2, the parallel (arithmetic-mean) equivalent conductivity strictly exceeds the series (harmonic-mean) equivalent conductivity.",
+    "zh": "对两个不相等的正传导率 K1、K2 采用相同的正权重 w1、w2 组合时，并联（算术平均）等效传导率严格大于串联（调和平均）等效传导率。"
+  },
+  "ChemPaperLib.EnvironmentalAndGeochemistry.SolubilityProduct.ionProduct_eq": {
+    "en": "For a sparingly soluble salt with stoichiometric coefficients m and n and free ion concentrations a and b, the mass-action ion product equals a^m * b^n.",
+    "zh": "对化学计量系数为 m 和 n、游离离子浓度为 a 和 b 的难溶盐，其质量作用离子积等于 a^m * b^n。"
+  },
+  "ChemPaperLib.EnvironmentalAndGeochemistry.SolubilityProduct.detailedBalance_iff": {
+    "en": "When the precipitation rate constant kP is strictly positive, detailed balance equating dissolution flux kD to precipitation flux kP times the ion product holds if and only if a^m * b^n equals kD / kP.",
+    "zh": "当沉淀速率常数 kP 严格为正时，溶解通量 kD 等于沉淀通量 kP 乘以离子积的细致平衡条件成立，当且仅当 a^m * b^n 等于 kD / kP。"
+  },
+  "ChemPaperLib.EnvironmentalAndGeochemistry.SolubilityProduct.pureWater_product": {
+    "en": "When a salt releasing m moles of A and n moles of B dissolves to molar extent s in pure water with zero background common ion, the resulting ion product equals m^m * n^n * s^(m + n).",
+    "zh": "当释放 m 摩尔 A 与 n 摩尔 B 的难溶盐在无背景同离子的纯水中以摩尔溶解度 s 溶解时，所得离子积等于 m^m * n^n * s^(m + n)。"
+  },
+  "ChemPaperLib.EnvironmentalAndGeochemistry.SolubilityProduct.dissolutionProduct_strictMonoOn": {
+    "en": "With positive stoichiometric coefficients m and n and a nonnegative background common-ion concentration c, the dissolution ion product is strictly increasing in the dissolved extent s over all nonnegative s.",
+    "zh": "在化学计量系数 m、n 均为正且背景同离子浓度 c 非负的条件下，溶解离子积在所有非负溶解量 s 上随 s 严格单调递增。"
+  },
+  "ChemPaperLib.EnvironmentalAndGeochemistry.SolubilityProduct.existsUnique_solubility": {
+    "en": "Under positive stoichiometric coefficients m, n and a positive solubility product Ksp, for any nonnegative background common-ion concentration c there exists a unique strictly positive dissolved extent s whose ion product equals Ksp.",
+    "zh": "在正化学计量系数 m、n 与正溶度积 Ksp 的模型假设下，对任意非负背景同离子浓度 c，都存在唯一严格为正的溶解量 s 使其溶解离子积等于 Ksp。"
+  },
+  "ChemPaperLib.EnvironmentalAndGeochemistry.SolubilityProduct.solubility_spec": {
+    "en": "For any nonnegative background common-ion concentration c under the solubility-product model assumptions, the equilibrium solubility is strictly positive and satisfies the mass-action equality with Ksp.",
+    "zh": "在溶度积模型假设下，对任意非负背景同离子浓度 c，平衡溶解度严格为正且其对应的溶解离子积恰好等于 Ksp。"
+  },
+  "ChemPaperLib.EnvironmentalAndGeochemistry.SolubilityProduct.pureWater_solubility": {
+    "en": "In pure water with zero common-ion concentration, the equilibrium molar solubility of the salt equals (Ksp / (m^m * n^n))^(1 / (m + n)).",
+    "zh": "在同离子浓度为零的纯水中，该难溶盐的平衡摩尔溶解度等于 (Ksp / (m^m * n^n))^(1 / (m + n))。"
+  },
+  "ChemPaperLib.EnvironmentalAndGeochemistry.SolubilityProduct.solubility_strictAnti": {
+    "en": "Under the solubility-product model assumptions, equilibrium molar solubility is strictly decreasing as a function of the nonnegative background common-ion concentration.",
+    "zh": "在溶度积模型假设下，难溶盐的平衡摩尔溶解度随非负背景同离子浓度的增大而严格单调递减。"
+  },
+  "ChemPaperLib.EnvironmentalAndGeochemistry.SolubilityProduct.commonIon_lt_pureWater": {
+    "en": "Adding any strictly positive background concentration c of a common ion strictly reduces the salt's equilibrium solubility below its pure-water solubility.",
+    "zh": "加入任意严格为正的背景同离子浓度 c，都会使难溶盐的平衡溶解度严格低于其在纯水中的溶解度。"
+  },
+  "ChemPaperLib.EnvironmentalAndGeochemistry.SolubilityProduct.precipitationGibbs_eq_neg_log_ratio": {
+    "en": "For strictly positive ion concentrations a and b and standard dissolution Gibbs energy g in units of RT, the dimensionless precipitation Gibbs energy equals minus the natural logarithm of the ion product divided by the equilibrium constant exp(-g).",
+    "zh": "对严格为正的离子浓度 a、b 及以 RT 为单位的标准溶解吉布斯自由能 g，无量纲沉淀吉布斯自由能等于离子积与平衡常数 exp(-g) 之比的自然对数的相反数。"
+  },
+  "ChemPaperLib.EnvironmentalAndGeochemistry.SolubilityProduct.precipitation_favorable_iff": {
+    "en": "For strictly positive ion concentrations a and b, precipitation is thermodynamically favorable with negative precipitation Gibbs energy if and only if the ion product strictly exceeds the equilibrium constant.",
+    "zh": "对严格为正的离子浓度 a 和 b，沉淀在热力学上自发（沉淀吉布斯自由能严格为负）的充要条件是离子积严格大于平衡常数。"
+  },
+  "ChemPaperLib.EnvironmentalAndGeochemistry.SolubilityProduct.chemicalEquilibrium_iff": {
+    "en": "For strictly positive ion concentrations a and b, the precipitation Gibbs energy vanishes if and only if the equilibrium constant equals a^m * b^n.",
+    "zh": "对严格为正的离子浓度 a 和 b，沉淀吉布斯自由能为零的充要条件是平衡常数等于 a^m * b^n。"
+  },
+  "ChemPaperLib.EnvironmentalAndGeochemistry.SolubilityProduct.saturationIndex_pos_iff": {
+    "en": "For a strictly positive ion product Q and solubility product Ksp, the base-ten saturation index is strictly positive if and only if the solution is supersaturated with Q strictly greater than Ksp.",
+    "zh": "对严格为正的离子积 Q 与溶度积 Ksp，以 10 为底的饱和指数严格为正的充要条件是溶液处于过饱和状态（Q 严格大于 Ksp）。"
+  },
+  "ChemPaperLib.EnvironmentalAndGeochemistry.SolubilityProduct.saturationIndex_neg_iff": {
+    "en": "For a strictly positive ion product Q and solubility product Ksp, the base-ten saturation index is strictly negative if and only if the solution is undersaturated with Q strictly less than Ksp.",
+    "zh": "对严格为正的离子积 Q 与溶度积 Ksp，以 10 为底的饱和指数严格为负的充要条件是溶液处于欠饱和状态（Q 严格小于 Ksp）。"
+  },
+  "ChemPaperLib.EnvironmentalAndGeochemistry.SolubilityProduct.saturationIndex_zero_iff": {
+    "en": "For a strictly positive ion product Q and solubility product Ksp, the base-ten saturation index equals zero if and only if the solution is exactly saturated with Q equal to Ksp.",
+    "zh": "对严格为正的离子积 Q 与溶度积 Ksp，以 10 为底的饱和指数等于零的充要条件是溶液恰好饱和（Q 等于 Ksp）。"
+  },
+  "ChemPaperLib.EnvironmentalAndGeochemistry.PhotolysisRate.frequency_eq_integral": {
+    "en": "Under the local spectral band-balance assumptions on wavelengths from a to b, the total photolysis frequency across the band equals the integral of absorption cross section times quantum yield times actinic flux.",
+    "zh": "在波长区间 a 到 b 上满足局域光谱通量平衡假设时，该波段内的总光解速率常数等于吸收截面、量子产率与光化通量三者乘积的积分。"
+  },
+  "ChemPaperLib.EnvironmentalAndGeochemistry.PhotolysisRate.frequency_constant_band": {
+    "en": "When the absorption cross section s and quantum yield q are constant across a wavelength band from a to b, the band photolysis frequency factors as s * q times the integrated actinic flux.",
+    "zh": "当吸收截面 s 与量子产率 q 在波长区间 a 到 b 上均为常数时，该波段的光解速率常数等于 s * q 乘以波段内的积分光化通量。"
+  },
+  "ChemPaperLib.EnvironmentalAndGeochemistry.PhotolysisRate.frequency_two_bands": {
+    "en": "Across two adjacent wavelength bands from a to b and b to c with separate constant cross sections and quantum yields, the combined photolysis frequency equals the sum of the two band products s1 * q1 and s2 * q2 weighted by their integrated actinic fluxes.",
+    "zh": "在两个相邻波段 a 到 b 与 b 到 c 上各自取恒定吸收截面和量子产率时，总光解速率常数等于两波段各自的 s1 * q1 与 s2 * q2 乘以对应波段积分光化通量之和。"
+  },
+  "ChemPaperLib.EnvironmentalAndGeochemistry.PhotolysisRate.frequency_nonneg": {
+    "en": "If the absorption cross section, quantum yield, and actinic flux are all nonnegative throughout the wavelength band from a to b, then the resulting photolysis frequency is nonnegative.",
+    "zh": "若吸收截面、量子产率与光化通量在波段 a 到 b 上处处非负，则所得光解速率常数非负。"
+  },
+  "ChemPaperLib.EnvironmentalAndGeochemistry.PhotolysisRate.tripletFrequency_le_nonradiative": {
+    "en": "In a constant-parameter band with nonnegative cross section and actinic flux, if dissociation proceeds only via intersystem crossing so that its yield q does not exceed the triplet branching fraction phiISC, then the photolysis frequency is bounded above by s * (1 - phiR) times the integrated actinic flux.",
+    "zh": "在吸收截面与光化通量非负的常参数波段中，若光解离只能经系间窜越进行而使产率 q 不超过三重态分支比 phiISC，则光解速率常数不超过 s * (1 - phiR) 乘以波段积分光化通量。"
+  },
+  "ChemPaperLib.EnvironmentalAndGeochemistry.PhotolysisRate.frequency_dark": {
+    "en": "In complete darkness where the actinic photon flux is identically zero across the band from a to b, the photolysis frequency is zero.",
+    "zh": "在波段 a 到 b 上光化光子通量恒为零的完全黑暗条件下，光解速率常数为零。"
+  },
+  "ChemPaperLib.EnvironmentalAndGeochemistry.PhotolysisRate.frequency_scale": {
+    "en": "Scaling the actinic photon flux across a wavelength band by a constant factor k scales the resulting band photolysis frequency by the same factor k.",
+    "zh": "将波段内的光化光子通量统一按常数倍 k 缩放时，该波段的光解速率常数也按相同倍数 k 缩放。"
+  },
+  "ChemPaperLib.EnvironmentalAndGeochemistry.PhotolysisRate.frequency_add": {
+    "en": "The band photolysis frequency driven by the sum of two actinic photon flux fields equals the sum of the photolysis frequencies produced by each flux field individually.",
+    "zh": "由两个光化光子通量场叠加所驱动的波段光解速率常数，等于两个通量场各自单独产生的光解速率常数之和。"
+  },
+  "ChemPaperLib.EnvironmentalAndGeochemistry.PhotolysisRate.actinicFlux_at_depth": {
+    "en": "If the actinic flux at wavelength w undergoes unit-rate first-order attenuation with optical depth, then at any nonnegative optical depth it equals exp(-depth) times the surface actinic flux.",
+    "zh": "若波长 w 处的光化通量随光学深度按单位速率作一级衰减，则在任意非负光学深度处的光化通量等于 exp(-depth) 乘以地表光化通量。"
+  },
+  "ChemPaperLib.EnvironmentalAndGeochemistry.PhotolysisRate.frequency_at_depth": {
+    "en": "When every wavelength in the band undergoes identical first-order exponential extinction with optical depth, the band photolysis frequency at nonnegative depth equals exp(-depth) times the surface photolysis frequency.",
+    "zh": "当波段内所有波长均随光学深度按相同一级指数规律消光时，非负深度处的波段光解速率常数等于 exp(-depth) 乘以地表光解速率常数。"
+  },
+  "ChemPaperLib.EnvironmentalAndGeochemistry.PhotolysisRate.frequency_lt_surface": {
+    "en": "Under uniform first-order optical-depth attenuation, a strictly positive surface photolysis frequency strictly decreases at any strictly positive optical depth.",
+    "zh": "在均匀一级光学深度衰减条件下，只要地表光解速率常数严格为正，任意严格为正光学深度处的光解速率常数都严格小于地表值。"
+  },
+  "ChemPaperLib.EnvironmentalAndGeochemistry.PhotolysisRate.concentration_eq_exponential": {
+    "en": "An absorber undergoing source-free first-order photolytic loss at constant frequency J has concentration amount(0) * exp(-J * t) at every nonnegative time t.",
+    "zh": "在无源项条件下以恒定光解速率常数 J 作一级光解衰减的吸收物种，在任意非负时刻 t 的浓度等于初始浓度乘以 exp(-J * t)。"
+  },
+  "ChemPaperLib.EnvironmentalAndGeochemistry.PhotolysisRate.concentration_constant_in_dark": {
+    "en": "When the first-order photolysis frequency is zero in the dark, the absorber concentration remains constant at its initial value for all nonnegative times t.",
+    "zh": "当黑暗中一级光解速率常数为零时，吸收物种浓度在所有非负时刻 t 都保持为其初始值不变。"
+  },
+  "ChemPaperLib.EnvironmentalAndGeochemistry.PhotolysisRate.eFoldingTime_iff": {
+    "en": "For positive initial concentration and strictly positive photolysis frequency J, the surviving concentration equals amount(0) * exp(-1) at nonnegative time t if and only if t equals 1 / J.",
+    "zh": "在初始浓度与光解速率常数 J 均严格为正的条件下，非负时刻 t 的剩余浓度等于初始浓度乘以 exp(-1)，当且仅当 t 等于 1 / J。"
+  },
+  "ChemPaperLib.EnvironmentalAndGeochemistry.PhotolysisRate.meanLifetime_eq_reciprocal": {
+    "en": "For positive initial concentration and strictly positive photolysis frequency J, the mean photolytic lifetime defined as the integral of the normalized surviving fraction over positive time equals 1 / J.",
+    "zh": "在初始浓度与光解速率常数 J 均严格为正的条件下，归一化剩余份额在正时间上的积分所给出的平均光解寿命等于 1 / J。"
+  },
+  "ChemPaperLib.EnvironmentalAndGeochemistry.RadiativeForcing.opticalDepth_of_boltzmann_ratio": {
+    "en": "When the thermal energy gap beta * (E(i) - E(j)) increases linearly as s * x with spectral offset x at positive inverse temperature beta, scaling the Boltzmann population ratio by concentration c recovers the exponential-wing optical depth c * exp(-(s * x)).",
+    "zh": "在正逆温度 beta 下，若热能差 beta * (E(i) - E(j)) 随光谱偏移 x 呈线性关系 s * x，则浓度 c 乘以两能级玻尔兹曼布居比恰好给出指数谱翼光学深度 c * exp(-(s * x))。"
+  },
+  "ChemPaperLib.EnvironmentalAndGeochemistry.RadiativeForcing.existsUnique_unitDepth": {
+    "en": "For a positive spectral decay rate s and positive gas concentration c, the exponential absorption wing reaches unit optical depth at a unique spectral position x.",
+    "zh": "对正的光谱衰减率 s 与正的气体浓度 c，指数吸收谱翼在唯一的光谱位置 x 处达到单位光学深度。"
+  },
+  "ChemPaperLib.EnvironmentalAndGeochemistry.RadiativeForcing.edge_shift": {
+    "en": "Changing the gas concentration from positive baseline b to positive concentration c shifts the unit-optical-depth band edge by log(c / b) divided by the wing decay rate.",
+    "zh": "将气体浓度从正基准值 b 改变为正浓度 c 时，单位光学深度谱带边缘的位移等于 log(c / b) 除以谱翼衰减率。"
+  },
+  "ChemPaperLib.EnvironmentalAndGeochemistry.RadiativeForcing.forcing_eq_contrast_mul_shift": {
+    "en": "Integrating a constant outgoing-flux contrast across the spectral strip swept between the band edges at concentrations b and c yields the radiative forcing as contrast times the edge shift.",
+    "zh": "在浓度 b 与 c 对应的谱带边缘之间对恒定出射通量反差积分，得到辐射强迫等于通量反差乘以边缘位移。"
+  },
+  "ChemPaperLib.EnvironmentalAndGeochemistry.RadiativeForcing.forcing_log_ratio": {
+    "en": "Combining the unit-optical-depth edge shift with constant spectral contrast yields the logarithmic radiative forcing law (contrast / decay) * log(c / b) for positive concentrations b and c.",
+    "zh": "将单位光学深度边缘位移与恒定光谱反差结合，对任意正浓度 b 和 c 得到对数辐射强迫公式 (contrast / decay) * log(c / b)。"
+  },
+  "ChemPaperLib.EnvironmentalAndGeochemistry.RadiativeForcing.co2_forcing": {
+    "en": "Under the empirical CO2 calibration setting contrast / decay equal to 5.35 W/m^2, the radiative forcing between positive concentrations b and c equals 5.35 * log(c / b).",
+    "zh": "在将反差与衰减率之比标定为 5.35 W/m^2 的二氧化碳经验参数下，正浓度 b 到 c 的辐射强迫等于 5.35 * log(c / b)。"
+  },
+  "ChemPaperLib.EnvironmentalAndGeochemistry.RadiativeForcing.forcing_add": {
+    "en": "Radiative forcing is additive across successive concentration transitions from a to b and from b to c, summing directly to the forcing from a to c.",
+    "zh": "辐射强迫对连续的浓度变化具有可加性：从 a 到 b 与从 b 到 c 的辐射强迫之和等于从 a 直接到 c 的辐射强迫。"
+  },
+  "ChemPaperLib.EnvironmentalAndGeochemistry.RadiativeForcing.forcing_strictMono": {
+    "en": "From any fixed positive baseline concentration b, radiative forcing is strictly increasing as a function of positive final concentration.",
+    "zh": "对任意固定的正基准浓度 b，辐射强迫在所有正终态浓度上严格单调递增。"
+  },
+  "ChemPaperLib.EnvironmentalAndGeochemistry.RadiativeForcing.forcing_hasDerivAt": {
+    "en": "At any positive final concentration c relative to positive baseline b, the derivative of radiative forcing with respect to c equals (contrast / decay) / c.",
+    "zh": "相对于正基准浓度 b，辐射强迫在任意正终态浓度 c 处对 c 的导数等于 (contrast / decay) / c。"
+  },
+  "ChemPaperLib.EnvironmentalAndGeochemistry.RadiativeForcing.marginal_forcing_strictAnti": {
+    "en": "For any positive baseline concentration b, the marginal radiative forcing per unit concentration increment is strictly decreasing over all positive concentrations.",
+    "zh": "对任意正基准浓度 b，单位浓度增量产生的边际辐射强迫在所有正浓度上严格单调递减。"
+  },
+  "ChemPaperLib.EnvironmentalAndGeochemistry.RadiativeForcing.fixed_increment_strictAnti": {
+    "en": "Adding a fixed positive concentration increment d produces strictly smaller radiative forcing as the positive baseline concentration b increases.",
+    "zh": "加入固定的正浓度增量 d 所产生的辐射强迫，随正基准浓度 b 的升高而严格单调递减。"
+  },
+  "ChemPaperLib.EnvironmentalAndGeochemistry.RadiativeForcing.forcing_mul_concentration": {
+    "en": "Multiplying any positive baseline concentration b by a positive factor r produces the baseline-independent radiative forcing (contrast / decay) * log(r).",
+    "zh": "将任意正基准浓度 b 乘以正因子 r，产生的辐射强迫为与基准浓度无关的 (contrast / decay) * log(r)。"
+  },
+  "ChemPaperLib.EnvironmentalAndGeochemistry.RadiativeForcing.doubling_forcing": {
+    "en": "Doubling any positive baseline concentration b produces the constant radiative forcing (contrast / decay) * log(2).",
+    "zh": "将任意正基准浓度 b 翻倍所产生的辐射强迫恒等于 (contrast / decay) * log(2)。"
+  },
+  "ChemPaperLib.EnvironmentalAndGeochemistry.RadiativeForcing.doubling_baseline_independent": {
+    "en": "The radiative forcing caused by doubling a positive concentration a equals the forcing caused by doubling any other positive concentration b.",
+    "zh": "将正浓度 a 翻倍产生的辐射强迫，与将任意另一正浓度 b 翻倍产生的辐射强迫完全相等。"
+  },
+  "ChemPaperLib.EnvironmentalAndGeochemistry.RadiativeForcing.co2_doubling_bounds": {
+    "en": "Under the CO2 calibration contrast / decay = 5.35 W/m^2, the radiative forcing from doubling any positive concentration lies strictly between 3.708 and 3.709 W/m^2.",
+    "zh": "在二氧化碳标定值 contrast / decay = 5.35 W/m^2 下，任意正浓度翻倍所对应的辐射强迫严格介于 3.708 与 3.709 W/m^2 之间。"
+  },
+  "ChemPaperLib.EnvironmentalAndGeochemistry.GeothermalConduction.upwardFlux_eq_conductivity_mul_deriv": {
+    "en": "At every depth z in the closed crustal layer from 0 to L, a steady geothermal field satisfies Fourier's law equating upward heat flux to thermal conductivity k times the depth derivative of temperature.",
+    "zh": "在从地表 0 到基底 L 的闭地壳层内任意深度 z 处，稳态地热场满足傅里叶定律：向上热通量等于热导率 k 乘以温度对深度的导数。"
+  },
+  "ChemPaperLib.EnvironmentalAndGeochemistry.GeothermalConduction.flux_eq_surface_sub_production": {
+    "en": "Throughout the closed layer from 0 to L with uniform volumetric heat production H, the steady upward heat flux decreases linearly with depth as surface flux minus H * x.",
+    "zh": "在具有均匀体积产热率 H 的闭层 0 到 L 内，稳态向上热通量随深度线性递减，等于地表热通量减去 H * x。"
+  },
+  "ChemPaperLib.EnvironmentalAndGeochemistry.GeothermalConduction.gradient_eq_affine": {
+    "en": "For a steady geothermal layer with positive thermal conductivity k and constant heat production H, the temperature gradient at any depth z in 0 to L equals (surface flux - H * z) / k.",
+    "zh": "对热导率 k 为正且产热率 H 恒定的稳态地热层，闭区间 0 到 L 内任意深度 z 处的地温梯度等于 (地表热通量 - H * z) / k。"
+  },
+  "ChemPaperLib.EnvironmentalAndGeochemistry.GeothermalConduction.steady_temperature_curvature": {
+    "en": "In a steady layer with positive conductivity k, the temperature gradient has one-sided or interior derivative -H / k throughout the closed layer from 0 to L, and at every interior depth k times the second derivative of temperature equals -H.",
+    "zh": "在热导率 k 为正的稳态地热层中，温度梯度在整个闭层 0 到 L 上具有层内导数 -H / k，且在每个内部深度处 k 乘以温度的二阶导数等于 -H。"
+  },
+  "ChemPaperLib.EnvironmentalAndGeochemistry.GeothermalConduction.temperature_eq_quadratic": {
+    "en": "With positive thermal conductivity k and constant heat production H, the temperature of any steady geothermal solution on 0 to L is the quadratic profile T(0) + (q(0) / k) * x - H / (2 * k) * x^2.",
+    "zh": "当热导率 k 为正且产热率 H 恒定时，稳态地热解在闭层 0 到 L 上的温度必然等于二次剖面 T(0) + (q(0) / k) * x - H / (2 * k) * x^2。"
+  },
+  "ChemPaperLib.EnvironmentalAndGeochemistry.GeothermalConduction.surface_data_unique": {
+    "en": "Given positive conductivity k, volumetric heating H, and prescribed surface temperature Ts and surface flux qs, there is a unique steady geothermal solution (temperature, gradient, and flux) on the layer 0 to L matching those surface values.",
+    "zh": "给定正热导率 k、产热率 H 以及地表温度 Ts 与地表热通量 qs，层 0 到 L 上存在唯一的稳态地热解（温度、梯度与通量）满足该地表边界条件。"
+  },
+  "ChemPaperLib.EnvironmentalAndGeochemistry.GeothermalConduction.no_production_linear_unique": {
+    "en": "When volumetric heat production is zero and conductivity k is positive, the unique steady solution for prescribed surface temperature Ts and flux qs has linear temperature Ts + (qs / k) * x, constant gradient qs / k, and constant upward flux qs.",
+    "zh": "当体积产热率为零且热导率 k 为正时，给定地表温度 Ts 与热通量 qs 的唯一稳态解具有线性温度 Ts + (qs / k) * x、恒定梯度 qs / k 与恒定向上热通量 qs。"
+  },
+  "ChemPaperLib.EnvironmentalAndGeochemistry.GeothermalConduction.surface_flux_eq_basal_plus_production": {
+    "en": "For a steady layer of nonnegative thickness L, the upward surface heat flux equals the basal heat flux at depth L plus the total heat H * L produced within the column.",
+    "zh": "对非负厚度 L 的稳态地热层，地表向上热通量等于基底深度 L 处的热通量加上层内总产热 H * L。"
+  },
+  "ChemPaperLib.EnvironmentalAndGeochemistry.GeothermalConduction.basal_flux_data_unique": {
+    "en": "For positive conductivity k and nonnegative thickness L, prescribing the surface temperature Ts and basal heat flux qb uniquely determines the steady geothermal profile on 0 to L with implied surface flux qb + H * L.",
+    "zh": "在热导率 k 为正且厚度 L 非负时，给定地表温度 Ts 与基底热通量 qb 可唯一确定闭层 0 到 L 上的稳态地热剖面，其对应地表热通量为 qb + H * L。"
+  },
+  "ChemPaperLib.EnvironmentalAndGeochemistry.GeothermalConduction.endpoint_temperatures_unique": {
+    "en": "For positive conductivity k and strictly positive thickness L, prescribing both surface temperature Ts and basal temperature Tb uniquely determines the steady geothermal profile on 0 to L with surface flux k * (Tb - Ts) / L + H * L / 2.",
+    "zh": "在热导率 k 和厚度 L 均严格为正时，给定地表温度 Ts 与基底温度 Tb 可唯一确定闭层 0 到 L 上的稳态地热剖面，其地表热通量为 k * (Tb - Ts) / L + H * L / 2。"
+  },
+  "ChemPaperLib.EnvironmentalAndGeochemistry.GeothermalConduction.flux_strictAntiOn": {
+    "en": "With strictly positive volumetric heat production H, the upward heat flux of a steady geothermal layer strictly decreases with depth across 0 to L.",
+    "zh": "在体积产热率 H 严格为正时，稳态地热层的向上热通量在深度 0 到 L 上严格单调递减。"
+  },
+  "ChemPaperLib.EnvironmentalAndGeochemistry.GeothermalConduction.gradient_strictAntiOn": {
+    "en": "With positive thermal conductivity k and strictly positive heat production H, the steady geothermal temperature gradient strictly decreases with depth across 0 to L.",
+    "zh": "在热导率 k 与产热率 H 均严格为正时，稳态地温梯度在深度 0 到 L 上严格单调递减。"
+  },
+  "ChemPaperLib.EnvironmentalAndGeochemistry.GeothermalConduction.temperature_strictMonoOn": {
+    "en": "When thermal conductivity k and heat production H are strictly positive and the basal upward heat flux is nonnegative, temperature strictly increases with depth throughout 0 to L.",
+    "zh": "当热导率 k 与产热率 H 均严格为正且基底向上热通量非负时，温度在整个深度区间 0 到 L 上严格单调递增。"
+  },
+  "ChemPaperLib.EnvironmentalAndGeochemistry.GeothermalConduction.basal_temperature_excess": {
+    "en": "For positive conductivity k and nonnegative thickness L, internal heating H raises the basal temperature at fixed basal flux by exactly H * L^2 / (2 * k) above the unheated linear baseline.",
+    "zh": "在热导率 k 为正且厚度 L 非负的条件下，固定基底热通量时，内部产热 H 使基底温度比无产热线性基准恰好高出 H * L^2 / (2 * k)。"
+  },
+  "ChemPaperLib.EnvironmentalAndGeochemistry.GeothermalConduction.modelAssumptions_nonempty": {
+    "en": "The steady geothermal conduction model assumptions are realizable by an explicit physical layer with positive conductivity, positive thickness, and steady fields.",
+    "zh": "稳态地热传导模型的假设集合非空，可由一个具有正热导率、正厚度与稳态场的显式物理地层实现。"
+  },
+  "ChemPaperLib.EnvironmentalAndGeochemistry.LiebigMinimum.feasible_iff_le_minimum": {
+    "en": "A nonnegative growth rate g is jointly feasible under all resources in a finite nonempty set if and only if g does not exceed the minimum of the individual resource-supported rates.",
+    "zh": "在有限非空资源集合下，非负生长速率 g 对所有资源同时可行的充要条件是 g 不超过各单一资源所能支持速率的最小值。"
+  },
+  "ChemPaperLib.EnvironmentalAndGeochemistry.LiebigMinimum.growth_eq_minimum": {
+    "en": "Realized growth, defined as the supremum of all jointly feasible growth rates, equals the minimum of the individual resource capacities across the finite nonempty resource set.",
+    "zh": "由所有联合可行生长速率的上确界所定义的实际生长速率，等于有限非空资源集合中各单一资源承载能力的最小值。"
+  },
+  "ChemPaperLib.EnvironmentalAndGeochemistry.LiebigMinimum.exists_limiting_resource": {
+    "en": "In any finite nonempty collection of resources, there exists at least one limiting resource i whose capacity is minimal among all resources and equals the realized growth rate.",
+    "zh": "在任意有限非空资源集合中，至少存在一个限制性资源 i，其承载能力在所有资源中最小且恰好等于实际生长速率。"
+  },
+  "ChemPaperLib.EnvironmentalAndGeochemistry.LiebigMinimum.growth_mono": {
+    "en": "If every resource's supported rate under supply vector t is at least its supported rate under supply vector s, then realized growth under t is at least realized growth under s.",
+    "zh": "若供给向量 t 下每个资源所支持的速率都不低于供给向量 s 下的对应速率，则 t 下的实际生长速率不低于 s 下的实际生长速率。"
+  },
+  "ChemPaperLib.EnvironmentalAndGeochemistry.LiebigMinimum.growth_scale_invariant_of_individual": {
+    "en": "If every individual resource response function is invariant under positive scaling of its supply, then scaling the entire supply vector by any positive factor c leaves realized growth unchanged.",
+    "zh": "若每个单一资源的响应函数都在供给量作正比例缩放时保持不变，则将整个供给向量同乘任意正因子 c 后实际生长速率不变。"
+  },
+  "ChemPaperLib.EnvironmentalAndGeochemistry.LiebigMinimum.scale_invariance_converse_counterexample": {
+    "en": "There exists a two-resource system whose realized growth is invariant under all positive uniform supply scalings even though one individual resource response function is not scale-invariant.",
+    "zh": "存在一个双资源系统，其实际生长速率在所有正比例统一缩放下保持不变，尽管其中某单一资源的响应函数并不具有缩放不变性。"
+  },
+  "ChemPaperLib.EnvironmentalAndGeochemistry.LiebigMinimum.nonlimiting_enrichment_eq": {
+    "en": "Raising the capacity of a strictly nonlimiting resource i does not change the realized Liebig growth rate.",
+    "zh": "提高某个严格非限制性资源 i 的承载能力，不会改变李比希实际生长速率。"
+  },
+  "ChemPaperLib.EnvironmentalAndGeochemistry.LiebigMinimum.nonlimiting_marginal_zero": {
+    "en": "For a strictly nonlimiting resource i with a monotone response function, every forward difference quotient of realized growth with respect to increasing its supply above s(i) is zero.",
+    "zh": "对具有单调响应函数的严格非限制性资源 i，在高于当前供给 s(i) 的任意增补处，实际生长速率的前向差商均为零。"
+  },
+  "ChemPaperLib.EnvironmentalAndGeochemistry.LiebigMinimum.limiting_growth_increment": {
+    "en": "If a resource i is limiting both before and after its supply is updated to y, then the real change in realized growth equals the exact change in resource i's individual capacity.",
+    "zh": "若资源 i 在供给更新为 y 前后始终是限制性资源，则实际生长速率的实数增量恰好等于资源 i 自身承载能力的增量。"
+  },
+  "ChemPaperLib.EnvironmentalAndGeochemistry.LiebigMinimum.limiting_enrichment_strict_iff": {
+    "en": "When resource i remains limiting both before and after changing its supply to y, realized growth strictly increases if and only if resource i's own capacity strictly increases.",
+    "zh": "当资源 i 在供给改为 y 前后均保持为限制性资源时，实际生长速率严格增加的充要条件是资源 i 自身承载能力严格增加。"
+  },
+  "ChemPaperLib.EnvironmentalAndGeochemistry.LiebigMinimum.tied_enrichment_eq": {
+    "en": "When resource i is tied for the minimum capacity with a distinct limiting resource j, increasing resource i's capacity alone leaves realized growth unchanged.",
+    "zh": "当资源 i 与另一不同的限制性资源 j 并列处于最小承载能力时，仅提高资源 i 的承载能力不会改变实际生长速率。"
+  },
+  "ChemPaperLib.EnvironmentalAndGeochemistry.LiebigMinimum.limiting_plateau_counterexample": {
+    "en": "There exists a monotone two-resource system in which one resource remains the unique limiting factor for every supply increase above baseline, yet realized growth stays completely flat.",
+    "zh": "存在一个单调双资源系统，其中某一资源在供给高于基准的任意增补下始终是唯一限制因子，但实际生长速率仍保持完全平坦。"
+  },
+  "ChemPaperLib.EnvironmentalAndGeochemistry.LiebigMinimum.enrichment_strict_iff": {
+    "en": "Updating resource i's supply to y strictly raises realized growth if and only if both resource i's new capacity and every other resource's unchanged capacity strictly exceed the old growth rate.",
+    "zh": "将资源 i 的供给更新为 y 能严格提高实际生长速率的充要条件是：资源 i 的新承载能力以及其他所有未变资源的承载能力均严格大于原有生长速率。"
+  },
+  "ChemPaperLib.EnvironmentalAndGeochemistry.LiebigMinimum.budget_growth_eq_minimum": {
+    "en": "Under fixed strictly positive resource quotas q(i), the material-balance budget growth rate equals the minimum of the supply-to-quota ratios s(i) / q(i) across all resources.",
+    "zh": "在固定的严格正资源配额 q(i) 下，由物料平衡决定的预算生长速率等于所有资源供给与配额之比 s(i) / q(i) 的最小值。"
+  },
+  "ChemPaperLib.EnvironmentalAndGeochemistry.LiebigMinimum.budget_growth_scales": {
+    "en": "With strictly positive fixed resource quotas, scaling all resource supplies by any nonnegative factor c scales the budget growth rate by the exact same factor c.",
+    "zh": "在严格正固定资源配额下，将所有资源供给同乘任意非负因子 c 时，预算生长速率按相同因子 c 齐次缩放。"
+  },
+  "ChemPaperLib.EnvironmentalAndGeochemistry.MetalSpeciation.total_eq_free_mul_bindingSum": {
+    "en": "Under mass conservation and cumulative formation equilibria up to coordination number N, the total metal concentration factors as the free metal concentration c(0) multiplied by the binding polynomial bindingSum.",
+    "zh": "在物料守恒与配位数至多为 N 的累积络合平衡条件下，总金属浓度可分解为游离金属浓度 c(0) 与结合多项式 bindingSum 之积。"
+  },
+  "ChemPaperLib.EnvironmentalAndGeochemistry.MetalSpeciation.fraction_eq_alpha": {
+    "en": "For positive free metal concentration c(0) and positive free ligand concentration x under mass balance and cumulative formation equilibria, the concentration fraction c(i) / total of each species i at most N equals the normalized speciation weight alpha(i).",
+    "zh": "在游离金属浓度 c(0) 与游离配体浓度 x 均为正且满足物料守恒和累积形成平衡时，每个不大于 N 的形态 i 的浓度分数 c(i) / total 等于归一化分布系数 alpha(i)。"
+  },
+  "ChemPaperLib.EnvironmentalAndGeochemistry.MetalSpeciation.alpha_mem_Ioo": {
+    "en": "Under the metal-ligand model assumptions with positive maximum coordination N and positive cumulative constants, at any strictly positive free ligand concentration x every species fraction alpha(i) for i at most N lies strictly between 0 and 1.",
+    "zh": "在最大配位数 N 为正且累积形成常数均为正的金属-配体模型假设下，对任意严格为正的游离配体浓度 x，每个形态 i（不超过 N）的分布系数 alpha(i) 均严格介于 0 与 1 之间。"
+  },
+  "ChemPaperLib.EnvironmentalAndGeochemistry.MetalSpeciation.sum_alpha": {
+    "en": "At any strictly positive free ligand concentration x, the speciation fractions alpha(i) summed over the free metal and all N complexes equal 1.",
+    "zh": "在任意严格为正的游离配体浓度 x 下，游离金属及全部 N 种络合物的分布系数 alpha(i) 之和等于 1。"
+  },
+  "ChemPaperLib.EnvironmentalAndGeochemistry.MetalSpeciation.variance_pos": {
+    "en": "Under the metal-ligand speciation assumptions at any strictly positive free ligand concentration x, the variance of the bound ligand number is strictly positive.",
+    "zh": "在金属-配体形态分布模型假设下，对任意严格为正的游离配体浓度 x，结合配体数的方差严格为正。"
+  },
+  "ChemPaperLib.EnvironmentalAndGeochemistry.MetalSpeciation.hasDerivAt_mean_log": {
+    "en": "The derivative of the mean ligand number with respect to the natural logarithm of free ligand concentration t equals the ligand-number variance evaluated at x = exp(t).",
+    "zh": "平均配体结合数对游离配体浓度自然对数 t 的导数，恰好等于在 x = exp(t) 处计算的配体结合数方差。"
+  },
+  "ChemPaperLib.EnvironmentalAndGeochemistry.MetalSpeciation.strictMonoOn_mean": {
+    "en": "Under the metal-ligand speciation assumptions, the mean number of bound ligands is strictly increasing over all strictly positive free ligand concentrations.",
+    "zh": "在金属-配体形态分布模型假设下，平均结合配体数在所有严格为正的游离配体浓度上严格单调递增。"
+  },
+  "ChemPaperLib.EnvironmentalAndGeochemistry.MetalSpeciation.tendsto_mean_zero": {
+    "en": "As the free ligand concentration approaches 0 from above, the mean number of bound ligands converges to 0.",
+    "zh": "当游离配体浓度从正侧趋近于 0 时，平均结合配体数收敛于 0。"
+  },
+  "ChemPaperLib.EnvironmentalAndGeochemistry.MetalSpeciation.tendsto_mean_atTop": {
+    "en": "As the free ligand concentration grows without bound, the mean number of bound ligands converges to the maximum coordination capacity N.",
+    "zh": "当游离配体浓度趋于正无穷时，平均结合配体数收敛于最大配位容量 N。"
+  },
+  "ChemPaperLib.EnvironmentalAndGeochemistry.MetalSpeciation.alpha_ratio": {
+    "en": "For strictly positive free ligand concentration x and indices i strictly less than j at most N, the speciation ratio alpha(j) / alpha(i) equals (beta(j) / beta(i)) * x^(j - i).",
+    "zh": "对严格为正的游离配体浓度 x 以及满足 i 严格小于 j 且 j 不超过 N 的下标，分布系数之比 alpha(j) / alpha(i) 等于 (beta(j) / beta(i)) * x^(j - i)。"
+  },
+  "ChemPaperLib.EnvironmentalAndGeochemistry.MetalSpeciation.dominance_shift": {
+    "en": "For any two species indices i strictly less than j at most N, the ratio alpha(j) / alpha(i) is strictly increasing on positive free ligand concentrations and crosses equality at a unique positive concentration x.",
+    "zh": "对任意满足 i 严格小于 j 且 j 不超过 N 的两种形态，比值 alpha(j) / alpha(i) 在正游离配体浓度上严格单调递增，并在唯一正浓度 x 处满足两形态分布系数相等。"
+  },
+  "ChemPaperLib.EnvironmentalAndGeochemistry.MetalSpeciation.conditional_cumulative": {
+    "en": "Expressing a cumulative i-ligand complexation equilibrium in terms of side-reaction pools m' = m / aM and l' = l / aL multiplies the thermodynamic cumulative constant b by aM * aL^i.",
+    "zh": "将 i 配体累积络合平衡改写为副反应总池浓度 m' = m / aM 与 l' = l / aL 表示时，条件累积形成常数等于热力学常数 b 乘以 aM * aL^i。"
+  },
+  "ChemPaperLib.EnvironmentalAndGeochemistry.MetalSpeciation.conditional_formation": {
+    "en": "For a 1:1 metal-ligand complex with positive free concentrations and side-reaction fractions aM and aL, the conditional formation quotient c / (m' * l') equals K * aM * aL.",
+    "zh": "对游离浓度及副反应系数 aM、aL 均为正的 1:1 金属-配体络合物，条件形成常数商 c / (m' * l') 等于 K * aM * aL。"
+  },
+  "ChemPaperLib.EnvironmentalAndGeochemistry.MetalSpeciation.conditional_formation_le": {
+    "en": "When the thermodynamic formation constant K is nonnegative and the free-species fractions aM and aL both lie in (0, 1], the conditional formation constant c / (m' * l') does not exceed K.",
+    "zh": "当热力学形成常数 K 非负且游离态分数 aM、aL 均位于半开区间 (0, 1] 内时，条件形成常数 c / (m' * l') 不超过 K。"
+  },
+  "ChemPaperLib.EnvironmentalAndGeochemistry.MetalSpeciation.conditional_monoprotic": {
+    "en": "For a 1:1 complex with a monoprotic ligand obeying acid dissociation Ka * protonated = H * l in the unbound ligand pool, the conditional formation constant equals K * aM times the acid-base deprotonated fraction alpha1(Ka, H).",
+    "zh": "对满足未络合配体池酸解离平衡 Ka * protonated = H * l 的一元酸配体 1:1 络合物，条件形成常数等于 K * aM 乘以酸碱去质子化分布系数 alpha1(Ka, H)。"
+  },
+  "ChemPaperLib.EnvironmentalAndGeochemistry.PhaseBoundaryClapeyron.twoPhase_degreesOfFreedom": {
+    "en": "A regular single-component, two-phase, nonreacting thermodynamic system with surjective joint Gibbs-Duhem derivative has exactly 1 degree of freedom.",
+    "zh": "联合吉布斯-杜亥姆导数满射的正则单组分、两相、无化学反应热力学系统恰有 1 个自由度。"
+  },
+  "ChemPaperLib.EnvironmentalAndGeochemistry.PhaseBoundaryClapeyron.chemicalPotential_hasDerivAt": {
+    "en": "Along a differentiable pressure curve P(t) with derivative p' at temperature T, the molar chemical potential g(t, P(t)) has temperature derivative equal to minus its molar entropy plus its molar volume times p'.",
+    "zh": "沿在温度 T 处导数为 p' 的可微压力曲线 P(t)，摩尔化学势 g(t, P(t)) 对温度的导数等于负摩尔熵加上摩尔体积乘以 p'。"
+  },
+  "ChemPaperLib.EnvironmentalAndGeochemistry.PhaseBoundaryClapeyron.coexistence_tangent": {
+    "en": "At any two-phase coexistence point along a differentiable pressure curve P(T), the slope deriv P T multiplied by the molar volume jump equals the molar entropy jump.",
+    "zh": "沿可微两相共存压力曲线 P(T) 在任意共存温度 T 处，斜率 deriv P T 乘以摩尔体积跃变等于摩尔熵跃变。"
+  },
+  "ChemPaperLib.EnvironmentalAndGeochemistry.PhaseBoundaryClapeyron.coexistence_enthalpy_jump": {
+    "en": "Whenever the two phases share equal molar Gibbs potentials at (T, P(T)), the molar enthalpy jump equals temperature T times the molar entropy jump.",
+    "zh": "只要两相在 (T, P(T)) 处具有相等的摩尔吉布斯势，相变摩尔焓跃变就等于温度 T 乘以摩尔熵跃变。"
+  },
+  "ChemPaperLib.EnvironmentalAndGeochemistry.PhaseBoundaryClapeyron.zero_volume_jump_forces_zero_entropy_jump": {
+    "en": "At a differentiable two-phase coexistence point where the molar volume jump vanishes, the molar entropy jump must also vanish.",
+    "zh": "在可微两相共存点处，若相变摩尔体积跃变为零，则摩尔熵跃变也必然为零。"
+  },
+  "ChemPaperLib.EnvironmentalAndGeochemistry.PhaseBoundaryClapeyron.clapeyron_entropy_slope": {
+    "en": "At a coexistence point with nonzero molar volume jump, the Clapeyron slope deriv P T equals the molar entropy jump divided by the molar volume jump.",
+    "zh": "在摩尔体积跃变非零的两相共存点处，克拉佩龙斜率 deriv P T 等于摩尔熵跃变除以摩尔体积跃变。"
+  },
+  "ChemPaperLib.EnvironmentalAndGeochemistry.PhaseBoundaryClapeyron.clapeyron_enthalpy_slope": {
+    "en": "At a coexistence point with nonzero temperature T and nonzero molar volume jump, the Clapeyron slope deriv P T equals the molar enthalpy jump divided by T times the molar volume jump.",
+    "zh": "在温度 T 非零且摩尔体积跃变非零的两相共存点处，克拉佩龙斜率 deriv P T 等于摩尔焓跃变除以 T 与摩尔体积跃变之积。"
+  },
+  "ChemPaperLib.EnvironmentalAndGeochemistry.PhaseBoundaryClapeyron.pressure_slope_pos_iff": {
+    "en": "Under the Clapeyron model assumptions with positive temperature T and nonzero volume jump, the coexistence pressure slope deriv P T is strictly positive if and only if the product of the molar enthalpy jump and molar volume jump is strictly positive.",
+    "zh": "在温度 T 为正且摩尔体积跃变非零的克拉佩龙模型假设下，共存压力斜率 deriv P T 严格为正的充要条件是摩尔焓跃变与摩尔体积跃变之积严格为正。"
+  },
+  "ChemPaperLib.EnvironmentalAndGeochemistry.PhaseBoundaryClapeyron.coexistence_pressure_strictMonoOn": {
+    "en": "If the coexistence pressure P is continuous on a convex temperature set I and satisfies the Clapeyron assumptions with positive enthalpy-volume jump product at every interior point, then P is strictly increasing on I.",
+    "zh": "若共存压力 P 在凸温度集合 I 上连续，且在 I 的每个内点都满足克拉佩龙假设并具有正的焓-体积跃变之积，则 P 在 I 上严格单调递增。"
+  },
+  "ChemPaperLib.EnvironmentalAndGeochemistry.PhaseBoundaryClapeyron.idealVapour_volume_jump": {
+    "en": "When the second phase obeys the ideal gas law P(T) * V2 = R * T, the pressure multiplied by the molar volume jump equals R * T minus P(T) times the first phase's molar volume.",
+    "zh": "当第二相服从理想气体状态方程 P(T) * V2 = R * T 时，压力乘以摩尔体积跃变等于 R * T 减去 P(T) 乘以第一相的摩尔体积。"
+  },
+  "ChemPaperLib.EnvironmentalAndGeochemistry.PhaseBoundaryClapeyron.idealVapour_log_slope_finiteLiquid": {
+    "en": "Under the Clapeyron assumptions with positive coexistence pressure and an ideal vapour phase, retaining a finite liquid molar volume gives the derivative of log(P(t)) at T as the molar enthalpy jump divided by T * (R * T - P(T) * V1).",
+    "zh": "在共存压力为正且气相为理想气体的克拉佩龙假设下，保留有限液相摩尔体积时，log(P(t)) 在 T 处的导数等于摩尔焓跃变除以 T * (R * T - P(T) * V1)。"
+  },
+  "ChemPaperLib.EnvironmentalAndGeochemistry.PhaseBoundaryClapeyron.clausiusClapeyron_pressure_hasDerivAt": {
+    "en": "At a coexistence point with positive T, P(T), and R where the vapour is ideal and the liquid molar volume is neglected as zero, the coexistence pressure has Clausius-Clapeyron derivative P(T) * deltaH / (R * T^2).",
+    "zh": "在温度 T、压力 P(T) 与气体常数 R 均为正、气相为理想气体且忽略液相摩尔体积为零的共存点处，共存压力具有克劳修斯-克拉佩龙导数 P(T) * deltaH / (R * T^2)。"
+  },
+  "ChemPaperLib.EnvironmentalAndGeochemistry.PhaseBoundaryClapeyron.clausiusClapeyron_log_hasDerivAt": {
+    "en": "At a coexistence point with positive T, P(T), and R where the vapour is ideal and the liquid molar volume is zero, log(P(t)) has temperature derivative equal to the molar enthalpy jump divided by R * T^2.",
+    "zh": "在温度 T、压力 P(T) 与气体常数 R 均为正、气相为理想气体且液相摩尔体积为零的共存点处，log(P(t)) 对温度的导数等于摩尔焓跃变除以 R * T^2。"
+  },
+  "ChemPaperLib.EnvironmentalAndGeochemistry.PhaseBoundaryClapeyron.clausiusClapeyron_two_temperatures": {
+    "en": "Over a convex interval I of positive temperatures with positive coexistence pressure, ideal vapour, zero liquid volume, and constant latent heat L, the log pressure ratio log(P(b) / P(a)) between any two points a and b in I equals (L / R) * (1 / a - 1 / b).",
+    "zh": "在正温度凸区间 I 上，若共存压力为正、气相为理想气体、液相体积为零且相变潜热恒为 L，则 I 内任意两温度 a、b 之间的对数压力比 log(P(b) / P(a)) 等于 (L / R) * (1 / a - 1 / b)。"
+  },
+  "ChemPaperLib.EnvironmentalAndGeochemistry.PhaseBoundaryClapeyron.modelAssumptions_realizable": {
+    "en": "There exist explicit phase potentials and coexistence curve P(T) = T satisfying the Clapeyron model assumptions at every positive temperature T with unit molar volume jump and molar enthalpy jump equal to T.",
+    "zh": "存在显式相势函数与共存曲线 P(T) = T，在每个正温度 T 处均满足克拉佩龙模型假设，且摩尔体积跃变为 1、摩尔焓跃变等于 T。"
+  }
+}

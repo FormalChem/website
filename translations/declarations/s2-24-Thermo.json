@@ -1,0 +1,362 @@
+{
+  "ChemPaperLib.Thermodynamics.ClausiusInequality.carnot_reference_heat": {
+    "en": "At any equilibrium state a, a Carnot auxiliary cycle can absorb heat -q from a reservoir at temperature t while exchanging heat equal to the reference temperature times q/t with the reference bath.",
+    "zh": "在任意平衡态 a 处，一个 Carnot 辅助循环可以从温度为 t 的热源吸收热量 -q，同时与参考热浴交换等于参考温度乘以 q/t 的热量。"
+  },
+  "ChemPaperLib.Thermodynamics.ClausiusInequality.reference_compensation": {
+    "en": "For any finite list of thermal contacts at state a, a finite bank of reversible Carnot auxiliaries reversibly replaces the entire contact ledger with a single exchange at the reference bath equal to the reference temperature times the reduced heat.",
+    "zh": "对状态 a 处的任意有限热接触列表，一组有限的可逆 Carnot 辅助循环可以可逆地将全部热接触账本替换为与参考热浴的单一热交换，其热量等于参考温度乘以约化热。"
+  },
+  "ChemPaperLib.Thermodynamics.ClausiusInequality.finite_cycle_clausius": {
+    "en": "For any feasible thermodynamic cycle from state a back to a exchanging heat through a finite list of reservoir contacts, the total reduced heat is at most zero.",
+    "zh": "对任何从状态 a 出发并返回 a、通过有限个热源接触交换热量的可行热力学循环，其总约化热不超过零。"
+  },
+  "ChemPaperLib.Thermodynamics.ClausiusInequality.finite_reversible_cycle_eq_zero": {
+    "en": "For any reversible thermodynamic cycle from state a back to a exchanging heat through a finite list of reservoir contacts, the total reduced heat equals zero.",
+    "zh": "对任何从状态 a 出发并返回 a、通过有限个热源接触交换热量的可逆热力学循环，其总约化热等于零。"
+  },
+  "ChemPaperLib.Thermodynamics.ClausiusInequality.entropy_difference_reference": {
+    "en": "Between any two equilibrium states a and b, there is a reversible process exchanging heat only with the reference bath in an amount equal to the reference temperature times the entropy difference from a to b.",
+    "zh": "在任意两个平衡态 a 与 b 之间，存在一个仅与参考热浴交换热量的可逆过程，所交换的热量等于参考温度乘以从 a 到 b 的熵差。"
+  },
+  "ChemPaperLib.Thermodynamics.ClausiusInequality.finite_path_clausius": {
+    "en": "For any feasible process from state a to state b with a finite list of reservoir contacts, the reduced heat absorbed along the process is at most the entropy difference from a to b.",
+    "zh": "对任何从状态 a 到状态 b、带有有限个热源接触的可行过程，过程吸收的约化热不超过从 a 到 b 的熵差。"
+  },
+  "ChemPaperLib.Thermodynamics.ClausiusInequality.finite_reversible_iff_entropy_eq": {
+    "en": "A feasible process from state a to state b with a finite contact list is reversible if and only if the entropy change from a to b equals its reduced heat.",
+    "zh": "一个从状态 a 到状态 b、带有有限热接触列表的可行过程是可逆的，当且仅当从 a 到 b 的熵变等于其约化热。"
+  },
+  "ChemPaperLib.Thermodynamics.ClausiusInequality.finite_isolated_entropy_nondecreasing": {
+    "en": "In any feasible isolated process from state a to state b with zero heat exchange, the entropy of b is at least the entropy of a.",
+    "zh": "在任何从状态 a 到状态 b、热交换为零的可行孤立过程中，末态 b 的熵不小于初态 a 的熵。"
+  },
+  "ChemPaperLib.Thermodynamics.ClausiusInequality.finite_isolated_entropy_eq_iff_reversible": {
+    "en": "For a feasible isolated process from state a to state b with zero heat exchange, entropy remains unchanged if and only if the process is reversible.",
+    "zh": "对从状态 a 到状态 b、热交换为零的可行孤立过程，熵保持不变当且仅当该过程是可逆的。"
+  },
+  "ChemPaperLib.Thermodynamics.ClausiusInequality.isothermal_path_of_single_exchange": {
+    "en": "If a continuous heat path stays at a constant temperature t over the unit time interval and a single bath exchange of its integrated total heat is feasible from a to b, then the path's continuous heat exchange is attainable from a to b.",
+    "zh": "若一条连续传热路径在单位时间区间上保持恒定温度 t，且其积分总热量在温度 t 处的单次热浴交换从 a 到 b 可行，则该路径的连续热交换从 a 到 b 是可达的。"
+  },
+  "ChemPaperLib.Thermodynamics.ClausiusInequality.integral_path_clausius": {
+    "en": "For any continuous heat path whose exchange is attainable from state a to state b, the time integral of heat rate divided by temperature over the unit interval is at most the entropy difference from a to b.",
+    "zh": "对任意热交换从状态 a 到状态 b 可达的连续传热路径，热流率除以温度在单位时间区间上的积分不超过从 a 到 b 的熵差。"
+  },
+  "ChemPaperLib.Thermodynamics.ClausiusInequality.integral_cycle_clausius": {
+    "en": "For any continuous cyclic heat path whose exchange is attainable from state a back to a, the time integral of heat rate divided by temperature over the unit interval is at most zero.",
+    "zh": "对任意热交换从状态 a 回到 a 可达的连续循环传热路径，热流率除以温度在单位时间区间上的积分不超过零。"
+  },
+  "ChemPaperLib.Thermodynamics.ClausiusInequality.integral_reversible_cycle_eq_zero": {
+    "en": "For any continuous cyclic heat path whose exchange is limit-reversible at state a, the time integral of heat rate divided by temperature over the unit interval equals zero.",
+    "zh": "对任意热交换在状态 a 处极限可逆的连续循环传热路径，热流率除以温度在单位时间区间上的积分等于零。"
+  },
+  "ChemPaperLib.Thermodynamics.ClausiusInequality.isolated_entropy_nondecreasing": {
+    "en": "For any attainable continuous heat path from state a to state b whose heat rate vanishes throughout the unit interval, the entropy of b is at least the entropy of a.",
+    "zh": "对任意从状态 a 到状态 b 可达、且热流率在单位区间上恒为零的连续传热路径，末态 b 的熵不小于初态 a 的熵。"
+  },
+  "ChemPaperLib.Thermodynamics.ClausiusInequality.isolated_entropy_eq_iff_reversible": {
+    "en": "For an attainable continuous heat path from state a to state b with identically zero heat rate, the entropy of b equals that of a if and only if the heat exchange is limit-reversible.",
+    "zh": "对从状态 a 到状态 b 可达且热流率恒为零的连续传热路径，末态 b 与初态 a 熵相等当且仅当该热交换是极限可逆的。"
+  },
+  "ChemPaperLib.Thermodynamics.MaxwellRelations.firstPartial_eq_deriv": {
+    "en": "At any point where a two-variable thermodynamic field f is differentiable, its first partial derivative equals the one-variable derivative with respect to the first coordinate holding the second coordinate fixed.",
+    "zh": "在二元热力学场 f 可微的任意点处，其第一偏导数等于固定第二坐标时关于第一坐标的一元导数。"
+  },
+  "ChemPaperLib.Thermodynamics.MaxwellRelations.secondPartial_eq_deriv": {
+    "en": "At any point where a two-variable thermodynamic field f is differentiable, its second partial derivative equals the one-variable derivative with respect to the second coordinate holding the first coordinate fixed.",
+    "zh": "在二元热力学场 f 可微的任意点处，其第二偏导数等于固定第一坐标时关于第二坐标的一元导数。"
+  },
+  "ChemPaperLib.Thermodynamics.MaxwellRelations.hessian_symmetric": {
+    "en": "At any point where a thermodynamic field f is twice continuously differentiable, its second Fréchet derivative is symmetric across any pair of tangent directions v and w.",
+    "zh": "在热力学场 f 二阶连续可微的任意点处，其二阶 Fréchet 导数对任意一对切方向 v 与 w 都是对称的。"
+  },
+  "ChemPaperLib.Thermodynamics.MaxwellRelations.hessian_antisymmetricPart_zero": {
+    "en": "At any point where a thermodynamic field f is twice continuously differentiable, the antisymmetric part of its second Fréchet derivative vanishes for all direction pairs v and w.",
+    "zh": "在热力学场 f 二阶连续可微的任意点处，其二阶 Fréchet 导数的反对称部分对所有方向对 v 与 w 恒为零。"
+  },
+  "ChemPaperLib.Thermodynamics.MaxwellRelations.mixedPartials_commute": {
+    "en": "At any point where a thermodynamic field f is twice continuously differentiable, taking the second partial of the first partial gives the same value as taking the first partial of the second partial.",
+    "zh": "在热力学场 f 二阶连续可微的任意点处，对第一偏导再求第二偏导与对第二偏导再求第一偏导的结果相等。"
+  },
+  "ChemPaperLib.Thermodynamics.MaxwellRelations.stateFunction_iff_symmetric": {
+    "en": "A differentiable covector field on an open convex state region is the exact differential of a scalar state function on that region if and only if its Fréchet derivative is symmetric everywhere in the region.",
+    "zh": "开凸状态区域上的可微余向量场是该区域上某标量状态函数的恰当微分，当且仅当其 Fréchet 导数在区域内处处对称。"
+  },
+  "ChemPaperLib.Thermodynamics.MaxwellRelations.stateFunction_iff_crossPartials": {
+    "en": "A differentiable coordinate one-form with components a and b on an open convex state region is the exact differential of a state function if and only if the second partial of a equals the first partial of b throughout the region.",
+    "zh": "开凸状态区域上分量为 a 与 b 的可微坐标 1-形式是某状态函数的恰当微分，当且仅当 a 的第二偏导在该区域内处处等于 b 的第一偏导。"
+  },
+  "ChemPaperLib.Thermodynamics.MaxwellRelations.internalEnergy_differential": {
+    "en": "Wherever the internal energy U is differentiable in entropy-volume coordinates, its total differential is the one-form with coefficients temperature and minus pressure.",
+    "zh": "在内能 U 于熵-体积坐标下可微的任意点处，其全微分为以温度与负压强为系数的 1-形式。"
+  },
+  "ChemPaperLib.Thermodynamics.MaxwellRelations.helmholtz_differential": {
+    "en": "On a differentiable inverse branch expressing entropy s in temperature-volume coordinates where temperature matches the first coordinate, the differential of the Helmholtz free energy has coefficients minus entropy and minus pressure.",
+    "zh": "在温度-体积坐标下将熵 s 表示为可微反函数分支且温度与第一坐标一致的点处，Helmholtz 自由能的微分以负熵和负压强为系数。"
+  },
+  "ChemPaperLib.Thermodynamics.MaxwellRelations.enthalpy_differential": {
+    "en": "On a differentiable inverse branch expressing volume v in entropy-pressure coordinates where pressure matches the second coordinate, the differential of the enthalpy has coefficients temperature and volume.",
+    "zh": "在熵-压强坐标下将体积 v 表示为可微反函数分支且压强与第二坐标一致的点处，焓的微分以温度和体积为系数。"
+  },
+  "ChemPaperLib.Thermodynamics.MaxwellRelations.gibbs_differential": {
+    "en": "On a differentiable inverse branch mapping temperature-pressure coordinates back to entropy-volume coordinates consistently with temperature and pressure, the differential of the Gibbs free energy has coefficients minus entropy and volume.",
+    "zh": "在将温度-压强坐标可微地映回熵-体积坐标且与温度、压强一致的反函数分支点处，Gibbs 自由能的微分以负熵和体积为系数。"
+  },
+  "ChemPaperLib.Thermodynamics.MaxwellRelations.maxwell_internalEnergy": {
+    "en": "When internal energy U is twice continuously differentiable at an entropy-volume state x, the volume partial of temperature equals minus the entropy partial of pressure.",
+    "zh": "当内能 U 在熵-体积状态 x 处二阶连续可微时，温度对体积的偏导等于负的压强对熵的偏导。"
+  },
+  "ChemPaperLib.Thermodynamics.MaxwellRelations.maxwell_helmholtz": {
+    "en": "When internal energy U is twice continuously differentiable at x and admits a local temperature-volume inverse chart, the volume partial of entropy equals the temperature partial of pressure in temperature-volume coordinates.",
+    "zh": "当内能 U 在 x 处二阶连续可微且存在局部温度-体积反坐标卡时，在温度-体积坐标下熵对体积的偏导等于压强对温度的偏导。"
+  },
+  "ChemPaperLib.Thermodynamics.MaxwellRelations.maxwell_enthalpy": {
+    "en": "When internal energy U is twice continuously differentiable at x and admits a local entropy-pressure inverse chart, the pressure partial of temperature equals the entropy partial of volume in entropy-pressure coordinates.",
+    "zh": "当内能 U 在 x 处二阶连续可微且存在局部熵-压强反坐标卡时，在熵-压强坐标下温度对压强的偏导等于体积对熵的偏导。"
+  },
+  "ChemPaperLib.Thermodynamics.MaxwellRelations.maxwell_gibbs": {
+    "en": "When internal energy U is twice continuously differentiable at x and admits a local temperature-pressure inverse chart, the pressure partial of entropy equals minus the temperature partial of volume in temperature-pressure coordinates.",
+    "zh": "当内能 U 在 x 处二阶连续可微且存在局部温度-压强反坐标卡时，在温度-压强坐标下熵对压强的偏导等于负的体积对温度的偏导。"
+  },
+  "ChemPaperLib.Thermodynamics.FirstLawCycle.balance_append": {
+    "en": "Under the first-law model assumptions, the net heat-minus-work balance of two concatenated processes equals the sum of their individual balances.",
+    "zh": "在第一定律模型假设下，两个首尾相接过程的净热功差（吸热减对外做功）等于各自净热功差之和。"
+  },
+  "ChemPaperLib.Thermodynamics.FirstLawCycle.cycle_heat_add_workOn": {
+    "en": "Along any closed cyclic process returning to its initial state a, the heat absorbed plus the work done on the system by the surroundings equals zero.",
+    "zh": "沿任意回到初始状态 a 的闭合循环过程，系统吸收的热量加上环境对系统做的功等于零。"
+  },
+  "ChemPaperLib.Thermodynamics.FirstLawCycle.balance_return": {
+    "en": "For any admissible process from state a to state b and any admissible return process from b back to a, the net heat-minus-work balance of the return leg is the negative of the outward leg's balance.",
+    "zh": "对任意从状态 a 到状态 b 的可行过程及任意从 b 回到 a 的可行返回过程，返回段的净热功差等于去程段净热功差的相反数。"
+  },
+  "ChemPaperLib.Thermodynamics.FirstLawCycle.balance_path_independent": {
+    "en": "Any two admissible processes sharing the same initial state a and final state b have the exact same net heat-minus-work balance.",
+    "zh": "任意两个具有相同初态 a 与末态 b 的可行过程，其净热功差完全相等。"
+  },
+  "ChemPaperLib.Thermodynamics.FirstLawCycle.internalEnergy_self": {
+    "en": "The internal energy potential normalized at reference state ref vanishes at the reference state itself.",
+    "zh": "以参考态 ref 归一化的内能势在参考态自身处取值为零。"
+  },
+  "ChemPaperLib.Thermodynamics.FirstLawCycle.internalEnergy_difference": {
+    "en": "For any process from state a to state b, the change in internal energy between b and a equals the measured heat absorbed minus work done by the system along that process.",
+    "zh": "对任意从状态 a 到状态 b 的过程，末态 b 与初态 a 的内能之差等于该过程测得的吸热减去系统对外做功。"
+  },
+  "ChemPaperLib.Thermodynamics.FirstLawCycle.internalEnergy_change_reference": {
+    "en": "Shifting the normalization reference state from ref to ref' subtracts the constant value of the original internal energy at ref' from every state's internal energy.",
+    "zh": "将归一化参考态从 ref 换为 ref' 时，任意状态的新内能等于原内能减去原内能在 ref' 处的常数值。"
+  },
+  "ChemPaperLib.Thermodynamics.FirstLawCycle.balance_zero_iff_energy_eq": {
+    "en": "A process from state a to state b has zero net heat-minus-work balance if and only if states a and b have the same internal energy.",
+    "zh": "从状态 a 到状态 b 的过程净热功差为零，当且仅当状态 a 与状态 b 的内能相等。"
+  },
+  "ChemPaperLib.Thermodynamics.FirstLawCycle.internalEnergy_unique_up_to_constant": {
+    "en": "Any state function U whose endpoint differences match the heat-minus-work balance on every process equals the reference-normalized internal energy plus the constant U(ref).",
+    "zh": "任意在每个过程上端点差都等于净热功差的状态函数 U，都等于参考态归一化内能加上常数 U(ref)。"
+  },
+  "ChemPaperLib.Thermodynamics.FirstLawCycle.heat_difference_eq_work_difference": {
+    "en": "For any two processes between the same endpoints a and b, the difference in heat absorbed equals the difference in work done by the system.",
+    "zh": "对任意两个连接相同初态 a 与末态 b 的过程，二者吸收热量之差等于系统对外做功之差。"
+  },
+  "ChemPaperLib.Thermodynamics.FirstLawCycle.adiabatic_work_eq_energy_decrease": {
+    "en": "Along any adiabatic process from state a to state b with zero heat transfer, the work done by the system equals the decrease in internal energy from a to b.",
+    "zh": "沿任意从状态 a 到状态 b、传热量为零的绝热过程，系统对外做的功等于从 a 到 b 的内能减少量。"
+  },
+  "ChemPaperLib.Thermodynamics.FirstLawCycle.adiabatic_work_unique": {
+    "en": "Any two adiabatic processes connecting the same initial state a and final state b deliver the exact same work by the system.",
+    "zh": "任意两个连接相同初态 a 与末态 b 的绝热过程，系统对外做的功完全相同。"
+  },
+  "ChemPaperLib.Thermodynamics.FirstLawCycle.adiabatic_cycle_work_zero": {
+    "en": "Along any adiabatic cyclic process that starts and ends at state a with zero heat absorbed, the work done by the system is zero.",
+    "zh": "沿任意从状态 a 出发并回到 a、吸热为零的绝热循环过程，系统对外做的功为零。"
+  },
+  "ChemPaperLib.Thermodynamics.FirstLawCycle.adiabatic_work_from_other_path": {
+    "en": "The work done by the system along an adiabatic path from a to b equals the work done minus the heat absorbed along any other, possibly nonadiabatic, path with the same endpoints.",
+    "zh": "系统沿从 a 到 b 的绝热路径所做的功，等于沿任意其他具有相同端点（未必绝热）的路径对外做功减去吸热。"
+  },
+  "ChemPaperLib.Thermodynamics.FirstLawCycle.internalEnergy_hasFDerivAt": {
+    "en": "In finite-dimensional equilibrium coordinates, if the heat absorbed and work delivered along a family of paths starting at x have Fréchet derivatives dQ and dW at x, then the internal energy has exact differential dQ - dW at x.",
+    "zh": "在有限维平衡坐标下，若从 x 出发的一族路径上的吸热与对外做功在 x 处分别具有 Fréchet 导数 dQ 与 dW，则内能在 x 处具有恰当微分 dQ - dW。"
+  },
+  "ChemPaperLib.Thermodynamics.Thermochemistry.reactionEnthalpy_eq_state_difference": {
+    "en": "For a net composition change from an initial species inventory to a final species inventory, the reaction enthalpy equals the extensive enthalpy of the final inventory minus that of the initial inventory.",
+    "zh": "对从初始物种清单到最终物种清单的净组成变化，反应焓等于最终清单的广延焓减去初始清单的广延焓。"
+  },
+  "ChemPaperLib.Thermodynamics.Thermochemistry.formationEnthalpy_reference": {
+    "en": "A species whose elemental composition column consists solely of one mole of reference element e and whose molar enthalpy equals the reference enthalpy of e has zero standard enthalpy of formation.",
+    "zh": "若某物种的元素组成列恰为 1 摩尔参考元素 e 且其摩尔焓等于 e 的参考焓，则该物种的标准生成焓为零。"
+  },
+  "ChemPaperLib.Thermodynamics.Thermochemistry.reactionEnthalpy_eq_formation_difference": {
+    "en": "Whenever products and reactants have identical elemental inventories under element matrix A, the reaction enthalpy equals the extensive formation enthalpy of the products minus that of the reactants regardless of the reference enthalpy values.",
+    "zh": "只要产物与反应物在元素矩阵 A 下具有相同的元素清单，无论参考焓取何值，反应焓都等于产物的广延生成焓减去反应物的广延生成焓。"
+  },
+  "ChemPaperLib.Thermodynamics.Thermochemistry.formation_difference_of_balanced_network": {
+    "en": "For any net species displacement lying in the stoichiometric subspace of an element-balanced reaction network, the reaction enthalpy equals the final minus initial extensive formation enthalpy.",
+    "zh": "对落在一个元素守恒反应网络的化学计量子空间内的任意净物种位移，反应焓等于末态与初态的广延生成焓之差。"
+  },
+  "ChemPaperLib.Thermodynamics.Thermochemistry.hess_sum": {
+    "en": "According to Hess's law, when a net stoichiometric vector is a finite linear combination of reaction steps with signed extents, its reaction enthalpy equals the extent-weighted sum of the step reaction enthalpies.",
+    "zh": "根据 Hess 定律，当净化学计量向量是有限个反应步骤按带符号反应进度的线性组合时，其反应焓等于各步反应焓按反应进度加权之和。"
+  },
+  "ChemPaperLib.Thermodynamics.Thermochemistry.hess_path_independence": {
+    "en": "Two finite sequences of reaction steps with signed extents that produce the same net stoichiometric change have equal extent-weighted sums of reaction enthalpies.",
+    "zh": "两组产生相同净化学计量变化的有限反应步骤（带各自反应进度），其按反应进度加权的反应焓之和相等。"
+  },
+  "ChemPaperLib.Thermodynamics.Thermochemistry.hess_cycle": {
+    "en": "Around any closed thermochemical cycle whose extent-weighted stoichiometric vectors sum to zero, the extent-weighted sum of reaction enthalpies vanishes.",
+    "zh": "沿任意按反应进度加权的化学计量向量之和为零的闭合热化学循环，按反应进度加权的反应焓之和为零。"
+  },
+  "ChemPaperLib.Thermodynamics.Thermochemistry.reactionEnthalpy_reverse": {
+    "en": "Reversing the sign of a reaction's stoichiometric vector negates its reaction enthalpy.",
+    "zh": "将反应的化学计量向量取反，其反应焓随之取相反数。"
+  },
+  "ChemPaperLib.Thermodynamics.Thermochemistry.kirchhoff_hasDerivAt": {
+    "en": "If every species' standard molar enthalpy has temperature derivative equal to its molar heat capacity Cp at temperature t, then the reaction enthalpy has derivative equal to the stoichiometric dot product with Cp at t.",
+    "zh": "若每个物种的标准摩尔焓在温度 t 处对温度的导数等于其摩尔热容 Cp，则反应焓在 t 处对温度的导数等于化学计量向量与 Cp 的点积。"
+  },
+  "ChemPaperLib.Thermodynamics.Thermochemistry.kirchhoff_deriv_products_minus_reactants": {
+    "en": "When each species' molar enthalpy differentiates to its molar heat capacity Cp at temperature t, the temperature derivative of the reaction enthalpy for products minus reactants equals the product-weighted sum minus the reactant-weighted sum of Cp.",
+    "zh": "当各物种摩尔焓在温度 t 处的导数为其摩尔热容 Cp 时，产物减反应物的反应焓对温度的导数等于产物加权热容之和减去反应物加权热容之和。"
+  },
+  "ChemPaperLib.Thermodynamics.Thermochemistry.kirchhoff_integral": {
+    "en": "Under single-phase caloric assumptions on an ordered temperature interval from a to b, the change in reaction enthalpy from a to b equals the integral of the stoichiometric reaction heat capacity over that interval.",
+    "zh": "在有序温度区间 a 到 b 上的单相量热假设下，反应焓从温度 a 到 b 的变化等于化学计量反应热容在该区间上的积分。"
+  },
+  "ChemPaperLib.Thermodynamics.Thermochemistry.kirchhoff_constant_heat_capacity": {
+    "en": "When all species have constant molar heat capacities c across a single-phase temperature interval from a to b, the reaction enthalpy at b equals that at a plus (b - a) times the stoichiometric reaction heat capacity.",
+    "zh": "当所有物种在从 a 到 b 的单相温度区间上具有恒定摩尔热容 c 时，温度 b 处的反应焓等于温度 a 处的反应焓加上 (b - a) 乘以化学计量反应热容。"
+  },
+  "ChemPaperLib.Thermodynamics.Thermochemistry.kirchhoff_phase_transition": {
+    "en": "Across a phase transition at temperature t separating two single-phase caloric intervals from a to t and t to b, the total change in reaction enthalpy equals the two heat-capacity integrals plus the stoichiometric dot product with the latent enthalpy jump.",
+    "zh": "跨越将两段单相量热区间 a 到 t 与 t 到 b 分开的相变温度 t 时，反应焓的总变化等于两段热容积分之和加上化学计量向量与相变潜热跃变的点积。"
+  },
+  "ChemPaperLib.Thermodynamics.Thermochemistry.reactionEnthalpy_sub_internalEnergy": {
+    "en": "At common pressure p where molar enthalpies satisfy h = u + p*v, the reaction enthalpy minus the reaction internal energy equals p times the stoichiometric reaction volume change.",
+    "zh": "在共同压强 p 下满足摩尔关系 h = u + p*v 时，反应焓减去反应内能等于压强 p 乘以化学计量反应体积变化。"
+  },
+  "ChemPaperLib.Thermodynamics.Thermochemistry.idealGas_reactionEnthalpy_sub_internalEnergy": {
+    "en": "When gaseous species obey the ideal gas law p*v = R*T and condensed-phase species have zero net volume change, the reaction enthalpy minus reaction internal energy equals the net change in gas moles times R*T.",
+    "zh": "当气相物种满足理想气体定律 p*v = R*T 且凝聚相物种的净体积变化为零时，反应焓减去反应内能等于气体摩尔数的净变化乘以 R*T。"
+  },
+  "ChemPaperLib.Thermodynamics.ActivityCoefficients.chemicalPotential_activity": {
+    "en": "Integrating the isothermal fugacity differential d mu / d f = rt / f between positive fugacity f and reference fugacity fRef expresses the chemical potential as its reference value plus rt times the logarithm of the activity.",
+    "zh": "将等温逸度微分 d mu / d f = rt / f 在正逸度 f 与参考逸度 fRef 之间积分，可得化学势等于参考态化学势加上 rt 乘以活度的自然对数。"
+  },
+  "ChemPaperLib.Thermodynamics.ActivityCoefficients.activity_factorization": {
+    "en": "For any positive mole fraction x, the activity f / fRef factors as the activity coefficient times x.",
+    "zh": "对任意正摩尔分数 x，活度 f / fRef 分解为活度系数与 x 的乘积。"
+  },
+  "ChemPaperLib.Thermodynamics.ActivityCoefficients.excessChemicalPotential_log": {
+    "en": "For positive fugacities f, fRef and positive mole fraction x, subtracting the ideal-solution chemical potential from the actual chemical potential yields rt times the natural logarithm of the activity coefficient.",
+    "zh": "对正逸度 f、fRef 与正摩尔分数 x，实际化学势减去同摩尔分数下的理想溶液化学势等于 rt 乘以活度系数的自然对数。"
+  },
+  "ChemPaperLib.Thermodynamics.ActivityCoefficients.idealChemicalPotential_limit": {
+    "en": "Along any filter on which fugacity is eventually positive and the activity coefficient approaches 1, the chemical potential converges to the ideal-solution value mu(fRef) + rt * log x.",
+    "zh": "沿任意使逸度最终为正且活度系数趋于 1 的滤子，化学势收敛于理想溶液值 mu(fRef) + rt * log x。"
+  },
+  "ChemPaperLib.Thermodynamics.ActivityCoefficients.henry_standardState_conversion": {
+    "en": "When f(x)/x approaches the Henry constant H and the fRef-referenced activity coefficient approaches positive gammaInf at infinite dilution, H equals fRef * gammaInf, switching the reference to H divides every activity coefficient by gammaInf, and the Henry-referenced activity coefficient approaches 1 at infinite dilution.",
+    "zh": "当无限稀释下 f(x)/x 趋于 Henry 常数 H 且以 fRef 为参考的活度系数趋于正值 gammaInf 时，有 H = fRef * gammaInf，将参考态换为 H 会把任意组成处的活度系数除以 gammaInf，且以 Henry 为参考的活度系数在无限稀释下趋于 1。"
+  },
+  "ChemPaperLib.Thermodynamics.ActivityCoefficients.excessGibbs_euler": {
+    "en": "For an excess Gibbs energy G that is differentiable and positively homogeneous of degree one on an open amount domain D, Euler's theorem expresses G(n) as the amount-weighted sum of its partial molar excess potentials.",
+    "zh": "对在开物质的量区域 D 上可微且正一次齐次的过剩 Gibbs 能 G，Euler 定理将 G(n) 表示为各组分偏摩尔过剩势按物质的量加权之和。"
+  },
+  "ChemPaperLib.Thermodynamics.ActivityCoefficients.logCoefficient_partial": {
+    "en": "When rt is positive and a species' partial molar excess Gibbs energy matches its actual minus ideal chemical potential, the natural logarithm of its activity coefficient equals its partial molar excess Gibbs energy divided by rt.",
+    "zh": "当 rt 为正且某组分的偏摩尔过剩 Gibbs 能等于其实际化学势与理想化学势之差时，该组分活度系数的自然对数等于其偏摩尔过剩 Gibbs 能除以 rt。"
+  },
+  "ChemPaperLib.Thermodynamics.ActivityCoefficients.molarExcessGibbs": {
+    "en": "When a homogeneous excess Gibbs energy model fits a set of activity coefficients gamma at composition n in D, the reduced molar excess Gibbs energy (G(n) / total moles) / rt equals the mole-fraction-weighted sum of log(gamma).",
+    "zh": "当齐次过剩 Gibbs 能模型在区域 D 内的组成 n 处拟合活度系数 gamma 时，约化摩尔过剩 Gibbs 能 (G(n) / 总摩尔数) / rt 等于各组分 log(gamma) 按摩尔分数加权之和。"
+  },
+  "ChemPaperLib.Thermodynamics.ActivityCoefficients.idealExcessGibbs_limit": {
+    "en": "For a family of excess Gibbs energy models fitted by activity coefficients that all converge to 1 along a filter at a fixed composition n in D, the extensive excess Gibbs energy converges to zero.",
+    "zh": "对在固定组成 n 处由一族活度系数拟合的过剩 Gibbs 能模型，若各组分的活度系数沿某滤子均趋于 1，则广延过剩 Gibbs 能趋于零。"
+  },
+  "ChemPaperLib.Thermodynamics.ActivityCoefficients.gibbsDuhem": {
+    "en": "Along any differentiable composition path in D for an excess Gibbs energy model fitted by activity coefficients gamma, the mole-fraction-weighted sum of the derivatives of log(gamma) vanishes at every point, establishing the Gibbs-Duhem equation.",
+    "zh": "在拟合活度系数 gamma 的过剩 Gibbs 能模型中，沿 D 内任意可微组成路径，各组分 log(gamma) 导数按摩尔分数加权之和处处为零，即 Gibbs-Duhem 方程。"
+  },
+  "ChemPaperLib.Thermodynamics.ActivityCoefficients.binary_excess_derivative": {
+    "en": "For a binary mixture whose reduced molar excess Gibbs energy locally equals x*log(c1(x)) + (1 - x)*log(c2(x)) with positive coefficients obeying the Gibbs-Duhem relation at x, the derivative of the reduced molar excess energy at x is log(c1(x) / c2(x)).",
+    "zh": "对二元混合物，若其约化摩尔过剩 Gibbs 能在 x 附近等于 x*log(c1(x)) + (1 - x)*log(c2(x))，且两正活度系数在 x 处满足 Gibbs-Duhem 关系，则约化摩尔过剩能在 x 处的导数为 log(c1(x) / c2(x))。"
+  },
+  "ChemPaperLib.Thermodynamics.ActivityCoefficients.binary_area_test": {
+    "en": "If a binary mixture's reduced molar excess Gibbs energy is continuous on the closed unit interval, vanishes at both pure states 0 and 1, and satisfies the Euler sum and Gibbs-Duhem equation on the open interior with integrable log ratio, then the integral of log(c1(x) / c2(x)) from 0 to 1 is zero.",
+    "zh": "若二元混合物的约化摩尔过剩 Gibbs 能在闭单位区间上连续、在纯组分端点 0 与 1 处为零，并在开区间内部满足 Euler 求和与 Gibbs-Duhem 方程且对数比可积，则 log(c1(x) / c2(x)) 在 0 到 1 上的积分为零。"
+  },
+  "ChemPaperLib.Thermodynamics.ActivityCoefficients.margules_logCoefficients": {
+    "en": "For the one-parameter symmetric Margules model with parameter A at binary mole fraction x, the reduced molar excess energy is A*x*(1 - x), and the log activity coefficients of components 1 and 2 are A*(1 - x)^2 and A*x^2 respectively.",
+    "zh": "对参数为 A 的单参数对称 Margules 模型，在二元摩尔分数 x 处其约化摩尔过剩能为 A*x*(1 - x)，组分 1 与组分 2 的活度系数对数分别为 A*(1 - x)^2 与 A*x^2。"
+  },
+  "ChemPaperLib.Thermodynamics.ActivityCoefficients.margules_gibbsDuhem": {
+    "en": "The activity coefficients of the one-parameter symmetric Margules model identically satisfy the binary Gibbs-Duhem equation for every parameter A and mole fraction x.",
+    "zh": "单参数对称 Margules 模型的活度系数对任意参数 A 与摩尔分数 x 都恒满足二元 Gibbs-Duhem 方程。"
+  },
+  "ChemPaperLib.Thermodynamics.ActivityCoefficients.margules_infiniteDilution": {
+    "en": "In the one-parameter symmetric Margules model with parameter A, the first component's activity coefficient converges to exp(A) as its mole fraction approaches zero from above.",
+    "zh": "在参数为 A 的单参数对称 Margules 模型中，当第一组分摩尔分数从正方向趋于零时，其活度系数收敛于 exp(A)。"
+  },
+  "ChemPaperLib.Thermodynamics.VanDerWaals.pressure_hasDerivAt": {
+    "en": "For positive excluded volume b and molar volume V strictly greater than b, the isothermal volume derivative of the van der Waals pressure is 2*a / V^3 - R*T / (V - b)^2.",
+    "zh": "当排斥体积 b 为正且摩尔体积 V 严格大于 b 时，van der Waals 压强在等温下对体积的导数为 2*a / V^3 - R*T / (V - b)^2。"
+  },
+  "ChemPaperLib.Thermodynamics.VanDerWaals.pressure_deriv_hasDerivAt": {
+    "en": "For positive excluded volume b and molar volume V strictly greater than b, the second isothermal volume derivative of the van der Waals pressure is 2*R*T / (V - b)^3 - 6*a / V^4.",
+    "zh": "当排斥体积 b 为正且摩尔体积 V 严格大于 b 时，van der Waals 压强在等温下对体积的二阶导数为 2*R*T / (V - b)^3 - 6*a / V^4。"
+  },
+  "ChemPaperLib.Thermodynamics.VanDerWaals.isCritical_iff": {
+    "en": "Under positive van der Waals parameters a, b, and R, a temperature-volume pair (T, V) is a critical stationary inflection point if and only if T = 8*a / (27*R*b) and V = 3*b.",
+    "zh": "在正的 van der Waals 参数 a、b、R 下，温度-体积对 (T, V) 是临界驻拐点当且仅当 T = 8*a / (27*R*b) 且 V = 3*b。"
+  },
+  "ChemPaperLib.Thermodynamics.VanDerWaals.existsUnique_criticalPoint": {
+    "en": "For any positive van der Waals parameters a, b, and R, the equation of state has a unique critical temperature-volume pair.",
+    "zh": "对任意正的 van der Waals 参数 a、b、R，状态方程存在唯一的临界温度-体积点。"
+  },
+  "ChemPaperLib.Thermodynamics.VanDerWaals.critical_pressure": {
+    "en": "At the critical point of a van der Waals fluid with positive parameters a, b, and R, the pressure equals a / (27*b^2).",
+    "zh": "在正参数 a、b、R 的 van der Waals 流体的临界点处，压强等于 a / (27*b^2)。"
+  },
+  "ChemPaperLib.Thermodynamics.VanDerWaals.critical_constants_iff": {
+    "en": "Under positive parameters a, b, and R, a triple (T, V, p) consists of the critical state and its van der Waals pressure if and only if T = 8*a / (27*R*b), V = 3*b, and p = a / (27*b^2).",
+    "zh": "在正参数 a、b、R 下，三元组 (T, V, p) 为临界态及其 van der Waals 压强，当且仅当 T = 8*a / (27*R*b)、V = 3*b 且 p = a / (27*b^2)。"
+  },
+  "ChemPaperLib.Thermodynamics.VanDerWaals.critical_compressibility": {
+    "en": "At the critical point of any van der Waals fluid with positive parameters a, b, and R, the critical compressibility factor p*V / (R*T) equals the universal constant 3/8.",
+    "zh": "在任意正参数 a、b、R 的 van der Waals 流体临界点处，临界压缩因子 p*V / (R*T) 恒等于普适常数 3/8。"
+  },
+  "ChemPaperLib.Thermodynamics.VanDerWaals.supercritical_deriv_neg": {
+    "en": "At any supercritical temperature T above 8*a / (27*R*b) and any molar volume V exceeding b, the isothermal volume derivative of the van der Waals pressure is strictly negative.",
+    "zh": "在任意高于 8*a / (27*R*b) 的超临界温度 T 及任意大于 b 的摩尔体积 V 处，van der Waals 压强的等温体积导数严格为负。"
+  },
+  "ChemPaperLib.Thermodynamics.VanDerWaals.supercritical_strictAntiOn": {
+    "en": "At any supercritical temperature T above 8*a / (27*R*b), the van der Waals pressure is strictly decreasing with respect to molar volume on the entire physical region where V exceeds b.",
+    "zh": "在任意高于 8*a / (27*R*b) 的超临界温度 T 下，van der Waals 压强在 V 大于 b 的整个物理区域上关于摩尔体积严格递减。"
+  },
+  "ChemPaperLib.Thermodynamics.VanDerWaals.subcritical_deriv_pos": {
+    "en": "At any subcritical temperature T below 8*a / (27*R*b), the isothermal volume derivative of the van der Waals pressure at V = 3*b is strictly positive.",
+    "zh": "在任意低于 8*a / (27*R*b) 的亚临界温度 T 下，van der Waals 压强在 V = 3*b 处的等温体积导数严格为正。"
+  },
+  "ChemPaperLib.Thermodynamics.VanDerWaals.subcritical_spinodal_interval": {
+    "en": "For any positive subcritical temperature T below 8*a / (27*R*b), there exists an open volume interval around 3*b inside the physical region where V exceeds b on which the isothermal volume derivative of pressure is strictly positive.",
+    "zh": "对任意低于 8*a / (27*R*b) 的正亚临界温度 T，在 V 大于 b 的物理区域内存在一个包含 3*b 的开体积区间，使得压强的等温体积导数在该区间上严格为正。"
+  },
+  "ChemPaperLib.Thermodynamics.VanDerWaals.reducedVolume_gt_third": {
+    "en": "Whenever excluded volume b is positive and molar volume V exceeds b, the reduced volume V / (3*b) is strictly greater than 1/3.",
+    "zh": "只要排斥体积 b 为正且摩尔体积 V 大于 b，约化体积 V / (3*b) 就严格大于 1/3。"
+  },
+  "ChemPaperLib.Thermodynamics.VanDerWaals.corresponding_states_equation": {
+    "en": "For any van der Waals fluid with positive parameters and molar volume V exceeding b, the reduced pressure, reduced volume, and reduced temperature satisfy the parameter-free corresponding-states equation (p_r + 3 / V_r^2) * (3*V_r - 1) = 8*T_r.",
+    "zh": "对任意正参数且摩尔体积 V 大于 b 的 van der Waals 流体，其约化压强、约化体积与约化温度满足不含物质参数的对应态方程 (p_r + 3 / V_r^2) * (3*V_r - 1) = 8*T_r。"
+  },
+  "ChemPaperLib.Thermodynamics.VanDerWaals.reducedPressure_eq": {
+    "en": "For any van der Waals fluid with positive parameters and molar volume V exceeding b, the reduced pressure is explicitly given by 8*T_r / (3*V_r - 1) - 3 / V_r^2.",
+    "zh": "对任意正参数且摩尔体积 V 大于 b 的 van der Waals 流体，约化压强显式地等于 8*T_r / (3*V_r - 1) - 3 / V_r^2。"
+  },
+  "ChemPaperLib.Thermodynamics.VanDerWaals.corresponding_states": {
+    "en": "Two van der Waals fluids with positive parameters in the physical region where V exceeds b that share the same reduced temperature and reduced volume necessarily have the same reduced pressure.",
+    "zh": "两个处于 V 大于 b 的物理区域且参数为正的 van der Waals 流体，只要具有相同的约化温度和约化体积，就必然具有相同的约化压强。"
+  }
+}

@@ -1,0 +1,482 @@
+{
+  "ChemPaperLib.OrganicAndInorganic.AlkaneConformationalAnalysis.ethane_periodic": {
+    "en": "For any barrier height v, the ethane torsional potential is periodic with period 2*pi/3.",
+    "zh": "对任意能垒高度 v，乙烷的扭转势函数均以 2*pi/3 为周期。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.AlkaneConformationalAnalysis.ethane_derivatives": {
+    "en": "At every dihedral angle x, the first and second derivatives of the ethane torsional potential with barrier v are (3*v/2)*sin(3*x) and (9*v/2)*cos(3*x), respectively.",
+    "zh": "在任意二面角 x 处，能垒为 v 的乙烷扭转势的一阶导数与二阶导数分别为 (3*v/2)*sin(3*x) 与 (9*v/2)*cos(3*x)。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.AlkaneConformationalAnalysis.ethane_stationary_curvature": {
+    "en": "When the ethane barrier v is positive, the stationary dihedral angles are exactly the integer multiples of pi/3, with positive curvature where cos(3*x) = 1 and negative curvature where cos(3*x) = -1.",
+    "zh": "当乙烷扭转能垒 v 为正时，势能驻点恰为 pi/3 的整数倍，且在 cos(3*x) = 1 处曲率为正、在 cos(3*x) = -1 处曲率为负。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.AlkaneConformationalAnalysis.ethane_global_minima": {
+    "en": "For a positive ethane barrier v, the torsional energy is everywhere nonnegative and vanishes if and only if 3*x is an integer multiple of 2*pi.",
+    "zh": "当乙烷扭转能垒 v 为正时，扭转势能处处非负，且取零当且仅当 3*x 为 2*pi 的整数倍。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.AlkaneConformationalAnalysis.ethane_global_maxima": {
+    "en": "For a positive ethane barrier v, the torsional energy never exceeds v and attains v if and only if 3*x differs from pi by an integer multiple of 2*pi.",
+    "zh": "当乙烷扭转能垒 v 为正时，扭转势能处处不超过 v，且达到 v 当且仅当 3*x 与 pi 相差 2*pi 的整数倍。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.AlkaneConformationalAnalysis.butane_periodic": {
+    "en": "For any torque scale b and splitting parameter s, the butane torsional potential is periodic with period 2*pi.",
+    "zh": "对任意力矩尺度 b 与劈裂参数 s，丁烷的扭转势函数均以 2*pi 为周期。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.AlkaneConformationalAnalysis.butane_derivatives": {
+    "en": "At every dihedral angle x, the butane torsional potential has first derivative -(b - s*cos(x))*sin(3*x) and second derivative -s*sin(x)*sin(3*x) - 3*(b - s*cos(x))*cos(3*x).",
+    "zh": "在任意二面角 x 处，丁烷扭转势的一阶导数为 -(b - s*cos(x))*sin(3*x)，二阶导数为 -s*sin(x)*sin(3*x) - 3*(b - s*cos(x))*cos(3*x)。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.AlkaneConformationalAnalysis.butane_stationary_iff": {
+    "en": "Whenever the modulation parameters satisfy 0 < s < b, the stationary dihedral angles of the butane potential are exactly the integer multiples of pi/3.",
+    "zh": "只要调制参数满足 0 小于 s 且 s 小于 b，丁烷扭转势的驻点就恰为 pi/3 的整数倍。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.AlkaneConformationalAnalysis.butane_anti_unique_minimum": {
+    "en": "Under 0 < s < b, the butane torsional potential is everywhere nonnegative and attains its zero global minimum precisely at the anti angle pi modulo 2*pi.",
+    "zh": "在 0 小于 s 且 s 小于 b 的条件下，丁烷扭转势处处非负，且仅在模 2*pi 意义下的反式构象角 pi 处取到全局极小值零。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.AlkaneConformationalAnalysis.butane_gauche_minima": {
+    "en": "Under 0 < s < b, both gauche dihedral angles pi/3 and -pi/3 are local minima of the butane potential with equal energy 9*s/16.",
+    "zh": "在 0 小于 s 且 s 小于 b 的条件下，两个邻位交叉二面角 pi/3 与 -pi/3 均为丁烷扭转势的局部极小点，且能量同为 9*s/16。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.AlkaneConformationalAnalysis.butane_eclipsed_maxima": {
+    "en": "Under 0 < s < b, every eclipsed dihedral angle satisfying cos(3*x) = 1 is a local maximum of the butane torsional potential.",
+    "zh": "在 0 小于 s 且 s 小于 b 的条件下，每个满足 cos(3*x) = 1 的重叠式二面角都是丁烷扭转势的局部极大点。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.AlkaneConformationalAnalysis.populations_sum_one": {
+    "en": "For positive gas constant R and temperature T, the Boltzmann populations of the anti and two gauche rotamers of butane sum to 1.",
+    "zh": "当气体常数 R 与温度 T 为正时，丁烷反式与两种邻位交叉旋转异构体的玻尔兹曼布居数之和等于 1。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.AlkaneConformationalAnalysis.anti_to_gauche_ratio": {
+    "en": "For positive R and T, the population ratio of the anti rotamer to a single gauche rotamer equals exp(-(E(pi) - E(pi/3))/(R*T)).",
+    "zh": "当 R 与 T 为正时，丁烷反式异构体与单个邻位交叉异构体的布居数之比等于 exp(-(E(pi) - E(pi/3))/(R*T))。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.AlkaneConformationalAnalysis.gauche_populations_equal": {
+    "en": "The two mirror-image gauche rotamers of butane have identical Boltzmann populations.",
+    "zh": "丁烷的两个镜像邻位交叉旋转异构体具有完全相等的玻尔兹曼布居数。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.AlkaneConformationalAnalysis.total_gauche_to_anti_ratio": {
+    "en": "For 0 < s < b and positive R and T, the combined gauche-to-anti population ratio in butane equals 2*exp(-(9*s/16)/(R*T)).",
+    "zh": "当 0 小于 s 且 s 小于 b 且 R 与 T 为正时，丁烷总邻位交叉布居与反式布居之比等于 2*exp(-(9*s/16)/(R*T))。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.BensonGroupAdditivity.enthalpy_count_formula": {
+    "en": "In Benson group additivity, summing group increments over an occurrence list yields the zero-order correction c plus the inner product of group counts with their tabulated increments.",
+    "zh": "在 Benson 基团加和法中，对基团出现列表累加增量等价于零阶修正项 c 加上各基团计数与对应表列增量的内积。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.BensonGroupAdditivity.enthalpy_append": {
+    "en": "At fixed zero-order correction c, the additive estimate of two concatenated group lists equals the sum of their individual estimates minus c.",
+    "zh": "在固定零阶修正项 c 时，两个基团列表拼接后的加和估计值等于各自估计值之和减去 c。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.BensonGroupAdditivity.composition_of_perm": {
+    "en": "Permuting the order of group occurrences in a species leaves its elemental composition unchanged.",
+    "zh": "对物种中基团出现的顺序作任意置换，其元素组成保持不变。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.BensonGroupAdditivity.distinct_chains_same_estimates": {
+    "en": "Whenever at least two distinct groups exist, there are two distinct ordered chains with identical elemental composition and identical additive estimates for every choice of increments and correction.",
+    "zh": "只要存在至少两个不同基团，就存在两条不同的有序链，它们元素组成相同，且对任意增量表与零阶修正项都给出完全相同的加和估计。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.BensonGroupAdditivity.isomers_prescribed_enthalpy_gap": {
+    "en": "Given two groups with the same elemental formula but different increments, any nonzero integer multiple of their increment difference is realized as the enthalpy gap between two distinct constitutional isomers.",
+    "zh": "给定两个元素组成相同但热化学增量不同的基团，其增量之差的任意非零整数倍都可由一对不同构造异构体的焓差实现。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.BensonGroupAdditivity.symmetry_entropy_shift": {
+    "en": "For any positive partition factor q and positive symmetry number sigma, the symmetry correction to ideal-gas entropy equals -R*log(sigma).",
+    "zh": "对任意正配分因子 q 与正对称数 sigma，理想气体熵的对称性修正项等于 -R*log(sigma)。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.BensonGroupAdditivity.reaction_enthalpy": {
+    "en": "The Benson-estimated reaction enthalpy equals the stoichiometrically weighted sum of species corrections plus the inner product of net group changes with the group increments.",
+    "zh": "由 Benson 基团加和法给出的反应焓等于各物种零阶修正项的化学计量加权和，加上各基团净变化量与基团增量的内积。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.BensonGroupAdditivity.reaction_entropy": {
+    "en": "With positive partition factors for all species, the reaction entropy equals the stoichiometric sum of zero-order corrections and group-increment changes minus R times the stoichiometric sum of log symmetry numbers.",
+    "zh": "当所有物种的配分因子均为正时，反应熵等于零阶修正与基团增量变化之和减去 R 乘以各物种对称数对数的化学计量和。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.BensonGroupAdditivity.reaction_heatCapacity": {
+    "en": "With zero offset, the reaction heat capacity at the reference temperature equals the sum of net group changes weighted by their heat-capacity increments.",
+    "zh": "在零阶修正为零时，参考温度下的反应热容等于各基团净变化量与其热容增量的加权和。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.BensonGroupAdditivity.group_balanced_cancellation": {
+    "en": "If every first-shell group has zero net stoichiometric change across a reaction, all group increments cancel and only the stoichiometric sum of zero-order corrections remains.",
+    "zh": "若反应中每种第一配位层基团的净化学计量变化都为零，则所有基团增量完全抵消，仅剩零阶修正项的化学计量和。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.BensonGroupAdditivity.isodesmic_cancellation": {
+    "en": "In an isodesmic reaction conserving every bond type, the bond-additive contribution cancels completely, leaving only the zero-order corrections and the first-shell residual increments.",
+    "zh": "在守恒各类化学键的等键反应中，键加和部分完全抵消，仅留下零阶修正项与第一配位层残余增量项。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.BensonGroupAdditivity.homologous_CH2_increment": {
+    "en": "Appending one additional CH2 unit to a homologous series increases its Benson additive estimate by exactly the CH2 group increment.",
+    "zh": "在同系列分子上多增加一个 CH2 单元，其 Benson 加和估计值恰好增加一个 CH2 基团增量。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.BensonGroupAdditivity.homologous_exchange": {
+    "en": "Transferring a single CH2 group from one homologous series to another yields zero net change in the Benson additive estimate.",
+    "zh": "将一个 CH2 基团从一条同系列分子转移到另一条同系列分子时，Benson 加和估计的净变化为零。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.BensonGroupAdditivity.entropy_of_permuted_groups": {
+    "en": "Between two isomers sharing the same group multiset and zero-order offset, the ideal-gas entropy difference equals -R*log(sy/sx), depending solely on the ratio of their symmetry numbers.",
+    "zh": "对于基团多重集与零阶修正相同的两个异构体，其理想气体熵差等于 -R*log(sy/sx)，仅取决于两者对称数之比。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.BensonGroupAdditivity.reaction_uncertainty": {
+    "en": "If each species estimate error is bounded by a radius, then the reaction estimate error is bounded by the sum of those radii weighted by absolute stoichiometric coefficients.",
+    "zh": "若各物种估计值的误差均以各自半径为界，则反应估计值的误差不超过各物种半径按化学计量系数绝对值加权之和。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.CarbocationHyperconjugationStability.exactShift_balance": {
+    "en": "The exact two-level secular energy shift of the occupied sigma orbital is nonpositive and satisfies (p - sigma)*delta = delta^2 - beta^2.",
+    "zh": "占据 sigma 轨道的精确二能级久期能量位移非正，且满足方程 (p - sigma)*delta = delta^2 - beta^2。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.CarbocationHyperconjugationStability.secondOrderShift_formula": {
+    "en": "The signed second-order hyperconjugative energy shift per donor equals -(beta^2)/gap.",
+    "zh": "每个供体产生的带符号二阶超共轭能量位移等于 -(beta^2)/gap。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.CarbocationHyperconjugationStability.secondOrderShift_error_bound": {
+    "en": "Whenever the occupied sigma level lies strictly below the empty p level, the exact shift exceeds the second-order shift by a nonnegative fourth-order error at most beta^4/gap^3.",
+    "zh": "当占据 sigma 能级严格低于空 p 能级时，精确位移减去二阶近似位移的误差非负，且不超过四阶量 beta^4/gap^3。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.CarbocationHyperconjugationStability.secondOrderShift_neg": {
+    "en": "For a positive donor-acceptor energy gap and nonzero coupling beta, the second-order shift is strictly negative.",
+    "zh": "当供体-受体能隙为正且耦合 beta 非零时，二阶超共轭能量位移严格为负。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.CarbocationHyperconjugationStability.betaCH_counts": {
+    "en": "Along the methyl, ethyl, isopropyl, and tert-butyl carbocation series, the numbers of beta C-H donor bonds are 0, 3, 6, and 9, respectively.",
+    "zh": "沿甲基、乙基、异丙基与叔丁基碳正离子系列，beta 位 C-H 供体键的数目依次为 0、3、6 与 9。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.CarbocationHyperconjugationStability.betaCH_strictMono": {
+    "en": "The number of beta C-H donor bonds increases strictly with the degree of methyl substitution.",
+    "zh": "beta 位 C-H 供体键数目随甲基取代度严格单调递增。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.CarbocationHyperconjugationStability.donorStabilization_eq": {
+    "en": "The total hyperconjugative stabilization from n equivalent donors equals n*(beta^2/gap).",
+    "zh": "n 个等价供体提供的总超共轭稳定化能等于 n*(beta^2/gap)。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.CarbocationHyperconjugationStability.donorStabilization_strictMono": {
+    "en": "For a positive energy gap and nonzero coupling beta, donor stabilization increases strictly with the number of beta C-H donors.",
+    "zh": "当能隙为正且耦合 beta 非零时，供体稳定化能随 beta 位 C-H 供体数目严格单调递增。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.CarbocationHyperconjugationStability.stabilization_difference": {
+    "en": "The difference in local stabilization between two carbocation sites equals the donor-count difference times beta^2/gap plus the alkyl-substitution difference times the inductive gain.",
+    "zh": "两个碳正离子位点的局部稳定化能之差等于供体键数差乘以 beta^2/gap 再加上烷基取代数差乘以诱导增益。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.CarbocationHyperconjugationStability.seriesStability_strictMono": {
+    "en": "With positive energy gap, nonzero coupling, and nonnegative inductive gain, carbocation stability increases strictly along the methyl-substituted series.",
+    "zh": "当能隙为正、耦合非零且诱导增益非负时，碳正离子稳定性沿甲基取代系列严格单调递增。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.CarbocationHyperconjugationStability.methyl_primary_secondary_tertiary": {
+    "en": "With positive energy gap, nonzero coupling, and nonnegative inductive gain, carbocation stability follows the strict ordering methyl < primary < secondary < tertiary.",
+    "zh": "当能隙为正、耦合非零且诱导增益非负时，碳正离子稳定性严格满足甲基小于伯碳、伯碳小于仲碳、仲碳小于叔碳的顺序。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.CarbocationHyperconjugationStability.hydrideAffinity_balance": {
+    "en": "When the carbocation and parent alkane share a common skeleton background enthalpy, the hydride-ion affinity reduces to the hydride enthalpy minus the neutral offset and the carbocation stabilization gain.",
+    "zh": "当碳正离子与母体烷烃共享相同的骨架背景焓时，氢负离子亲和能简化为氢负离子焓减去中性偏移量再减去碳正离子稳定化增益。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.CarbocationHyperconjugationStability.hydrideAffinity_series": {
+    "en": "Under the isodesmic background decomposition with positive gap, nonzero coupling, and nonnegative induction, hydride-ion affinity decreases strictly along the series, in particular tert-butyl < isopropyl < ethyl.",
+    "zh": "在等键背景分解及正能隙、非零耦合、非负诱导增益条件下，氢负离子亲和能沿系列严格递减，尤其满足叔丁基小于异丙基、异丙基小于乙基。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.CarbocationHyperconjugationStability.rearrangement_downhill_iff": {
+    "en": "A carbocation rearrangement between two sites is energetically downhill if and only if the combined hyperconjugative and inductive stabilization change is strictly positive.",
+    "zh": "碳正离子在两个位点间的重排在能量上为放热下行，当且仅当超共轭与诱导稳定化能的总变化严格为正。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.CarbocationHyperconjugationStability.hammond_downhill_rearrangement": {
+    "en": "When a rearrangement has positive net local stabilization gain and the transition state lies at or above the initial site, the final site is lower in energy and, under the Hammond proximity hypothesis, the transition state is structurally closer to the initial site.",
+    "zh": "若重排具有正的净局部稳定化增益且过渡态能量不低于初态位点，则终态位点能量更低，且在 Hammond 邻近假设下过渡态在结构上更接近初态位点。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.VSEPRGeometryPrediction.centered_simplex_minimizes": {
+    "en": "Any admissible unit-sphere configuration of n electron domains that sums to zero and has equal pairwise chord distances globally minimizes the pairwise Coulomb repulsion energy.",
+    "zh": "单位球面上任意满足重心在原点且两两弦长相等的 n 个电子域构型，都全局最小化两两库仑排斥能。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.VSEPRGeometryPrediction.linear_minimum_angle": {
+    "en": "The two-domain linear configuration globally minimizes Coulomb repulsion on the unit sphere and places the two domains at angle pi.",
+    "zh": "二域直线构型在单位球面上全局最小化库仑排斥能，且两电子域夹角为 pi。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.VSEPRGeometryPrediction.trigonal_minimum_angle": {
+    "en": "The three-domain trigonal planar configuration globally minimizes Coulomb repulsion on the unit sphere with every pairwise angle equal to 2*pi/3.",
+    "zh": "三域平面三角形构型在单位球面上全局最小化库仑排斥能，且任意两电子域夹角均为 2*pi/3。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.VSEPRGeometryPrediction.tetrahedral_minimum_angle": {
+    "en": "The four-domain regular tetrahedral configuration globally minimizes Coulomb repulsion on the unit sphere with every pairwise angle equal to arccos(-1/3).",
+    "zh": "四域正四面体构型在单位球面上全局最小化库仑排斥能，且任意两电子域夹角均为 arccos(-1/3)。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.VSEPRGeometryPrediction.trigonal_bipyramid_minimum": {
+    "en": "Among five-site configurations consisting of two poles and three admissible equatorial directions orthogonal to the polar axis, the regular trigonal bipyramid achieves the minimum Coulomb energy.",
+    "zh": "在由两极点与三个正交于极轴的赤道方向构成的五位点构型族中，正三角双锥取得最小库仑排斥能。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.VSEPRGeometryPrediction.octahedral_minimum": {
+    "en": "Among six-site configurations formed by three distinct antipodal unit-vector pairs, the Coulomb energy is at least 3/2 + 12/sqrt(2), with equality when the three axes are mutually orthogonal as in a regular octahedron.",
+    "zh": "在由三对互异对跖单位向量构成的六位点构型族中，库仑排斥能不小于 3/2 + 12/sqrt(2)，且当三轴两两正交构成正八面体时取等号。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.VSEPRGeometryPrediction.steric_number_unique_parent": {
+    "en": "For any steric number m + k between 2 and 6 inclusive, there is a unique ideal VSEPR parent geometry having m + k electron-domain sites.",
+    "zh": "对 2 到 6 之间（含端点）的任意位阻数 m + k，在标准 VSEPR 母体目录中存在唯一的具有 m + k 个电子域位点的理想母体几何。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.VSEPRGeometryPrediction.pair_repulsion_order": {
+    "en": "Under the VSEPR repulsion hierarchy at any positive distance r, bond-bond repulsion is strictly weaker than lone-bond repulsion, which in turn is strictly weaker than lone-lone repulsion.",
+    "zh": "在任意正距离 r 处，按 VSEPR 排斥层级假设，成键-成键排斥严格弱于孤对-成键排斥，而后者又严格弱于孤对-孤对排斥。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.VSEPRGeometryPrediction.pyramidal_bond_angle_compression": {
+    "en": "At any interior local minimum of the AX3E pyramidal energy model with stronger lone-pair repulsion, the bond-bond angle is strictly smaller than the regular tetrahedral angle arccos(-1/3).",
+    "zh": "在孤对电子排斥更强的 AX3E 三角锥能量模型的任意内部局部极小点处，键-键夹角严格小于正四面体角 arccos(-1/3)。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.VSEPRGeometryPrediction.bipyramid_right_angles": {
+    "en": "In the regular trigonal bipyramid, two distinct sites form a 90-degree angle if and only if one is axial and the other is equatorial.",
+    "zh": "在正三角双锥中，两个位点成 90 度直角当且仅当一个位于轴向而另一个位于赤道面。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.VSEPRGeometryPrediction.bipyramid_preferred_iff": {
+    "en": "In a trigonal bipyramid, a lone-pair occupancy with a axial and e equatorial lone pairs minimizes the ordered 90-degree contact tuple if and only if equatorial sites are filled first so that e = min(3, a + e).",
+    "zh": "在三角双锥中，含 a 个轴向孤对与 e 个赤道孤对的排布使按优先级排序的 90 度接触数最小，当且仅当优先占据赤道位点，即 e = min(3, a + e)。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.VSEPRGeometryPrediction.single_lone_equatorial": {
+    "en": "For a single lone pair in a trigonal bipyramid, equatorial placement gives contact tuple (0, 2, 4) versus axial (0, 3, 3), making equatorial occupancy uniquely preferred.",
+    "zh": "对于三角双锥中的单个孤对电子，赤道占据给出接触三元组 (0, 2, 4) 而轴向占据给出 (0, 3, 3)，从而唯一偏好赤道占据。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.VSEPRGeometryPrediction.double_lone_equatorial": {
+    "en": "For two lone pairs in a trigonal bipyramid, the contact tuples are (0, 4, 2) for both equatorial, (0, 6, 0) for both axial, and (1, 3, 2) for mixed, so placing both lone pairs in equatorial sites is uniquely preferred.",
+    "zh": "对于三角双锥中的两个孤对电子，双赤道、双轴向与混合占据的接触三元组分别为 (0, 4, 2)、(0, 6, 0) 与 (1, 3, 2)，从而唯一偏好双赤道占据。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.VSEPRGeometryPrediction.octahedral_preferred_iff": {
+    "en": "In an octahedron parameterized by d trans lone-pair axes and s singly occupied axes, a lone-pair class is preferred if and only if d + s is at most 3 and at most one axis is singly occupied.",
+    "zh": "在以 d 条双孤对对跖轴与 s 条单孤对轴刻画的八面体中，某孤对排布为最优当且仅当 d + s 不超过 3 且至多有一条轴被单个孤对占据。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.VSEPRGeometryPrediction.octahedral_trans_before_cis": {
+    "en": "For two lone pairs in an octahedron, the trans arrangement has contact tuple (0, 8, 4) with no 90-degree lone-lone contact versus cis (1, 6, 5), making trans uniquely preferred.",
+    "zh": "对于八面体中的两个孤对电子，反式排布的接触三元组为 (0, 8, 4)（无 90 度孤对-孤对接触）而顺式为 (1, 6, 5)，从而唯一偏好反式排布。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.CurtinHammettPrinciple.rateConstant_pos": {
+    "en": "Whenever the pre-exponential factor A is positive, the transition-state rate constant of a conformer branch is strictly positive.",
+    "zh": "只要指前因子 A 为正，构象分支的过渡态速率常数就严格为正。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.CurtinHammettPrinciple.population_pos": {
+    "en": "Whenever the partition function Z is positive, the Boltzmann population of a conformer state is strictly positive.",
+    "zh": "只要配分函数 Z 为正，构象态的玻尔兹曼布居数就严格为正。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.CurtinHammettPrinciple.partition_pos": {
+    "en": "The two-conformer Boltzmann partition function is strictly positive for all ground-state free energies and thermal energy scales.",
+    "zh": "对任意基态自由能与热能尺度，两构象体系的玻尔兹曼配分函数都严格为正。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.CurtinHammettPrinciple.population_ratio": {
+    "en": "For any nonzero partition function Z, the pre-equilibrium population ratio of conformer A to conformer B equals exp(-(GA - GB)/RT).",
+    "zh": "对任意非零配分函数 Z，构象 A 与构象 B 的预平衡布居数之比等于 exp(-(GA - GB)/RT)。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.CurtinHammettPrinciple.population_normalized": {
+    "en": "When normalized by the two-conformer partition function, the Boltzmann populations of conformers A and B sum to 1.",
+    "zh": "以两构象配分函数归一化后，构象 A 与构象 B 的玻尔兹曼布居数之和等于 1。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.CurtinHammettPrinciple.productRate_eq": {
+    "en": "The product-forming rate of a conformer branch simplifies to A*exp(-Gts/RT)/Z, in which the ground-state free energy cancels out.",
+    "zh": "构象分支的产物生成速率化简为 A*exp(-Gts/RT)/Z，其中基态自由能完全消去。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.CurtinHammettPrinciple.curtinHammett_formula": {
+    "en": "For nonzero pre-exponential factor A and partition function Z, the ratio of product-forming rates equals the ratio of transition-state rate constants multiplied by the ground-state Boltzmann population ratio exp(-(GA - GB)/RT).",
+    "zh": "当指前因子 A 与配分函数 Z 非零时，两分支产物生成速率之比等于过渡态速率常数之比乘以基态玻尔兹曼布居比 exp(-(GA - GB)/RT)。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.CurtinHammettPrinciple.productRatio_eq_ts_only": {
+    "en": "For nonzero A and Z, the ratio of product-forming rates equals the transition-state-only ratio determined solely by GtsA, GtsB, and RT, independent of the ground-state free energies.",
+    "zh": "当 A 与 Z 非零时，两分支产物生成速率之比等于仅由 GtsA、GtsB 与 RT 决定的过渡态比值，与基态自由能无关。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.CurtinHammettPrinciple.detailedBalance_fastExchangeRatio": {
+    "en": "Under detailed balance with nonzero A and Z, dividing the ratio of product-forming rate constants by the ground-state population ratio B/A recovers the transition-state-only product ratio.",
+    "zh": "在细致平衡且 A 与 Z 非零的条件下，两产物形成速率常数之比除以构象 B 与 A 的基态布居比，恰好还原为仅取决于过渡态的产物比。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.CurtinHammettPrinciple.productRatioFromTS_strictAnti": {
+    "en": "For positive thermal energy RT and fixed transition-state free energy GtsB, the transition-state-only product ratio is strictly decreasing in GtsA.",
+    "zh": "在热能 RT 为正且过渡态自由能 GtsB 固定时，仅由过渡态决定的产物比随 GtsA 严格单调递减。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.CurtinHammettPrinciple.lowerTS_dominates": {
+    "en": "For positive RT, whenever transition state A has strictly lower free energy than transition state B, the transition-state-only product ratio exceeds 1.",
+    "zh": "当 RT 为正且过渡态 A 的自由能严格低于过渡态 B 时，仅由过渡态决定的产物比严格大于 1。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.CurtinHammettPrinciple.twoStateFlux_conserved": {
+    "en": "In the coupled two-conformer kinetic system, the time derivative of the total conformer population A(t) + B(t) equals -(kA*A(t) + kB*B(t)), as the interconversion fluxes cancel.",
+    "zh": "在耦合两构象动力学体系中，构象互变通量相互抵消，总构象布居 A(t) + B(t) 对时间的导数等于 -(kA*A(t) + kB*B(t))。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.CurtinHammettPrinciple.fluxBalance_terminalRatio": {
+    "en": "When the integrated conformer exposures satisfy the coupled linear balance equations with nonzero kB and nonvanishing determinant, the ratio of terminal products kA*IA/(kB*IB) equals the explicit finite-exchange terminal ratio.",
+    "zh": "当构象积分暴露量满足耦合线性平衡方程且 kB 与系数行列式均非零时，最终产物比 kA*IA/(kB*IB) 等于有限互变速率下的显式终态比公式。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.CurtinHammettPrinciple.fastExchange_tendsto": {
+    "en": "With nonzero A, Z, and total initial population A0 + B0, as the interconversion rates grow to infinity while maintaining the ground-state Boltzmann ratio, the finite-exchange terminal product ratio converges to the transition-state-only Curtin-Hammett ratio.",
+    "zh": "当 A、Z 与初始总布居 A0 + B0 均非零时，若在保持基态玻尔兹曼比的前提下令构象互变速率趋于无穷大，则有限互变终态产物比收敛于仅取决于过渡态的 Curtin-Hammett 比值。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.CurtinHammettPrinciple.finiteExchange_ne_fastExchange": {
+    "en": "With unit interconversion rates, product rate constants 4 and 2, and initial populations 9 and 1, the finite-exchange terminal product ratio equals 4 rather than the fast-exchange limit 2, demonstrating that Curtin-Hammett control is a genuine limit rather than an identity.",
+    "zh": "当互变速率均为 1、产物速率常数为 4 与 2、初始布居为 9 与 1 时，有限互变终态产物比为 4 而非快交换极限值 2，表明 Curtin-Hammett 关系是真正的快交换极限而非恒等式。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.CyclohexaneConformersAndAValues.chair_torsion": {
+    "en": "Every endocyclic torsion angle in the ideal cyclohexane chair, read in either direction along any ring bond, equals pi/3.",
+    "zh": "理想环己烷椅式构象中，沿任意环键任一方向读取的环内扭转角均等于 pi/3。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.CyclohexaneConformersAndAValues.ring_torsions_up_to_reversal": {
+    "en": "Forgetting bond direction yields exactly 6 distinct C-C ring bonds in cyclohexane, and reversing the reading direction preserves every endocyclic torsion angle in both chair and boat conformations.",
+    "zh": "忽略键方向后环己烷恰有 6 条不同的 C-C 环键，且在椅式与船式构象中反向读取都不改变任何环内扭转角。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.CyclohexaneConformersAndAValues.boat_torsion": {
+    "en": "In the ideal cyclohexane boat, the endocyclic torsion angle equals 0 along the two side bonds at carbons 1 and 4 and pi/3 along the other four ring bonds, regardless of reading direction.",
+    "zh": "在理想环己烷船式构象中，碳 1 与碳 4 处的两条侧边环键扭转角为 0，其余四条环键扭转角为 pi/3，且与读取方向无关。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.CyclohexaneConformersAndAValues.skeleton_tetrahedral": {
+    "en": "At every carbon vertex of both the ideal chair and ideal boat cyclohexane models, all C-C and scaled C-H bond vectors have squared length 27 and every pair of distinct outward bonds has dot product -9, corresponding to the tetrahedral cosine -1/3.",
+    "zh": "在理想椅式与理想船式环己烷模型的每个碳顶点处，所有 C-C 与标度化的 C-H 键向量平方长度均为 27，任意两条不同外向键的点积均为 -9，对应正四面体夹角余弦 -1/3。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.CyclohexaneConformersAndAValues.chair_directed_readings": {
+    "en": "In the ideal cyclohexane chair, all 12 directed skeletal readings have gauche torsion pi/3, whereas the 24 vicinal H-C-C-H pairs split into 18 gauche pairs at pi/3 and 6 anti pairs at pi.",
+    "zh": "在理想环己烷椅式构象中，12 个有向骨架读数的扭转角全为邻位交叉角 pi/3，而 24 对邻位 H-C-C-H 氢对分为 18 对 pi/3 邻位交叉与 6 对 pi 反式。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.CyclohexaneConformersAndAValues.boat_has_two_eclipsed_bonds": {
+    "en": "In the ideal cyclohexane boat, exactly 2 ring bonds (at carbons 1 and 4) have zero endocyclic torsion, corresponding to 4 eclipsed vicinal H-C-C-H pairs.",
+    "zh": "在理想环己烷船式构象中，恰有碳 1 与碳 4 处的 2 条环键环内扭转角为零，对应 4 对重叠的邻位 H-C-C-H 氢对。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.CyclohexaneConformersAndAValues.ringFlip_preserves_carbon_and_face": {
+    "en": "A cyclohexane ring flip keeps every substituent on the same ring carbon and preserves whether its bond points toward the upper or lower face of the ring.",
+    "zh": "环己烷环翻转保持每个取代基仍在同一环碳上，并保持其键朝向环的上方或下方。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.CyclohexaneConformersAndAValues.ringFlip_exchanges_sites": {
+    "en": "A cyclohexane ring flip interchanges axial and equatorial positions at every site.",
+    "zh": "环己烷环翻转在每个位点上都使直立键与平伏键相互转换。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.CyclohexaneConformersAndAValues.ringFlip_involutive": {
+    "en": "Performing two successive cyclohexane ring flips returns every substituent site to its original position.",
+    "zh": "连续进行两次环己烷环翻转会使每个取代基位点回到原始位置。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.CyclohexaneConformersAndAValues.ringFlip_bijective": {
+    "en": "Each cyclohexane ring flip is a bijection on the 12 substituent sites and induces a bijection on the 6 ring carbons.",
+    "zh": "每次环己烷环翻转既是 12 个取代基位点上的双射，也在 6 个环碳上诱导出双射。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.CyclohexaneConformersAndAValues.chair_site_counts": {
+    "en": "In either cyclohexane chair conformation, a hydrogen bond vector is parallel to the chair axis if and only if the site is axial, yielding exactly 6 axial and 6 equatorial sites.",
+    "zh": "在任一环己烷椅式构象中，C-H 键向量平行于椅轴当且仅当该位点为直立位，从而恰有 6 个直立位与 6 个平伏位。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.CyclohexaneConformersAndAValues.equilibrium_concentrations": {
+    "en": "For any positive total concentration, both chair conformer equilibrium concentrations are strictly positive and sum to the total concentration.",
+    "zh": "对任意正的总浓度，两种椅式构象的平衡浓度均严格为正，且两者之和等于总浓度。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.CyclohexaneConformersAndAValues.equilibrium_ratio": {
+    "en": "For positive total concentration, the equilibrium concentration ratio of two cyclohexane chair conformers with free energies G and H equals exp(-(G - H)/(R*T)).",
+    "zh": "当总浓度为正时，自由能为 G 与 H 的两种环己烷椅式构象的平衡浓度之比等于 exp(-(G - H)/(R*T))。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.CyclohexaneConformersAndAValues.aValue_eq_energyDifference": {
+    "en": "For positive R, T, and total concentration, the cyclohexane A-value defined as -R*T*log(c_axial/c_equatorial) equals the axial-minus-equatorial free-energy difference.",
+    "zh": "当 R、T 与总浓度均为正时，由 -R*T*log(c_axial/c_equatorial) 定义的环己烷 A 值恰好等于直立与平伏构象的自由能差。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.CyclohexaneConformersAndAValues.diaxial_energy_gap": {
+    "en": "An axial substituent experiences 2 syn-1,3-diaxial contacts whereas its ring-flipped equatorial image experiences 0, giving an axial-minus-equatorial energy gap of twice the single-contact penalty.",
+    "zh": "直立位取代基承受 2 个 1,3-双直立相互作用，而其环翻转后的平伏位构象承受 0 个，从而直立与平伏构象的能量差等于单次相互作用惩罚的两倍。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.ProchiralityAndStereotopicFaces.marked_match_iff": {
+    "en": "A scaffold permutation matches the isotopically marked ligand placement at site i to that at site j if and only if it preserves all unmarked ligand labels and sends site i to site j.",
+    "zh": "骨架置换将位点 i 的同位素标记配体排布映为位点 j 的标记排布，当且仅当该置换保持所有未标记配体标签并将位点 i 映到 j。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.ProchiralityAndStereotopicFaces.homotopic_iff_proper": {
+    "en": "Two sites i and j are homotopic under scaffold symmetry group G if and only if some proper (even-sign) label-preserving operation in G transfers i to j.",
+    "zh": "在骨架对称群 G 下，位点 i 与 j 为等位（同位）当且仅当 G 中存在一个保配体标签的真旋转（偶置换）将 i 映到 j。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.ProchiralityAndStereotopicFaces.mirror_superposition_iff_improper": {
+    "en": "For any odd-sign mirror reference r, the isotopically marked replacements at sites i and j are mirror-superposable under G if and only if an improper (odd-sign) label-preserving operation in G transfers i to j.",
+    "zh": "对任意奇符号镜像参考操作 r，位点 i 与 j 的同位素标记取代产物在 G 下镜像可重合，当且仅当 G 中存在一个保配体标签的非真操作（奇置换）将 i 映到 j。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.ProchiralityAndStereotopicFaces.enantiotopic_iff_improper_only": {
+    "en": "Two sites i and j are enantiotopic under G if and only if at least one label-preserving operation in G transfers i to j and every such transferring operation is improper.",
+    "zh": "在群 G 下，位点 i 与 j 为对映异位当且仅当 G 中至少存在一个保标签操作将 i 映到 j，且所有此类操作均为非真操作（奇置换）。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.ProchiralityAndStereotopicFaces.diastereotopic_iff_separate_orbits": {
+    "en": "Two sites i and j are diastereotopic with respect to rigid group G and constitutional group K if and only if they lie in the same label-preserving K-orbit but in separate label-preserving G-orbits.",
+    "zh": "相对于刚体对称群 G 与构造重标群 K，位点 i 与 j 为非对映异位当且仅当它们属于同一保标签 K 轨道但属于不同的保标签 G 轨道。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.ProchiralityAndStereotopicFaces.replacement_trichotomy": {
+    "en": "For any two constitutionally equivalent sites under K, the replacement test classifies the pair as exactly one of homotopic, enantiotopic, or diastereotopic.",
+    "zh": "对在构造群 K 下等价的任意两个位点，取代试验将该位点对唯一地归入等位、对映异位或非对映异位三类之一。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.ProchiralityAndStereotopicFaces.enantiotopic_replacements_chiral": {
+    "en": "If two sites i and j are enantiotopic under G, then neither isotopically marked replacement product is mirror-superposable onto itself, so both marked products are chiral.",
+    "zh": "若位点 i 与 j 在群 G 下为对映异位，则分别标记 i 或 j 所得的两个产物都不能与自身镜像重合，即两者均为手性分子。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.ProchiralityAndStereotopicFaces.prochiral_parent_symmetries": {
+    "en": "For a locally resolved prochiral tetrahedral centre satisfying the model assumptions at site i, there exists a distinct site j such that the label-preserving molecular symmetries in G are exactly the identity and the transposition swapping i and j.",
+    "zh": "对在位点 i 满足局部前手性模型假设的四面体中心，存在异于 i 的位点 j，使得 G 中保配体标签的分子对称操作恰为恒等变换与对换 i 和 j 的置换。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.ProchiralityAndStereotopicFaces.prochiral_unique_enantiotopic_pair": {
+    "en": "Under the local prochiral centre model assumptions, there is a unique unordered pair of enantiotopic sites on the tetrahedral frame.",
+    "zh": "在局部前手性中心模型假设下，该四面体骨架上存在唯一的无序对映异位位点对。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.ProchiralityAndStereotopicFaces.modelAssumptions_realized": {
+    "en": "A tetrahedral centre of type AABC under the full permutation group realizes both the parent-achirality and one-replacement-resolution model assumptions.",
+    "zh": "全置换群下的 AABC 型四面体中心同时满足母体非手性与单取代可分辨两项模型假设。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.ProchiralityAndStereotopicFaces.whole_scaffold_counterexample": {
+    "en": "There exists an achiral scaffold symmetry group on four identical ligands whose single-site tagged product is chiral yet which possesses two distinct unordered enantiotopic site pairs, showing that whole-scaffold chirality is strictly weaker than local prochirality.",
+    "zh": "存在作用于四个相同配体的非手性骨架对称群，单点标记即导致整体手性，却同时拥有两对不同的无序对映异位位点对，表明整体骨架手性严格弱于局部前手性条件。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.ProchiralityAndStereotopicFaces.face_undefined_iff_coplanar": {
+    "en": "The Re/Si face descriptor of a viewing point and three ranked ligands is undefined if and only if the four points are coplanar, meaning their signed volume determinant vanishes.",
+    "zh": "由观察点与三个按优先级排序的配体确定的 Re/Si 面描述符无定义，当且仅当四点共面即其有向体积行列式为零。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.ProchiralityAndStereotopicFaces.proper_frame_preserves_face": {
+    "en": "Applying any even permutation to the four face-frame coordinates leaves the Re/Si face descriptor unchanged.",
+    "zh": "对四个面坐标系点施加任意偶置换时，Re/Si 面描述符保持不变。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.ProchiralityAndStereotopicFaces.improper_frame_exchanges_faces": {
+    "en": "Applying any odd permutation to the four face-frame coordinates flips the Re/Si face descriptor to its opposite face.",
+    "zh": "对四个面坐标系点施加任意奇置换时，Re/Si 面描述符翻转为相反面。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.ProchiralityAndStereotopicFaces.reflection_exchanges_re_si": {
+    "en": "Transforming the viewing point and three ranked ligands by any 3x3 matrix of determinant -1 maps the Re/Si face descriptor to its opposite face.",
+    "zh": "用任意行列式为 -1 的 3x3 线性变换同时作用在观察点与三个排序配体上，会将 Re/Si 面描述符映射为相反面。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.SN2WaldenInversion.transition_energy_strict_max": {
+    "en": "Along the closed umbrella coordinate interval from -1 to 1, the idealized SN2 energy profile attains its strict maximum at the planar crossing t = 0.",
+    "zh": "在闭伞形坐标区间 -1 到 1 上，理想化 SN2 势能曲线在平面穿越点 t = 0 处取得严格极大值。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.SN2WaldenInversion.backside_axial_collinear": {
+    "en": "For any axial bond lengths a and b and any umbrella coordinate t, the incoming nucleophile, central carbon at the origin, and leaving group are collinear.",
+    "zh": "对任意轴向键长参数 a、b 与任意伞形坐标 t，进攻亲核试剂、位于原点的中心碳原子与离去基团三者始终共线。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.SN2WaldenInversion.axial_sites_straddle_carbon": {
+    "en": "For positive axial bond lengths a and b and any t in the closed interval from -1 to 1, the incoming nucleophile has strictly negative z-coordinate while the leaving group has strictly positive z-coordinate, straddling the central carbon.",
+    "zh": "当轴向键长参数 a、b 为正且 t 位于闭区间 -1 到 1 内时，进攻亲核试剂的 z 坐标严格为负而离去基团的 z 坐标严格为正，分居中心碳原子两侧。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.SN2WaldenInversion.equatorial_gram_of_balance": {
+    "en": "If three vectors of common squared length q sum to zero, then every pairwise dot product among them equals -q/2.",
+    "zh": "若三个具有相同平方长度 q 的向量之和为零，则它们任意两两之间的点积均等于 -q/2。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.SN2WaldenInversion.trigonalBipyramid_iff_planar_crossing": {
+    "en": "For positive transverse radius r, nonzero umbrella height h, and positive axial parameters a and b, the backside SN2 complex adopts a trigonal bipyramidal geometry if and only if t = 0.",
+    "zh": "当横向半径 r 为正、伞形高度 h 非零且轴向参数 a、b 为正时，背面进攻 SN2 配合物形成三角双锥几何当且仅当 t = 0。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.SN2WaldenInversion.transitionState_trigonalBipyramid": {
+    "en": "For positive r, a, b and nonzero h, there is a unique umbrella coordinate t in the closed interval from -1 to 1 that simultaneously maximizes the reaction energy and forms a trigonal bipyramid.",
+    "zh": "当 r、a、b 为正且 h 非零时，在闭区间 -1 到 1 内存在唯一的伞形坐标 t，它同时使反应势能取最大值并形成三角双锥构型。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.SN2WaldenInversion.frame_determinant": {
+    "en": "The signed orientation volume of the four-ligand tetrahedral frame with transverse radius r, spectator height z, and axial coordinate w equals (3*sqrt(3)*r^2/2)*(w - z).",
+    "zh": "横向半径为 r、旁观配体高度为 z、轴向坐标为 w 的四配体四面体标架的有向体积等于 (3*sqrt(3)*r^2/2)*(w - z)。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.SN2WaldenInversion.walden_inversion": {
+    "en": "For positive r, h, a, and b, the substrate tetrahedral frame has strictly positive orientation whereas the backside-substitution product frame has strictly negative orientation, establishing Walden inversion.",
+    "zh": "当 r、h、a、b 均为正时，底物四面体标架的有向体积严格为正，而背面取代产物的标架有向体积严格为负，从而确立了瓦尔登翻转。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.SN2WaldenInversion.descriptor_inverts_iff_same_parity": {
+    "en": "Between an oppositely oriented substrate frame p and product frame q, the ranked R/S stereochemical descriptors invert if and only if the initial and final CIP priority permutations have the same parity.",
+    "zh": "在定向相反的底物标架 p 与产物标架 q 之间，排序后的 R/S 立体化学描述符发生翻转当且仅当初始与终态的 CIP 优先序置换具有相同奇偶性。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.SN2WaldenInversion.priority_swap_retains_R": {
+    "en": "For positive r, h, a, and b, swapping the priorities of two spectator ligands in the inverted product yields strictly positive orientation at both substrate and product, showing that Walden inversion can retain the R descriptor.",
+    "zh": "当 r、h、a、b 为正时，若在翻转产物中对换两个旁观配体的优先序，则底物与产物的有向体积均为正，表明瓦尔登翻转仍可能保持 R 构型描述符不变。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.SN2WaldenInversion.encounter_flux_factorizes": {
+    "en": "Summing pairwise bimolecular encounter rates over all substrate and nucleophile sub-populations factorizes as the association constant times the total substrate concentration times the total nucleophile concentration.",
+    "zh": "将所有底物与亲核试剂子群之间的双分子碰撞速率求和，可因式分解为缔合常数乘以底物总浓度再乘以亲核试剂总浓度。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.SN2WaldenInversion.activated_concentration": {
+    "en": "When the dissociation rate constant is positive and balances the bimolecular encounter flux, the equilibrium concentration of the activated complex equals (association/dissociation) times the product of substrate and nucleophile concentrations.",
+    "zh": "当解离速率常数为正并与双分子碰撞通量达到平衡时，活化配合物的平衡浓度等于缔合与解离常数之比乘以底物浓度与亲核试剂浓度之积。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.SN2WaldenInversion.second_order_rate_law": {
+    "en": "Under positive dissociation rate and pre-equilibrium flux balance, the SN2 product-formation flux obeys the second-order rate law (crossing*association/dissociation)*c_substrate*c_nucleophile.",
+    "zh": "在解离速率常数为正且满足预平衡通量平衡的条件下，SN2 产物生成通量服从二级速率定律 (crossing*association/dissociation)*c_substrate*c_nucleophile。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.SN2WaldenInversion.independent_concentration_scaling": {
+    "en": "Under pre-equilibrium flux balance with positive dissociation constant, scaling substrate concentrations by x and nucleophile concentrations by y multiplies the SN2 product flux by x*y.",
+    "zh": "在解离速率常数为正的预平衡通量平衡下，将底物浓度缩放 x 倍、亲核试剂浓度缩放 y 倍会使 SN2 产物通量变为原来的 x*y 倍。"
+  },
+  "ChemPaperLib.OrganicAndInorganic.SN2WaldenInversion.modelAssumptions_satisfiable": {
+    "en": "Setting all geometric, kinetic, and single-component partial-concentration parameters to 1 satisfies all SN2 model assumptions, confirming consistency of the model.",
+    "zh": "将所有几何、动力学及单组分分浓度参数均取为 1 时，全部 SN2 模型假设均被满足，从而确认该模型无矛盾。"
+  }
+}

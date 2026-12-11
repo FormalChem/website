@@ -1,0 +1,482 @@
+{
+  "ChemPaperLib.Foundations.CauchyBinet.cauchyBinet": {
+    "en": "For an m-by-n matrix A and an n-by-m matrix B over a commutative ring, the determinant of A*B equals the sum over all m-element index subsets of the product of the corresponding maximal m-by-m minors of A and B.",
+    "zh": "对交换环上的 m×n 矩阵 A 与 n×m 矩阵 B，乘积矩阵 A*B 的行列式等于对所有 m 元下标子集取对应 m 阶极大子式乘积之和。"
+  },
+  "ChemPaperLib.Foundations.CauchyBinet.det_mul_transpose_eq_sum_sq": {
+    "en": "For an m-by-n matrix A over a commutative ring, the row Gram determinant det(A * A^T) equals the sum of squares of all maximal m-by-m column minors of A.",
+    "zh": "对交换环上的 m×n 矩阵 A，其行 Gram 行列式 det(A * A^T) 等于 A 所有 m 阶极大列子式的平方和。"
+  },
+  "ChemPaperLib.Foundations.CauchyBinet.det_transpose_mul_eq_sum_sq": {
+    "en": "For an n-by-m matrix A over a commutative ring, the column Gram determinant det(A^T * A) equals the sum of squares of all maximal m-by-m row minors of A.",
+    "zh": "对交换环上的 n×m 矩阵 A，其列 Gram 行列式 det(A^T * A) 等于 A 所有 m 阶极大行子式的平方和。"
+  },
+  "ChemPaperLib.Foundations.CauchyBinet.det_mul_transpose_nonneg": {
+    "en": "The row Gram determinant det(A * A^T) of a real rectangular matrix A is always nonnegative.",
+    "zh": "任意实矩形矩阵 A 的行 Gram 行列式 det(A * A^T) 恒为非负。"
+  },
+  "ChemPaperLib.Foundations.CauchyBinet.det_mul_transpose_pos_iff_exists_minor": {
+    "en": "The row Gram determinant det(A * A^T) of a real matrix A is strictly positive if and only if A has at least one nonzero maximal column minor.",
+    "zh": "实矩阵 A 的行 Gram 行列式 det(A * A^T) 严格为正，当且仅当 A 至少存在一个非零极大列子式。"
+  },
+  "ChemPaperLib.Foundations.CauchyBinet.det_mul_transpose_eq_zero_iff_minors": {
+    "en": "The row Gram determinant det(A * A^T) of a real matrix A equals zero if and only if every maximal column minor of A vanishes.",
+    "zh": "实矩阵 A 的行 Gram 行列式 det(A * A^T) 等于零，当且仅当 A 的所有极大列子式均为零。"
+  },
+  "ChemPaperLib.Foundations.CauchyBinet.gram_in_basis": {
+    "en": "Relative to any finite basis b of a real inner product space, the Gram matrix of a family of vectors v equals the congruence of the basis Gram matrix by the coordinate matrix of v in basis b.",
+    "zh": "在实内积空间的任意有限基 b 下，向量族 v 的 Gram 矩阵等于基 b 的 Gram 矩阵经 v 在基 b 下坐标矩阵所作的合同变换。"
+  },
+  "ChemPaperLib.Foundations.CauchyBinet.gram_det_nonneg": {
+    "en": "The Gram determinant of any finite family of vectors in a real inner product space is nonnegative.",
+    "zh": "实内积空间中任意有限向量族的 Gram 行列式恒为非负。"
+  },
+  "ChemPaperLib.Foundations.CauchyBinet.linearIndependent_iff_gram_det_pos": {
+    "en": "A finite family of vectors in a real inner product space is linearly independent if and only if its Gram determinant is strictly positive.",
+    "zh": "实内积空间中的有限向量族线性无关，当且仅当其 Gram 行列式严格为正。"
+  },
+  "ChemPaperLib.Foundations.CauchyBinet.gram_det_zero_iff_dependent": {
+    "en": "The Gram determinant of a finite family of vectors in a real inner product space vanishes if and only if those vectors are linearly dependent.",
+    "zh": "实内积空间中有限向量族的 Gram 行列式为零，当且仅当该向量族线性相关。"
+  },
+  "ChemPaperLib.Foundations.CauchyBinet.gram_det_in_basis": {
+    "en": "For n vectors expressed in an n-element basis b of a real inner product space, their Gram determinant equals the squared determinant of their coordinate matrix multiplied by the Gram determinant of b.",
+    "zh": "在实内积空间的 n 元基 b 下，n 个向量的 Gram 行列式等于其坐标矩阵行列式的平方乘以基 b 的 Gram 行列式。"
+  },
+  "ChemPaperLib.Foundations.CauchyBinet.parallelepiped_volume_sq": {
+    "en": "The squared intrinsic m-dimensional Hausdorff volume of the parallelepiped spanned by m vectors in a real inner product space equals their Gram determinant.",
+    "zh": "实内积空间中 m 个向量张成的平行多面体，其内蕴 m 维 Hausdorff 体积的平方等于该向量族的 Gram 行列式。"
+  },
+  "ChemPaperLib.Foundations.CauchyBinet.parallelepiped_volume_sq_in_basis": {
+    "en": "Expressed in any possibly nonorthogonal basis b, the squared intrinsic m-dimensional volume of the parallelepiped spanned by m vectors equals the determinant of the basis-metric pullback of their coordinate matrix.",
+    "zh": "在任意未必正交的基 b 下，m 个向量张成的平行多面体的内蕴 m 维体积平方，等于其坐标矩阵拉回基度量矩阵后的行列式。"
+  },
+  "ChemPaperLib.Foundations.CauchyBinet.parallelepiped_volume_pos_iff": {
+    "en": "The intrinsic m-dimensional Hausdorff volume of the parallelepiped spanned by m vectors in a real inner product space is strictly positive if and only if the vectors are linearly independent.",
+    "zh": "实内积空间中 m 个向量张成的平行多面体的内蕴 m 维 Hausdorff 体积严格为正，当且仅当这 m 个向量线性无关。"
+  },
+  "ChemPaperLib.Foundations.CauchyBinet.lebesgue_volume_sq_in_basis": {
+    "en": "In a finite-dimensional real inner product space, the squared full-dimensional Lebesgue volume of the parallelepiped spanned by n vectors equals the determinant of the basis-metric pullback of their coordinate matrix in any n-element basis b.",
+    "zh": "在有限维实内积空间的满维情形下，n 个向量张成的平行多面体的 Lebesgue 体积平方，等于其在任意 n 元基 b 下坐标矩阵拉回基度量矩阵后的行列式。"
+  },
+  "ChemPaperLib.Foundations.Gershgorin.gershgorin_row": {
+    "en": "By the row form of Gershgorin's circle theorem, for any eigenpair of a square complex matrix A with a nonzero eigenvector, some row index i satisfies that the distance from the eigenvalue to A(i,i) is at most the i-th off-diagonal row radius.",
+    "zh": "由行形式的 Gershgorin 圆盘定理，对复方阵 A 伴随非零特征向量的任意特征值，存在行下标 i 使该特征值到对角元 A(i,i) 的距离不超过第 i 行非对角元模长之和。"
+  },
+  "ChemPaperLib.Foundations.Gershgorin.root_mem_row_disc": {
+    "en": "Every root of the characteristic polynomial of a square complex matrix A lies in at least one closed Gershgorin row disc of A.",
+    "zh": "复方阵 A 的特征多项式的每一个根都落在 A 的至少一个闭 Gershgorin 行圆盘内。"
+  },
+  "ChemPaperLib.Foundations.Gershgorin.root_mem_col_disc": {
+    "en": "Every root of the characteristic polynomial of a square complex matrix A lies in at least one closed Gershgorin column disc of A.",
+    "zh": "复方阵 A 的特征多项式的每一个根都落在 A 的至少一个闭 Gershgorin 列圆盘内。"
+  },
+  "ChemPaperLib.Foundations.Gershgorin.eigenvalue_mem_col_disc": {
+    "en": "For any right eigenpair of a square complex matrix A with a nonzero eigenvector, some column index j satisfies that the distance from the eigenvalue to A(j,j) is at most the j-th off-diagonal column radius.",
+    "zh": "对复方阵 A 伴随非零右特征向量的任意特征值，存在列下标 j 使该特征值到对角元 A(j,j) 的距离不超过第 j 列非对角元模长之和。"
+  },
+  "ChemPaperLib.Foundations.Gershgorin.homotopy_disc_subset": {
+    "en": "Along the unit-interval homotopy scaling the off-diagonal entries of a complex matrix A, each moving Gershgorin row disc stays inside the corresponding original row disc of A.",
+    "zh": "沿单位区间上对复矩阵 A 非对角元作缩放的同伦路径，每个移动中的 Gershgorin 行圆盘始终包含于 A 对应的原始行圆盘内。"
+  },
+  "ChemPaperLib.Foundations.Gershgorin.separated_row_discs_count": {
+    "en": "Whenever the union of Gershgorin row discs for an index subset S is disjoint from the union for its complement, the number of characteristic roots of A inside the S-discs counted with algebraic multiplicity equals the cardinality of S.",
+    "zh": "只要下标子集 S 对应的 Gershgorin 行圆盘之并与其余补集的圆盘之并不交，则落入 S 对应圆盘内的 A 的特征根按代数重数计数恰好等于 S 的基数。"
+  },
+  "ChemPaperLib.Foundations.Gershgorin.separated_col_discs_count": {
+    "en": "Whenever the union of Gershgorin column discs for an index subset S is disjoint from the union for its complement, the number of characteristic roots of A inside those column discs counted with algebraic multiplicity equals the cardinality of S.",
+    "zh": "只要下标子集 S 对应的 Gershgorin 列圆盘之并与其余补集的列圆盘之并不交，则落入这些列圆盘内的 A 的特征根按代数重数计数恰好等于 S 的基数。"
+  },
+  "ChemPaperLib.Foundations.Gershgorin.strictDominant_det_ne_zero_row": {
+    "en": "By the row form of the Levy-Desplanques theorem, a square complex matrix whose diagonal entries strictly exceed their off-diagonal row radii in modulus has a nonzero determinant.",
+    "zh": "由行形式的 Levy-Desplanques 定理，若复方阵每个对角元的模长严格大于同行非对角元模长之和，则其行列式非零。"
+  },
+  "ChemPaperLib.Foundations.Gershgorin.strictDominant_det_ne_zero_col": {
+    "en": "By the column form of the Levy-Desplanques theorem, a square complex matrix whose diagonal entries strictly exceed their off-diagonal column radii in modulus has a nonzero determinant.",
+    "zh": "由列形式的 Levy-Desplanques 定理，若复方阵每个对角元的模长严格大于同列非对角元模长之和，则其行列式非零。"
+  },
+  "ChemPaperLib.Foundations.Gershgorin.strictDominant_isUnit_row": {
+    "en": "Every strictly row diagonally dominant square complex matrix is invertible.",
+    "zh": "任意严格行对角占优的复方阵均可逆。"
+  },
+  "ChemPaperLib.Foundations.Gershgorin.strictDominant_isUnit_col": {
+    "en": "Every strictly column diagonally dominant square complex matrix is invertible.",
+    "zh": "任意严格列对角占优的复方阵均可逆。"
+  },
+  "ChemPaperLib.Foundations.Gershgorin.real_symm_quadForm_lower_bound": {
+    "en": "For a real symmetric matrix A and any real vector x, the quadratic form of A at x is bounded below by the sum over i of each diagonal entry minus its off-diagonal absolute row sum, times the square of x_i.",
+    "zh": "对实对称矩阵 A 与任意实向量 x，A 在 x 处的二次型不小于各对角元减去其同行非对角元绝对值之和再乘以对应分量平方的总和。"
+  },
+  "ChemPaperLib.Foundations.Gershgorin.real_symm_posDef_of_strict_dominant": {
+    "en": "Every real symmetric matrix whose diagonal entries strictly exceed their off-diagonal absolute row sums is positive definite.",
+    "zh": "若实对称矩阵的每个对角元均严格大于同行非对角元绝对值之和，则该矩阵正定。"
+  },
+  "ChemPaperLib.Foundations.Gershgorin.root_re_nonpos": {
+    "en": "If every diagonal entry of a square complex matrix A has real part at most the negative of its off-diagonal row radius, then every characteristic root of A has nonpositive real part.",
+    "zh": "若复方阵 A 每个对角元的实部均不超过其行半径的相反数，则 A 的所有特征根的实部均非正。"
+  },
+  "ChemPaperLib.Foundations.Gershgorin.compartment_eigenvalue_re_nonpos": {
+    "en": "For a real compartmental rate matrix with nonnegative off-diagonal entries and nonpositive column sums, every complex eigenvalue has nonpositive real part.",
+    "zh": "对非对角元非负且每列和均非正的实房室速率矩阵，将其视为复矩阵时每个特征值的实部均非正。"
+  },
+  "ChemPaperLib.Foundations.BirkhoffVonNeumann.hallCondition": {
+    "en": "For a real square matrix M with uniform strictly positive row and column sums s, every subset A of rows has at least as many positive-entry column neighbors as the cardinality of A.",
+    "zh": "对各行和与各列和均为同一正数 s 的实方阵 M，任意行子集 A 在正元素支撑下的邻接列数不少于 A 的基数。"
+  },
+  "ChemPaperLib.Foundations.BirkhoffVonNeumann.existsPositivePermutation": {
+    "en": "Every real square matrix with uniform strictly positive row and column sums admits a permutation whose matched matrix entries are all strictly positive.",
+    "zh": "任意各行和与各列和均为同一正数的实方阵，都存在一个置换使其匹配到的全部矩阵元素严格为正。"
+  },
+  "ChemPaperLib.Foundations.BirkhoffVonNeumann.existsMatchingSubtraction": {
+    "en": "On a nonempty finite index set, any matrix with uniform positive margins s admits a permutation and a positive scalar t at most s such that subtracting t times the permutation matrix lowers all margins to s minus t and strictly reduces the support size.",
+    "zh": "在非空有限指标集上，对各行列和均为正数 s 的矩阵，存在置换及正数 t（不超过 s），减去 t 倍该置换矩阵后所有行列和降为 s 减 t 且非零支撑严格缩小。"
+  },
+  "ChemPaperLib.Foundations.BirkhoffVonNeumann.scaledPermutationDecomposition": {
+    "en": "Any real square matrix with uniform nonnegative row and column sums s can be written as a nonnegative linear combination of permutation matrices whose weights sum to s.",
+    "zh": "任意各行和与各列和均为同一非负数 s 的实方阵，都可表示为置换矩阵的非负线性组合，且组合权重之和等于 s。"
+  },
+  "ChemPaperLib.Foundations.BirkhoffVonNeumann.convexCombination": {
+    "en": "Every doubly stochastic matrix is a convex combination of permutation matrices with nonnegative weights summing to 1.",
+    "zh": "每一个双随机矩阵都是置换矩阵的凸组合，其非负权重之和为 1。"
+  },
+  "ChemPaperLib.Foundations.BirkhoffVonNeumann.polytope_eq_convexHull": {
+    "en": "The Birkhoff polytope of doubly stochastic matrices equals the convex hull of all permutation matrices.",
+    "zh": "全体双随机矩阵构成的 Birkhoff 多胞体恰好等于全体置换矩阵的凸包。"
+  },
+  "ChemPaperLib.Foundations.BirkhoffVonNeumann.entry_mem_unitInterval": {
+    "en": "Every entry of a doubly stochastic matrix lies in the closed unit interval from 0 to 1.",
+    "zh": "双随机矩阵的每一个元素都落在闭区间 [0, 1] 内。"
+  },
+  "ChemPaperLib.Foundations.BirkhoffVonNeumann.permutation_extreme": {
+    "en": "Every permutation matrix is an extreme point of the set of doubly stochastic matrices.",
+    "zh": "每一个置换矩阵都是双随机矩阵集合的极点。"
+  },
+  "ChemPaperLib.Foundations.BirkhoffVonNeumann.extremePoints_eq_permutations": {
+    "en": "The extreme points of the Birkhoff polytope of doubly stochastic matrices are precisely the permutation matrices.",
+    "zh": "双随机矩阵多胞体的极点集合恰好就是全体置换矩阵。"
+  },
+  "ChemPaperLib.Foundations.BirkhoffVonNeumann.weightedPermutations_mem": {
+    "en": "Conversely, any weighted sum of permutation matrices with nonnegative weights summing to 1 is a doubly stochastic matrix.",
+    "zh": "反之，任意以总和为 1 的非负权重对置换矩阵作加权和所得矩阵都是双随机矩阵。"
+  },
+  "ChemPaperLib.Foundations.BirkhoffVonNeumann.linearValue_eq_average": {
+    "en": "For any real linear functional L and any doubly stochastic matrix M, the value L(M) equals a convex average of the values of L at permutation matrices.",
+    "zh": "对任意实线性泛函 L 与任意双随机矩阵 M，L(M) 等于 L 在各置换矩阵上取值的凸平均。"
+  },
+  "ChemPaperLib.Foundations.BirkhoffVonNeumann.linearUpperBound_iff": {
+    "en": "A real linear functional L is bounded above by a scalar b on every doubly stochastic matrix if and only if it is bounded above by b on every permutation matrix.",
+    "zh": "实线性泛函 L 在全体双随机矩阵上以常数 b 为上界，当且仅当它在所有置换矩阵上以 b 为上界。"
+  },
+  "ChemPaperLib.Foundations.BirkhoffVonNeumann.linearMaximum": {
+    "en": "Every real linear functional attains its maximum over the Birkhoff polytope of doubly stochastic matrices at some permutation matrix.",
+    "zh": "任意实线性泛函在双随机矩阵多胞体上的最大值都在某个置换矩阵处取到。"
+  },
+  "ChemPaperLib.Foundations.BirkhoffVonNeumann.linearMinimum": {
+    "en": "Every real linear functional attains its minimum over the Birkhoff polytope of doubly stochastic matrices at some permutation matrix.",
+    "zh": "任意实线性泛函在双随机矩阵多胞体上的最小值都在某个置换矩阵处取到。"
+  },
+  "ChemPaperLib.Foundations.BirkhoffVonNeumann.average_eq_bound_iff": {
+    "en": "When a real linear functional L is bounded above by b on all permutation matrices, a convex combination of permutation matrices attains b if and only if every permutation with strictly positive weight attains b.",
+    "zh": "当实线性泛函 L 在所有置换矩阵上均不超过 b 时，置换矩阵的凸组合取到上界 b，当且仅当每个具有严格正权重的置换矩阵都取到 b。"
+  },
+  "ChemPaperLib.Foundations.LatticeClosureIteration.strict_orbit_length_le": {
+    "en": "In a partially ordered set with chain height bounded by h, any strictly increasing initial segment of an orbit of a self-map has length at most h.",
+    "zh": "在链高不超过 h 的偏序集中，任意自映射轨道的严格递增前缀长度至多为 h。"
+  },
+  "ChemPaperLib.Foundations.LatticeClosureIteration.iterate_fixed_of_height": {
+    "en": "For an order-preserving self-map f on a poset of height at most h and any element x with x at most f(x), the h-th iterate of f starting from x is already a fixed point.",
+    "zh": "在高度不超过 h 的偏序集上，对保序自映射 f 与满足 x 不超过 f(x) 的元素 x，从 x 出发迭代 h 次即到达不动点。"
+  },
+  "ChemPaperLib.Foundations.LatticeClosureIteration.iterate_bot_eq_lfp": {
+    "en": "On a complete lattice with height bounded by h, iterating an order-preserving self-map h times from the bottom element computes its least fixed point.",
+    "zh": "在高度不超过 h 的完备格上，将保序自映射从底元出发迭代 h 次即得到其最小不动点。"
+  },
+  "ChemPaperLib.Foundations.LatticeClosureIteration.iterate_top_eq_gfp": {
+    "en": "On a complete lattice with height bounded by h, iterating an order-preserving self-map h times from the top element computes its greatest fixed point.",
+    "zh": "在高度不超过 h 的完备格上，将保序自映射从顶元出发迭代 h 次即得到其最大不动点。"
+  },
+  "ChemPaperLib.Foundations.LatticeClosureIteration.powerset_height_bound": {
+    "en": "The power set of a finite species type S has lattice height bounded by the cardinality of S.",
+    "zh": "有限物种集合 S 的幂集格其链高不超过 S 的基数。"
+  },
+  "ChemPaperLib.Foundations.LatticeClosureIteration.reachStep_fixed_iff": {
+    "en": "A species set X is fixed by one qualitative reachability step of a reaction network if and only if every reaction whose reactant support lies in X also has its product support contained in X.",
+    "zh": "物种集合 X 是反应网络定性可达步算子的不动点，当且仅当每条反应物支撑包含于 X 的反应其产物支撑也包含于 X。"
+  },
+  "ChemPaperLib.Foundations.LatticeClosureIteration.reach_iterate_isLeast": {
+    "en": "Iterating the qualitative reachability step from a seed species set as many times as the total number of species yields the least reaction-closed superset containing the seed.",
+    "zh": "从种子物种集出发将定性可达步算子迭代物种总数次，得到包含该种子的最小反应闭超集。"
+  },
+  "ChemPaperLib.Foundations.LatticeClosureIteration.siphon_sUnion": {
+    "en": "The union of any family of siphons in a reaction network, including the empty family, is itself a siphon.",
+    "zh": "反应网络中任意一族虹吸集合（包括空族）的并集仍然是虹吸集合。"
+  },
+  "ChemPaperLib.Foundations.LatticeClosureIteration.siphonStep_fixed_iff": {
+    "en": "A species set X is a fixed point of the siphon contraction operator restricted to W if and only if X is contained in W and X is a siphon of the reaction network.",
+    "zh": "物种集合 X 是限制在 W 上的虹吸收缩算子的不动点，当且仅当 X 包含于 W 且 X 是反应网络的虹吸集合。"
+  },
+  "ChemPaperLib.Foundations.LatticeClosureIteration.siphon_gfp_isGreatest": {
+    "en": "The greatest fixed point of the siphon contraction operator restricted to W is the greatest siphon contained in W.",
+    "zh": "限制在 W 上的虹吸收缩算子的最大不动点，是包含于 W 内的最大虹吸集合。"
+  },
+  "ChemPaperLib.Foundations.LatticeClosureIteration.existsUnique_maximal_siphon": {
+    "en": "Inside any specified species set W of a finite reaction network, there exists a unique inclusion-maximal siphon.",
+    "zh": "在有限反应网络的任意指定物种集 W 内，存在唯一的按包含关系极大的虹吸集合。"
+  },
+  "ChemPaperLib.Foundations.LatticeClosureIteration.siphon_iterate_eq_gfp": {
+    "en": "Iterating the siphon contraction operator restricted to W starting from W itself for as many steps as the total number of species computes its greatest fixed point.",
+    "zh": "从 W 自身出发将限制在 W 上的虹吸收缩算子迭代物种总数次，即可算得其最大不动点。"
+  },
+  "ChemPaperLib.Foundations.LatticeClosureIteration.species_closure_laws": {
+    "en": "Given a Galois polarity between species sets and reaction sets, the induced species closure operator u composed with l is extensive, monotone, and idempotent.",
+    "zh": "由物种集与反应集之间的 Galois 极性诱导的物种闭包算子 u∘l 满足扩张性、单调性与幂等性。"
+  },
+  "ChemPaperLib.Foundations.LatticeClosureIteration.reaction_closure_laws": {
+    "en": "Given a Galois polarity between species sets and reaction sets, the induced reaction closure operator l composed with u is extensive, monotone under set inclusion, and idempotent.",
+    "zh": "由物种集与反应集之间的 Galois 极性诱导的反应闭包算子 l∘u 在普通集合包含序下满足扩张性、单调性与幂等性。"
+  },
+  "ChemPaperLib.Foundations.LatticeClosureIteration.closed_sets_dual_iso": {
+    "en": "A Galois polarity restricts to an order-reversing bijection between the closed species sets and the closed reaction sets, given by l in one direction and u in the other.",
+    "zh": "Galois 极性限制在闭物种集族与闭反应集族上构成互逆的反序双射，正反向映射分别为 l 与 u。"
+  },
+  "ChemPaperLib.Foundations.SylvesterInertia.quadraticForm_congruence": {
+    "en": "Evaluating the quadratic form of the congruent matrix P^T * A * P at a displacement vector x equals evaluating the quadratic form of A at the transformed vector P*x.",
+    "zh": "合同矩阵 P^T * A * P 所对应的二次型在位移向量 x 处的取值，等于矩阵 A 的二次型在变换后向量 P*x 处的取值。"
+  },
+  "ChemPaperLib.Foundations.SylvesterInertia.positiveIndex_isGreatest": {
+    "en": "The positive inertia index of a real square matrix A is the greatest dimension of a subspace on which the quadratic form of A is positive definite.",
+    "zh": "实方阵 A 的正惯性指数等于使 A 的二次型正定的子空间的最大维数。"
+  },
+  "ChemPaperLib.Foundations.SylvesterInertia.negativeIndex_isGreatest": {
+    "en": "The negative inertia index of a real square matrix A is the greatest dimension of a subspace on which the quadratic form of -A is positive definite.",
+    "zh": "实方阵 A 的负惯性指数等于使 -A 的二次型正定的子空间的最大维数。"
+  },
+  "ChemPaperLib.Foundations.SylvesterInertia.inertia_congruence": {
+    "en": "Congruence by any invertible real matrix P leaves the positive index, negative index, and nullity of a real square matrix A unchanged.",
+    "zh": "经任意可逆实矩阵 P 作合同变换，实方阵 A 的正惯性指数、负惯性指数与零度均保持不变。"
+  },
+  "ChemPaperLib.Foundations.SylvesterInertia.inertia_dimension": {
+    "en": "The positive index, negative index, and nullity of any real square matrix sum to the total dimension of its index space, including in the singular case.",
+    "zh": "任意实方阵（包括奇异矩阵）的正惯性指数、负惯性指数与零度之和等于其指标空间的总维数。"
+  },
+  "ChemPaperLib.Foundations.SylvesterInertia.inertia_diagonal": {
+    "en": "The inertia triple of a real diagonal matrix equals the counts of positive, negative, and zero entries on its diagonal.",
+    "zh": "实对角矩阵的惯性三元组等于其对角元素中正、负、零元素的计数。"
+  },
+  "ChemPaperLib.Foundations.SylvesterInertia.positiveIndex_eq_eigenvalueCount": {
+    "en": "For a real symmetric matrix A, its positive inertia index equals the number of strictly positive eigenvalues counted with multiplicity.",
+    "zh": "对实对称矩阵 A，其正惯性指数等于按重数计数的严格正特征值个数。"
+  },
+  "ChemPaperLib.Foundations.SylvesterInertia.negativeIndex_eq_eigenvalueCount": {
+    "en": "For a real symmetric matrix A, its negative inertia index equals the number of strictly negative eigenvalues counted with multiplicity.",
+    "zh": "对实对称矩阵 A，其负惯性指数等于按重数计数的严格负特征值个数。"
+  },
+  "ChemPaperLib.Foundations.SylvesterInertia.nullity_eq_zeroEigenvalueCount": {
+    "en": "For a real symmetric matrix A, the nullity component of its inertia equals the multiplicity of zero as an eigenvalue.",
+    "zh": "对实对称矩阵 A，其惯性三元组中的零度等于零特征值的重数。"
+  },
+  "ChemPaperLib.Foundations.SylvesterInertia.eigenvalueCounts_congruence": {
+    "en": "Under congruence by an invertible real matrix P, a real symmetric matrix and its symmetric congruent image have the exact same positive, negative, and zero eigenvalue counts.",
+    "zh": "在可逆实矩阵 P 的合同变换下，实对称矩阵与其对称合同像具有完全相同的正、负、零特征值计数。"
+  },
+  "ChemPaperLib.Foundations.SylvesterInertia.exists_signDiagonal": {
+    "en": "Every real symmetric matrix is congruent via an invertible matrix to a diagonal matrix with entries in -1, 0, or 1, and any diagonal matrix congruent to it has sign counts equal to its inertia.",
+    "zh": "每个实对称矩阵都经可逆矩阵合同于一个对角元仅取 -1、0 或 1 的对角矩阵，且任何与之合同的对角矩阵的符号计数均等于原矩阵的惯性。"
+  },
+  "ChemPaperLib.Foundations.SylvesterInertia.posDef_iff_leadingMinors": {
+    "en": "By Sylvester's criterion, the quadratic form of a real symmetric n-by-n matrix is positive definite if and only if every leading principal minor of order k up to n is strictly positive.",
+    "zh": "由 Sylvester 判据，n 阶实对称矩阵的二次型正定，当且仅当其所有 1 至 n 阶顺序主子式均严格为正。"
+  },
+  "ChemPaperLib.Foundations.SylvesterInertia.morseIndex_congruence": {
+    "en": "Congruence of a Hessian matrix H by any invertible tangent coordinate transformation P preserves its Morse index.",
+    "zh": "对 Hessian 矩阵 H 施加任意可逆切空间坐标变换 P 的合同变换，其 Morse 指数保持不变。"
+  },
+  "ChemPaperLib.Foundations.SylvesterInertia.minimumCurvature_congruence": {
+    "en": "Positive definiteness of a Hessian matrix H is invariant under congruence by any invertible matrix P, so the nondegenerate minimum curvature test is coordinate independent.",
+    "zh": "Hessian 矩阵 H 的正定性在任意可逆矩阵 P 的合同变换下保持不变，因此非退化极小点的正曲率判别与坐标选取无关。"
+  },
+  "ChemPaperLib.Foundations.SylvesterInertia.stationaryHessian_coordinateChange": {
+    "en": "At a critical point of a twice continuously differentiable potential V, composing with a twice continuously differentiable coordinate change g whose Jacobian J is invertible pulls back the Hessian to J^T * H * J and preserves its inertia, Morse index, and positive definiteness.",
+    "zh": "在二阶连续可微势函数 V 的临界点处，复合一个 Jacobian 矩阵 J 可逆的二阶连续可微坐标变换 g，会将 Hessian 拉回为 J^T * H * J，并保持其惯性、Morse 指数与正定性不变。"
+  },
+  "ChemPaperLib.Foundations.CourantFischer.rayleigh_at_eigenvector": {
+    "en": "Evaluating the Rayleigh quotient of a Hermitian matrix A at any nonzero eigenvector returns its corresponding real eigenvalue.",
+    "zh": "Hermite 矩阵 A 的 Rayleigh 商在任意非零特征向量处的取值等于该特征向量对应的实特征值。"
+  },
+  "ChemPaperLib.Foundations.CourantFischer.spectral_tail_maximum": {
+    "en": "On the subspace spanned by the eigenvectors of a Hermitian matrix A from index k onward in decreasing spectral order, the Rayleigh quotient attains its maximum at the k-th eigenvalue.",
+    "zh": "在 Hermite 矩阵 A 按降序排列的第 k 个及之后特征向量张成的尾子空间上，Rayleigh 商的最大值在首项处取到并等于第 k 个特征值。"
+  },
+  "ChemPaperLib.Foundations.CourantFischer.spectral_head_minimum": {
+    "en": "On the subspace spanned by the first k+1 eigenvectors of a Hermitian matrix A in decreasing spectral order, the Rayleigh quotient attains its minimum at the k-th eigenvalue.",
+    "zh": "在 Hermite 矩阵 A 按降序排列的前 k+1 个特征向量张成的首子空间上，Rayleigh 商的最小值在末项处取到并等于第 k 个特征值。"
+  },
+  "ChemPaperLib.Foundations.CourantFischer.exists_rayleigh_ge": {
+    "en": "Every subspace W of dimension at least n minus k contains a nonzero vector whose Rayleigh quotient for the Hermitian matrix A is at least the k-th eigenvalue in decreasing order.",
+    "zh": "维数不少于 n 减 k 的任意子空间 W 中，都存在非零向量使 Hermite 矩阵 A 在其上的 Rayleigh 商不小于降序第 k 个特征值。"
+  },
+  "ChemPaperLib.Foundations.CourantFischer.exists_rayleigh_le": {
+    "en": "Every subspace W of dimension at least k plus 1 contains a nonzero vector whose Rayleigh quotient for the Hermitian matrix A is at most the k-th eigenvalue in decreasing order.",
+    "zh": "维数不少于 k 加 1 的任意子空间 W 中，都存在非零向量使 Hermite 矩阵 A 在其上的 Rayleigh 商不超过降序第 k 个特征值。"
+  },
+  "ChemPaperLib.Foundations.CourantFischer.subspace_extrema": {
+    "en": "On every nonzero subspace W, the set of Rayleigh quotient values of a Hermitian matrix A attains both its supremum and its infimum.",
+    "zh": "在任意非零子空间 W 上，Hermite 矩阵 A 的 Rayleigh 商值域同时取到其上确界与下确界。"
+  },
+  "ChemPaperLib.Foundations.CourantFischer.courant_fischer_min_max": {
+    "en": "By the Courant-Fischer min-max theorem, the k-th largest eigenvalue of a Hermitian matrix A is the minimum of the supremum Rayleigh quotient taken over all subspaces of dimension n minus k.",
+    "zh": "由 Courant-Fischer 极小极大定理，Hermite 矩阵 A 的降序第 k 个特征值等于所有 n 减 k 维子空间上 Rayleigh 商上确界的最小值。"
+  },
+  "ChemPaperLib.Foundations.CourantFischer.courant_fischer_max_min": {
+    "en": "By the Courant-Fischer max-min theorem, the k-th largest eigenvalue of a Hermitian matrix A is the maximum of the infimum Rayleigh quotient taken over all subspaces of dimension k plus 1.",
+    "zh": "由 Courant-Fischer 极大极小定理，Hermite 矩阵 A 的降序第 k 个特征值等于所有 k 加 1 维子空间上 Rayleigh 商下确界的最大值。"
+  },
+  "ChemPaperLib.Foundations.CourantFischer.compression_rayleigh": {
+    "en": "For an isometric compression P^H * A * P with P^H * P = I, the Rayleigh quotient of the compressed matrix at x equals the Rayleigh quotient of A at the embedded vector P*x.",
+    "zh": "对满足 P^H * P = I 的等距压缩矩阵 P^H * A * P，其在 x 处的 Rayleigh 商等于原矩阵 A 在嵌入向量 P*x 处的 Rayleigh 商。"
+  },
+  "ChemPaperLib.Foundations.CourantFischer.compression_interlacing": {
+    "en": "By Cauchy interlacing for an isometric compression of a Hermitian matrix A with codimension d, the k-th ascending eigenvalue of the compressed matrix lies between the k-th and (k+d)-th ascending eigenvalues of A.",
+    "zh": "由余维数为 d 的等距压缩的 Cauchy 交错定理，Hermite 矩阵 A 经等距压缩后的升序第 k 个特征值夹在 A 的升序第 k 个与第 k+d 个特征值之间。"
+  },
+  "ChemPaperLib.Foundations.CourantFischer.principal_interlacing": {
+    "en": "For any principal submatrix of a Hermitian matrix A having codimension d, the k-th ascending eigenvalue of the submatrix is bracketed between the k-th and (k+d)-th ascending eigenvalues of A.",
+    "zh": "对 Hermite 矩阵 A 的任意余维数为 d 的主子矩阵，该主子矩阵的升序第 k 个特征值夹在 A 的升序第 k 个与第 k+d 个特征值之间。"
+  },
+  "ChemPaperLib.Foundations.CourantFischer.principal_interlacing_codim_one": {
+    "en": "Deleting a single coordinate from a Hermitian matrix produces a principal submatrix whose k-th ascending eigenvalue is bracketed between the k-th and (k+1)-th ascending eigenvalues of the original matrix.",
+    "zh": "从 Hermite 矩阵中删去单个坐标所得主子矩阵的升序第 k 个特征值，夹在原矩阵的升序第 k 个与第 k+1 个特征值之间。"
+  },
+  "ChemPaperLib.Foundations.CourantFischer.rayleigh_directional_derivative": {
+    "en": "At any nonzero vector x, the directional derivative of the Rayleigh quotient of a Hermitian matrix A along a real step in direction v equals twice the real inner product of the eigenvector residual with v divided by the squared norm of x.",
+    "zh": "在任意非零向量 x 处，Hermite 矩阵 A 的 Rayleigh 商沿方向 v 作实步长求导的导数，等于特征向量残差与 v 的实部内积的二倍除以 x 范数的平方。"
+  },
+  "ChemPaperLib.Foundations.CourantFischer.rayleigh_stationary_iff": {
+    "en": "A nonzero vector x is a stationary point of the Rayleigh quotient of a Hermitian matrix A along every real direction if and only if x is an eigenvector of A with some real eigenvalue.",
+    "zh": "非零向量 x 在所有实方向上都是 Hermite 矩阵 A 的 Rayleigh 商的驻点，当且仅当 x 是 A 对应某个实特征值的特征向量。"
+  },
+  "ChemPaperLib.Foundations.CourantFischer.stationary_values_eq_spectrum": {
+    "en": "The set of Rayleigh quotient values attained at all nonzero stationary points of a Hermitian matrix A coincides exactly with the spectrum of its sorted eigenvalues.",
+    "zh": "Hermite 矩阵 A 的 Rayleigh 商在全体非零驻点处取到的值集合恰好等于其有序特征值谱。"
+  },
+  "ChemPaperLib.Foundations.KKTDuality.feasible_convex": {
+    "en": "The feasible set defined by affine inequality and equality slack constraints is convex.",
+    "zh": "由仿射不等式与等式松弛约束定义的可行集是凸集。"
+  },
+  "ChemPaperLib.Foundations.KKTDuality.lagrangian_convex": {
+    "en": "Whenever the objective function is convex on the entire space, the Lagrangian for any multiplier vector w is also convex on the entire space.",
+    "zh": "只要目标函数在整个空间上是凸的，任意乘子向量 w 对应的 Lagrange 函数在整个空间上也是凸的。"
+  },
+  "ChemPaperLib.Foundations.KKTDuality.lagrangian_le_objective": {
+    "en": "For any primal feasible point x and dual feasible multiplier w, the Lagrangian at (w, x) is at most the primal objective value at x.",
+    "zh": "对任意原可行点 x 与对偶可行乘子 w，Lagrange 函数在 (w, x) 处的取值不超过目标函数在 x 处的值。"
+  },
+  "ChemPaperLib.Foundations.KKTDuality.weak_duality": {
+    "en": "For any primal feasible point x and dual feasible multiplier w, the dual function value at w is at most the primal objective value at x.",
+    "zh": "对任意原可行点 x 与对偶可行乘子 w，对偶函数在 w 处的取值不超过原目标函数在 x 处的值。"
+  },
+  "ChemPaperLib.Foundations.KKTDuality.weak_duality_values": {
+    "en": "The optimal dual value of an affinely constrained optimization program is always at most its optimal primal value.",
+    "zh": "仿射约束优化问题的最优对偶值恒不超过其最优原值。"
+  },
+  "ChemPaperLib.Foundations.KKTDuality.lower_bound_multipliers": {
+    "en": "For a convex objective over a nonempty affinely constrained feasible set, every finite lower bound p on feasible objective values admits a dual feasible multiplier w whose Lagrangian is at least p everywhere.",
+    "zh": "对非空仿射约束可行集上的凸目标函数，可行目标值的任意有限下界 p 都存在对偶可行乘子 w，使其 Lagrange 函数在全空间处处不小于 p。"
+  },
+  "ChemPaperLib.Foundations.KKTDuality.dual_attainment": {
+    "en": "For a convex objective with a nonempty affinely constrained feasible set, there exists a dual feasible multiplier w whose dual function value equals the optimal primal value.",
+    "zh": "对可行集非空的仿射约束凸优化问题，存在对偶可行乘子 w 使其对偶函数值恰好等于最优原值。"
+  },
+  "ChemPaperLib.Foundations.KKTDuality.strong_duality_of_slater": {
+    "en": "When the objective is convex and Slater's strict feasibility condition holds, the optimal dual value equals the optimal primal value.",
+    "zh": "当目标函数为凸且满足 Slater 严格可行条件时，最优对偶值等于最优原值。"
+  },
+  "ChemPaperLib.Foundations.KKTDuality.complementary_slackness": {
+    "en": "If a primal feasible point x and a dual feasible multiplier w achieve zero duality gap, then every multiplier component w_i times its corresponding constraint slack vanishes.",
+    "zh": "若原可行点 x 与对偶可行乘子 w 达到零对偶间隙，则每个乘子分量 w_i 与对应约束松弛量之积均为零。"
+  },
+  "ChemPaperLib.Foundations.KKTDuality.support_subset_active": {
+    "en": "For a convex affinely constrained program, the support of any optimal dual multiplier is contained in the active constraint set of every primal optimum.",
+    "zh": "对仿射约束凸优化问题，任意最优对偶乘子的非零支撑都包含于每个原最优解的紧约束集内。"
+  },
+  "ChemPaperLib.Foundations.KKTDuality.kkt_necessary": {
+    "en": "If a convex objective is differentiable at a primal optimum x of an affinely constrained program, then there exists a multiplier vector w satisfying the Karush-Kuhn-Tucker conditions at x.",
+    "zh": "若仿射约束凸优化问题的目标函数在原最优解 x 处可微，则存在满足 Karush-Kuhn-Tucker 条件的乘子向量 w。"
+  },
+  "ChemPaperLib.Foundations.KKTDuality.kkt_sufficient": {
+    "en": "For a convex objective, any primal point x and multiplier vector w satisfying the Karush-Kuhn-Tucker conditions certify that x is globally optimal.",
+    "zh": "对凸目标函数，任意满足 Karush-Kuhn-Tucker 条件的原可行点 x 与乘子向量 w 都能保证 x 是全局最优解。"
+  },
+  "ChemPaperLib.Foundations.KKTDuality.optimal_iff_kkt": {
+    "en": "At a point x where a convex objective is differentiable, x is optimal for the affinely constrained program if and only if there exists a multiplier vector w satisfying the Karush-Kuhn-Tucker conditions.",
+    "zh": "在凸目标函数可微的点 x 处，x 是仿射约束优化问题的最优解，当且仅当存在乘子向量 w 与 x 共同满足 Karush-Kuhn-Tucker 条件。"
+  },
+  "ChemPaperLib.Foundations.KKTDuality.kkt_iff_zero_gap": {
+    "en": "For a primal feasible point x where a convex objective is differentiable and a dual feasible multiplier w, the Karush-Kuhn-Tucker conditions hold if and only if the dual function at w equals the objective at x.",
+    "zh": "对凸目标函数在原可行点 x 处可微且 w 为对偶可行乘子的情形，Karush-Kuhn-Tucker 条件成立当且仅当对偶函数在 w 处的值等于目标函数在 x 处的值。"
+  },
+  "ChemPaperLib.Foundations.KKTDuality.active_with_zero_multiplier": {
+    "en": "There exists a one-variable, one-inequality convex program satisfying the model assumptions whose optimal solution has an active inequality constraint paired with a zero optimal multiplier.",
+    "zh": "存在满足模型假设的单变量单不等式凸规划，在其最优解处该不等式约束取紧但对应的最优乘子为零。"
+  },
+  "ChemPaperLib.Foundations.Majorization.majorizes_refl": {
+    "en": "Every finite-dimensional real vector majorizes itself.",
+    "zh": "任意有限维实向量都控制其自身。"
+  },
+  "ChemPaperLib.Foundations.Majorization.majorizes_trans": {
+    "en": "The majorization relation on finite-dimensional real vectors is transitive: if x majorizes y and y majorizes z, then x majorizes z.",
+    "zh": "有限维实向量上的控制关系具有传递性：若 x 控制 y 且 y 控制 z，则 x 控制 z。"
+  },
+  "ChemPaperLib.Foundations.Majorization.majorizes_perm": {
+    "en": "Every finite-dimensional real vector majorizes any coordinate permutation of itself.",
+    "zh": "任意有限维实向量都控制其自身的任意坐标置换。"
+  },
+  "ChemPaperLib.Foundations.Majorization.transfer_preserves_sum": {
+    "en": "A single Robin Hood pairwise transfer between two coordinates preserves the total sum of the vector's entries.",
+    "zh": "单次 Robin Hood 成对转移保持向量各分量总和不变。"
+  },
+  "ChemPaperLib.Foundations.Majorization.reachable_perm": {
+    "en": "Every coordinate permutation of a real vector can be reached from the original vector through a finite sequence of pairwise transfers.",
+    "zh": "实向量的任意坐标置换都可由原向量经有限次成对转移序列到达。"
+  },
+  "ChemPaperLib.Foundations.Majorization.reachable_of_majorizes": {
+    "en": "Whenever a real vector x majorizes a real vector y, y is reachable from x by a finite chain of Robin Hood pairwise transfers.",
+    "zh": "只要实向量 x 控制实向量 y，就可从 x 出发经有限条 Robin Hood 成对转移链到达 y。"
+  },
+  "ChemPaperLib.Foundations.Majorization.transfer_convex_le": {
+    "en": "Applying a single pairwise mixing transfer never increases the value of a symmetric convex function defined on the whole space.",
+    "zh": "对定义在全空间上的对称凸函数，施加单次成对混合转移不会增大函数值。"
+  },
+  "ChemPaperLib.Foundations.Majorization.schur_convex": {
+    "en": "Every symmetric convex function on the entire vector space is Schur convex, so its value at y is at most its value at x whenever x majorizes y.",
+    "zh": "定义在全向量空间上的任意对称凸函数都是 Schur 凸的，即只要 x 控制 y，就有 f(y) 不超过 f(x)。"
+  },
+  "ChemPaperLib.Foundations.Majorization.karamata": {
+    "en": "By Karamata's inequality, for any convex function g on the real line, the coordinatewise sum of g(y) is at most the coordinatewise sum of g(x) whenever x majorizes y.",
+    "zh": "由 Karamata 不等式，对实直线上的任意凸函数 g，只要向量 x 控制 y，就有 g 作用于 y 各分量之和不超过作用于 x 各分量之和。"
+  },
+  "ChemPaperLib.Foundations.Majorization.majorizes_iff_excess": {
+    "en": "A real vector x majorizes y if and only if they have the same total sum and the total positive-part excess of y above every real threshold c is at most that of x.",
+    "zh": "实向量 x 控制 y，当且仅当两者分量总和相等，且对任意实阈值 c，y 超过 c 的正部总过剩量都不超过 x 的相应过剩量。"
+  },
+  "ChemPaperLib.Foundations.Majorization.transfer_majorizes": {
+    "en": "Any real vector majorizes the vector produced by applying a single Robin Hood pairwise transfer to it.",
+    "zh": "任意实向量都控制对其施加单次 Robin Hood 成对转移后得到的向量。"
+  },
+  "ChemPaperLib.Foundations.Majorization.majorizes_iff_reachable": {
+    "en": "A real vector x majorizes y if and only if y is reachable from x through a finite sequence of Robin Hood pairwise transfers.",
+    "zh": "实向量 x 控制 y，当且仅当 y 可由 x 经有限次 Robin Hood 成对转移序列到达。"
+  },
+  "ChemPaperLib.Foundations.Majorization.noncrossing_counterexample": {
+    "en": "The two-coordinate vector (1, 0) majorizes its swap (0, 1), yet (0, 1) cannot be reached from (1, 0) by any finite chain of order-preserving noncrossing transfers alone.",
+    "zh": "二维向量 (1, 0) 控制其对调后的向量 (0, 1)，但若仅允许保序的非交叉转移，则无法由 (1, 0) 经任意有限步到达 (0, 1)。"
+  },
+  "ChemPaperLib.Foundations.Majorization.majorizes_constant": {
+    "en": "Any real vector whose entries sum to n*m majorizes the constant vector with every coordinate equal to m, including when the dimension n is zero.",
+    "zh": "分量之和等于 n*m 的任意实向量都控制各分量恒为 m 的常向量，包括维数 n 为零的情形。"
+  },
+  "ChemPaperLib.Foundations.Majorization.majorizes_mean": {
+    "en": "Every finite-dimensional real vector majorizes the uniform vector whose coordinates all equal its arithmetic mean.",
+    "zh": "任意有限维实向量都控制各分量均等于其算术平均值的均匀向量。"
+  }
+}
