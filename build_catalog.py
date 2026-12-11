@@ -33,11 +33,13 @@ PAPERS_RELEASE_URL = f"{REPO_URL}/releases/tag/{PAPERS_RELEASE_TAG}"
 # Verified companion paper PDFs published on the GitHub release for each suite.
 PAPER_PDF_ASSETS: dict[str, tuple[str, int]] = {
     "Conjectures/Mohar": ("Mohar_MedianEigenvalues.pdf", 25),
-    "Conjectures/LJ8GlobalMin": ("LJ8GlobalMin.pdf", 29),
+    "Conjectures/LJ8GlobalMin": ("LJ8GlobalMin.pdf", 30),
     "Conjectures/PerdewSunFx": ("PerdewSunFx.pdf", 15),
     "Conjectures/PhaseEqThermo": ("PhaseEqThermo.pdf", 23),
-    "Conjectures/MullerQ2Atomic": ("MullerQ2Atomic.pdf", 34),
-    "Conjectures/FancherHorowitz": ("FancherHorowitz_TUR.pdf", 24),
+    "Conjectures/MullerQ2Atomic": ("MullerQ2Atomic.pdf", 35),
+    "Conjectures/MorseAnd2DLJ": ("MorseAnd2DLJ.pdf", 13),
+    "Conjectures/CatalysisHopfERK": ("CatalysisHopfERK.pdf", 22),
+    "Conjectures/FancherHorowitz": ("FancherHorowitz_TUR.pdf", 23),
     "Conjectures/BeIonization": ("BeIonization.pdf", 38),
     "Conjectures/UniversalIonization": ("UniversalIonization.pdf", 22),
     "Conjectures/ElectrocatalysisGlobalLimits": ("ElectrocatalysisGlobalLimits.pdf", 31),
