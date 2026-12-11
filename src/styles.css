@@ -433,14 +433,55 @@
   .entry-head:focus-visible { outline: 2px solid var(--accent); outline-offset: -2px; }
   .entry-title { font: 500 1.02rem/1.4 var(--sans); letter-spacing: -.01em; }
   .entry-meta {
-    display: flex; flex-wrap: wrap; gap: .5rem; margin-top: .35rem;
+    display: flex; flex-wrap: wrap; align-items: center; gap: .5rem; margin-top: .35rem;
     font: 400 .76rem/1.4 var(--mono); color: var(--muted);
   }
   .entry-meta .sep { color: var(--line); }
+  .entry-tag {
+    display: inline-flex; align-items: center;
+    font: 500 .68rem/1.1 var(--sans); letter-spacing: .02em;
+    padding: .18rem .44rem; border-radius: 2px;
+    border: 1px solid var(--line); white-space: nowrap;
+  }
+  .entry-tag.is-pdf {
+    color: var(--accent); background: var(--accent-wash);
+    border-color: color-mix(in srgb, var(--accent) 35%, transparent);
+  }
+  .entry-head:hover .entry-tag.is-pdf {
+    background: var(--paper);
+  }
+  .entry-tag.is-derivation {
+    color: var(--amber); background: var(--amber-wash);
+    border-color: color-mix(in srgb, var(--amber) 35%, transparent);
+  }
   .entry-count { font: 500 .84rem/1 var(--mono); color: var(--muted); white-space: nowrap; }
   .entry-count b { font: 500 1.05rem/1 var(--serif); color: var(--ink); margin-right: .2rem; }
   .entry-body { padding: .2rem 0 1.4rem; }
   .entry-notes { font-size: .88rem; color: var(--muted); margin: 0 0 .9rem; max-width: 80ch; }
+  .entry-resources {
+    display: flex; flex-wrap: wrap; align-items: center; gap: .5rem;
+    margin: 0 0 .9rem;
+  }
+  .resource-link {
+    display: inline-flex; align-items: center; gap: .3rem;
+    font: 500 .78rem/1.2 var(--sans);
+    padding: .42rem .72rem; border-radius: var(--r);
+    border: 1px solid var(--line); background: var(--paper); color: var(--ink);
+    text-decoration: none; white-space: nowrap; max-width: 100%;
+    transition: background-color .15s, color .15s, border-color .15s;
+  }
+  .resource-link:hover {
+    border-color: var(--ink); color: var(--ink); background: var(--accent-wash);
+  }
+  .resource-link.is-primary {
+    background: var(--accent); border-color: var(--accent); color: var(--paper);
+  }
+  .resource-link.is-primary:hover {
+    background: var(--ink); border-color: var(--ink); color: var(--paper);
+  }
+  .resource-link:focus-visible {
+    outline: 2px solid var(--accent); outline-offset: 2px;
+  }
   .entry-links { font-size: .8rem; margin: 0 0 1rem; display: flex; gap: 1rem; flex-wrap: wrap; }
 
   .decl-block { margin-bottom: 1.4rem; }

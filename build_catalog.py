@@ -27,6 +27,22 @@ import yaml
 BASE = Path(__file__).resolve().parent          # site root = this repository
 SRC = BASE.parent                                # library checkout, overridden by --source
 REPO_URL = "https://github.com/FormalChem/FormalChem"
+PAPERS_RELEASE_TAG = "papers-v0.3"
+PAPERS_RELEASE_URL = f"{REPO_URL}/releases/tag/{PAPERS_RELEASE_TAG}"
+
+# Verified companion paper PDFs published on the GitHub release for each suite.
+PAPER_PDF_ASSETS: dict[str, tuple[str, int]] = {
+    "Conjectures/Mohar": ("Mohar_MedianEigenvalues.pdf", 25),
+    "Conjectures/LJ8GlobalMin": ("LJ8GlobalMin.pdf", 29),
+    "Conjectures/PerdewSunFx": ("PerdewSunFx.pdf", 15),
+    "Conjectures/PhaseEqThermo": ("PhaseEqThermo.pdf", 23),
+    "Conjectures/MullerQ2Atomic": ("MullerQ2Atomic.pdf", 34),
+    "Conjectures/FancherHorowitz": ("FancherHorowitz_TUR.pdf", 24),
+    "Conjectures/BeIonization": ("BeIonization.pdf", 38),
+    "Conjectures/UniversalIonization": ("UniversalIonization.pdf", 22),
+    "Conjectures/ElectrocatalysisGlobalLimits": ("ElectrocatalysisGlobalLimits.pdf", 31),
+    "Conjectures/LowerEndotacticPersistence": ("LowerEndotacticPersistence.pdf", 37),
+}
 
 INFRASTRUCTURE = {"Megatheorems", "Meta"}
 
@@ -364,10 +380,11 @@ def board_of(kind: str, status: str) -> str:
     return BOARD_RULES.get((kind, status), "other")
 
 
-def entry_records(data: dict, entry_zh: dict | None = None) -> list[dict]:
+def entry_records(src: Path, data: dict, entry_zh: dict | None = None) -> list[dict]:
     """One payload row per formalization.yaml entry, carrying its board."""
     entry_zh = entry_zh or {}
     entries = []
+    matched_pdfs: set[str] = set()
     for raw in data["entries"]:
         decls = []
         count = 0
@@ -399,7 +416,33 @@ def entry_records(data: dict, entry_zh: dict | None = None) -> list[dict]:
             record["title_zh"] = zh["title"]
         if zh.get("notes"):
             record["notes_zh"] = zh["notes"]
+
+        entry_fs = src / path
+        norm_path = path.rstrip("/")
+        if entry_fs.is_dir():
+            tex_file = entry_fs / "paper" / "main.tex"
+            if tex_file.is_file():
+                rel_tex = tex_file.relative_to(src).as_posix()
+                record["paper_tex_url"] = f"{REPO_URL}/blob/main/{rel_tex}"
+                if proved and norm_path in PAPER_PDF_ASSETS:
+                    filename, pages = PAPER_PDF_ASSETS[norm_path]
+                    record["paper_pdf_url"] = (
+                        f"{REPO_URL}/releases/download/{PAPERS_RELEASE_TAG}/{filename}"
+                    )
+                    record["paper_pages"] = pages
+                    matched_pdfs.add(norm_path)
+            deriv_file = entry_fs / "DERIVATION.md"
+            if deriv_file.is_file():
+                rel_deriv = deriv_file.relative_to(src).as_posix()
+                record["derivation_url"] = f"{REPO_URL}/blob/main/{rel_deriv}"
+
         entries.append(record)
+    missing_pdfs = sorted(set(PAPER_PDF_ASSETS) - matched_pdfs)
+    if missing_pdfs:
+        raise RuntimeError(
+            "PAPER_PDF_ASSETS entries did not match proved suites with paper/main.tex: "
+            + ", ".join(missing_pdfs)
+        )
     return entries
 
 
@@ -493,6 +536,7 @@ def stats_of(src: Path, entries: list[dict], domains: list[dict]) -> dict:
         "scientific_live": sum(1 for d in scientific if d["state"] == "live"),
         "planned_scientific": sum(1 for d in scientific if d["state"] == "open"),
         "paper_entries": sum(1 for e in entries if e["kind"] == "paper" and e["proved"]),
+        "companion_pdfs": sum(1 for e in entries if e.get("paper_pdf_url")),
         "extra_axioms": undisclosed_axioms(src),
         "bricks": sum(1 for e in entries if e["board"] == "bricks"),
         "challenges": sum(1 for e in entries if e["board"] == "challenges"),
@@ -504,7 +548,7 @@ def load_catalog(
     src: Path, translations: dict | None = None, entry_zh: dict | None = None
 ) -> tuple[dict, dict, dict]:
     data = yaml.safe_load((src / "formalization.yaml").read_text(encoding="utf-8"))
-    entries = entry_records(data, entry_zh)
+    entries = entry_records(src, data, entry_zh)
     domains = domain_rows(list(data["domains"]), entries)
     domain_catalog, statements_en, statements_zh = load_domain_catalog(src, translations)
     return {
@@ -514,6 +558,7 @@ def load_catalog(
         "lean": data.get("lean_version", ""),
         "toolchain": data.get("toolchain", ""),
         "repo": REPO_URL,
+        "papers_release_url": PAPERS_RELEASE_URL,
         "entries": entries,
         "domains": domains,
         "groups": group_rows(domains),
@@ -649,6 +694,7 @@ def main() -> None:
     print(
         f"wrote {args.out} ({size / 1024:.1f} KB)  "
         f"theorems={s['theorems']} entries={s['entries']} "
+        f"companion_pdfs={s['companion_pdfs']} "
         f"domains={s['scientific_live']}/{s['scientific_domains']} live, "
         f"conjectures={len(catalog['conjectures'])}"
     )

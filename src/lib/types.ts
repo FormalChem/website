@@ -38,6 +38,10 @@ export type Entry = {
   theorems: number
   declarations: Declaration[]
   url: string
+  paper_pdf_url?: string
+  paper_pages?: number
+  paper_tex_url?: string
+  derivation_url?: string
 }
 
 export type Board = {
@@ -126,6 +130,7 @@ export type Stats = {
   scientific_live: number
   planned_scientific: number
   paper_entries: number
+  companion_pdfs?: number
   extra_axioms: number
   bricks: number
   challenges: number
@@ -139,6 +144,7 @@ export type Payload = {
   lean: string
   toolchain: string
   repo: string
+  papers_release_url?: string
   entries: Entry[]
   domains: Domain[]
   groups: Group[]

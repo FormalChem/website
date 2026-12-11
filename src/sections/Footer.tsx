@@ -7,6 +7,7 @@ const REPO_LINKS = [
   { href: `${DATA.repo}/blob/main/CONTRIBUTING.md`, key: "foot.contr" },
   { href: `${DATA.repo}/blob/main/AI-POLICY.md`, key: "foot.ai" },
   { href: `${DATA.repo}/blob/main/ROADMAP.md`, key: "foot.road" },
+  ...(DATA.papers_release_url ? [{ href: DATA.papers_release_url, key: "foot.papers" }] : []),
   { href: `${DATA.repo}/blob/main/CITATION.cff`, key: "foot.cite" },
 ]
 

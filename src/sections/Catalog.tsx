@@ -130,6 +130,12 @@ function EntryRow({ entry, query }: { entry: Entry; query: string }) {
               {statusLabel(entry.status, lang)}
               {entry.axioms ? ` · ${axiomsLabel(entry.axioms, lang)}` : ""}
             </span>
+            {entry.paper_pdf_url && (
+              <span className="entry-tag is-pdf">{t("cat.pdfTag")}</span>
+            )}
+            {entry.derivation_url && (
+              <span className="entry-tag is-derivation">{t("cat.derivationTag")}</span>
+            )}
           </span>
         </span>
         {entry.proved ? (
@@ -148,6 +154,43 @@ function EntryRow({ entry, query }: { entry: Entry; query: string }) {
             <p className="entry-notes">
               {lang === "zh" && entry.notes_zh ? entry.notes_zh : entry.notes}
             </p>
+          )}
+          {(entry.paper_pdf_url || entry.paper_tex_url || entry.derivation_url) && (
+            <div className="entry-resources">
+              {entry.paper_pdf_url && (
+                <a
+                  className="resource-link is-primary"
+                  href={entry.paper_pdf_url}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  {entry.paper_pages
+                    ? t("cat.readPdf", { pages: entry.paper_pages })
+                    : t("cat.readPdfNoPages")}{" "}
+                  ↗
+                </a>
+              )}
+              {entry.paper_tex_url && (
+                <a
+                  className="resource-link"
+                  href={entry.paper_tex_url}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  {t("cat.readTex")} ↗
+                </a>
+              )}
+              {entry.derivation_url && (
+                <a
+                  className="resource-link"
+                  href={entry.derivation_url}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  {t("cat.readDerivation")} ↗
+                </a>
+              )}
+            </div>
           )}
           <p className="entry-links">
             <span className="entry-src-label">{t("cat.sourceLabel")}</span>{" "}
@@ -197,9 +240,13 @@ function matches(entry: Entry, query: string): boolean {
   const hay = [
     entry.id,
     entry.title,
+    entry.title_zh ?? "",
     entry.domain,
     entry.path,
     entry.notes,
+    entry.notes_zh ?? "",
+    entry.paper_pdf_url ? "pdf 论文" : "",
+    entry.derivation_url ? "derivation 推导 推导稿" : "",
     ...entry.declarations.flatMap((b) => [b.module, ...b.declarations]),
   ]
     .join(" ")
