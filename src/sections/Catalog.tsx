@@ -133,6 +133,9 @@ function EntryRow({ entry, query }: { entry: Entry; query: string }) {
             {entry.paper_pdf_url && (
               <span className="entry-tag is-pdf">{t("cat.pdfTag")}</span>
             )}
+            {entry.paper_doi_url && (
+              <span className="entry-tag is-doi">{t("cat.doiTag")}</span>
+            )}
             {entry.derivation_url && (
               <span className="entry-tag is-derivation">{t("cat.derivationTag")}</span>
             )}
@@ -155,7 +158,7 @@ function EntryRow({ entry, query }: { entry: Entry; query: string }) {
               {lang === "zh" && entry.notes_zh ? entry.notes_zh : entry.notes}
             </p>
           )}
-          {(entry.paper_pdf_url || entry.paper_tex_url || entry.derivation_url) && (
+          {(entry.paper_pdf_url || entry.paper_doi_url || entry.paper_tex_url || entry.derivation_url) && (
             <div className="entry-resources">
               {entry.paper_pdf_url && (
                 <a
@@ -168,6 +171,16 @@ function EntryRow({ entry, query }: { entry: Entry; query: string }) {
                     ? t("cat.readPdf", { pages: entry.paper_pages })
                     : t("cat.readPdfNoPages")}{" "}
                   ↗
+                </a>
+              )}
+              {entry.paper_doi_url && (
+                <a
+                  className={entry.paper_pdf_url ? "resource-link" : "resource-link is-primary"}
+                  href={entry.paper_doi_url}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  {t("cat.doiLink", { doi: entry.paper_doi ?? "" })} ↗
                 </a>
               )}
               {entry.paper_tex_url && (
@@ -246,6 +259,8 @@ function matches(entry: Entry, query: string): boolean {
     entry.notes,
     entry.notes_zh ?? "",
     entry.paper_pdf_url ? "pdf 论文" : "",
+    entry.paper_doi ?? "",
+    entry.paper_doi_url ? "doi zenodo" : "",
     entry.derivation_url ? "derivation 推导 推导稿" : "",
     ...entry.declarations.flatMap((b) => [b.module, ...b.declarations]),
   ]

@@ -152,7 +152,9 @@ const en: Copy = {
   "cat.readPdfNoPages": "Read paper (PDF)",
   "cat.readTex": "LaTeX source",
   "cat.readDerivation": "Full derivation (Markdown)",
+  "cat.doiLink": "Zenodo DOI ({doi})",
   "cat.pdfTag": "PDF paper",
+  "cat.doiTag": "DOI",
   "cat.derivationTag": "Derivation",
 
   "conj.h2": "Open problems",
@@ -366,7 +368,9 @@ const zh: Copy = {
   "cat.readPdfNoPages": "阅读论文 PDF",
   "cat.readTex": "LaTeX 源文件",
   "cat.readDerivation": "完整推导（Markdown）",
+  "cat.doiLink": "Zenodo DOI（{doi}）",
   "cat.pdfTag": "PDF 论文",
+  "cat.doiTag": "DOI",
   "cat.derivationTag": "推导稿",
 
   "conj.h2": "开放问题",

@@ -41,6 +41,8 @@ export type Entry = {
   paper_pdf_url?: string
   paper_pages?: number
   paper_tex_url?: string
+  paper_doi?: string
+  paper_doi_url?: string
   derivation_url?: string
 }
 
@@ -131,6 +133,7 @@ export type Stats = {
   planned_scientific: number
   paper_entries: number
   companion_pdfs?: number
+  zenodo_dois?: number
   extra_axioms: number
   bricks: number
   challenges: number

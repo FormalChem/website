@@ -450,6 +450,15 @@
   .entry-head:hover .entry-tag.is-pdf {
     background: var(--paper);
   }
+  .entry-tag.is-doi {
+    color: var(--ink-soft); background: var(--paper);
+    border-color: var(--line);
+    font-family: var(--mono); letter-spacing: .04em;
+  }
+  .entry-head:hover .entry-tag.is-doi {
+    background: var(--sheet);
+    border-color: color-mix(in srgb, var(--ink) 35%, transparent);
+  }
   .entry-tag.is-derivation {
     color: var(--amber); background: var(--amber-wash);
     border-color: color-mix(in srgb, var(--amber) 35%, transparent);
@@ -481,6 +490,9 @@
   }
   .resource-link:focus-visible {
     outline: 2px solid var(--accent); outline-offset: 2px;
+  }
+  @media (max-width: 440px) {
+    .resource-link { white-space: normal; }
   }
   .entry-links { font-size: .8rem; margin: 0 0 1rem; display: flex; gap: 1rem; flex-wrap: wrap; }
 

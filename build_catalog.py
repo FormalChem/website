@@ -44,6 +44,22 @@ PAPER_PDF_ASSETS: dict[str, tuple[str, int]] = {
     "Conjectures/LowerEndotacticPersistence": ("LowerEndotacticPersistence.pdf", 37),
 }
 
+# Verified live Zenodo permanent DOIs for companion papers.
+PAPER_ZENODO_DOIS: dict[str, str] = {
+    "Conjectures/UniversalIonization": "10.5281/zenodo.25106392",
+    "Conjectures/ElectrocatalysisGlobalLimits": "10.5281/zenodo.25106397",
+    "Conjectures/LowerEndotacticPersistence": "10.5281/zenodo.25106402",
+    "Conjectures/PerdewSunFx": "10.5281/zenodo.25106406",
+    "Conjectures/LJ8GlobalMin": "10.5281/zenodo.25106408",
+    "Conjectures/BeIonization": "10.5281/zenodo.25106414",
+    "Conjectures/MullerQ2Atomic": "10.5281/zenodo.25106416",
+    "Conjectures/MorseAnd2DLJ": "10.5281/zenodo.25106421",
+    "Conjectures/CatalysisHopfERK": "10.5281/zenodo.25106429",
+    "Conjectures/PhaseEqThermo": "10.5281/zenodo.25106434",
+    "Conjectures/FancherHorowitz": "10.5281/zenodo.25106436",
+    "Conjectures/Mohar": "10.5281/zenodo.25106438",
+}
+
 INFRASTRUCTURE = {"Megatheorems", "Meta"}
 
 # Which board an entry lands on, keyed by its (kind, status). A proved entry is
@@ -385,6 +401,7 @@ def entry_records(src: Path, data: dict, entry_zh: dict | None = None) -> list[d
     entry_zh = entry_zh or {}
     entries = []
     matched_pdfs: set[str] = set()
+    matched_dois: set[str] = set()
     for raw in data["entries"]:
         decls = []
         count = 0
@@ -431,6 +448,11 @@ def entry_records(src: Path, data: dict, entry_zh: dict | None = None) -> list[d
                     )
                     record["paper_pages"] = pages
                     matched_pdfs.add(norm_path)
+            if proved and norm_path in PAPER_ZENODO_DOIS:
+                doi = PAPER_ZENODO_DOIS[norm_path]
+                record["paper_doi"] = doi
+                record["paper_doi_url"] = f"https://doi.org/{doi}"
+                matched_dois.add(norm_path)
             deriv_file = entry_fs / "DERIVATION.md"
             if deriv_file.is_file():
                 rel_deriv = deriv_file.relative_to(src).as_posix()
@@ -442,6 +464,12 @@ def entry_records(src: Path, data: dict, entry_zh: dict | None = None) -> list[d
         raise RuntimeError(
             "PAPER_PDF_ASSETS entries did not match proved suites with paper/main.tex: "
             + ", ".join(missing_pdfs)
+        )
+    missing_dois = sorted(set(PAPER_ZENODO_DOIS) - matched_dois)
+    if missing_dois:
+        raise RuntimeError(
+            "PAPER_ZENODO_DOIS entries did not match proved suites: "
+            + ", ".join(missing_dois)
         )
     return entries
 
@@ -537,6 +565,7 @@ def stats_of(src: Path, entries: list[dict], domains: list[dict]) -> dict:
         "planned_scientific": sum(1 for d in scientific if d["state"] == "open"),
         "paper_entries": sum(1 for e in entries if e["kind"] == "paper" and e["proved"]),
         "companion_pdfs": sum(1 for e in entries if e.get("paper_pdf_url")),
+        "zenodo_dois": sum(1 for e in entries if e.get("paper_doi_url")),
         "extra_axioms": undisclosed_axioms(src),
         "bricks": sum(1 for e in entries if e["board"] == "bricks"),
         "challenges": sum(1 for e in entries if e["board"] == "challenges"),
@@ -694,7 +723,7 @@ def main() -> None:
     print(
         f"wrote {args.out} ({size / 1024:.1f} KB)  "
         f"theorems={s['theorems']} entries={s['entries']} "
-        f"companion_pdfs={s['companion_pdfs']} "
+        f"companion_pdfs={s['companion_pdfs']} zenodo_dois={s['zenodo_dois']} "
         f"domains={s['scientific_live']}/{s['scientific_domains']} live, "
         f"conjectures={len(catalog['conjectures'])}"
     )
