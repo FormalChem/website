@@ -5,3 +5,4 @@ __pycache__/
 .DS_Store
 src/data/catalog.json
 *.tsbuildinfo
+src/data/statements.json

@@ -185,19 +185,24 @@ def git(src: Path, *args: str) -> str:
         return ""
 
 
-def load_domain_catalog(src: Path) -> dict:
+def load_domain_catalog(src: Path) -> tuple[dict, dict]:
     """Read catalog/domains/<Domain>.yaml when the library ships them.
 
     These files describe the full-chemistry target: modules that are specified
     but not yet claimed. They are a separate data source from formalization.yaml
     on purpose, so an unclaimed module can never be mistaken for a proved one.
+
+    Returns the summary rows the board lists, plus the statements keyed by id.
+    The statements are a third of a megabyte of prose that is only worth sending
+    to a reader who opened one row, so they travel as their own file.
     """
     base = src / "catalog" / "domains"
     empty = {"available": False, "entries": [], "domains": [], "layers": []}
     if not base.is_dir():
-        return empty
+        return empty, {}
 
     rows = []
+    statements = {}
     sources = {}
     layer_names = {}
     # The layer number and its display name are declared once per file, so the
@@ -221,22 +226,26 @@ def load_domain_catalog(src: Path) -> dict:
         for item in doc.get("entries") or []:
             if not isinstance(item, dict):
                 continue
-            # Only what the board renders. The catalog files carry the full
-            # statement of each target, but shipping all of it would triple the
-            # page for text no reader sees here; the file link on the domain
-            # heading is where a claimer goes for the detail.
+            entry_id = item.get("id", "")
+            key_theorems = list(item.get("key_theorems") or [])
             rows.append(
                 {
-                    "id": item.get("id", ""),
+                    "id": entry_id,
                     "title": item.get("title", ""),
                     "domain": domain,
                     "layer": layer,
                     "difficulty": item.get("difficulty", ""),
                     "target_path": item.get("target_path", ""),
                     "reference": item.get("primary_reference", ""),
-                    "key_theorems_count": len(item.get("key_theorems") or []),
+                    "statements": len(key_theorems),
+                    "prerequisites": len(item.get("prerequisites") or []),
                 }
             )
+            statements[entry_id] = {
+                "key_theorems": key_theorems,
+                "scope_notes": item.get("scope_notes", ""),
+                "prerequisites": list(item.get("prerequisites") or []),
+            }
 
     counts = Counter(r["domain"] for r in rows)
     domains = [
@@ -270,7 +279,7 @@ def load_domain_catalog(src: Path) -> dict:
         "entries": rows,
         "domains": domains,
         "layers": layers,
-    }
+    }, statements
 
 
 def board_of(kind: str, status: str) -> str:
@@ -415,10 +424,11 @@ def stats_of(src: Path, entries: list[dict], domains: list[dict]) -> dict:
     }
 
 
-def load_catalog(src: Path) -> dict:
+def load_catalog(src: Path) -> tuple[dict, dict]:
     data = yaml.safe_load((src / "formalization.yaml").read_text(encoding="utf-8"))
     entries = entry_records(data)
     domains = domain_rows(list(data["domains"]), entries)
+    domain_catalog, statements = load_domain_catalog(src)
     return {
         "project": data.get("project", "FormalChem"),
         "library": data.get("core_library", "ChemPaperLib"),
@@ -431,10 +441,10 @@ def load_catalog(src: Path) -> dict:
         "groups": group_rows(domains),
         "boards": board_rows(entries),
         "roadmap": ROADMAP,
-        "catalog": load_domain_catalog(src),
+        "catalog": domain_catalog,
         "declarations": declaration_index(entries),
         "stats": stats_of(src, entries, domains),
-    }
+    }, statements
 
 
 def undisclosed_axioms(src: Path) -> int:
@@ -509,30 +519,39 @@ def main() -> None:
                         help="checkout of the FormalChem library repository")
     parser.add_argument("--out", type=Path, default=BASE / "src" / "data" / "catalog.json",
                         help="output payload (default: src/data/catalog.json)")
+    parser.add_argument("--statements-out", type=Path,
+                        default=BASE / "src" / "data" / "statements.json",
+                        help="per-target statements, loaded on demand "
+                             "(default: src/data/statements.json)")
     args = parser.parse_args()
 
     src = args.source.resolve()
     if not (src / "formalization.yaml").is_file():
         parser.error(f"no formalization.yaml in {src}; pass --source <library checkout>")
 
-    catalog = load_catalog(src)
+    catalog, statements = load_catalog(src)
     catalog["conjectures"] = parse_conjectures(src)
     catalog["activity"] = parse_activity(src)
     catalog["source_commit"] = git(src, "rev-parse", "--short", "HEAD")
     catalog["generated"] = datetime.now(timezone.utc).strftime("%Y-%m-%d")
 
-    payload = json.dumps(catalog, ensure_ascii=False, separators=(",", ":"))
+    def write(path: Path, data: dict) -> int:
+        path.parent.mkdir(parents=True, exist_ok=True)
+        text = json.dumps(data, ensure_ascii=False, separators=(",", ":"))
+        path.write_text(text, encoding="utf-8")
+        return path.stat().st_size
+
     target = args.out
-    target.parent.mkdir(parents=True, exist_ok=True)
-    target.write_text(payload, encoding="utf-8")
+    size = write(target, catalog)
+    stmt_size = write(args.statements_out, statements)
     s = catalog["stats"]
     print(
-        f"wrote {target}  "
+        f"wrote {target} ({size / 1024:.1f} KB)  "
         f"theorems={s['theorems']} entries={s['entries']} "
         f"domains={s['scientific_live']}/{s['scientific_domains']} live, "
-        f"conjectures={len(catalog['conjectures'])} "
-        f"({target.stat().st_size / 1024:.1f} KB)"
+        f"conjectures={len(catalog['conjectures'])}"
     )
+    print(f"wrote {args.statements_out} ({stmt_size / 1024:.1f} KB, {len(statements)} targets)")
 
 
 if __name__ == "__main__":

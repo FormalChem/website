@@ -3,6 +3,8 @@ import { useLang, labelOf } from "../components/LangContext"
 import { Chip } from "../components/ui/chip"
 import { DATA } from "../lib/data"
 import { claimURL } from "../lib/issue"
+import { MathText } from "../lib/mathText"
+import type { CatalogRow, TargetStatements } from "../lib/types"
 import { fmt } from "../lib/utils"
 
 /* Layer numbers are a property of the library's own catalog files. The portal
@@ -14,6 +16,100 @@ const LAYER_GROUP: Record<number, string> = {
   4: "applied",
 }
 
+// Three hundred kilobytes of statements that most readers never open, so they
+// live in their own chunk and are fetched the first time a row expands.
+let statementsPromise: Promise<Record<string, TargetStatements>> | null = null
+function loadStatements() {
+  statementsPromise ??= import("../data/statements.json").then(
+    (mod) => mod.default as unknown as Record<string, TargetStatements>,
+  )
+  return statementsPromise
+}
+
+function TargetRow({ row }: { row: CatalogRow }) {
+  const { t } = useLang()
+  const [open, setOpen] = React.useState(false)
+  const [entry, setEntry] = React.useState<TargetStatements | null>(null)
+  const [failed, setFailed] = React.useState(false)
+
+  React.useEffect(() => {
+    if (!open || entry) return
+    let alive = true
+    loadStatements()
+      .then((all) => {
+        if (alive) setEntry(all[row.id] ?? null)
+      })
+      .catch(() => {
+        if (alive) setFailed(true)
+      })
+    return () => {
+      alive = false
+    }
+  }, [open, entry, row.id])
+
+  return (
+    <li className={open ? "is-open" : undefined}>
+      <button className="full-row" type="button" aria-expanded={open} onClick={() => setOpen((v) => !v)}>
+        <span className="full-title">{row.title}</span>
+        <span className="full-meta">
+          <span className={`diff ${row.difficulty.toLowerCase()}`}>{row.difficulty}</span>
+          <span>
+            {row.statements} {t("full.statements")}
+          </span>
+        </span>
+      </button>
+
+      {open && (
+        <div className="full-body">
+          {failed && <p className="full-scope">{t("full.loadFailed")}</p>}
+          {!failed && !entry && <p className="full-scope">{t("full.loading")}</p>}
+          {entry && (
+            <>
+              <ol className="full-theorems">
+                {entry.key_theorems.map((statement) => (
+                  <li key={statement}>
+                    <MathText text={statement} />
+                  </li>
+                ))}
+              </ol>
+              {entry.scope_notes && (
+                <p className="full-scope">
+                  <b>{t("full.scope")}</b> <MathText text={entry.scope_notes} />
+                </p>
+              )}
+              {entry.prerequisites.length > 0 && (
+                <p className="full-prereq">
+                  <b>{t("full.prereq")}</b> {entry.prerequisites.join(" · ")}
+                </p>
+              )}
+            </>
+          )}
+          {row.reference && (
+            <p className="full-prereq">
+              <b>{t("full.reference")}</b> {row.reference}
+            </p>
+          )}
+          <a
+            className="claim-inline"
+            href={claimURL({
+              id: row.id,
+              title: row.title,
+              kind: "core_library",
+              status: "planned",
+              domain: row.domain,
+              path: row.target_path,
+            })}
+            target="_blank"
+            rel="noopener"
+          >
+            {t("full.claim")} ↗
+          </a>
+        </div>
+      )}
+    </li>
+  )
+}
+
 export function FullCatalog() {
   const { lang, t } = useLang()
   const catalog = DATA.catalog
@@ -21,11 +117,9 @@ export function FullCatalog() {
 
   if (!catalog.available) return null
 
-  const rows = catalog.entries.filter(
-    (e) => layer === "all" || String(e.layer) === layer,
-  )
+  const rows = catalog.entries.filter((e) => layer === "all" || String(e.layer) === layer)
 
-  const byLayer = new Map<number | null, typeof rows>()
+  const byLayer = new Map<number | null, CatalogRow[]>()
   for (const row of rows) {
     const bucket = byLayer.get(row.layer) ?? []
     bucket.push(row)
@@ -45,11 +139,7 @@ export function FullCatalog() {
 
         {catalog.layers.length >= 2 && (
           <div className="tiers" role="group" aria-label="Filter by layer">
-            <Chip
-              active={layer === "all"}
-              count={catalog.entries.length}
-              onClick={() => setLayer("all")}
-            >
+            <Chip active={layer === "all"} count={catalog.entries.length} onClick={() => setLayer("all")}>
               {t("full.all")}
             </Chip>
             {catalog.layers.map((l) => (
@@ -69,9 +159,18 @@ export function FullCatalog() {
           {t("full.result", { n: fmt(rows.length), domains: domainCount })}
         </p>
 
+        <p className="diff-legend">
+          {(["starter", "intermediate", "hard"] as const).map((level) => (
+            <span key={level}>
+              <i className={`diff ${level}`}>{t(`diff.${level}.tag`)}</i>
+              {t(`diff.${level}.note`)}
+            </span>
+          ))}
+        </p>
+
         <div className="full-list">
           {ordered.map(([layerKey, group]) => {
-            const byDomain = new Map<string, typeof rows>()
+            const byDomain = new Map<string, CatalogRow[]>()
             for (const row of group) {
               const bucket = byDomain.get(row.domain) ?? []
               bucket.push(row)
@@ -108,35 +207,7 @@ export function FullCatalog() {
                         </h3>
                         <ul>
                           {domainRows.map((r) => (
-                            <li key={r.id}>
-                              <span className="full-title">{r.title}</span>
-                              <span className="full-meta">
-                                <span className={`diff ${r.difficulty.toLowerCase()}`}>
-                                  {r.difficulty}
-                                </span>
-                                {r.key_theorems_count > 0 && (
-                                  <span>
-                                    {fmt(r.key_theorems_count)} {t("full.theorems")}
-                                  </span>
-                                )}
-                                {r.reference && <span>{r.reference}</span>}
-                              </span>
-                              <a
-                                className="claim-inline"
-                                href={claimURL({
-                                  id: r.id,
-                                  title: r.title,
-                                  kind: "core_library",
-                                  status: "planned",
-                                  domain: r.domain,
-                                  path: r.target_path,
-                                })}
-                                target="_blank"
-                                rel="noopener"
-                              >
-                                {t("full.claim")} ↗
-                              </a>
-                            </li>
+                            <TargetRow key={r.id} row={r} />
                           ))}
                         </ul>
                       </div>

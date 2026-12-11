@@ -354,18 +354,59 @@
   .full-src { font: 400 .72rem/1 var(--mono); color: var(--faint); margin-left: auto; }
   .full-src:hover { color: var(--ink); }
   .full-domain ul { list-style: none; margin: 0; padding: 0; }
-  .full-domain li {
-    display: grid; grid-template-columns: 1fr auto auto; gap: .8rem; align-items: baseline;
-    padding: .5rem 0; border-top: 1px solid var(--line);
+  .full-domain li { border-top: 1px solid var(--line); }
+
+  /* The row is a button: the statements behind it are fetched the first time
+     it opens, so the title has to read as something to press. */
+  .full-row {
+    display: grid; grid-template-columns: 1fr auto; gap: .8rem; align-items: baseline;
+    width: 100%; text-align: left; background: none; border: 0; cursor: pointer;
+    padding: .6rem 0; color: inherit; font: inherit;
   }
+  .full-row:hover { background: var(--accent-wash); }
+  .full-row:focus-visible { outline: 2px solid var(--accent); outline-offset: -2px; }
+  .full-row[aria-expanded="true"] .full-title { color: var(--accent); }
   .full-title { font: 400 .86rem/1.4 var(--sans); color: var(--ink); }
-  .full-meta { display: flex; gap: .5rem; font: 400 .74rem/1.3 var(--mono); color: var(--faint); }
+  .full-meta {
+    display: flex; gap: .55rem; font: 400 .74rem/1.3 var(--mono);
+    color: var(--faint); white-space: nowrap;
+  }
+
+  .full-body {
+    display: flex; flex-direction: column; gap: .55rem;
+    padding: 0 0 1rem 1rem; border-left: 1px solid var(--line);
+    margin-left: .1rem;
+  }
+  .full-theorems {
+    margin: 0; padding-left: 1.1rem;
+    display: flex; flex-direction: column; gap: .45rem;
+  }
+  .full-theorems li {
+    border: 0; padding: 0;
+    font: 400 .84rem/1.6 var(--sans); color: var(--ink-soft);
+  }
+  .full-theorems sub, .full-theorems sup { font-size: .7em; line-height: 0; }
+  .full-scope, .full-prereq {
+    margin: 0; font: 400 .78rem/1.55 var(--sans); color: var(--muted);
+  }
+  .full-scope b, .full-prereq b { font-weight: 600; color: var(--ink-soft); }
+  .full-body .claim-inline { align-self: flex-start; margin-top: .2rem; }
+
   .diff { text-transform: uppercase; letter-spacing: .05em; }
   .diff.starter { color: var(--ink); }
   .diff.intermediate { color: var(--amber); }
   .diff.hard { color: var(--muted); }
+
+  .diff-legend {
+    display: flex; flex-wrap: wrap; gap: 1.2rem; margin: 0 0 1.3rem;
+    font: 400 .76rem/1.45 var(--sans); color: var(--muted);
+  }
+  .diff-legend span { display: inline-flex; gap: .4rem; align-items: baseline; }
+  .diff-legend i { font-style: normal; font: 500 .68rem/1 var(--mono); }
+
   @media (max-width: 640px) {
-    .full-domain li { grid-template-columns: 1fr; gap: .3rem; }
+    .full-row { grid-template-columns: 1fr; gap: .3rem; }
+    .full-body { padding-left: .7rem; }
   }
 
   .result-line { font-size: .82rem; color: var(--muted); margin: .2rem 0 1.2rem; }

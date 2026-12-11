@@ -63,7 +63,15 @@ export type CatalogRow = {
   difficulty: string
   target_path: string
   reference: string
-  key_theorems_count: number
+  statements: number
+  prerequisites: number
+}
+
+/** The statements behind one target, loaded only when a reader opens the row. */
+export type TargetStatements = {
+  key_theorems: string[]
+  scope_notes: string
+  prerequisites: string[]
 }
 
 export type CatalogDomain = {
