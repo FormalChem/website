@@ -1,0 +1,66 @@
+{
+  "ZZBlockGraph.acene_zzPoly": {
+    "en": "The ZZ (Clar) polynomial of the linear acene built from n hexagons is (n+1) + n*X.",
+    "zh": "由 n 个六元环线性稠合而成的 acene，其 ZZ（Clar）多项式为 (n+1) + n*X。"
+  },
+  "ZZBlockGraph.anthracene_zzPoly": {
+    "en": "The ZZ polynomial of anthracene, the three-ring acene, equals 4 + 3*X.",
+    "zh": "anthracene（三环 acene）的 ZZ 多项式等于 4 + 3*X。"
+  },
+  "ZZBlockGraph.catacondensed_shape_identity": {
+    "en": "For every catacondensed benzenoid there is a graph with one vertex per hexagon whose independence polynomial, evaluated at X+1, reproduces the system's ZZ polynomial.",
+    "zh": "对每个链状稠合苯系，都存在一个每个六元环对应一个顶点的图，其独立多项式在 X+1 处取值即还原该体系的 ZZ 多项式。"
+  },
+  "ZZBlockGraph.catacondensed_zzPoly_eq_blockGraph_indepPoly_shift": {
+    "en": "Every finite catacondensed benzenoid's ZZ polynomial equals the independence polynomial of a block graph with one vertex per hexagon, after X is replaced by X+1.",
+    "zh": "每个有限链状稠合苯系的 ZZ 多项式，都等于某个每个六元环对应一个顶点的块图的独立多项式在以 X+1 代 X 后的结果。"
+  },
+  "ZZBlockGraph.hex6_zzPoly": {
+    "en": "The ZZ polynomial of a specific six-hexagon catacondensed benzenoid is 22 + 43*X + 30*X^2 + 9*X^3 + X^4.",
+    "zh": "某个特定的六环链状稠合苯系，其 ZZ 多项式为 22 + 43*X + 30*X^2 + 9*X^3 + X^4。"
+  },
+  "ZZBlockGraph.no_positive_weighted_forest_for_hex6": {
+    "en": "No forest carrying positive-integer vertex weights has a weighted independence polynomial equal to 1 + 6*X + 9*X^2 + 5*X^3 + X^4, the unshifted polynomial of that six-hexagon system.",
+    "zh": "没有任何带正整数顶点权重的森林，其加权独立多项式能等于 1 + 6*X + 9*X^2 + 5*X^3 + X^4，即该六环体系未经平移的多项式。"
+  },
+  "ZZUnimodality.clarCoverPairEquiv_marks": {
+    "en": "Under the bijection that rewrites each Clar cover as a disjoint pair of independent hexagon sets, the set of marked sextet faces is carried over unchanged as the first coordinate.",
+    "zh": "在把每个 Clar 覆盖改写为一对不相交的独立六元环集合的双射下，被标记的六隅面集合作为第一坐标保持不变。"
+  },
+  "ZZUnimodality.zzPoly_eq_indepPoly_shift": {
+    "en": "For a catacondensed benzenoid whose shared edges all follow a single alternating triple of sides, the ZZ polynomial equals the independence polynomial of its cell-adjacency (dual) graph evaluated at X+1.",
+    "zh": "对于共享棱均落在单一交替棱三元组上的链状稠合苯系，其 ZZ 多项式等于其环邻接（对偶）图的独立多项式在 X+1 处的取值。"
+  },
+  "ZZUnimodality.IsCatacondensedTree.counts": {
+    "en": "A catacondensed benzenoid with h hexagons has exactly 4h+2 vertices and 5h+1 edges.",
+    "zh": "含 h 个六元环的链状稠合苯系恰有 4h+2 个顶点与 5h+1 条棱。"
+  },
+  "ZZUnimodality.catacondensedTree_iff_dual_isTree": {
+    "en": "A hexagonal system is catacondensed if and only if its cell-adjacency (dual) graph is a tree.",
+    "zh": "一个六角系统是链状稠合的，当且仅当其环邻接（对偶）图是一棵树。"
+  },
+  "ZZUnimodality.right_half_antitone": {
+    "en": "If a polynomial has degree at most 2k+1, then after X is replaced by X+1 its coefficient at index k+1 does not exceed the one at index k, so the shifted coefficient sequence is nonincreasing across its upper half.",
+    "zh": "若一个多项式的次数至多为 2k+1，则以 X+1 代 X 后，其第 k+1 项系数不超过第 k 项，即平移后的系数序列在上半段单调不增。"
+  },
+  "ZZUnimodality.combSystem_card": {
+    "en": "The k-th member of the comb-shaped benzenoid family contains 18k+4 hexagons.",
+    "zh": "梳状苯系族的第 k 个成员含 18k+4 个六元环。"
+  },
+  "ZZUnimodality.combTransfer_unbounded": {
+    "en": "For every bound M there is a comb index k where, near the top degree, the product of the coefficients at positions 9k+1 and 9k+3 exceeds M times the square of the coefficient at position 9k+2.",
+    "zh": "对任意界 M，都存在梳状指标 k，使得在接近最高次处，第 9k+1 项与第 9k+3 项系数之积超过 M 乘以第 9k+2 项系数的平方。"
+  },
+  "ZZUnimodality.zzPoly_comb": {
+    "en": "The ZZ polynomial of the k-th comb benzenoid coincides with an explicit transfer-matrix expression built from its repeating arm unit.",
+    "zh": "第 k 个梳状苯系的 ZZ 多项式，与由其重复臂单元构造出的显式转移矩阵表达式一致。"
+  },
+  "ZZUnimodality.zz_log_concavity_false": {
+    "en": "There exists a Kekulean benzenoid whose ZZ polynomial fails to be log-concave, since at some interior index the product of its two neighboring coefficients exceeds the square of the middle one.",
+    "zh": "存在一个具有 Kekulé 结构的苯系，其 ZZ 多项式不是对数凹的：在某个内部位置，相邻两系数之积大于中间系数的平方。"
+  },
+  "ZZUnimodality.zz_log_concavity_unbounded_failure": {
+    "en": "For every bound M there exists a Kekulean benzenoid whose ZZ polynomial breaks log-concavity by more than a factor of M at an interior coefficient, so the failure is unbounded.",
+    "zh": "对任意界 M，都存在一个具有 Kekulé 结构的苯系，其 ZZ 多项式在某内部系数处违反对数凹性的程度超过 M 倍，说明这种违反是无界的。"
+  }
+}

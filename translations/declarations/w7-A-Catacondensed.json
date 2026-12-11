@@ -1,0 +1,102 @@
+{
+  "ZZCatacondensedUnimod.Statements.catacondensed_small_unimodal": {
+    "en": "For any catacondensed benzenoid with at most 24 hexagons, the coefficient sequence of its zzPoly is weakly unimodal.",
+    "zh": "对任何至多 24 个六元环的猫型稠合苯系，其 zzPoly 的系数序列是弱单峰的。"
+  },
+  "ZZCatacondensedUnimod.Statements.acene_zzPoly_unimodal": {
+    "en": "For every linear acene, the coefficient sequence of its zzPoly is weakly unimodal.",
+    "zh": "对每一个线性 acene（直线并苯），其 zzPoly 的系数序列都是弱单峰的。"
+  },
+  "ZZCatacondensedUnimod.Statements.activity_row_moments": {
+    "en": "Given a polynomial that obeys the variance-band bounds and is tuned so that its activity-weighted mean equals an integer k of at least 4, the moment inequalities attached to the matching table row hold at that activity.",
+    "zh": "设某多项式满足方差带约束，且被调节到其活度加权均值恰等于某个不小于 4 的整数 k，则对应表格行所附的矩不等式在该活度处成立。"
+  },
+  "ZZCatacondensedUnimod.Statements.angular_state": {
+    "en": "At an angular node that joins several child branches, the combined shape's occupancy, excess, mean, variance, and both reserves are given by explicit formulas in the children's corresponding quantities and a single branching-odds factor.",
+    "zh": "在把若干子分支汇接的角型节点处，合成结构的占据率、过剩量、均值、方差及两个储备量，都由各子分支相应量与单一的分支几率因子的显式公式给出。"
+  },
+  "ZZCatacondensedUnimod.Statements.catacondensed_right_half_antitone": {
+    "en": "For any catacondensed benzenoid whose zzPoly has degree at most 2k+1, the coefficient at index k+1 is at most the coefficient at index k, so the sequence is nonincreasing past the midpoint.",
+    "zh": "对任何 zzPoly 次数不超过 2k+1 的猫型稠合苯系，第 k+1 项系数不超过第 k 项系数，即序列在过中点之后不增。"
+  },
+  "ZZCatacondensedUnimod.Statements.catacondensed_small_no_valley": {
+    "en": "For a catacondensed benzenoid of at most 24 hexagons, the zzPoly coefficients have no valley: whenever i <= j <= k, the middle coefficient is at least the smaller of the two outer ones.",
+    "zh": "对至多 24 个六元环的猫型稠合苯系，zzPoly 系数无谷：只要 i <= j <= k，中间项系数不小于两端系数中较小者。"
+  },
+  "ZZCatacondensedUnimod.Statements.certified_tail_price": {
+    "en": "Granting the block-enclosure certificate, every branch shape's full cost is strictly less than 7/10 of the mean of its total polynomial evaluated at activity 10/3.",
+    "zh": "在块包络证书成立的前提下，任何分支结构的总成本都严格小于其 total 多项式在活度 10/3 处均值的 7/10。"
+  },
+  "ZZCatacondensedUnimod.Statements.certified_variance": {
+    "en": "Granting the block-enclosure certificate, the total polynomial of every branch shape satisfies the required variance-band bounds.",
+    "zh": "在块包络证书成立的前提下，任何分支结构的 total 多项式都满足所需的方差带约束。"
+  },
+  "ZZCatacondensedUnimod.Statements.clique_mark_inclusion_coupling": {
+    "en": "For a product of linear factors, there exists a nonnegative coupling between the mark distributions at ranks k and k+1 that vanishes off nested mark pairs and whose two marginals recover the normalized mark masses at those ranks.",
+    "zh": "对一组线性因子之积，存在一个在秩 k 与 k+1 的标记分布之间的非负耦合，它在非嵌套标记对上为零，且其两个边缘分别还原这两个秩处归一化的标记质量。"
+  },
+  "ZZCatacondensedUnimod.Statements.clique_partition_mode_tail": {
+    "en": "For a clique partition of a graph's vertices, once the index passes the mode of the comparison polynomial, the shifted independence-polynomial coefficients are nonincreasing.",
+    "zh": "对图顶点的一个团划分，当下标越过比较多项式的峰位之后，移位独立多项式的系数不增。"
+  },
+  "ZZCatacondensedUnimod.Statements.clique_partition_rank_ratio": {
+    "en": "For a clique partition of a graph's vertices, each shifted independence-polynomial coefficient is dominated by the matching comparison-polynomial coefficient, and consecutive coefficients satisfy the cross-multiplied ratio inequality b(k+1)*v(k) <= b(k)*v(k+1).",
+    "zh": "对图顶点的一个团划分，移位独立多项式的每个系数都不超过对应的比较多项式系数，且相邻系数满足交叉相乘的比值不等式 b(k+1)*v(k) <= b(k)*v(k+1)。"
+  },
+  "ZZCatacondensedUnimod.Statements.general_catacondensed_zzPoly_unimodal": {
+    "en": "Assuming the block-enclosure certificate, the Darroch mode bound, and the general LVZ theorem, the zzPoly coefficient sequence of every catacondensed benzenoid is weakly unimodal, with no size limit on the number of hexagons.",
+    "zh": "在块包络证书、Darroch 峰位界与 LVZ 一般定理成立的前提下，任何猫型稠合苯系的 zzPoly 系数序列都是弱单峰的，对六元环数目不设大小限制。"
+  },
+  "ZZCatacondensedUnimod.Statements.low_rank_real_unimodal_step": {
+    "en": "For rank k in {1,2,3} and activity t in [4/3, 10/3], any polynomial with nonnegative coefficients that is mean-tuned to k and meets the variance-band bound admits a valid rank box covering t and certifying that a weighted average of the shifted coefficients at k-1 and k+1 is strictly below the one at k, so coefficient k is not a local minimum.",
+    "zh": "对秩 k 属于 {1,2,3}、活度 t 属于 [4/3, 10/3]，任何系数非负、均值被调到 k 且满足方差带界的多项式，都存在一个覆盖 t 的有效秩盒，证明 k-1 与 k+1 处移位系数的加权平均严格小于 k 处系数，从而 k 处系数不是局部极小。"
+  },
+  "ZZCatacondensedUnimod.Statements.lvz_table_checks": {
+    "en": "The certified data table has exactly 55 rows, its overlap-band counts sum to 56 and its rate entries to 275, and every row satisfies its stated overlap-band and rate inequalities.",
+    "zh": "该认证数据表恰有 55 行，其重叠带计数之和为 56、速率条目之和为 275，且每一行都满足其所列的重叠带与速率不等式。"
+  },
+  "ZZCatacondensedUnimod.Statements.marked_prefix_strict": {
+    "en": "If variance stays at or below mean across activities 1 to 4/3 and k+1 is at most a quarter of the mean at activity 4/3, then the shifted coefficient at k is strictly less than the one at k+1.",
+    "zh": "若在活度 1 到 4/3 上方差始终不超过均值，且 k+1 不超过活度 4/3 处均值的四分之一，则第 k 项移位系数严格小于第 k+1 项。"
+  },
+  "ZZCatacondensedUnimod.Statements.marked_prefix_upper": {
+    "en": "If variance stays at or below mean across activities 1 to 4/3, then one quarter of the mean at activity 4/3 is at most one third of the mean at activity 1.",
+    "zh": "若在活度 1 到 4/3 上方差始终不超过均值，则活度 4/3 处均值的四分之一不超过活度 1 处均值的三分之一。"
+  },
+  "ZZCatacondensedUnimod.Statements.mean_div_antitone": {
+    "en": "If a nonzero polynomial has variance at or below its mean throughout an activity interval with positive lower endpoint, then its mean divided by the activity is nonincreasing over that interval.",
+    "zh": "若一个非零多项式在某个下端为正的活度区间上方差始终不超过均值，则其均值除以活度在该区间上不增。"
+  },
+  "ZZCatacondensedUnimod.Statements.node_costs": {
+    "en": "Growing an angular node by L hexagons gives it an exposed boundary of L+1 cells, makes its away-cost equal the children's summed full cost, and bounds its full cost both overall and against each individual child.",
+    "zh": "将一个角型节点生长 L 个六元环后，其暴露边界为 L+1 个单元，其外向成本等于各子分支总成本之和，且其总成本既有整体上界，也有对每个单独子分支的上界。"
+  },
+  "ZZCatacondensedUnimod.Statements.pointwise": {
+    "en": "Inside a valid rank box, each tilted coefficient numerator divided by t^i strictly exceeds the box's linear-plus-quadratic lower envelope in the deviation i - mu, where mu is the tilted mean k*t/(t-1).",
+    "zh": "在一个有效秩盒内，每个倾斜系数分子除以 t^i 都严格大于该盒关于偏差 i - mu 的线性加二次下包络，其中 mu 为倾斜均值 k*t/(t-1)。"
+  },
+  "ZZCatacondensedUnimod.Statements.product_logConcave": {
+    "en": "The product of linear factors indexed by a list of nonnegative integers is a strongly log-concave polynomial.",
+    "zh": "由一列非负整数索引的线性因子之积是一个强对数凹多项式。"
+  },
+  "ZZCatacondensedUnimod.Statements.rank_boxes_cover": {
+    "en": "For rank k in {1,2,3} and any activity t in [4/3, 10/3], the catalog of rank boxes contains a valid box of that rank whose interval contains t.",
+    "zh": "对秩 k 属于 {1,2,3} 及任意活度 t 属于 [4/3, 10/3]，秩盒目录中都存在一个该秩的有效盒，其区间包含 t。"
+  },
+  "ZZCatacondensedUnimod.Statements.shifted_mean_ratio": {
+    "en": "For a polynomial with positive coefficient at index k after shifting by one, its mean at unit activity minus k is at most k+1 times the ratio of the k+1-st to the k-th of those shifted coefficients.",
+    "zh": "对一个移位一位后在下标 k 处系数为正的多项式，其在单位活度处的均值减去 k，不超过这些移位系数中第 k+1 项与第 k 项之比的 k+1 倍。"
+  },
+  "ZZCatacondensedUnimod.Statements.straight_polynomials": {
+    "en": "Extending a branch shape by L straight (linearly fused) hexagons leaves its vacant polynomial unchanged and adds L*X times that vacant polynomial to its total polynomial.",
+    "zh": "将一个分支结构沿直线稠合方向延伸 L 个六元环，其 vacant 多项式保持不变，而其 total 多项式增加 L*X 乘以该 vacant 多项式。"
+  },
+  "ZZCatacondensedUnimod.Statements.straight_state": {
+    "en": "Extending a branch shape by L straight hexagons updates its occupancy, excess, mean, variance, and both reserves through explicit recurrences driven by a single growth factor u.",
+    "zh": "将一个分支结构沿直线方向延伸 L 个六元环，其占据率、过剩量、均值、方差及两个储备量都按由单一生长因子 u 驱动的显式递推更新。"
+  },
+  "ZZCatacondensedUnimod.Statements.tail_merge": {
+    "en": "Growing an angular node by L hexagons preserves the summed tail of its children and yields lower bounds for the node's tail function, both overall and against each child, each carrying a 10/7-weighted penalty.",
+    "zh": "将一个角型节点生长 L 个六元环，其子分支的尾量之和得以保持，并给出该节点尾函数的下界，既有整体下界，也有对每个子分支的下界，每个都带有 10/7 权重的惩罚项。"
+  }
+}

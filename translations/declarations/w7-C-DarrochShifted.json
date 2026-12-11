@@ -1,0 +1,70 @@
+{
+  "ZZDarrochAndPinned.Statements.darrochModeBound_holds": {
+    "en": "Establishes the Darroch mode bound for the ZZ (Clar) polynomial's coefficient sequence, pinning the position of its largest coefficient to within one unit of the mean.",
+    "zh": "确立了 ZZ（Clar）多项式系数列的 Darroch 众数界，使其最大系数所在位置落在均值的一个单位之内。"
+  },
+  "ZZDarrochAndPinned.Statements.general_catacondensed_zzPoly_unimodal_two_hypotheses": {
+    "en": "Granting a block-enclosure certificate and the general LVZ theorem, the ZZ (Clar) polynomial of any catacondensed tree benzenoid is weakly unimodal.",
+    "zh": "在给定块包围证书与一般 LVZ 定理的前提下，任意链状（catacondensed）树形苯系物的 ZZ（Clar）多项式都是弱单峰的。"
+  },
+  "ZZDarrochAndPinned.Statements.pinnedSystem_cubePoly": {
+    "en": "The ZZ (Clar) polynomial of the pinned system of size n coincides with the cube polynomial of its associated pinned poset.",
+    "zh": "尺寸为 n 的钉扎系统的 ZZ（Clar）多项式与其对应钉扎偏序集的立方多项式（cube polynomial）相等。"
+  },
+  "ZZDarrochAndPinned.Statements.pinnedSystem_first_principles": {
+    "en": "From first principles the pinned system of size n is a benzenoid yet not a catacondensed tree, carries 2n+6 cells, has a vertex shared by three distinct cells, has ZZ (Clar) polynomial (3+2X)^2(2+X)^n, has log-concave coefficients, and is weakly unimodal.",
+    "zh": "从第一性原理出发，尺寸为 n 的钉扎系统是苯系物但并非链状树形结构，含 2n+6 个胞元，存在一个被三个不同胞元共享的顶点，其 ZZ（Clar）多项式为 (3+2X)^2(2+X)^n，系数对数凹且弱单峰。"
+  },
+  "ZZDarrochAndPinned.Statements.pinnedSystem_ratio_500": {
+    "en": "For the pinned system with 500 cells (n = 247), the variance-to-mean ratio of its shifted polynomial is exactly 2239/4494.",
+    "zh": "对含 500 个胞元（n = 247）的钉扎系统，其平移多项式的方差与均值之比恰为 2239/4494。"
+  },
+  "ZZDarrochAndPinned.Statements.pinnedSystem_ratio_tendsto": {
+    "en": "As the pinned system grows without bound, the variance-to-mean ratio of its shifted polynomial converges to 1/2.",
+    "zh": "当钉扎系统无限增大时，其平移多项式的方差与均值之比收敛到 1/2。"
+  },
+  "ZZDarrochAndPinned.Statements.pinnedSystem_reverse_shift": {
+    "en": "Over any commutative ring, shifting the ZZ (Clar) polynomial of the pinned system of size n by replacing X with X-1 yields (1+2X)^2(1+X)^n.",
+    "zh": "在任意交换环上，将尺寸为 n 的钉扎系统的 ZZ（Clar）多项式以 X 替换为 X-1 作平移后，得到 (1+2X)^2(1+X)^n。"
+  },
+  "ZZDarrochAndPinned.Statements.pinnedSystem_roots": {
+    "en": "For n at least 1, the complex roots of the pinned system's ZZ (Clar) polynomial are exactly -3/2 and -2, while its shift by X-1 has roots exactly -1/2 and -1.",
+    "zh": "当 n 至少为 1 时，钉扎系统的 ZZ（Clar）多项式的复根恰为 -3/2 与 -2，而其以 X-1 的平移的复根恰为 -1/2 与 -1。"
+  },
+  "ZZDarrochAndPinned.Statements.pinnedSystem_variance_ratio": {
+    "en": "The variance-to-mean ratio of the shifted pinned polynomial equals (9n+16)/(18n+48), equivalently 1/2 - 8/(18n+48).",
+    "zh": "平移后的钉扎多项式的方差与均值之比等于 (9n+16)/(18n+48)，亦即 1/2 - 8/(18n+48)。"
+  },
+  "ZZDarrochAndPinned.Statements.pinnedSystem_zzPoly": {
+    "en": "The ZZ (Clar) polynomial of the pinned system of size n equals (3+2X)^2(2+X)^n.",
+    "zh": "尺寸为 n 的钉扎系统的 ZZ（Clar）多项式等于 (3+2X)^2(2+X)^n。"
+  },
+  "ZZUnimodalityProof.Statements.catacondensed_unimodal": {
+    "en": "For a catacondensed tree benzenoid with alternating sides, granting the LVZ bridge hypotheses and a box certificate, its ZZ (Clar) polynomial is weakly unimodal.",
+    "zh": "对具有交替边（alternating sides）的链状树形苯系物，在给定 LVZ 桥接假设与盒证书（box certificate）的前提下，其 ZZ（Clar）多项式是弱单峰的。"
+  },
+  "ZZUnimodalityProof.Statements.centered_reserve_of_box_certificate": {
+    "en": "Granting a box certificate, whenever a pair (t, A) lies in the admissible band, the variance of any forest's polynomial at t is at most A times its mean at t.",
+    "zh": "在给定盒证书的前提下，只要数对 (t, A) 落在许可带（band）内，任意森林多项式在 t 处的方差至多为其在 t 处均值的 A 倍。"
+  },
+  "ZZUnimodalityProof.Statements.comb_unimodal": {
+    "en": "For every size k, granting the LVZ bridge hypotheses and a box certificate, the ZZ (Clar) polynomial of the comb benzenoid is weakly unimodal.",
+    "zh": "对每个尺寸 k，在给定 LVZ 桥接假设与盒证书的前提下，梳状（comb）苯系物的 ZZ（Clar）多项式是弱单峰的。"
+  },
+  "ZZUnimodalityProof.Statements.forest_shift_unimodal": {
+    "en": "For an acyclic graph, granting the LVZ bridge hypotheses and a box certificate, its independence polynomial shifted by replacing X with X+1 is weakly unimodal.",
+    "zh": "对无环图，在给定 LVZ 桥接假设与盒证书的前提下，其独立多项式以 X 替换为 X+1 作平移后是弱单峰的。"
+  },
+  "ZZUnimodalityProof.Statements.sellitto_C52_counts": {
+    "en": "The Sellitto C52 benzenoid has exactly 210 vertices and 261 edges.",
+    "zh": "Sellitto C52 苯系物恰有 210 个顶点与 261 条边。"
+  },
+  "ZZUnimodalityProof.Statements.sellitto_C52_unimodal": {
+    "en": "Granting the LVZ bridge hypotheses and a box certificate, the ZZ (Clar) polynomial of the Sellitto C52 benzenoid is weakly unimodal.",
+    "zh": "在给定 LVZ 桥接假设与盒证书的前提下，Sellitto C52 苯系物的 ZZ（Clar）多项式是弱单峰的。"
+  },
+  "ZZUnimodalityProof.Statements.small_graph_unimodal": {
+    "en": "For any graph on at most 24 vertices, its independence polynomial shifted by replacing X with X+1 is weakly unimodal.",
+    "zh": "对任意顶点数不超过 24 的图，其独立多项式以 X 替换为 X+1 作平移后是弱单峰的。"
+  }
+}

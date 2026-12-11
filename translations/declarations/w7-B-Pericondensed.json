@@ -1,0 +1,114 @@
+{
+  "ZZPericondensedPoset.Statements.Spine.antichainPoly_spine": {
+    "en": "For a spine-shaped poset built from a backbone of width w with n branch points, antichainPoly equals (1+X)^w plus a sum over the n branches of X*(1+X)^(number of free leaves at that branch).",
+    "zh": "对于由宽度为 w 的主干和 n 个分支点构成的脊状偏序集，antichainPoly 等于 (1+X)^w 再加上对 n 个分支求和的 X*(1+X)^(该分支自由叶子数)。"
+  },
+  "ZZPericondensedPoset.Statements.antichainEquivOrderIdeal_spec": {
+    "en": "The bijection between antichains and order ideals sends each antichain to its downward closure and sends each order ideal back to the antichain of its maximal elements.",
+    "zh": "反链与序理想之间的一一对应，把每条反链映为它的向下闭包，又把每个序理想映回它的极大元构成的反链。"
+  },
+  "ZZPericondensedPoset.Statements.antichainPoly_C2305A9": {
+    "en": "For the specific benzenoid poset C2305A9, antichainPoly equals (1+X)^9 + 2305*X.",
+    "zh": "对特定苯系偏序集 C2305A9，antichainPoly 等于 (1+X)^9 + 2305*X。"
+  },
+  "ZZPericondensedPoset.Statements.antichainPoly_coeff": {
+    "en": "The coefficient of X^k in antichainPoly counts the antichains of size k.",
+    "zh": "antichainPoly 中 X^k 的系数计数大小为 k 的反链数目。"
+  },
+  "ZZPericondensedPoset.Statements.antichainPoly_coeff_pos_of_le_width": {
+    "en": "Every coefficient of antichainPoly at a degree not exceeding the poset width is strictly positive.",
+    "zh": "antichainPoly 在不超过偏序集宽度的每个次数上的系数都严格为正。"
+  },
+  "ZZPericondensedPoset.Statements.booleanInterval_classification": {
+    "en": "Each closed interval that is order-isomorphic to a full subset lattice corresponds to exactly one set of maximal elements of the upper ideal, with the lower end obtained by removing those maxima.",
+    "zh": "每个与某集合的全子集格序同构的闭区间，恰好对应上端序理想的一组极大元，其下端由移除这些极大元得到。"
+  },
+  "ZZPericondensedPoset.Statements.closedInterval_product_of_chains": {
+    "en": "When every principal filter admits at most three covers, each closed interval is order-isomorphic to a product of three chains.",
+    "zh": "当每个主滤子至多有三个覆盖时，每个闭区间都与三条链的乘积序同构。"
+  },
+  "ZZPericondensedPoset.Statements.cubePoly_C2305A9_coeffs": {
+    "en": "For the benzenoid poset C2305A9, cubePoly has coefficients 4609, 4608 and 5376 at degrees one, two and three.",
+    "zh": "对苯系偏序集 C2305A9，cubePoly 在一次、二次、三次项的系数分别为 4609、4608、5376。"
+  },
+  "ZZPericondensedPoset.Statements.cubePoly_coeff": {
+    "en": "The coefficient of X^k in cubePoly equals the sum over all antichains of their size choose k.",
+    "zh": "cubePoly 中 X^k 的系数等于对所有反链求和的 (其大小 choose k)。"
+  },
+  "ZZPericondensedPoset.Statements.cubePoly_combTree3073_coeffs": {
+    "en": "For the comb-tree poset combTree3073, cubePoly has coefficients 6401, 6400 and 7168 at degrees one, two and three.",
+    "zh": "对梳状树偏序集 combTree3073，cubePoly 在一次、二次、三次项的系数分别为 6401、6400、7168。"
+  },
+  "ZZPericondensedPoset.Statements.cubePoly_eq_antichainPoly_shift": {
+    "en": "cubePoly is obtained from antichainPoly by substituting X+1 for X.",
+    "zh": "cubePoly 由 antichainPoly 将变量 X 代换为 X+1 得到。"
+  },
+  "ZZPericondensedPoset.Statements.cubePoly_eq_booleanIntervals": {
+    "en": "cubePoly equals the sum over every order ideal and every subset of that ideal's maximal elements of X raised to the subset size, expressing it as an enumeration of Boolean intervals.",
+    "zh": "cubePoly 等于对每个序理想、每个由该理想极大元组成的子集求和的 X^(子集大小)，从而表示为布尔区间的计数。"
+  },
+  "ZZPericondensedPoset.Statements.cubePoly_right_half_strict_anti": {
+    "en": "On the degree range beyond the midpoint, consecutive cubePoly coefficients strictly decrease.",
+    "zh": "在超过中点的次数区间上，cubePoly 相邻系数严格递减。"
+  },
+  "ZZPericondensedPoset.Statements.no_order_convex_ordinal_sum_iso": {
+    "en": "When every principal filter admits at most three covers, a spine poset whose backbone width and branch length are both at least two cannot be order-isomorphic to any order-convex subset.",
+    "zh": "当每个主滤子至多有三个覆盖时，主干宽度与分支长度都至少为二的脊状偏序集，不可能与任何序凸子集序同构。"
+  },
+  "ZZPericondensedPoset.Statements.not_weaklyUnimodal_cubePoly_C2305A9": {
+    "en": "The benzenoid C2305A9 refutes weak unimodality of cubePoly: its cubePoly is not weakly unimodal.",
+    "zh": "苯系 C2305A9 推翻了 cubePoly 的弱单峰性：它的 cubePoly 不是弱单峰的。"
+  },
+  "ZZPericondensedPoset.Statements.not_weaklyUnimodal_cubePoly_combTree3073": {
+    "en": "The comb-tree benzenoid combTree3073 is a further counterexample whose cubePoly is not weakly unimodal.",
+    "zh": "梳状树苯系 combTree3073 是又一反例，其 cubePoly 不是弱单峰的。"
+  },
+  "ZZPericondensedPoset.Statements.pinnedSystem_benzenoid": {
+    "en": "Every member of the pinned family pinnedSystem is a genuine benzenoid system.",
+    "zh": "钉扎系列 pinnedSystem 的每个成员都是真正的苯系。"
+  },
+  "ZZPericondensedPoset.Statements.pinnedSystem_card": {
+    "en": "The n-th member of pinnedSystem has exactly 2*n+6 hexagonal cells.",
+    "zh": "pinnedSystem 的第 n 个成员恰有 2*n+6 个六元环。"
+  },
+  "ZZPericondensedPoset.Statements.pinnedZZ_logConcave_unimodal": {
+    "en": "For every n, pinnedZZ is log-concave and weakly unimodal.",
+    "zh": "对每个 n，pinnedZZ 都是对数凹且弱单峰的。"
+  },
+  "ZZPericondensedPoset.Statements.pinned_logConcave_unimodal": {
+    "en": "For every n, pinnedPoly is log-concave and weakly unimodal.",
+    "zh": "对每个 n，pinnedPoly 都是对数凹且弱单峰的。"
+  },
+  "ZZPericondensedPoset.Statements.pinned_moments": {
+    "en": "Evaluated at one, pinnedPoly has mean 4/3 + n/2 and variance 4/9 + n/4.",
+    "zh": "在一处求值时，pinnedPoly 的均值为 4/3 + n/2，方差为 4/9 + n/4。"
+  },
+  "ZZPericondensedPoset.Statements.pinned_ratio_247": {
+    "en": "At n equal to 247, pinnedRatio equals 2239/4494.",
+    "zh": "当 n 等于 247 时，pinnedRatio 等于 2239/4494。"
+  },
+  "ZZPericondensedPoset.Statements.pinned_ratio_eq": {
+    "en": "pinnedRatio at n equals (9*n+16)/(18*n+48), equivalently 1/2 - 8/(18*n+48).",
+    "zh": "pinnedRatio 在 n 处等于 (9*n+16)/(18*n+48)，亦即 1/2 - 8/(18*n+48)。"
+  },
+  "ZZPericondensedPoset.Statements.pinned_ratio_tendsto": {
+    "en": "As n grows without bound, pinnedRatio converges to 1/2.",
+    "zh": "当 n 无限增大时，pinnedRatio 收敛到 1/2。"
+  },
+  "ZZPericondensedPoset.Statements.pinned_roots": {
+    "en": "For nonzero n, the complex roots of pinnedPoly are exactly -1/2 and -1, while the complex roots of pinnedZZ are exactly -3/2 and -2.",
+    "zh": "对非零的 n，pinnedPoly 的复根恰为 -1/2 与 -1，而 pinnedZZ 的复根恰为 -3/2 与 -2。"
+  },
+  "ZZPericondensedPoset.Statements.pinned_shift": {
+    "en": "Substituting X+1 for X in pinnedPoly yields pinnedZZ.",
+    "zh": "将 pinnedPoly 中的 X 代换为 X+1 即得 pinnedZZ。"
+  },
+  "ZZPericondensedPoset.Statements.principalFilter_orderIso": {
+    "en": "When every principal filter admits at most three covers, each principal filter is order-isomorphic to a finite lower set inside the three-coordinate grid.",
+    "zh": "当每个主滤子至多有三个覆盖时，每个主滤子都与三坐标网格内的一个有限下集序同构。"
+  },
+  "ZZPericondensedPoset.Statements.upper_cover_degree_le_three": {
+    "en": "When every principal filter admits at most three covers, each element has at most three upper covers.",
+    "zh": "当每个主滤子至多有三个覆盖时，每个元素至多有三个上覆盖。"
+  }
+}

@@ -275,5 +275,8 @@
  },
  "Conjecture-CatalysisHopf-ERK": {
   "title": "催化逆步删除对 Feliu-Kaihnsa Hopf 猜想的反例，及 ERK 稳态数目的锐利上界"
+ },
+ "Conjecture-Clar-ZZ-Unimodality": {
+  "title": "苯系的 Clar（ZZ）多项式：猫型稠合体系的块图恒等式、对数凹性的无界失效、Darroch 众数界，以及无穷的周稠合族"
  }
 }
