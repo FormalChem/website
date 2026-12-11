@@ -25,12 +25,14 @@ export type Declaration = { module: string; declarations: string[] }
 export type Entry = {
   id: string
   title: string
+  title_zh?: string
   domain: string
   kind: string
   path: string
   status: string
   axioms: string | null
   notes: string
+  notes_zh?: string
   proved: boolean
   board: string
   theorems: number
@@ -103,10 +105,12 @@ export type DomainCatalog = {
 
 export type Conjecture = {
   title: string
+  title_zh?: string
   domain: string
   domains: string[]
   label: string
   body: string
+  body_zh?: string
   claim?: string
   id?: string
 }

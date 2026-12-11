@@ -5,10 +5,29 @@ import { Chip } from "../components/ui/chip"
 import { Button } from "../components/ui/button"
 import { DATA } from "../lib/data"
 import { claimURL } from "../lib/issue"
-import type { Entry } from "../lib/types"
+import type { Entry, Lang } from "../lib/types"
 import { fmt } from "../lib/utils"
 
 const PAGE = 12
+
+// The status and axiom tags are raw library values. English shows them as the
+// library writes them; Chinese gets a reading, falling back to the raw value
+// for anything unmapped so a new status never renders blank.
+const STATUS_ZH: Record<string, string> = {
+  proved: "已证明",
+  statement_audited: "陈述已审计",
+  planned: "规划中",
+  in_progress: "进行中",
+}
+const AXIOMS_ZH: Record<string, string> = {
+  standard_only: "仅标准公理",
+}
+function statusLabel(status: string, lang: Lang): string {
+  return lang === "zh" ? (STATUS_ZH[status] ?? status) : status
+}
+function axiomsLabel(axioms: string, lang: Lang): string {
+  return lang === "zh" ? (AXIOMS_ZH[axioms] ?? axioms) : axioms
+}
 
 export type Filters = {
   tier: string
@@ -64,7 +83,7 @@ function EntryRow({ entry, query }: { entry: Entry; query: string }) {
       >
         <span>
           <span className="entry-title">
-            <Highlight text={entry.title} query={query} />
+            <Highlight text={lang === "zh" && entry.title_zh ? entry.title_zh : entry.title} query={query} />
           </span>
           <span className="entry-meta">
             <span>{entry.id}</span>
@@ -74,8 +93,8 @@ function EntryRow({ entry, query }: { entry: Entry; query: string }) {
             <span>{t(`kind.${entry.kind}`)}</span>
             <span className="sep">/</span>
             <span>
-              {entry.status}
-              {entry.axioms ? ` · ${entry.axioms}` : ""}
+              {statusLabel(entry.status, lang)}
+              {entry.axioms ? ` · ${axiomsLabel(entry.axioms, lang)}` : ""}
             </span>
           </span>
         </span>
@@ -91,7 +110,11 @@ function EntryRow({ entry, query }: { entry: Entry; query: string }) {
 
       {open && (
         <div className="entry-body">
-          {entry.notes && <p className="entry-notes">{entry.notes}</p>}
+          {(lang === "zh" && entry.notes_zh ? entry.notes_zh : entry.notes) && (
+            <p className="entry-notes">
+              {lang === "zh" && entry.notes_zh ? entry.notes_zh : entry.notes}
+            </p>
+          )}
           <p className="entry-links">
             <a href={entry.url} target="_blank" rel="noopener">
               {entry.path} ↗

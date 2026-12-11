@@ -1,0 +1,66 @@
+{
+ "Persistence beyond weakly reversible mass-action networks": {
+  "title": "弱可逆质量作用网络之外的持久性",
+  "body": "针对非弱可逆、非复平衡或非质量作用网络的一般持久性判据，包括本文所用持久性论证不适用的开放流入/流出系统。"
+ },
+ "Global stability of non-mass-action and lateral-interaction kinetics": {
+  "title": "非质量作用与侧向相互作用动力学的全局稳定性",
+  "body": "超越复平衡质量作用的全局渐近稳定性，涵盖依赖覆盖度的、Michaelis–Menten/Hill 型以及幂律网络。"
+ },
+ "Multistationarity and oscillation thresholds": {
+  "title": "多稳态与振荡阈值",
+  "body": "区分单稳态、多稳态与持续振荡的精确结构性与参数性判据。"
+ },
+ "Gutman molecular graph energy extremals": {
+  "title": "Gutman 分子图能量极值",
+  "body": "关于 $E(G) = \\sum_i |\\lambda_i|$ 及相关谱描述子在分子树、苯系烃以及富勒烯/三次图上的极值结果。"
+ },
+ "Clar number versus Fries number": {
+  "title": "Clar 数与 Fries 数",
+  "body": "将苯系体系中最大不相交共振六元组与交替 Kekulé 环相联系的精确不等式与极值刻画。"
+ },
+ "Isomer enumeration and chirality invariants": {
+  "title": "同分异构体计数与手性不变量",
+  "body": "在化合价与环张力约束下立体异构体数目的渐近界与极值界。"
+ },
+ "Lieb–Oxford optimal exchange–correlation bounds": {
+  "title": "Lieb–Oxford 最优交换关联界",
+  "body": "收紧间接库仑相互作用能的普适常数 $C_{\\mathrm{LO}}$。"
+ },
+ "Generalized Pauli constraints for pure-state $N$-representability": {
+  "title": "纯态 $N$-representability（$N$-可表示性）的广义 Pauli 约束",
+  "body": "自然轨道占据不等式的刻画及其钉扎/准钉扎边界。"
+ },
+ "$N$-representability bounds for 2-RDMs": {
+  "title": "2-RDM 的 $N$-representability（$N$-可表示性）界",
+  "body": "超越 $P$、$Q$、$G$ 正定性的可处理代数与半定刻画。"
+ },
+ "Density-functional representability and universal functional properties": {
+  "title": "密度泛函可表示性与普适泛函性质",
+  "body": "$v$-可表示（$v$-representable）密度，以及精确 Levy–Lieb 泛函的导数不连续性。"
+ },
+ "Sharp stability and dissipation bounds": {
+  "title": "精确的稳定性与耗散界",
+  "body": "紧的热力学稳定性不等式、非平衡熵产生界，以及超越线性响应的热力学/动力学不确定性关系。"
+ },
+ "Phase-transition and uniqueness thresholds in lattice gases": {
+  "title": "格气中的相变与唯一性阈值",
+  "body": "在吸附格与晶体格上区分 Gibbs 测度唯一性与共存的精确临界活度界。"
+ },
+ "Phase-diagram hull complexity": {
+  "title": "相图凸包复杂度",
+  "body": "多组分体系中凸包刻面、共存单纯形以及能量高于凸包（energy above hull）裕度的组合界。"
+ },
+ "Beyond-mean-field lateral-interaction bifurcations": {
+  "title": "超越平均场的侧向相互作用分岔",
+  "body": "在空间关联相互作用下出现多稳态、滞后与振荡的条件。"
+ },
+ "Multi-intermediate overpotential bounds": {
+  "title": "多中间体过电位界",
+  "body": "在受约束的吸附能标度关系下的结构性下界。"
+ },
+ "Multistationarity and oscillation in biochemical networks": {
+  "title": "生化网络中的多稳态与振荡",
+  "body": "多位点磷酸化级联中正稳态数目的界，以及 Michaelis–Menten 与变构网络中产生振荡的网络基序条件。"
+ }
+}

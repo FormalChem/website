@@ -185,9 +185,22 @@ def git(src: Path, *args: str) -> str:
         return ""
 
 
+# The target catalog has one translation file per domain; the proved-catalog
+# entries and the conjecture backlog have one each. These two are read by name
+# so the per-domain merge never picks them up.
+_NON_DOMAIN_TR = {"entries.json", "conjectures.json"}
+
+
+def _read_json(path: Path) -> dict:
+    try:
+        doc = json.loads(path.read_text(encoding="utf-8"))
+    except (json.JSONDecodeError, OSError):
+        return {}
+    return {k: v for k, v in doc.items() if isinstance(v, dict)} if isinstance(doc, dict) else {}
+
+
 def load_translations(base: Path) -> dict:
-    """Read translations/<Domain>.json, which hold the Chinese rendering of each
-    target's title, statements and boundaries.
+    """Merge the per-domain target-catalog translations, keyed by CAT-* id.
 
     The library is written in English; these files are the site's own work and
     are committed, not generated. A target with no translation falls back to the
@@ -197,12 +210,9 @@ def load_translations(base: Path) -> dict:
         return {}
     merged = {}
     for path in sorted(base.glob("*.json")):
-        try:
-            doc = json.loads(path.read_text(encoding="utf-8"))
-        except (json.JSONDecodeError, OSError):
+        if path.name in _NON_DOMAIN_TR:
             continue
-        if isinstance(doc, dict):
-            merged.update({k: v for k, v in doc.items() if isinstance(v, dict)})
+        merged.update(_read_json(path))
     return merged
 
 
@@ -329,8 +339,9 @@ def board_of(kind: str, status: str) -> str:
     return BOARD_RULES.get((kind, status), "other")
 
 
-def entry_records(data: dict) -> list[dict]:
+def entry_records(data: dict, entry_zh: dict | None = None) -> list[dict]:
     """One payload row per formalization.yaml entry, carrying its board."""
+    entry_zh = entry_zh or {}
     entries = []
     for raw in data["entries"]:
         decls = []
@@ -341,8 +352,8 @@ def entry_records(data: dict) -> list[dict]:
             decls.append({"module": block.get("module", ""), "declarations": names})
         path = raw["path"]
         proved = raw["status"] == "proved"
-        entries.append(
-            {
+        zh = entry_zh.get(raw["id"]) or {}
+        record = {
                 "id": raw["id"],
                 "title": raw["title"],
                 "domain": raw["domain"],
@@ -358,8 +369,12 @@ def entry_records(data: dict) -> list[dict]:
                 "theorems": count if proved else 0,
                 "declarations": decls if proved else [],
                 "url": f"{REPO_URL}/{'tree' if '.' not in path.rsplit('/', 1)[-1] else 'blob'}/main/{path}",
-            }
-        )
+        }
+        if zh.get("title"):
+            record["title_zh"] = zh["title"]
+        if zh.get("notes"):
+            record["notes_zh"] = zh["notes"]
+        entries.append(record)
     return entries
 
 
@@ -460,9 +475,11 @@ def stats_of(src: Path, entries: list[dict], domains: list[dict]) -> dict:
     }
 
 
-def load_catalog(src: Path, translations: dict | None = None) -> tuple[dict, dict, dict]:
+def load_catalog(
+    src: Path, translations: dict | None = None, entry_zh: dict | None = None
+) -> tuple[dict, dict, dict]:
     data = yaml.safe_load((src / "formalization.yaml").read_text(encoding="utf-8"))
-    entries = entry_records(data)
+    entries = entry_records(data, entry_zh)
     domains = domain_rows(list(data["domains"]), entries)
     domain_catalog, statements_en, statements_zh = load_domain_catalog(src, translations)
     return {
@@ -503,7 +520,8 @@ def undisclosed_axioms(src: Path) -> int:
     return pending
 
 
-def parse_conjectures(src: Path) -> list[dict]:
+def parse_conjectures(src: Path, conj_zh: dict | None = None) -> list[dict]:
+    conj_zh = conj_zh or {}
     text = (src / "Conjectures" / "README.md").read_text(encoding="utf-8")
     items: list[dict] = []
     domain = ""
@@ -526,15 +544,20 @@ def parse_conjectures(src: Path) -> list[dict]:
         bullet = re.match(r"^-\s+\*\*(.+?)\*\*\s*(?:\(`([^`]+)`\))?\s*:?\s*(.*)$", line)
         if bullet:
             title, label, body = bullet.groups()
-            items.append(
-                {
-                    "title": re.sub(r"[`*]", "", title).strip(),
-                    "domain": domains[0],
-                    "domains": domains,
-                    "label": (label or "candidate").strip(),
-                    "body": re.sub(r"[`*]", "", body).strip(),
-                }
-            )
+            clean_title = re.sub(r"[`*]", "", title).strip()
+            zh = conj_zh.get(clean_title) or {}
+            item = {
+                "title": clean_title,
+                "domain": domains[0],
+                "domains": domains,
+                "label": (label or "candidate").strip(),
+                "body": re.sub(r"[`*]", "", body).strip(),
+            }
+            if zh.get("title"):
+                item["title_zh"] = zh["title"]
+            if zh.get("body"):
+                item["body_zh"] = zh["body"]
+            items.append(item)
             continue
         # continuation lines of the previous bullet
         if items and line.startswith("  ") and line.strip():
@@ -567,9 +590,12 @@ def main() -> None:
     if not (src / "formalization.yaml").is_file():
         parser.error(f"no formalization.yaml in {src}; pass --source <library checkout>")
 
-    translations = load_translations(BASE / "translations")
-    catalog, statements_en, statements_zh = load_catalog(src, translations)
-    catalog["conjectures"] = parse_conjectures(src)
+    tr_dir = BASE / "translations"
+    translations = load_translations(tr_dir)
+    entry_zh = _read_json(tr_dir / "entries.json")
+    conj_zh = _read_json(tr_dir / "conjectures.json")
+    catalog, statements_en, statements_zh = load_catalog(src, translations, entry_zh)
+    catalog["conjectures"] = parse_conjectures(src, conj_zh)
     catalog["activity"] = parse_activity(src)
     catalog["source_commit"] = git(src, "rev-parse", "--short", "HEAD")
     catalog["generated"] = datetime.now(timezone.utc).strftime("%Y-%m-%d")

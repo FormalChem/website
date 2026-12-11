@@ -1,38 +1,54 @@
 import * as React from "react"
-import { useLang } from "../components/LangContext"
+import { useLang, labelOf } from "../components/LangContext"
 import { DATA } from "../lib/data"
 import { claimURL, conjectureURL } from "../lib/issue"
 import { prose } from "../lib/tex"
-import type { Conjecture } from "../lib/types"
+import type { Conjecture, Lang } from "../lib/types"
 
 type Card = {
   title: string
+  title_zh?: string
   body: string
+  body_zh?: string
   domains: string[]
   label: string
   claim: string
   id?: string
 }
 
-function domainLabel(name: string): string {
+function domainLabel(name: string, lang: Lang): string {
   const d =
     DATA.domains.find((x) => x.name === name) ??
     DATA.catalog.domains.find((x) => x.name === name)
-  return d ? d.label : name
+  return labelOf(d, lang) || name
+}
+
+// The status label under a card ("candidate", "statement_audited") is a raw
+// library value; Chinese gets a reading, with an unmapped value left as-is.
+const LABEL_ZH: Record<string, string> = {
+  candidate: "候选",
+  statement_audited: "陈述已审计",
+  hashed: "已锁定哈希",
+  locked: "已锁定",
+}
+function labelTag(label: string, lang: Lang): string {
+  return lang === "zh" ? (LABEL_ZH[label] ?? label) : label
 }
 
 function ConjectureCard({ card }: { card: Card }) {
-  const { t } = useLang()
+  const { lang, t } = useLang()
   const [open, setOpen] = React.useState(false)
+  const title = lang === "zh" && card.title_zh ? card.title_zh : card.title
+  const body = lang === "zh" && card.body_zh ? card.body_zh : card.body
 
   return (
     <article className="conj">
       <div className="conj-top">
-        <span className="domain-tag">{card.domains.map(domainLabel).join(" · ")}</span>
-        <span className="label-tag">{card.label}</span>
+        <span className="domain-tag">{card.domains.map((d) => domainLabel(d, lang)).join(" · ")}</span>
+        <span className="label-tag">{labelTag(card.label, lang)}</span>
       </div>
-      <h3>{prose(card.title)}</h3>
-      <p className={open ? undefined : "clamp"}>{prose(card.body)}</p>
+      <h3>{prose(title)}</h3>
+      <p className={open ? undefined : "clamp"}>{prose(body)}</p>
       <button
         className="body-more"
         type="button"
@@ -58,7 +74,9 @@ export function Conjectures() {
     .filter((e) => e.board === "conjectures")
     .map((e) => ({
       title: e.title,
+      title_zh: e.title_zh,
       body: e.notes || "",
+      body_zh: e.notes_zh,
       domains: [e.domain],
       label: e.status,
       claim: claimURL(e),
@@ -67,7 +85,9 @@ export function Conjectures() {
 
   const backlog: Card[] = (DATA.conjectures || []).map((c: Conjecture) => ({
     title: c.title,
+    title_zh: c.title_zh,
     body: c.body,
+    body_zh: c.body_zh,
     domains: c.domains?.length ? c.domains : [c.domain],
     label: c.label,
     claim: conjectureURL(c),

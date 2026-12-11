@@ -1,0 +1,258 @@
+{
+ "CORE-META-01": {
+  "title": "形式化元数据与证明状态"
+ },
+ "CORE-FOUND-01": {
+  "title": "SI 量、量纲与定义常数"
+ },
+ "M1-B1": {
+  "title": "Feinberg 亏零与亏一定理",
+  "notes": "支撑下游催化与 GAC 形式化的 CRNT 基础代数与动力学定理。"
+ },
+ "M1-B2": {
+  "title": "复平衡全局吸引子猜想",
+  "notes": "单连通类、Wiuf (2026) 及一般复平衡 GAC 的形式化，附带紧凑的 ComparatorChallenges 验证（谨致意 marpaia/crnt-lean 为独立在先工作）。"
+ },
+ "M1-A1": {
+  "title": "HER/OER 电催化微观动力学的非平衡全局收敛性与单调性",
+  "notes": "Butler–Volmer 电位耦合下表面位点守恒的单纯形动力学（VHT HER 与四步 OER）。"
+ },
+ "M1-A2": {
+  "title": "Frumkin/Temkin 侧向相互作用表面网络的全局稳定性与多定态阈值",
+  "notes": "非质量作用的覆盖度依赖动力学：无滞后的充分条件与经认证的多定态见证。"
+ },
+ "M1-Network": {
+  "title": "有限反应网络"
+ },
+ "M1-MassAction": {
+  "title": "质量作用动力学"
+ },
+ "M1-Simplex": {
+  "title": "表面覆盖度单纯形"
+ },
+ "M1-ButlerVolmer": {
+  "title": "Butler–Volmer 速率"
+ },
+ "M1-Flow": {
+  "title": "前向轨道与收敛性"
+ },
+ "M1-A3": {
+  "title": "开放系统热力学"
+ },
+ "M1-GAC-Conjecture": {
+  "title": "复平衡全局吸引子猜想"
+ },
+ "M1-GAC-Comparator": {
+  "title": "独立的复平衡全局吸引子接口"
+ },
+ "M2-Stoichiometry": {
+  "title": "化学计量矩阵、元素/电荷平衡与开放系统守恒"
+ },
+ "M2-Farkas": {
+  "title": "有限生成锥的闭性、矩阵 Farkas、Gordan 与 Stiemke 择一定理"
+ },
+ "M2-ReactionBalancing": {
+  "title": "单反应配平与网络稳态通量判据"
+ },
+ "M2-FluxCone": {
+  "title": "基元通量模式、极射线与稳态锥分解"
+ },
+ "M2-FBA": {
+  "title": "通量平衡分析的强对偶性与守恒代谢物库不变量"
+ },
+ "M2-KineticsBridge": {
+  "title": "反应网络的化学计量相容性与守恒桥接"
+ },
+ "M2-ThermoBridge": {
+  "title": "开放热力学化学计量与全系统守恒桥接"
+ },
+ "M2-LiebYngvason": {
+  "title": "Lieb–Yngvason 公理化绝热熵表示与仿射唯一性"
+ },
+ "M2-LegendreStability": {
+  "title": "部分 Legendre–Fenchel 热力学势与二阶稳定性"
+ },
+ "M2-GibbsDuhem": {
+  "title": "Euler 广延性、Gibbs–Duhem 关系与开放系统自由能适配器"
+ },
+ "M2-GibbsPhaseRule": {
+  "title": "反应体系的 Gibbs 相律与局部共存流形参数化"
+ },
+ "M3-Equivariance": {
+  "title": "刚体运动对称性、O(3) 等变力、净力为零与净力矩为零"
+ },
+ "M3-MolecularDynamics": {
+  "title": "速度 Verlet 的时间可逆性、辛性、Liouville 体积守恒与影子能量"
+ },
+ "M3-AcidBase": {
+  "title": "一元弱酸水溶液电荷平衡、Henderson–Hasselbalch 方程与 Van Slyke 缓冲容量"
+ },
+ "M3-BeerLambert": {
+  "title": "多组分 Beer–Lambert 可辨识性、扰动界与 Gauss–Markov 最优性"
+ },
+ "M3-Chromatography": {
+  "title": "van Deemter 最优流动相速度与 Purnell 色谱分离度"
+ },
+ "M3-StepGrowth": {
+  "title": "Carothers 方程、Schulz–Flory 分散度与 Flory–Stockmayer 凝胶化阈值"
+ },
+ "M3-FloryHuggins": {
+  "title": "Flory–Huggins 聚合物溶液混合自由能、旋节线与临界共溶点"
+ },
+ "M3-QSSA": {
+  "title": "Michaelis–Menten 守恒与 Segel–Slemrod 非渐近 QSSA 慢流形误差界"
+ },
+ "M3-Marcus": {
+  "title": "透热 Marcus 电子转移势垒、反转区与交叉关系"
+ },
+ "M3-Reactors": {
+  "title": "理想反应器空时与 Semenov 稳态"
+ },
+ "M3-Transport": {
+  "title": "多孔催化剂的内部有效因子"
+ },
+ "M3-Separations": {
+  "title": "精馏、吸收与物料效率"
+ },
+ "M3-SelectionRules": {
+  "title": "反演选择定则与 Morse 振动能级"
+ },
+ "M3-Photophysics": {
+  "title": "荧光猝灭与均匀谱线"
+ },
+ "M3-DecayChains": {
+  "title": "串级放射性衰变与 Bateman 解"
+ },
+ "M3-IsotopeAndStability": {
+  "title": "同位素、稳定性与分馏"
+ },
+ "M3-AquaticAndPourbaix": {
+  "title": "Pourbaix 优势区与碳酸盐缓冲"
+ },
+ "M3-AtmosphericAndBoxModels": {
+  "title": "大气光稳态与开放箱式模型"
+ },
+ "M3-MolecularGraph": {
+  "title": "分子图圈秩、烷烃通式与交替烃奇偶性"
+ },
+ "M3-Stereochemistry": {
+  "title": "四面体取向行列式、置换奇偶性与点群轨道"
+ },
+ "M3-VariationalPrinciple": {
+  "title": "Rayleigh-Ritz 变分原理、久期界与 Hellmann-Feynman 定理"
+ },
+ "M3-HohenbergKohnAndHuckel": {
+  "title": "离散 Hohenberg-Kohn 定理与环状/开链 Hückel 谱"
+ },
+ "M3-BoltzmannGibbs": {
+  "title": "有限正则系综、Gibbs 不等式与涨落-耗散恒等式"
+ },
+ "M3-IdealGasAndEnsembles": {
+  "title": "Sackur-Tetrode 熵、Gibbs 佯谬、绝热线、Carnot 界与巨正则系综"
+ },
+ "M3-Crystallography": {
+  "title": "倒易点阵双正交性、Laue 条件与 Bragg 衍射"
+ },
+ "M3-BandTheory": {
+  "title": "一维紧束缚色散、有效质量与 SSH Peierls 能隙"
+ },
+ "M3-AromaticityAndPericyclic": {
+  "title": "Hückel 4n+2 芳香性规则与 Woodward-Hoffmann 电环化选择定则"
+ },
+ "M3-CoordinationChemistry": {
+  "title": "八面体/四面体晶体场理论、自旋交叉与 18 电子规则"
+ },
+ "M4-A4": {
+  "title": "四电子 OER/ORR 的普适标度壁垒及其精确突破判据"
+ },
+ "M4-A5": {
+  "title": "非理想复平衡网络的广义 Horn-Jackson 耗散与唯一性"
+ },
+ "Conjecture-Mohar-MedianEigenvalues": {
+  "title": "Mohar 中位特征值猜想（所有 d >= 2）、连通平均度反证、非射影平面间隙与四次图结构界"
+ },
+ "CMP-CoulsonRushbrooke": {
+  "title": "Coulson-Rushbrooke 交替烃成对定理"
+ },
+ "CMP-OnsagerReciprocity": {
+  "title": "细致平衡质量作用网络的 Onsager 倒易关系"
+ },
+ "CMP-BrillouinStationarity": {
+  "title": "正交基 Brillouin / Fock 投影算符驻定定理"
+ },
+ "CMP-OneDIsingCorrelation": {
+  "title": "有限开边界一维 Ising 链两点关联的精确衰减"
+ },
+ "CMP-FloryHugginsSpinodal": {
+  "title": "多组分 Flory-Huggins 旋节稳定性判据"
+ },
+ "CMP-NernstPlanckEquilibrium": {
+  "title": "一维单物种零通量 Nernst-Planck 平衡"
+ },
+ "CMP-GaleNikaidoInjectivity": {
+  "title": "质量作用反应网络的 Gale-Nikaido P-矩阵全局单射性"
+ },
+ "CONJ-SquareLatticeSAW": {
+  "title": "二维方格点阵自回避行走的 Nienhuis 强渐近标度猜想"
+ },
+ "M4-W1-IdealSolutionMixing": {
+  "title": "理想溶液混合 Gibbs 能、熵与 Raoult 定律性质"
+ },
+ "M4-W1-ArrheniusLaw": {
+  "title": "Arrhenius 速率定律的单调性、曲率拐点与双温反演"
+ },
+ "M4-W1-SpinHalf": {
+  "title": "Pauli 自旋-1/2 代数、方向谱与 Bloch 球双射"
+ },
+ "M4-W1-Equipartition": {
+  "title": "经典能量均分定理、理想气体与谐振子热容"
+ },
+ "M4-W1-LangmuirIsotherm": {
+  "title": "Langmuir 吸附等温线、凹性、Lineweaver-Burk 线性化与容量复原"
+ },
+ "M4-W1-NernstEquation": {
+  "title": "Nernst 方程、平衡常数关系与 Gibbs 能的温度-压力系数"
+ },
+ "M4-W1-SolubilityProductPrecipitation": {
+  "title": "溶度积平衡、一般同离子凸性与选择性沉淀判据"
+ },
+ "M4-W1-StokesEinstein": {
+  "title": "Einstein 关系、Stokes-Einstein 扩散系数与三维均方位移"
+ },
+ "M4-W1-HeatExchangerLMTD": {
+  "title": "对数平均温差界、单调性与换热器面积恒等式"
+ },
+ "M4-W1-HaldaneRelationReversibleKinetics": {
+  "title": "可逆酶动力学、细致平衡与 Haldane 关系"
+ },
+ "M4-W2-CrystalPacking": {
+  "title": "立方晶体结构的堆积分数"
+ },
+ "M4-W2-BurnsideOrbits": {
+  "title": "分子取代模式的 Burnside 引理与轨道计数"
+ },
+ "M4-W2-HammettEquation": {
+  "title": "Hammett 取代基常数与线性自由能关系"
+ },
+ "M4-W2-RotationalSpectrum": {
+  "title": "刚性转子转动光谱、谱线间距与强度包络"
+ },
+ "M4-W2-RadiocarbonDating": {
+  "title": "放射性碳定年：反演与不确定度"
+ },
+ "M4-W2-ConformationalAveraging": {
+  "title": "构象系综与 Boltzmann 平均"
+ },
+ "M4-W2-IsotopeMixing": {
+  "title": "双端元同位素质量平衡"
+ },
+ "M4-W2-JensenConvexity": {
+  "title": "Jensen 不等式与热力学势的凸性"
+ },
+ "M4-W2-LogisticGrowth": {
+  "title": "Logistic 增长：精确解、平衡点与稳定性"
+ },
+ "M4-W2-SedimentationEquilibrium": {
+  "title": "胶体悬浮液的沉降平衡"
+ }
+}
