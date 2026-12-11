@@ -35,14 +35,22 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Install the one dependency
+      - name: Install the one Python dependency
         run: python3 -m pip install pyyaml
 
       - name: Build the catalog from formalization.yaml
-        run: python3 -B build_catalog.py --source _library --out assets/catalog.data.js
+        run: python3 -B build_catalog.py --source _library --out src/data/catalog.json
 
-      - name: Assemble the single-file page
-        run: python3 -B build_site.py
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: npm
+
+      - name: Install the front-end dependencies
+        run: npm ci
+
+      - name: Build the site
+        run: npm run build
 
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3

@@ -1,0 +1,301 @@
+import * as React from "react"
+import { Rich } from "../components/Rich"
+import { useLang, labelOf } from "../components/LangContext"
+import { Chip } from "../components/ui/chip"
+import { Button } from "../components/ui/button"
+import { DATA } from "../lib/data"
+import { claimURL } from "../lib/issue"
+import type { Entry } from "../lib/types"
+import { fmt } from "../lib/utils"
+
+const PAGE = 12
+
+export type Filters = {
+  tier: string
+  group: string
+  domain: string
+  query: string
+  page: number
+}
+
+export const INITIAL_FILTERS: Filters = {
+  tier: "proved",
+  group: "all",
+  domain: "all",
+  query: "",
+  page: 1,
+}
+
+/** Locate the record a domain name refers to, in either data source. */
+function domainRecord(name: string) {
+  return (
+    DATA.domains.find((d) => d.name === name) ??
+    (DATA.catalog.domains || []).find((d) => d.name === name) ??
+    null
+  )
+}
+
+function Highlight({ text, query }: { text: string; query: string }) {
+  if (!query) return <>{text}</>
+  const lower = text.toLowerCase()
+  const index = lower.indexOf(query)
+  if (index < 0) return <>{text}</>
+  return (
+    <>
+      {text.slice(0, index)}
+      <mark>{text.slice(index, index + query.length)}</mark>
+      {text.slice(index + query.length)}
+    </>
+  )
+}
+
+function EntryRow({ entry, query }: { entry: Entry; query: string }) {
+  const { lang, t } = useLang()
+  const [open, setOpen] = React.useState(false)
+  const domain = domainRecord(entry.domain)
+
+  return (
+    <article className="entry" data-open={String(open)}>
+      <button
+        className="entry-head"
+        type="button"
+        aria-expanded={open}
+        onClick={() => setOpen((v) => !v)}
+      >
+        <span>
+          <span className="entry-title">
+            <Highlight text={entry.title} query={query} />
+          </span>
+          <span className="entry-meta">
+            <span>{entry.id}</span>
+            <span className="sep">/</span>
+            <span>{labelOf(domain, lang) || entry.domain}</span>
+            <span className="sep">/</span>
+            <span>{t(`kind.${entry.kind}`)}</span>
+            <span className="sep">/</span>
+            <span>
+              {entry.status}
+              {entry.axioms ? ` · ${entry.axioms}` : ""}
+            </span>
+          </span>
+        </span>
+        {entry.proved ? (
+          <span className="entry-count">
+            <b>{fmt(entry.theorems)}</b>
+            {t(entry.theorems === 1 ? "cat.theorem" : "cat.theorems")}
+          </span>
+        ) : (
+          <span className="entry-count is-claimable">{t(`state.${entry.board}`)}</span>
+        )}
+      </button>
+
+      {open && (
+        <div className="entry-body">
+          {entry.notes && <p className="entry-notes">{entry.notes}</p>}
+          <p className="entry-links">
+            <a href={entry.url} target="_blank" rel="noopener">
+              {entry.path} ↗
+            </a>
+          </p>
+          {!entry.proved && (
+            <p className="entry-links">
+              <a className="claim-inline" href={claimURL(entry)} target="_blank" rel="noopener">
+                {t(`claim.${entry.board}`)} ↗
+              </a>
+            </p>
+          )}
+          {entry.declarations.map((block) => (
+            <div className="decl-block" key={block.module}>
+              <p className="decl-module">{block.module}</p>
+              <ul className="decl-list">
+                {block.declarations.map((name) => (
+                  <li key={name}>
+                    <Highlight text={name} query={query} />
+                  </li>
+                ))}
+              </ul>
+            </div>
+          ))}
+        </div>
+      )}
+    </article>
+  )
+}
+
+function matches(entry: Entry, query: string): boolean {
+  if (!query) return true
+  const hay = [
+    entry.id,
+    entry.title,
+    entry.domain,
+    entry.path,
+    entry.notes,
+    ...entry.declarations.flatMap((b) => [b.module, ...b.declarations]),
+  ]
+    .join(" ")
+    .toLowerCase()
+  return hay.includes(query)
+}
+
+export function Catalog({
+  filters,
+  setFilters,
+}: {
+  filters: Filters
+  setFilters: React.Dispatch<React.SetStateAction<Filters>>
+}) {
+  const { lang, t } = useLang()
+
+  const query = filters.query.trim().toLowerCase()
+  const members =
+    filters.group === "all"
+      ? null
+      : new Set(DATA.groups.find((g) => g.id === filters.group)?.members ?? [])
+
+  const entries = DATA.entries.filter(
+    (e) =>
+      (e.board || "proved") === filters.tier &&
+      (filters.domain === "all" || e.domain === filters.domain) &&
+      (!members || members.has(e.domain)) &&
+      matches(e, query),
+  )
+  const shown = entries.slice(0, filters.page * PAGE)
+  const scope =
+    filters.domain !== "all"
+      ? labelOf(domainRecord(filters.domain), lang) || filters.domain
+      : filters.group === "all"
+        ? t("cat.scopeAll")
+        : t(`group.${filters.group}`)
+  const theoremCount = entries.reduce((sum, e) => sum + e.theorems, 0)
+
+  // The tier row only appears once the catalog actually holds more than one
+  // board; a single board is no choice at all.
+  const tiers = DATA.boards.filter((b) => b.entries > 0 && b.group === "foundation")
+
+  const setTier = (tier: string) =>
+    setFilters({ tier, group: "all", domain: "all", query: filters.query, page: 1 })
+  const setGroup = (group: string) =>
+    setFilters((f) => ({ ...f, group, domain: "all", page: 1 }))
+  const reset = () => setFilters(INITIAL_FILTERS)
+
+  const clearButton = (
+    <button className="body-more" type="button" onClick={reset}>
+      {t("cat.clear")}
+    </button>
+  )
+
+  return (
+    <section className="band" id="catalog">
+      <div className="wrap">
+        <div className="section-head">
+          <h2>{t("cat.h2")}</h2>
+          <p>
+            <Rich text={t("cat.p")} />
+          </p>
+        </div>
+
+        {tiers.length >= 2 && (
+          <div className="tiers" role="group" aria-label="Task board">
+            {tiers.map((b) => (
+              <Chip
+                key={b.id}
+                className="tier"
+                active={filters.tier === b.id}
+                count={b.entries}
+                onClick={() => setTier(b.id)}
+              >
+                {t(`tier.${b.id}`)}
+              </Chip>
+            ))}
+          </div>
+        )}
+
+        <div className="catalog-controls">
+          <label className="search">
+            <span className="visually-hidden">{t("cat.searchLabel")}</span>
+            <input
+              type="search"
+              autoComplete="off"
+              value={filters.query}
+              placeholder={t("cat.search", { n: fmt(DATA.stats.theorems) })}
+              onChange={(e) =>
+                setFilters((f) => ({ ...f, query: e.target.value, page: 1 }))
+              }
+            />
+          </label>
+
+          <div className="chips" role="group" aria-label="Filter by domain">
+            <Chip
+              active={filters.group === "all" && filters.domain === "all"}
+              count={DATA.stats.entries}
+              onClick={() => setGroup("all")}
+            >
+              {t("cat.all")}
+            </Chip>
+            {DATA.groups.map((g) => (
+              <Chip
+                key={g.id}
+                active={filters.group === g.id && filters.domain === "all"}
+                count={g.entries}
+                onClick={() => setGroup(g.id)}
+              >
+                {t(`group.${g.id}`)}
+              </Chip>
+            ))}
+          </div>
+        </div>
+
+        <p className="result-line" aria-live="polite">
+          {entries.length ? (
+            <Rich
+              text={t("cat.result", {
+                shown: fmt(shown.length),
+                total: fmt(entries.length),
+                theorems: fmt(theoremCount),
+                scope,
+                query: query ? ` · “${filters.query}”` : "",
+              })}
+            />
+          ) : (
+            t("cat.resultNone", { scope })
+          )}
+        </p>
+
+        <div className="catalog-list">
+          {shown.map((entry) => (
+            <EntryRow key={entry.id} entry={entry} query={query} />
+          ))}
+
+          {!entries.length && (
+            <p className="empty">
+              {query ? (
+                <Rich
+                  text={t("cat.empty", {
+                    query: filters.query,
+                    scope:
+                      filters.domain === "all" ? "" : t("cat.emptyScope", { domain: scope }),
+                    clear: "",
+                  })}
+                />
+              ) : (
+                <Rich text={t("cat.emptyDomain", { domain: scope, clear: "" })} />
+              )}
+              {clearButton}
+            </p>
+          )}
+        </div>
+
+        {shown.length < entries.length && (
+          <Button
+            variant="outline"
+            className="more"
+            type="button"
+            onClick={() => setFilters((f) => ({ ...f, page: f.page + 1 }))}
+          >
+            {t("cat.more")}
+          </Button>
+        )}
+      </div>
+    </section>
+  )
+}

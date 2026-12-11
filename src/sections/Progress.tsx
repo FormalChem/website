@@ -1,0 +1,94 @@
+import { useLang, labelOf } from "../components/LangContext"
+import { DATA } from "../lib/data"
+import type { Lang } from "../lib/types"
+import { fmt } from "../lib/utils"
+
+type TileProps = {
+  domain: (typeof DATA.domains)[number]
+  lang: Lang
+  t: (key: string, vars?: Record<string, string | number>) => string
+  onPick: (name: string) => void
+}
+
+function Tile({ domain, lang, t, onPick }: TileProps) {
+  const scope = lang === "zh" && domain.scope_zh ? domain.scope_zh : domain.scope
+  const open = domain.state === "open"
+
+  return (
+    <button
+      className={`tile${domain.kind === "infrastructure" ? " is-infra" : ""}${open ? " is-open" : ""}`}
+      type="button"
+      title={scope}
+      onClick={() => onPick(domain.name)}
+    >
+      <span className="mono-mark">{domain.monogram}</span>
+      <span className="tile-name">{labelOf(domain, lang)}</span>
+      <span className="tile-scope">{scope}</span>
+      <span className="tile-count">
+        {open ? (
+          <span className="tile-open">{t("tile.open")}</span>
+        ) : (
+          <>
+            {fmt(domain.theorems)}
+            <small>
+              {t("tile.theorems")} · {domain.entries} {t(domain.entries === 1 ? "tile.entry" : "tile.entries")}
+            </small>
+          </>
+        )}
+      </span>
+    </button>
+  )
+}
+
+export function Progress({ onPickDomain }: { onPickDomain: (name: string) => void }) {
+  const { lang, t } = useLang()
+  const byName = new Map(DATA.domains.map((d) => [d.name, d]))
+
+  return (
+    <section className="band" id="progress">
+      <div className="wrap">
+        <div className="section-head">
+          <h2>{t("progress.h2")}</h2>
+          <p className="[&_em]:italic">{t("progress.p")}</p>
+        </div>
+
+        <div className="domain-grid" aria-label="Domains and verified theorem counts">
+          {DATA.groups.map((group) => {
+            const members = group.members.map((m) => byName.get(m)).filter((d) => d !== undefined)
+            return (
+              <section className="domain-group" key={group.id}>
+                <header className="group-head">
+                  <h3>{t(`group.${group.id}`)}</h3>
+                  <span className="group-meta">
+                    {t("group.meta", {
+                      domains: group.domains,
+                      live: group.live,
+                      theorems: fmt(group.theorems),
+                    })}
+                  </span>
+                </header>
+                <div className="domain-row">
+                  {members.map((d) => (
+                    <Tile key={d.name} domain={d} lang={lang} t={t} onPick={onPickDomain} />
+                  ))}
+                </div>
+              </section>
+            )
+          })}
+        </div>
+
+        <p className="legend">
+          <span className="key">
+            <i className="sw live" /> {t("legend.live")}
+          </span>
+          <span className="key">
+            <i className="sw open" /> {t("legend.open")}
+          </span>
+          <span className="key">
+            <i className="sw infra" /> {t("legend.infra")}
+          </span>
+        </p>
+      </div>
+    </section>
+  )
+}

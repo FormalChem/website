@@ -18,6 +18,7 @@ import argparse
 import json
 import re
 import subprocess
+from collections import Counter, defaultdict
 from datetime import datetime, timezone
 from pathlib import Path
 
@@ -28,6 +29,15 @@ SRC = BASE.parent                                # library checkout, overridden 
 REPO_URL = "https://github.com/FormalChem/FormalChem"
 
 INFRASTRUCTURE = {"Megatheorems", "Meta"}
+
+# Which board an entry lands on, keyed by its (kind, status). A proved entry is
+# ground no matter what kind it is, so that test comes first; anything not
+# matched here is "other" and stays off every board.
+BOARD_RULES = {
+    ("core_library", "planned"): "bricks",
+    ("comparator", "statement_audited"): "challenges",
+    ("conjecture", "statement_audited"): "conjectures",
+}
 
 # Long-range coverage targets. These are commitments, not measurements: the
 # site renders them as targets and always shows the measured position next to
@@ -166,23 +176,23 @@ MONOGRAM = {
 }
 
 
-def git(*args: str) -> str:
+def git(src: Path, *args: str) -> str:
     try:
         return subprocess.run(
-            ["git", *args], cwd=SRC, capture_output=True, text=True, check=True
+            ["git", *args], cwd=src, capture_output=True, text=True, check=True
         ).stdout.strip()
     except (subprocess.CalledProcessError, FileNotFoundError):
         return ""
 
 
-def load_domain_catalog() -> dict:
+def load_domain_catalog(src: Path) -> dict:
     """Read catalog/domains/<Domain>.yaml when the library ships them.
 
     These files describe the full-chemistry target: modules that are specified
     but not yet claimed. They are a separate data source from formalization.yaml
     on purpose, so an unclaimed module can never be mistaken for a proved one.
     """
-    base = SRC / "catalog" / "domains"
+    base = src / "catalog" / "domains"
     empty = {"available": False, "entries": [], "domains": [], "layers": []}
     if not base.is_dir():
         return empty
@@ -190,6 +200,10 @@ def load_domain_catalog() -> dict:
     rows = []
     sources = {}
     layer_names = {}
+    # The layer number and its display name are declared once per file, so the
+    # first file seen for a layer is the authority for both.
+    domain_layer = {}
+    layer_owner = {}
     for path in sorted(base.glob("*.yaml")):
         try:
             doc = yaml.safe_load(path.read_text(encoding="utf-8")) or {}
@@ -200,8 +214,10 @@ def load_domain_catalog() -> dict:
         domain = doc.get("domain") or path.stem
         sources[domain] = f"{REPO_URL}/blob/main/catalog/domains/{path.name}"
         layer = doc.get("layer")
-        layer_name = doc.get("layer_name", "")
-        layer_names[domain] = layer_name
+        layer_names[domain] = doc.get("layer_name", "")
+        domain_layer.setdefault(domain, layer)
+        if layer is not None:
+            layer_owner.setdefault(layer, domain)
         for item in doc.get("entries") or []:
             if not isinstance(item, dict):
                 continue
@@ -222,31 +238,33 @@ def load_domain_catalog() -> dict:
                 }
             )
 
-    domains = []
-    for name in sorted({r["domain"] for r in rows}):
-        group = [r for r in rows if r["domain"] == name]
-        domains.append(
-            {
-                "name": name,
-                "label": DISPLAY.get(name, name),
-                "label_zh": LABEL_ZH.get(name, name),
-                "layer": group[0]["layer"],
-                "layer_name": layer_names.get(name, ""),
-                "entries": len(group),
-                "url": sources.get(name, ""),
-            }
-        )
-    layers = []
-    for key in sorted({r["layer"] for r in rows if r["layer"] is not None}):
-        group = [r for r in rows if r["layer"] == key]
-        layers.append(
-            {
-                "layer": key,
-                "name": layer_names.get(group[0]["domain"], ""),
-                "entries": len(group),
-                "domains": len({r["domain"] for r in group}),
-            }
-        )
+    counts = Counter(r["domain"] for r in rows)
+    domains = [
+        {
+            "name": name,
+            "label": DISPLAY.get(name, name),
+            "label_zh": LABEL_ZH.get(name, name),
+            "layer": domain_layer[name],
+            "layer_name": layer_names.get(name, ""),
+            "entries": n,
+            "url": sources.get(name, ""),
+        }
+        for name, n in sorted(counts.items())
+    ]
+    layer_counts = Counter(r["layer"] for r in rows if r["layer"] is not None)
+    domain_counts = defaultdict(int)
+    for r in rows:
+        if r["layer"] is not None:
+            domain_counts[r["layer"]] += 1
+    layers = [
+        {
+            "layer": key,
+            "name": layer_names.get(layer_owner[key], ""),
+            "entries": layer_counts[key],
+            "domains": len({r["domain"] for r in rows if r["layer"] == key}),
+        }
+        for key in sorted(layer_counts)
+    ]
     return {
         "available": bool(rows),
         "entries": rows,
@@ -255,9 +273,19 @@ def load_domain_catalog() -> dict:
     }
 
 
-def load_catalog() -> dict:
-    data = yaml.safe_load((SRC / "formalization.yaml").read_text(encoding="utf-8"))
-    declared = list(data["domains"])
+def board_of(kind: str, status: str) -> str:
+    """Two boards, four buckets. The foundation holds what is already understood
+    as solid ground: the proved base, the core modules nobody has claimed yet,
+    and classic theorems that were never formalized. Unresolved chemistry
+    conjectures are problems, not ground, and are rendered separately so the two
+    are never mixed."""
+    if status == "proved":
+        return "proved"
+    return BOARD_RULES.get((kind, status), "other")
+
+
+def entry_records(data: dict) -> list[dict]:
+    """One payload row per formalization.yaml entry, carrying its board."""
     entries = []
     for raw in data["entries"]:
         decls = []
@@ -267,36 +295,19 @@ def load_catalog() -> dict:
             count += len(names)
             decls.append({"module": block.get("module", ""), "declarations": names})
         path = raw["path"]
-        kind = raw["kind"]
-        status = raw["status"]
-        proved = status == "proved"
-        # Two boards, four buckets. The foundation holds what is already
-        # understood as solid ground: the proved base, the core modules nobody
-        # has claimed yet, and classic theorems that were never formalized.
-        # Unresolved chemistry conjectures are problems, not ground, and are
-        # rendered separately so the two are never mixed.
-        if proved:
-            board = "proved"
-        elif kind == "core_library" and status == "planned":
-            board = "bricks"
-        elif kind == "comparator" and status == "statement_audited":
-            board = "challenges"
-        elif kind == "conjecture" and status == "statement_audited":
-            board = "conjectures"
-        else:
-            board = "other"
+        proved = raw["status"] == "proved"
         entries.append(
             {
                 "id": raw["id"],
                 "title": raw["title"],
                 "domain": raw["domain"],
-                "kind": kind,
+                "kind": raw["kind"],
                 "path": path,
-                "status": status,
+                "status": raw["status"],
                 "axioms": raw["axioms"],
                 "notes": raw.get("notes", ""),
                 "proved": proved,
-                "board": board,
+                "board": board_of(raw["kind"], raw["status"]),
                 # Only status: proved entries carry audited declarations; anything
                 # planned or in progress must never inflate the counters.
                 "theorems": count if proved else 0,
@@ -304,12 +315,16 @@ def load_catalog() -> dict:
                 "url": f"{REPO_URL}/{'tree' if '.' not in path.rsplit('/', 1)[-1] else 'blob'}/main/{path}",
             }
         )
+    return entries
 
-    domain_rows = []
+
+def domain_rows(declared: list[str], entries: list[dict]) -> list[dict]:
+    """Per-domain totals. Only proved entries count: an open domain reads as
+    open, not as a domain with zero theorems."""
+    rows = []
     for name in declared:
-        rows = [e for e in entries if e["domain"] == name]
-        proved_rows = [e for e in rows if e["proved"]]
-        domain_rows.append(
+        proved = [e for e in entries if e["domain"] == name and e["proved"]]
+        rows.append(
             {
                 "name": name,
                 "label": DISPLAY.get(name, name),
@@ -318,13 +333,16 @@ def load_catalog() -> dict:
                 "scope_zh": SCOPE_ZH.get(name, ""),
                 "monogram": MONOGRAM.get(name, name[:2]),
                 "kind": "infrastructure" if name in INFRASTRUCTURE else "scientific",
-                "entries": len(proved_rows),
-                "theorems": sum(e["theorems"] for e in proved_rows),
-                "state": "live" if proved_rows else "open",
+                "entries": len(proved),
+                "theorems": sum(e["theorems"] for e in proved),
+                "state": "live" if proved else "open",
             }
         )
+    return rows
 
-    declarations = [
+
+def declaration_index(entries: list[dict]) -> list[dict]:
+    return [
         {
             "name": n,
             "short": n.rsplit(".", 1)[-1],
@@ -338,39 +356,69 @@ def load_catalog() -> dict:
         for n in block["declarations"]
     ]
 
-    by_name = {d["name"]: d for d in domain_rows}
-    groups = []
+
+def group_rows(domains: list[dict]) -> list[dict]:
+    """Roll the declared namespaces up into the four presentation layers."""
+    by_name = {d["name"]: d for d in domains}
+    rows = []
     for gid, members in GROUPS.items():
-        rows = [by_name[m] for m in members if m in by_name]
-        groups.append(
+        group = [by_name[m] for m in members if m in by_name]
+        rows.append(
             {
                 "id": gid,
-                "members": [d["name"] for d in rows],
-                "domains": len(rows),
-                "theorems": sum(d["theorems"] for d in rows),
-                "entries": sum(d["entries"] for d in rows),
-                "live": sum(1 for d in rows if d["state"] == "live"),
+                "members": [d["name"] for d in group],
+                "domains": len(group),
+                "theorems": sum(d["theorems"] for d in group),
+                "entries": sum(d["entries"] for d in group),
+                "live": sum(1 for d in group if d["state"] == "live"),
             }
         )
+    return rows
 
-    scientific = [d for d in domain_rows if d["kind"] == "scientific"]
-    boards = []
+
+def board_rows(entries: list[dict]) -> list[dict]:
+    rows = []
     for bid, bucket, group in (
         ("proved", "proved", "foundation"),
         ("bricks", "bricks", "foundation"),
         ("challenges", "challenges", "foundation"),
         ("conjectures", "conjectures", "problems"),
     ):
-        rows = [e for e in entries if e["board"] == bucket]
-        boards.append(
+        on_board = [e for e in entries if e["board"] == bucket]
+        rows.append(
             {
                 "id": bid,
                 "group": group,
-                "entries": len(rows),
-                "theorems": sum(e["theorems"] for e in rows),
-                "domains": len({e["domain"] for e in rows}),
+                "entries": len(on_board),
+                "theorems": sum(e["theorems"] for e in on_board),
+                "domains": len({e["domain"] for e in on_board}),
             }
         )
+    return rows
+
+
+def stats_of(src: Path, entries: list[dict], domains: list[dict]) -> dict:
+    scientific = [d for d in domains if d["kind"] == "scientific"]
+    return {
+        "theorems": sum(e["theorems"] for e in entries),
+        "entries": sum(1 for e in entries if e["proved"]),
+        "all_entries": len(entries),
+        "domains": len(domains),
+        "scientific_domains": len(scientific),
+        "scientific_live": sum(1 for d in scientific if d["state"] == "live"),
+        "planned_scientific": sum(1 for d in scientific if d["state"] == "open"),
+        "paper_entries": sum(1 for e in entries if e["kind"] == "paper" and e["proved"]),
+        "extra_axioms": undisclosed_axioms(src),
+        "bricks": sum(1 for e in entries if e["board"] == "bricks"),
+        "challenges": sum(1 for e in entries if e["board"] == "challenges"),
+        "open_conjectures": sum(1 for e in entries if e["board"] == "conjectures"),
+    }
+
+
+def load_catalog(src: Path) -> dict:
+    data = yaml.safe_load((src / "formalization.yaml").read_text(encoding="utf-8"))
+    entries = entry_records(data)
+    domains = domain_rows(list(data["domains"]), entries)
     return {
         "project": data.get("project", "FormalChem"),
         "library": data.get("core_library", "ChemPaperLib"),
@@ -379,32 +427,19 @@ def load_catalog() -> dict:
         "toolchain": data.get("toolchain", ""),
         "repo": REPO_URL,
         "entries": entries,
-        "domains": domain_rows,
-        "groups": groups,
-        "boards": boards,
+        "domains": domains,
+        "groups": group_rows(domains),
+        "boards": board_rows(entries),
         "roadmap": ROADMAP,
-        "catalog": load_domain_catalog(),
-        "declarations": declarations,
-        "stats": {
-            "theorems": sum(e["theorems"] for e in entries),
-            "entries": sum(1 for e in entries if e["proved"]),
-            "all_entries": len(entries),
-            "domains": len(domain_rows),
-            "scientific_domains": len(scientific),
-            "scientific_live": sum(1 for d in scientific if d["state"] == "live"),
-            "planned_scientific": sum(1 for d in scientific if d["state"] == "open"),
-            "paper_entries": sum(1 for e in entries if e["kind"] == "paper" and e["proved"]),
-            "extra_axioms": undisclosed_axioms(),
-            "bricks": sum(1 for e in entries if e["board"] == "bricks"),
-            "challenges": sum(1 for e in entries if e["board"] == "challenges"),
-            "open_conjectures": sum(1 for e in entries if e["board"] == "conjectures"),
-        },
+        "catalog": load_domain_catalog(src),
+        "declarations": declaration_index(entries),
+        "stats": stats_of(src, entries, domains),
     }
 
 
-def undisclosed_axioms() -> int:
+def undisclosed_axioms(src: Path) -> int:
     """Axioms in the megatheorem registry that are still waiting to be discharged."""
-    registry = SRC / "ChemPaperLib" / "Megatheorems" / "registry.yaml"
+    registry = src / "ChemPaperLib" / "Megatheorems" / "registry.yaml"
     if not registry.is_file():
         return 0
     try:
@@ -422,8 +457,8 @@ def undisclosed_axioms() -> int:
     return pending
 
 
-def parse_conjectures() -> list[dict]:
-    text = (SRC / "Conjectures" / "README.md").read_text(encoding="utf-8")
+def parse_conjectures(src: Path) -> list[dict]:
+    text = (src / "Conjectures" / "README.md").read_text(encoding="utf-8")
     items: list[dict] = []
     domain = ""
     in_backlog = False
@@ -458,8 +493,8 @@ def parse_conjectures() -> list[dict]:
     return items
 
 
-def parse_activity(limit: int = 8) -> list[dict]:
-    raw = git("log", f"-{limit}", "--date=short", "--pretty=format:%ad|%h|%s")
+def parse_activity(src: Path, limit: int = 8) -> list[dict]:
+    raw = git(src, "log", f"-{limit}", "--date=short", "--pretty=format:%ad|%h|%s")
     out = []
     for line in raw.splitlines():
         parts = line.split("|", 2)
@@ -469,35 +504,27 @@ def parse_activity(limit: int = 8) -> list[dict]:
 
 
 def main() -> None:
-    global SRC
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--source", type=Path, default=SRC,
                         help="checkout of the FormalChem library repository")
-    parser.add_argument("--out", type=Path, default=BASE / "assets" / "catalog.data.js",
-                        help="output payload (default: assets/catalog.data.js)")
+    parser.add_argument("--out", type=Path, default=BASE / "src" / "data" / "catalog.json",
+                        help="output payload (default: src/data/catalog.json)")
     args = parser.parse_args()
 
-    SRC = args.source.resolve()
-    if not (SRC / "formalization.yaml").is_file():
-        parser.error(f"no formalization.yaml in {SRC}; pass --source <library checkout>")
+    src = args.source.resolve()
+    if not (src / "formalization.yaml").is_file():
+        parser.error(f"no formalization.yaml in {src}; pass --source <library checkout>")
 
-    catalog = load_catalog()
-    catalog["conjectures"] = parse_conjectures()
-    catalog["activity"] = parse_activity()
-    catalog["source_commit"] = git("rev-parse", "--short", "HEAD")
+    catalog = load_catalog(src)
+    catalog["conjectures"] = parse_conjectures(src)
+    catalog["activity"] = parse_activity(src)
+    catalog["source_commit"] = git(src, "rev-parse", "--short", "HEAD")
     catalog["generated"] = datetime.now(timezone.utc).strftime("%Y-%m-%d")
 
     payload = json.dumps(catalog, ensure_ascii=False, separators=(",", ":"))
-    # The payload is inlined into a <script> block, so no raw "<" may survive:
-    # a "</script>" inside a commit message or a note would close the block early.
-    payload = payload.replace("<", "\\u003c")
     target = args.out
     target.parent.mkdir(parents=True, exist_ok=True)
-    target.write_text(
-        "/* Generated by build_catalog.py from formalization.yaml. Do not edit. */\n"
-        f"window.FORMALCHE = {payload};\n",
-        encoding="utf-8",
-    )
+    target.write_text(payload, encoding="utf-8")
     s = catalog["stats"]
     print(
         f"wrote {target}  "

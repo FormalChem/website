@@ -1,0 +1,141 @@
+export type Domain = {
+  name: string
+  label: string
+  label_zh: string
+  scope: string
+  scope_zh: string
+  monogram: string
+  kind: "scientific" | "infrastructure"
+  entries: number
+  theorems: number
+  state: "live" | "open"
+}
+
+export type Group = {
+  id: string
+  members: string[]
+  domains: number
+  theorems: number
+  entries: number
+  live: number
+}
+
+export type Declaration = { module: string; declarations: string[] }
+
+export type Entry = {
+  id: string
+  title: string
+  domain: string
+  kind: string
+  path: string
+  status: string
+  axioms: string | null
+  notes: string
+  proved: boolean
+  board: string
+  theorems: number
+  declarations: Declaration[]
+  url: string
+}
+
+export type Board = {
+  id: string
+  group: "foundation" | "problems"
+  entries: number
+  theorems: number
+  domains: number
+}
+
+export type RoadmapTier = {
+  id: "tier1" | "tier2" | "tier3"
+  modules: [number, number] | null
+  theorems: [number, number] | null
+  per_domain: [number, number] | null
+  conjectures?: [number, number] | null
+  sources: string
+}
+
+export type CatalogRow = {
+  id: string
+  title: string
+  domain: string
+  layer: number | null
+  difficulty: string
+  target_path: string
+  reference: string
+  key_theorems_count: number
+}
+
+export type CatalogDomain = {
+  name: string
+  label: string
+  label_zh: string
+  layer: number | null
+  layer_name: string
+  entries: number
+  url: string
+}
+
+export type CatalogLayer = {
+  layer: number
+  name: string
+  entries: number
+  domains: number
+}
+
+export type DomainCatalog = {
+  available: boolean
+  entries: CatalogRow[]
+  domains: CatalogDomain[]
+  layers: CatalogLayer[]
+}
+
+export type Conjecture = {
+  title: string
+  domain: string
+  domains: string[]
+  label: string
+  body: string
+  claim?: string
+  id?: string
+}
+
+export type ActivityItem = { date: string; sha: string; subject: string }
+
+export type Stats = {
+  theorems: number
+  entries: number
+  all_entries: number
+  domains: number
+  scientific_domains: number
+  scientific_live: number
+  planned_scientific: number
+  paper_entries: number
+  extra_axioms: number
+  bricks: number
+  challenges: number
+  open_conjectures: number
+}
+
+export type Payload = {
+  project: string
+  library: string
+  license: string
+  lean: string
+  toolchain: string
+  repo: string
+  entries: Entry[]
+  domains: Domain[]
+  groups: Group[]
+  boards: Board[]
+  roadmap: RoadmapTier[]
+  catalog: DomainCatalog
+  declarations: { name: string; short: string; module: string; entry: string; domain: string; kind: string }[]
+  stats: Stats
+  conjectures: Conjecture[]
+  activity: ActivityItem[]
+  source_commit: string
+  generated: string
+}
+
+export type Lang = "en" | "zh"
