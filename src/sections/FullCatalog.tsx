@@ -201,7 +201,7 @@ export function FullCatalog() {
         </div>
 
         {catalog.layers.length >= 2 && (
-          <div className="tiers" role="group" aria-label="Filter by layer">
+          <div className="tiers" role="group" aria-label={t("aria.filterLayer")}>
             <Chip active={layer === "all"} count={catalog.entries.length} onClick={() => setLayer("all")}>
               {t("full.all")}
             </Chip>

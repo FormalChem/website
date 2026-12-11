@@ -39,7 +39,7 @@ export function Hero() {
         <CopyButton variant="quiet" value={AGENT_PROMPT} label={t("cta.copy")} />
       </div>
 
-      <dl className="figures" aria-label="Project status">
+      <dl className="figures" aria-label={t("aria.projectStatus")}>
         <div className="figure">
           <dt>{t("fig.theorems")}</dt>
           <dd>{fmt(s.theorems)}</dd>

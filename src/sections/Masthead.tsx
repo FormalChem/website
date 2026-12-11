@@ -19,7 +19,7 @@ export function Masthead() {
   return (
     <header className="masthead">
       <div className="wrap masthead-inner">
-        <a className="wordmark" href="#top" aria-label="FormalChem home">
+        <a className="wordmark" href="#top" aria-label={t("aria.home")}>
           <svg className="glyph" viewBox="0 0 32 32" aria-hidden="true">
             <circle cx="16" cy="16" r="12.5" fill="none" stroke="currentColor" strokeWidth="2" />
             <path d="M6.5 13.5h19M6.5 18.5h19M16 3.5v25" stroke="currentColor" strokeWidth="1.2" opacity=".55" />
@@ -28,7 +28,7 @@ export function Masthead() {
           <span>{DATA.project}</span>
         </a>
 
-        <nav className="nav" aria-label="Sections">
+        <nav className="nav" aria-label={t("aria.sections")}>
           {NAV.map((item) => (
             <a key={item.href} href={item.href}>
               {t(item.key)}
@@ -40,7 +40,7 @@ export function Masthead() {
           <button
             className="btn btn-quiet"
             type="button"
-            aria-label={lang === "en" ? "切换到中文" : "Switch to English"}
+            aria-label={lang === "en" ? "Switch to Chinese" : "切换到英文"}
             onClick={() => setLang(lang === "en" ? "zh" : "en")}
           >
             {t("mast.lang")}

@@ -20,7 +20,7 @@ export function Footer() {
           <strong>{DATA.project}</strong>
           <p>{t("foot.tag")}</p>
         </div>
-        <nav className="footer-nav" aria-label="Repository links">
+        <nav className="footer-nav" aria-label={t("aria.repoLinks")}>
           {REPO_LINKS.map((link) => (
             <a key={link.key} href={link.href} target="_blank" rel="noopener">
               {t(link.key)}

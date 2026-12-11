@@ -61,7 +61,7 @@ export function Progress({ onPickDomain }: { onPickDomain: (name: string) => voi
           </p>
         </div>
 
-        <div className="domain-grid" aria-label="Domains and verified theorem counts">
+        <div className="domain-grid" aria-label={t("aria.domains")}>
           {DATA.groups.map((group) => {
             const members = group.members.map((m) => byName.get(m)).filter((d) => d !== undefined)
             return (

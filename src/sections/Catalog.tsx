@@ -265,7 +265,7 @@ export function Catalog({
         </div>
 
         {tiers.length >= 2 && (
-          <div className="tiers" role="group" aria-label="Task board">
+          <div className="tiers" role="group" aria-label={t("aria.taskBoard")}>
             {tiers.map((b) => (
               <Chip
                 key={b.id}
@@ -294,7 +294,7 @@ export function Catalog({
             />
           </label>
 
-          <div className="chips" role="group" aria-label="Filter by domain">
+          <div className="chips" role="group" aria-label={t("aria.filterDomain")}>
             <Chip
               active={filters.group === "all" && filters.domain === "all"}
               count={DATA.stats.entries}
