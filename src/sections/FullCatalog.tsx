@@ -126,7 +126,23 @@ function TargetRow({ row }: { row: CatalogRow }) {
               )}
               {entry.prerequisites.length > 0 && (
                 <p className="full-prereq">
-                  <b>{t("full.prereq")}</b> {entry.prerequisites.join(" · ")}
+                  <b>{t("full.prereq")}</b>{" "}
+                  {entry.prerequisites.map((name, i) => (
+                    <span key={name}>
+                      {i > 0 && " · "}
+                      {/* These are Lean module names, not concepts a reader is
+                          expected to hold in mind. The package prefix is the
+                          same on every one of them, so it is dropped the way
+                          a declaration name's owning module already is. */}
+                      {name === "Mathlib" ? (
+                        name
+                      ) : (
+                        <code className="prereq-mod">
+                          {name.replace(/^ChemPaperLib\./, "")}
+                        </code>
+                      )}
+                    </span>
+                  ))}
                 </p>
               )}
             </>

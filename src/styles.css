@@ -390,6 +390,11 @@
     margin: 0; font: 400 .78rem/1.55 var(--sans); color: var(--muted);
   }
   .full-scope b, .full-prereq b { font-weight: 600; color: var(--ink-soft); }
+  /* Prerequisite entries are Lean module names, not prose. */
+  .full-prereq .prereq-mod {
+    font-family: var(--mono); font-size: .92em; color: var(--ink-soft);
+    background: none; padding: 0;
+  }
   .full-body .claim-inline { align-self: flex-start; margin-top: .2rem; }
   .full-orig-toggle {
     align-self: flex-start; background: none; border: 0; padding: 0; cursor: pointer;
