@@ -100,7 +100,6 @@ const en: Copy = {
   "hero.title": "Chemistry, proved the way mathematics is.",
   "hero.lede": "FormalChem writes the mathematical foundations of chemistry as theorems a computer checks line by line — from stoichiometry and reaction networks to thermodynamics, spectroscopy, reactors and atmospheric chemistry. Every claim on this page is either proved and verified step by step by machine, or an open problem still waiting to be solved.",
   "cta.start": "Start in three minutes",
-  "cta.papers": "Read {n} papers & derivations",
   "cta.browse": "Browse the theorems",
   "cta.copy": "Copy the agent prompt",
 
@@ -324,7 +323,6 @@ const zh: Copy = {
   "hero.title": "让化学，像数学一样被证明。",
   "hero.lede": "FormalChem 把化学的数学基础一条条写成计算机能核验的定理——从化学计量、反应网络，到热力学、光谱学、反应器与大气化学。页面上的每一条结论，要么已被严格证明、由计算机逐步核对通过，要么是一个公开等待求解的难题。",
   "cta.start": "三分钟开始",
-  "cta.papers": "阅读 {n} 篇论文与推导",
   "cta.browse": "浏览定理",
   "cta.copy": "复制 Agent 提示词",
 

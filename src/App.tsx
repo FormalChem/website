@@ -36,11 +36,11 @@ function Portal() {
 
       <main id="main">
         <Hero />
-        <Papers />
         <Progress onPickDomain={pickDomain} />
         <Roadmap />
         <Pipeline />
         <Catalog filters={filters} setFilters={setFilters} />
+        <Papers />
         <Conjectures />
         <FullCatalog />
         <Ecosystem />
