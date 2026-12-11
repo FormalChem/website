@@ -408,7 +408,10 @@ code { background: var(--line-soft); padding: .08em .34em; border-radius: 2px; }
 }
 .decl-list li mark { background: var(--amber-wash); color: inherit; padding: 0 .1em; }
 
+/* .btn sets display: inline-flex, which outranks the browser's [hidden] rule,
+   so the attribute alone would never hide this button. */
 .more { margin-top: 1.4rem; }
+.more[hidden] { display: none; }
 
 .empty { padding: 2.4rem 0; color: var(--muted); font-size: .92rem; }
 
