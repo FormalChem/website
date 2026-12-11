@@ -83,11 +83,11 @@
   "CAT-ORG-011": {
     "title": "Bell-Evans-Polanyi 局部线性自由能关系",
     "key_theorems": [
-      "将精确的二次 Marcus 势垒（ChemPaperLib.Electrochemistry.Marcus）在参考反应自由能 Delta-G0 附近线性化，得到局部仿射的 Bell-Evans-Polanyi 近似 Ea = Ea_0 + alpha * (Delta-G - Delta-G0)，其中转移系数 0 < alpha < 1 恰在正常区 -lambda < Delta-G0 < lambda 上成立。",
+      "将精确的二次 Marcus 交叉模型势垒在参考反应自由能 Delta-G0 附近线性化，得到局部仿射的 Bell-Evans-Polanyi 近似 Ea = Ea_0 + alpha * (Delta-G - Delta-G0)，其中转移系数 0 < alpha < 1 恰在正常区 -lambda < Delta-G0 < lambda 上成立。",
       "在显式仿射 BEP 假设 Ea = alpha * Delta-G + beta（0 < alpha < 1，等价地可在固定 T*Delta-S 下以 Delta-H 表述）之下，逆反应服从斜率为 1 - alpha 的互补仿射关系。",
       "等曲率抛物线 Marcus 势垒与其在 Delta-G0 处的一阶 BEP 切线之间的二次余项非负，且等于 (Delta-G - Delta-G0)^2 / (4 * lambda)。"
     ],
-    "scope_notes": "对反应自由能 Delta-G 中二次抛物交叉模型作局部切线线性化（基于 ChemPaperLib.Electrochemistry.Marcus；仅在固定 T*Delta-S 下等同 Delta-G 与 Delta-H 的增量），以及显式经验仿射 BEP 族；不主张等曲率抛物线给出精确的全局仿射势垒。"
+    "scope_notes": "对反应自由能 Delta-G 中二次抛物交叉模型作局部切线线性化（基于 Marcus 二次交叉模型；仅在固定 T*Delta-S 下等同 Delta-G 与 Delta-H 的增量），以及显式经验仿射 BEP 族；不主张等曲率抛物线给出精确的全局仿射势垒。"
   },
   "CAT-ORG-012": {
     "title": "Curtin-Hammett 原理：构象预平衡与产物比",

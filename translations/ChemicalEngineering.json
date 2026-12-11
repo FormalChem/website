@@ -47,7 +47,7 @@
   "CAT-CHE-006": {
     "title": "理想混合物的泡点与露点",
     "key_theorems": [
-      "Raoult 定律配合 Dalton 定律给出泡点条件 sum of x_i P_i^sat = P 与露点条件 sum of y_i P/P_i^sat = 1。",
+      "Raoult 定律配合 Dalton 定律给出泡点条件 Σ x_i P_i^sat = P 与露点条件 Σ y_i P/P_i^sat = 1。",
       "相对挥发度 alpha_ij = P_i^sat/P_j^sat 对理想混合物与组成无关，等于纯组分饱和压力之比。",
       "对理想二元混合物，泡点温度在固定压力下关于轻组分液相分数严格递增。"
     ],
@@ -56,7 +56,7 @@
   "CAT-CHE-007": {
     "title": "Rachford-Rice 闪蒸方程",
     "key_theorems": [
-      "蒸气分数为 beta 的两相闪蒸条件是 Rachford-Rice 方程 sum of z_i (K_i - 1)/(1 + beta (K_i - 1)) = 0。",
+      "蒸气分数为 beta 的两相闪蒸条件是 Rachford-Rice 方程 Σ z_i (K_i - 1)/(1 + beta (K_i - 1)) = 0。",
       "Rachford-Rice 函数在其有定义处严格递减，当且仅当单相泡点与露点检验都失败时，它在单位闭区间内有唯一根。",
       "蒸气分数在固定 K 值下关于较易挥发组分的进料含量严格递增。"
     ],
@@ -128,7 +128,7 @@
   "CAT-CHE-016": {
     "title": "绝热能量平衡与稳态多重性",
     "key_theorems": [
-      "对热容恒定的稳态绝热搅拌釜，能量平衡关于转化率线性，给出 T = T_0 + (Delta H_r/(sum of theta_i C_pi)) X。",
+      "对热容恒定的稳态绝热搅拌釜，能量平衡关于转化率线性，给出 T = T_0 + (Delta H_r/(Σ theta_i C_pi)) X。",
       "稳态是质量平衡曲线与该能量平衡线的交点，多个交点对应稳定性交替的多个稳态。",
       "在固定停留时间下，绝热温升关于转化率严格递增，并正比于反应焓的大小。"
     ],
@@ -137,8 +137,8 @@
   "CAT-CHE-017": {
     "title": "最小回流的 Underwood 方程",
     "key_theorems": [
-      "Underwood 根满足 sum of alpha_i z_i/(alpha_i - theta) = 1 - q，每个根落在相继相对挥发度之间。",
-      "给定这些根，最小回流比满足 sum of alpha_i x_Di/(alpha_i - theta) = R_min + 1。",
+      "Underwood 根满足 Σ alpha_i z_i/(alpha_i - theta) = 1 - q，每个根落在相继相对挥发度之间。",
+      "给定这些根，最小回流比满足 Σ alpha_i x_Di/(alpha_i - theta) = R_min + 1。",
       "最小回流比关于进料品质 q 与指定馏出物纯度严格递增，并随分离变得平凡而趋于零。"
     ],
     "scope_notes": "相对挥发度恒定、恒摩尔溢流、单一进料的多组分精馏。不包含非理想汽液平衡与多进料；这些根是清除分母所得 Underwood 多项式的根。"

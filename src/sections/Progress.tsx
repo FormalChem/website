@@ -1,3 +1,4 @@
+import { Rich } from "../components/Rich"
 import { useLang, labelOf } from "../components/LangContext"
 import { DATA } from "../lib/data"
 import type { Lang } from "../lib/types"
@@ -43,13 +44,21 @@ function Tile({ domain, lang, t, onPick }: TileProps) {
 export function Progress({ onPickDomain }: { onPickDomain: (name: string) => void }) {
   const { lang, t } = useLang()
   const byName = new Map(DATA.domains.map((d) => [d.name, d]))
+  // The counts in this section's copy come from the payload, so the heading
+  // never drifts from the grid it introduces.
+  const counts = {
+    n: DATA.stats.scientific_domains,
+    infra: DATA.stats.domains - DATA.stats.scientific_domains,
+  }
 
   return (
     <section className="band" id="progress">
       <div className="wrap">
         <div className="section-head">
-          <h2>{t("progress.h2")}</h2>
-          <p className="[&_em]:italic">{t("progress.p")}</p>
+          <h2>{t("progress.h2", counts)}</h2>
+          <p className="[&_em]:italic">
+            <Rich text={t("progress.p", counts)} />
+          </p>
         </div>
 
         <div className="domain-grid" aria-label="Domains and verified theorem counts">

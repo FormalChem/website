@@ -74,7 +74,7 @@
   "CAT-SURF-010": {
     "title": "表观催化活化能与温度敏感性比值",
     "key_theorems": [
-      "基于 ChemPaperLib.Kinetics.ArrheniusLaw，对 k(T) = A exp(-E_a/(R T))（E_a > 0），ln k 关于 1/T 严格递减且仿射，斜率为 -E_a / R。",
+      "基于阿伦尼乌斯速率定律，对 k(T) = A exp(-E_a/(R T))（E_a > 0），ln k 关于 1/T 严格递减且仿射，斜率为 -E_a / R。",
       "在 T_1 < T_2 处的两次速率测量唯一恢复 E_a = R ln(k_2/k_1) / (1/T_1 - 1/T_2)，只要 k_1 < k_2 其即严格为正。",
       "温度敏感性比值 k(T + 10)/k(T) 在固定 E_a > 0 下关于 T 严格递减；对单分子朗缪尔吸附步骤 r = k * theta（其中 theta = K p / (1 + K p) 且压力恒定），表观活化能等于 E_app = E_a + (1 - theta) * Delta-H_ads（在低覆盖极限 theta -> 0 时趋于 E_a + Delta-H_ads，在饱和 theta -> 1 时趋于 E_a）。"
     ],

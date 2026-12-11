@@ -1,5 +1,6 @@
 import * as React from "react"
 import { COPY, translate } from "../lib/i18n"
+import { DATA } from "../lib/data"
 import type { Lang } from "../lib/types"
 
 const LANG_KEY = "formalchem-lang"
@@ -47,7 +48,12 @@ export function LangProvider({ children }: { children: React.ReactNode }) {
     document.documentElement.lang = lang === "zh" ? "zh-CN" : "en"
     document.title = translate(lang, "meta.title")
     const desc = document.querySelector('meta[name="description"]')
-    if (desc) desc.setAttribute("content", translate(lang, "meta.description"))
+    if (desc) {
+      desc.setAttribute(
+        "content",
+        translate(lang, "meta.description", { n: DATA.stats.scientific_domains }),
+      )
+    }
   }, [lang])
 
   return <LangContext.Provider value={{ lang, t, setLang }}>{children}</LangContext.Provider>

@@ -2,11 +2,11 @@
   "CAT-BIO-001": {
     "title": "反竞争性抑制、混合型酶抑制与 Dixon 作图诊断",
     "key_theorems": [
-      "在 ChemPaperLib.Kinetics.EnzymeInhibition 中竞争性与非竞争性抑制的基础上，反竞争性抑制以 1/alpha_prime 对 Km 与 Vmax 作相同的标度，使专一性比 Vmax/Km 不变，并产生平行的 Lineweaver-Burk 直线。",
+      "在竞争性与非竞争性抑制的基础上，反竞争性抑制以 1/alpha_prime 对 Km 与 Vmax 作相同的标度，使专一性比 Vmax/Km 不变，并产生平行的 Lineweaver-Burk 直线。",
       "具有相异的游离酶（Ki）与 ES 复合物（Ki_prime）解离常数的混合型抑制在竞争性、纯非竞争性与反竞争性区域之间连续插值。",
       "在 Dixon 图（1/v 对 [I]）中，反竞争性抑制在各底物浓度下给出平行直线，而将 Dixon 图与 Cornish-Bowden 图（[S]/v 对 [I]）配对使用可唯一区分竞争性、反竞争性、纯非竞争性与混合型抑制，并同时确定 Ki 与 Ki_prime。"
     ],
-    "scope_notes": "在 ChemPaperLib.Kinetics.EnzymeInhibition 之上以反竞争性、混合型与图解 Dixon 诊断扩展的快速平衡或稳态 Michaelis-Menten 机理；排除紧密结合抑制剂与不可逆抑制剂。"
+    "scope_notes": "在竞争性与非竞争性抑制之上，以反竞争性、混合型与图解 Dixon 诊断扩展的快速平衡或稳态 Michaelis-Menten 机理；排除紧密结合抑制剂与不可逆抑制剂。"
   },
   "CAT-BIO-002": {
     "title": "结合多项式、Adair 方程与 Hill 系数",

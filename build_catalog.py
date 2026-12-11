@@ -591,7 +591,10 @@ def parse_conjectures(src: Path, conj_zh: dict | None = None) -> list[dict]:
 
 
 def parse_activity(src: Path, limit: int = 8) -> list[dict]:
-    raw = git(src, "log", f"-{limit}", "--date=short", "--pretty=format:%ad|%h|%s")
+    # Merge commits say nothing a reader can use, and their subjects carry
+    # branch names and account handles. Only real changes belong in the feed.
+    raw = git(src, "log", "--no-merges", f"-{limit}", "--date=short",
+              "--pretty=format:%ad|%h|%s")
     out = []
     for line in raw.splitlines():
         parts = line.split("|", 2)

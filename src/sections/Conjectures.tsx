@@ -48,15 +48,22 @@ function ConjectureCard({ card }: { card: Card }) {
         <span className="label-tag">{labelTag(card.label, lang)}</span>
       </div>
       <h3>{prose(title)}</h3>
-      <p className={open ? undefined : "clamp"}>{prose(body)}</p>
-      <button
-        className="body-more"
-        type="button"
-        aria-expanded={open}
-        onClick={() => setOpen((v) => !v)}
-      >
-        {open ? t("conj.collapse") : t("conj.read")}
-      </button>
+      {/* Some audited entries carry no notes in the library file. Printing an
+          empty paragraph plus a "read the statement" toggle that expands to
+          nothing is worse than printing only the title. */}
+      {body.trim() && (
+        <>
+          <p className={open ? undefined : "clamp"}>{prose(body)}</p>
+          <button
+            className="body-more"
+            type="button"
+            aria-expanded={open}
+            onClick={() => setOpen((v) => !v)}
+          >
+            {open ? t("conj.collapse") : t("conj.read")}
+          </button>
+        </>
+      )}
       <a className="claim" href={card.claim} target="_blank" rel="noopener">
         {t("conj.claim")}
       </a>

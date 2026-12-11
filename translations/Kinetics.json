@@ -168,7 +168,7 @@
       "在单一路径的催化网络中，对所有过渡态求和的速率控制度之和等于一（Campbell 求和恒等式）。",
       "单一速率决定步骤是其中一步的速率控制度等于一、其余各步速率控制度为零的特殊情形。"
     ],
-    "scope_notes": "速率定律可微的稳态微观动力学机理；建立在 ChemPaperLib.SurfaceAndCatalysis 中 Langmuir-Hinshelwood 与 Eley-Rideal 速率定律之上，不重复其内容。不含传质限制与失活。"
+    "scope_notes": "速率定律可微的稳态微观动力学机理；建立在 Langmuir-Hinshelwood 与 Eley-Rideal 速率定律之上，不重复其内容。不含传质限制与失活。"
   },
   "CAT-KIN-021": {
     "title": "Gillespie 随机模拟算法与化学主方程",

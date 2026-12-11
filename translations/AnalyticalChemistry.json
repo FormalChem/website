@@ -74,7 +74,7 @@
   "CAT-ANA-010": {
     "title": "扩展 Debye-Huckel 有限离子尺寸活度校正",
     "key_theorems": [
-      "在 ChemPaperLib.Electrochemistry.DebyeHuckelActivity 的基础上，扩展 Debye-Huckel 定律 log10 gamma_pm = -A_10 |z_+ z_-| sqrt(I) / (1 + B a sqrt(I)) 对正的离子尺寸参数 a，在离子强度 I > 0 上严格递减。",
+      "在极限德拜-休克尔定律的基础上，计入离子有限尺寸的德拜-休克尔定律 log10 gamma_pm = -A_10 |z_+ z_-| sqrt(I) / (1 + B a sqrt(I)) 对正的离子尺寸参数 a，在离子强度 I > 0 上严格递减。",
       "当离子强度 I 趋于零时，扩展定律渐近收敛到极限定律 log10 gamma_pm = -A_10 |z_+ z_-| sqrt(I)，且相对于极限定律，对所有 I > 0 均有严格为正的有限尺寸校正。",
       "按化学计量加权的平均离子活度系数 gamma_pm = (gamma_+^nu_+ * gamma_-^nu_-)^(1/(nu_+ + nu_-)) 在保持电中性的单离子规范平移下不变。"
     ],

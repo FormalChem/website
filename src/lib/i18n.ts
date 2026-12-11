@@ -11,7 +11,7 @@ const en: Copy = {
   "html.lang": "en",
   "skip": "Skip to content",
   "meta.title": "FormalChem — chemistry, checked by the kernel",
-  "meta.description": "FormalChem is an open Apache-2.0 library formalizing the mathematical foundations of chemistry in Lean 4: kernel-verified theorems across 19 scientific domains, open conjectures, and a three-minute path to contributing with a human or an AI agent.",
+  "meta.description": "FormalChem is an open Apache-2.0 library formalizing the mathematical foundations of chemistry in Lean 4: kernel-verified theorems across {n} scientific domains, open conjectures, and a three-minute path to contributing with a human or an AI agent.",
 
   "group.foundations": "Mathematical & Systems Foundations",
   "group.physical": "Core Physical & Theoretical Chemistry",
@@ -100,8 +100,8 @@ const en: Copy = {
   "fig.axioms": "Axioms beyond <code>propext</code>, <code>Classical.choice</code>, <code>Quot.sound</code>",
   "fig.note": "Counted from <code>formalization.yaml</code> at commit <code>{commit}</code>; every declaration is checked with <code>#print axioms</code> in CI. Generated {generated}.",
 
-  "progress.h2": "Where the 19 scientific domains stand",
-  "progress.p": "FormalChem is organised as 19 scientific domains plus two infrastructure namespaces. A domain is <em>live</em> once it holds at least one module whose declarations pass the kernel audit. Selecting a domain filters the catalog below.",
+  "progress.h2": "Where the {n} scientific domains stand",
+  "progress.p": "FormalChem is organised as {n} scientific domains plus {infra} infrastructure namespaces. A domain is <em>live</em> once it holds at least one module whose declarations pass the kernel audit. Selecting a domain filters the catalog below.",
   "legend.live": "live — verified module shipped",
   "legend.open": "open — statement space, no verified module yet",
   "legend.infra": "infrastructure namespace",
@@ -146,7 +146,7 @@ const en: Copy = {
   "conj.read": "Read the statement",
   "conj.collapse": "Collapse",
   "conj.claim": "Claim this target ↗",
-  "conj.foot": "Formalized statements live in <a href=\"https://github.com/FormalChem/FormalChem/tree/main/Conjectures\" target=\"_blank\" rel=\"noopener\">Conjectures/</a>. Read the <a href=\"https://github.com/FormalChem/FormalChem/blob/main/Conjectures/README.md\" target=\"_blank\" rel=\"noopener\">statement standards</a> before drafting one. Statements themselves are kept in their repository language, English.",
+  "conj.foot": "Formalized statements live in <a href=\"https://github.com/FormalChem/FormalChem/tree/main/Conjectures\" target=\"_blank\" rel=\"noopener\">Conjectures/</a>. Read the <a href=\"https://github.com/FormalChem/FormalChem/blob/main/Conjectures/README.md\" target=\"_blank\" rel=\"noopener\">statement standards</a> before drafting one. Statements are quoted in the repository's language, with a Chinese rendering on the Chinese page.",
 
   "eco.h2": "Two repositories, one boundary",
   "eco.p": "The proof base stays pure Lean 4. Mechanism composition and numerical simulation feedback live in a companion repository, so nothing executable enters the kernel library by accident.",
@@ -210,7 +210,7 @@ const zh: Copy = {
   "html.lang": "zh-CN",
   "skip": "跳到正文",
   "meta.title": "FormalChem — 由内核检验的化学",
-  "meta.description": "FormalChem 是一个采用 Apache-2.0 许可证的开放库，用 Lean 4 形式化化学的数学基础：覆盖 19 个科学域的内核验证定理、开放猜想，以及三分钟内与人类或 AI Agent 一起开始贡献的路径。",
+  "meta.description": "FormalChem 是一个采用 Apache-2.0 许可证的开放库，用 Lean 4 形式化化学的数学基础：覆盖 {n} 个科学域的内核验证定理、开放猜想，以及三分钟内与人类或 AI Agent 一起开始贡献的路径。",
 
   "group.foundations": "数学与系统底座",
   "group.physical": "核心物理与理论化学",
@@ -268,7 +268,7 @@ const zh: Copy = {
   "tier.bricks": "待认领地基",
   "tier.challenges": "经典硬定理挑战",
   "state.bricks": "待认领",
-  "state.challenges": "待认领",
+  "state.challenges": "待认领挑战",
   "claim.bricks": "认领该模块",
   "claim.challenges": "认领该挑战",
   "kind.core_library": "核心库",
@@ -299,8 +299,8 @@ const zh: Copy = {
   "fig.axioms": "超出 <code>propext</code>、<code>Classical.choice</code>、<code>Quot.sound</code> 的公理",
   "fig.note": "数据来自 <code>formalization.yaml</code>，提交 <code>{commit}</code>；每条声明都在 CI 中经 <code>#print axioms</code> 检查。生成于 {generated}。",
 
-  "progress.h2": "19 个科学域进展如何",
-  "progress.p": "FormalChem 由 19 个科学域与 2 个基础设施命名空间组成。当一个域拥有至少一个通过内核审计的模块时，该域即为<em>已点亮</em>。点击任意域可筛选下方目录。",
+  "progress.h2": "{n} 个科学域进展如何",
+  "progress.p": "FormalChem 由 {n} 个科学域与 {infra} 个基础设施命名空间组成。当一个域拥有至少一个通过内核审计的模块时，该域即为<em>已点亮</em>。点击任意域可筛选下方目录。",
   "legend.live": "已点亮 — 有验证模块",
   "legend.open": "开放 — 有陈述空间，尚无验证模块",
   "legend.infra": "基础设施命名空间",
@@ -345,7 +345,7 @@ const zh: Copy = {
   "conj.read": "阅读陈述",
   "conj.collapse": "收起",
   "conj.claim": "认领该目标 ↗",
-  "conj.foot": "已形式化的陈述位于 <a href=\"https://github.com/FormalChem/FormalChem/tree/main/Conjectures\" target=\"_blank\" rel=\"noopener\">Conjectures/</a>；起草前请先读<a href=\"https://github.com/FormalChem/FormalChem/blob/main/Conjectures/README.md\" target=\"_blank\" rel=\"noopener\">陈述标准</a>。陈述本身保留仓库原文（英文）。",
+  "conj.foot": "已形式化的陈述位于 <a href=\"https://github.com/FormalChem/FormalChem/tree/main/Conjectures\" target=\"_blank\" rel=\"noopener\">Conjectures/</a>；起草前请先读<a href=\"https://github.com/FormalChem/FormalChem/blob/main/Conjectures/README.md\" target=\"_blank\" rel=\"noopener\">陈述标准</a>。陈述以仓库原文为准，中文页面显示本站译文。",
 
   "eco.h2": "两个仓库，一条边界",
   "eco.p": "证明基座保持纯 Lean 4。机理组合与数值仿真回流放在配套仓，避免任何可执行引擎混入内核库。",
