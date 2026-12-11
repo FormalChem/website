@@ -71,7 +71,7 @@ ROADMAP = [
 # namespaces and the catalog enumeration stay untouched; this only orders the
 # portal's domain overview.
 GROUPS = {
-    "foundations": ["Foundations", "Dynamics", "Megatheorems", "Meta"],
+    "foundations": ["Foundations", "Dynamics", "Composition", "Megatheorems", "Meta"],
     "physical": [
         "Structure", "QuantumChemistry", "Thermodynamics", "StatisticalMechanics",
         "Kinetics", "SpectroscopyAndPhotochemistry",
@@ -100,6 +100,7 @@ DOMAIN_SCOPE = {
     "OrganicAndInorganic": "Ligand field theory, electron counting, supramolecular chemistry",
     "Biochemistry": "Flux balance analysis, elementary modes, metabolic control, PK/PD",
     "Dynamics": "Positive-orthant invariance, Lyapunov, LaSalle and Chetaev tools",
+    "Composition": "Mechanism morphisms, compositional interfaces, trajectory transport",
     "AnalyticalChemistry": "Acid–base equilibria, Beer–Lambert, chromatography, chemometrics",
     "PolymerAndSoftMatter": "Step growth, Flory–Stockmayer gelation, Flory–Huggins",
     "ChemicalEngineering": "Reactors, transport, separations, process safety, green metrics",
@@ -153,6 +154,7 @@ SCOPE_ZH = {
     "OrganicAndInorganic": "配体场理论、电子计数、超分子化学",
     "Biochemistry": "通量平衡分析、基本通量模式、代谢控制、PK/PD",
     "Dynamics": "正象限不变性、Lyapunov、LaSalle 与 Chetaev 工具",
+    "Composition": "机理态射、组合接口、轨迹搬运",
     "AnalyticalChemistry": "酸碱平衡、Beer–Lambert、色谱、化学计量学",
     "PolymerAndSoftMatter": "逐步聚合、Flory–Stockmayer 凝胶化、Flory–Huggins",
     "ChemicalEngineering": "反应器、传递、分离、过程安全与绿色指标",
@@ -169,6 +171,7 @@ MONOGRAM = {
     "Thermodynamics": "Td", "StatisticalMechanics": "Sm", "Kinetics": "Ki",
     "SurfaceAndCatalysis": "Su", "Electrochemistry": "El", "MaterialsAndSolidState": "Ma",
     "OrganicAndInorganic": "Oi", "Biochemistry": "Bi", "Dynamics": "Dy",
+    "Composition": "Co",
     "AnalyticalChemistry": "Ac", "PolymerAndSoftMatter": "Po", "ChemicalEngineering": "Ce",
     "SpectroscopyAndPhotochemistry": "Sp", "NuclearAndRadiochemistry": "Nu",
     "ComputationalChemistry": "Cc", "EnvironmentalAndGeochemistry": "Eg",
@@ -188,7 +191,7 @@ def git(src: Path, *args: str) -> str:
 # The target catalog has one translation file per domain; the proved-catalog
 # entries and the conjecture backlog have one each. These two are read by name
 # so the per-domain merge never picks them up.
-_NON_DOMAIN_TR = {"entries.json", "conjectures.json"}
+_NON_DOMAIN_TR = {"entries.json", "entries-w3.json", "conjectures.json"}
 
 
 def _read_json(path: Path) -> dict:
@@ -614,7 +617,7 @@ def main() -> None:
 
     tr_dir = BASE / "translations"
     translations = load_translations(tr_dir)
-    entry_zh = _read_json(tr_dir / "entries.json")
+    entry_zh = {**_read_json(tr_dir / "entries.json"), **_read_json(tr_dir / "entries-w3.json")}
     conj_zh = _read_json(tr_dir / "conjectures.json")
     catalog, statements_en, statements_zh = load_catalog(src, translations, entry_zh)
     catalog["conjectures"] = parse_conjectures(src, conj_zh)
