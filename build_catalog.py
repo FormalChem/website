@@ -185,7 +185,28 @@ def git(src: Path, *args: str) -> str:
         return ""
 
 
-def load_domain_catalog(src: Path) -> tuple[dict, dict]:
+def load_translations(base: Path) -> dict:
+    """Read translations/<Domain>.json, which hold the Chinese rendering of each
+    target's title, statements and boundaries.
+
+    The library is written in English; these files are the site's own work and
+    are committed, not generated. A target with no translation falls back to the
+    English text rather than showing an empty row.
+    """
+    if not base.is_dir():
+        return {}
+    merged = {}
+    for path in sorted(base.glob("*.json")):
+        try:
+            doc = json.loads(path.read_text(encoding="utf-8"))
+        except (json.JSONDecodeError, OSError):
+            continue
+        if isinstance(doc, dict):
+            merged.update({k: v for k, v in doc.items() if isinstance(v, dict)})
+    return merged
+
+
+def load_domain_catalog(src: Path, translations: dict | None = None) -> tuple[dict, dict]:
     """Read catalog/domains/<Domain>.yaml when the library ships them.
 
     These files describe the full-chemistry target: modules that are specified
@@ -228,24 +249,32 @@ def load_domain_catalog(src: Path) -> tuple[dict, dict]:
                 continue
             entry_id = item.get("id", "")
             key_theorems = list(item.get("key_theorems") or [])
-            rows.append(
-                {
-                    "id": entry_id,
-                    "title": item.get("title", ""),
-                    "domain": domain,
-                    "layer": layer,
-                    "difficulty": item.get("difficulty", ""),
-                    "target_path": item.get("target_path", ""),
-                    "reference": item.get("primary_reference", ""),
-                    "statements": len(key_theorems),
-                    "prerequisites": len(item.get("prerequisites") or []),
-                }
-            )
-            statements[entry_id] = {
+            zh = (translations or {}).get(entry_id) or {}
+            row = {
+                "id": entry_id,
+                "title": item.get("title", ""),
+                "domain": domain,
+                "layer": layer,
+                "difficulty": item.get("difficulty", ""),
+                "target_path": item.get("target_path", ""),
+                "reference": item.get("primary_reference", ""),
+                "statements": len(key_theorems),
+                "prerequisites": len(item.get("prerequisites") or []),
+            }
+            if zh.get("title"):
+                row["title_zh"] = zh["title"]
+            rows.append(row)
+
+            entry = {
                 "key_theorems": key_theorems,
                 "scope_notes": item.get("scope_notes", ""),
                 "prerequisites": list(item.get("prerequisites") or []),
             }
+            if zh.get("key_theorems"):
+                entry["key_theorems_zh"] = list(zh["key_theorems"])
+            if zh.get("scope_notes"):
+                entry["scope_notes_zh"] = zh["scope_notes"]
+            statements[entry_id] = entry
 
     counts = Counter(r["domain"] for r in rows)
     domains = [
@@ -424,11 +453,11 @@ def stats_of(src: Path, entries: list[dict], domains: list[dict]) -> dict:
     }
 
 
-def load_catalog(src: Path) -> tuple[dict, dict]:
+def load_catalog(src: Path, translations: dict | None = None) -> tuple[dict, dict]:
     data = yaml.safe_load((src / "formalization.yaml").read_text(encoding="utf-8"))
     entries = entry_records(data)
     domains = domain_rows(list(data["domains"]), entries)
-    domain_catalog, statements = load_domain_catalog(src)
+    domain_catalog, statements = load_domain_catalog(src, translations)
     return {
         "project": data.get("project", "FormalChem"),
         "library": data.get("core_library", "ChemPaperLib"),
@@ -474,7 +503,10 @@ def parse_conjectures(src: Path) -> list[dict]:
     in_backlog = False
     for line in text.splitlines():
         if line.startswith("## "):
-            in_backlog = "Candidate Conjecture Backlog" in line
+            # The candidate backlog has been titled both "Candidate Conjecture
+            # Backlog" and "Backlog (`candidate`)"; match either so a heading
+            # rename in the library never silently empties this section.
+            in_backlog = "Backlog" in line or "Candidate Conjecture" in line
             continue
         if not in_backlog:
             continue
@@ -529,7 +561,8 @@ def main() -> None:
     if not (src / "formalization.yaml").is_file():
         parser.error(f"no formalization.yaml in {src}; pass --source <library checkout>")
 
-    catalog, statements = load_catalog(src)
+    translations = load_translations(BASE / "translations")
+    catalog, statements = load_catalog(src, translations)
     catalog["conjectures"] = parse_conjectures(src)
     catalog["activity"] = parse_activity(src)
     catalog["source_commit"] = git(src, "rev-parse", "--short", "HEAD")

@@ -27,10 +27,11 @@ function loadStatements() {
 }
 
 function TargetRow({ row }: { row: CatalogRow }) {
-  const { t } = useLang()
+  const { lang, t } = useLang()
   const [open, setOpen] = React.useState(false)
   const [entry, setEntry] = React.useState<TargetStatements | null>(null)
   const [failed, setFailed] = React.useState(false)
+  const [original, setOriginal] = React.useState(false)
 
   React.useEffect(() => {
     if (!open || entry) return
@@ -47,10 +48,21 @@ function TargetRow({ row }: { row: CatalogRow }) {
     }
   }, [open, entry, row.id])
 
+  // A target shows its Chinese rendering only when a translation exists and
+  // covers every statement; a partial translation would silently mix languages.
+  const zhStatements = entry?.key_theorems_zh ?? []
+  const translated =
+    lang === "zh" && zhStatements.length > 0 && zhStatements.length === (entry?.key_theorems.length ?? 0)
+  const showZh = translated && !original
+  const statements = entry ? (showZh ? zhStatements : entry.key_theorems) : []
+  const scope = entry ? (showZh && entry.scope_notes_zh ? entry.scope_notes_zh : entry.scope_notes) : ""
+
   return (
     <li className={open ? "is-open" : undefined}>
       <button className="full-row" type="button" aria-expanded={open} onClick={() => setOpen((v) => !v)}>
-        <span className="full-title">{row.title}</span>
+        <span className="full-title">
+          {lang === "zh" && row.title_zh ? row.title_zh : row.title}
+        </span>
         <span className="full-meta">
           <span className={`diff ${row.difficulty.toLowerCase()}`}>{row.difficulty}</span>
           <span>
@@ -66,16 +78,26 @@ function TargetRow({ row }: { row: CatalogRow }) {
           {entry && (
             <>
               <ol className="full-theorems">
-                {entry.key_theorems.map((statement) => (
-                  <li key={statement}>
+                {statements.map((statement, i) => (
+                  <li key={i}>
                     <MathText text={statement} />
                   </li>
                 ))}
               </ol>
-              {entry.scope_notes && (
+              {scope && (
                 <p className="full-scope">
-                  <b>{t("full.scope")}</b> <MathText text={entry.scope_notes} />
+                  <b>{t("full.scope")}</b> <MathText text={scope} />
                 </p>
+              )}
+              {translated && (
+                <button
+                  className="full-orig-toggle"
+                  type="button"
+                  aria-pressed={original}
+                  onClick={() => setOriginal((v) => !v)}
+                >
+                  {original ? t("full.showZh") : t("full.showOriginal")}
+                </button>
               )}
               {entry.prerequisites.length > 0 && (
                 <p className="full-prereq">

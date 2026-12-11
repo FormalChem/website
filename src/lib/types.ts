@@ -58,6 +58,7 @@ export type RoadmapTier = {
 export type CatalogRow = {
   id: string
   title: string
+  title_zh?: string
   domain: string
   layer: number | null
   difficulty: string
@@ -67,11 +68,15 @@ export type CatalogRow = {
   prerequisites: number
 }
 
-/** The statements behind one target, loaded only when a reader opens the row. */
+/** The statements behind one target, loaded only when a reader opens the row.
+ *  The library writes them in English; the `_zh` fields are the site's own
+ *  translations and are absent when a target has not been translated yet. */
 export type TargetStatements = {
   key_theorems: string[]
   scope_notes: string
   prerequisites: string[]
+  key_theorems_zh?: string[]
+  scope_notes_zh?: string
 }
 
 export type CatalogDomain = {

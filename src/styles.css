@@ -391,6 +391,12 @@
   }
   .full-scope b, .full-prereq b { font-weight: 600; color: var(--ink-soft); }
   .full-body .claim-inline { align-self: flex-start; margin-top: .2rem; }
+  .full-orig-toggle {
+    align-self: flex-start; background: none; border: 0; padding: 0; cursor: pointer;
+    font: 400 .76rem/1.4 var(--sans); color: var(--muted);
+    text-decoration: underline; text-underline-offset: 2px;
+  }
+  .full-orig-toggle:hover { color: var(--ink); }
 
   .diff { text-transform: uppercase; letter-spacing: .05em; }
   .diff.starter { color: var(--ink); }
