@@ -1,0 +1,142 @@
+{
+  "Conjectures.UniversalIonization.HPSAlgebraS3.c_kin_s3_lt": {
+    "en": "The kinetic-energy constant c_kin_s3 for the radial exponent s = 3 fermionic model is strictly less than 15855/10000 (1.5855).",
+    "zh": "径向指数 s = 3 费米子模型中的动能常数 c_kin_s3 严格小于 15855/10000（即 1.5855）。"
+  },
+  "Conjectures.UniversalIonization.HPSAlgebraS3.HPSAtomInputS3.nonempty_witness": {
+    "en": "There exist parameters Z >= 4, a natural number N, and real numbers alpha, beta, and beta_rad with 2297/2500 <= beta_rad <= 1 that satisfy all hypotheses of the s = 3 fermionic input package HPSAtomInputS3, proving it is non-vacuous.",
+    "zh": "存在满足 Z >= 4 的核电荷数 Z、自然数 N、实数 alpha 与 beta，以及满足 2297/2500 <= beta_rad <= 1 的实数 beta_rad，同时符合 s = 3 费米子输入包 HPSAtomInputS3 的全部条件，从而证明该条件组非空。"
+  },
+  "Conjectures.UniversalIonization.HPSAlgebraS3.hps_s3_bound_of_beta_ge": {
+    "en": "For any Z >= 1, any lower bound kappa in (0, 1] with kappa <= beta_rad, and any parameters satisfying the s = 3 fermionic input hypotheses HPSAtomInputS3, the electron count N obeys a non-asymptotic inequality bounding N in terms of Z and N/Z with leading linear term (1/kappa)*Z, a Z^(1/3) correction depending on N/Z and c_kin_s3, a constant term 1/(84*kappa), and lower-order Z^(-1/3) and Z^(-2/3) terms.",
+    "zh": "对任意 Z >= 1、满足 0 < kappa <= 1 且 kappa <= beta_rad 的下界 kappa 以及满足 s = 3 费米子输入条件 HPSAtomInputS3 的参数组，电子数 N 满足关于 Z 与 N/Z 的非渐近不等式界：主项为 (1/kappa)*Z，次主项为依赖 N/Z 与 c_kin_s3 的 Z^(1/3) 项，其余为常数项 1/(84*kappa) 以及 Z^(-1/3) 与 Z^(-2/3) 低阶修正项。"
+  },
+  "Conjectures.UniversalIonization.HPSAlgebraS3.hps_s3_endpoint_bound": {
+    "en": "For positive constants A and B and any real x in a positive closed interval [a, b], the expression A*x^(1/3) + B*x^(-2/3) is bounded above by the maximum of its values at the endpoints a and b.",
+    "zh": "对正实数 A、B 以及正闭区间 [a, b] 内的任意实数 x，表达式 A*x^(1/3) + B*x^(-2/3) 不超过它在区间端点 a 与 b 处取值中的较大者。"
+  },
+  "Conjectures.UniversalIonization.HPSAlgebraS3.hps_s3_compact_Z4": {
+    "en": "For any s = 3 fermionic input package HPSAtomInputS3 with nuclear charge Z >= 4 and radial lower bound beta_rad >= 2297/2500, the electron count satisfies N < (2500/2297)*Z + (391/100)*Z^(1/3).",
+    "zh": "对任意核电荷 Z >= 4、径向常数下界 beta_rad >= 2297/2500 且满足 s = 3 费米子输入包 HPSAtomInputS3 的体系，电子数满足 N < (2500/2297)*Z + (391/100)*Z^(1/3)。"
+  },
+  "Conjectures.UniversalIonization.HPSAlgebraS3.hps_s3_compact_Z2": {
+    "en": "For any s = 3 fermionic input package HPSAtomInputS3 with nuclear charge Z >= 2 and radial lower bound beta_rad >= 2297/2500, the electron count satisfies N < (2500/2297)*Z + (396/100)*Z^(1/3).",
+    "zh": "对任意核电荷 Z >= 2、径向常数下界 beta_rad >= 2297/2500 且满足 s = 3 费米子输入包 HPSAtomInputS3 的体系，电子数满足 N < (2500/2297)*Z + (396/100)*Z^(1/3)。"
+  },
+  "Conjectures.UniversalIonization.HPSAlgebraS3.hps_s3_compact_Z1": {
+    "en": "For any s = 3 fermionic input package HPSAtomInputS3 with nuclear charge Z >= 1 and radial lower bound beta_rad >= 2297/2500, the electron count satisfies N < (2500/2297)*Z + (411/100)*Z^(1/3).",
+    "zh": "对任意核电荷 Z >= 1、径向常数下界 beta_rad >= 2297/2500 且满足 s = 3 费米子输入包 HPSAtomInputS3 的体系，电子数满足 N < (2500/2297)*Z + (411/100)*Z^(1/3)。"
+  },
+  "Conjectures.UniversalIonization.HPSAlgebraS3.hps_s3_compact_m1_Z4": {
+    "en": "For any s = 3 fermionic input package HPSAtomInputS3 with nuclear charge Z >= 4 and the weaker radial lower bound beta_rad >= 91/100, the electron count satisfies N < (100/91)*Z + (393/100)*Z^(1/3).",
+    "zh": "对任意核电荷 Z >= 4、径向常数下界 beta_rad >= 91/100 且满足 s = 3 费米子输入包 HPSAtomInputS3 的体系，电子数满足 N < (100/91)*Z + (393/100)*Z^(1/3)。"
+  },
+  "Conjectures.UniversalIonization.HPSAlgebraOther.c_kin_s2_lt": {
+    "en": "The kinetic-energy constant c_kin_s2 for the radial exponent s = 2 fermionic model is strictly less than 6284/10000 (0.6284).",
+    "zh": "径向指数 s = 2 费米子模型中的动能常数 c_kin_s2 严格小于 6284/10000（即 0.6284）。"
+  },
+  "Conjectures.UniversalIonization.HPSAlgebraOther.s2_discrete_lower_bound": {
+    "en": "Given kappa > 0 with kappa <= beta, N*kappa >= 3/4, and the s = 2 mean-field inequality ((r^2/3 + 1)/(r^2 + 1))*N*beta - 1/r <= alpha*(N - 1) for all r in (0, 1], optimizing r yields the lower bound N*kappa - (9/2)^(1/3)*(N*kappa)^(1/3) <= alpha*(N - 1).",
+    "zh": "设 kappa > 0、kappa <= beta、N*kappa >= 3/4，且对所有 r 属于 (0, 1] 成立 s = 2 平均场不等式 ((r^2/3 + 1)/(r^2 + 1))*N*beta - 1/r <= alpha*(N - 1)，通过对 r 优化可得下界 N*kappa - (9/2)^(1/3)*(N*kappa)^(1/3) <= alpha*(N - 1)。"
+  },
+  "Conjectures.UniversalIonization.HPSAlgebraOther.hartree_s2_bound_of_beta_ge": {
+    "en": "For any s = 2 Hartree model input HartreeInputS2 with radial lower bound beta_rad >= 4327/5000, the Hartree electron number obeys N_h <= (6250/4327)*Z.",
+    "zh": "对任意径向常数下界 beta_rad >= 4327/5000 且满足 s = 2 Hartree 输入包 HartreeInputS2 的体系，Hartree 电子数满足 N_h <= (6250/4327)*Z。"
+  },
+  "Conjectures.UniversalIonization.HPSAlgebraOther.hps_s2_fermion_bound_of_beta_ge": {
+    "en": "For any s = 2 fermionic input package HPSAtomInputS2 with nuclear charge Z >= 2 and radial lower bound beta_rad >= 4327/5000, the electron count satisfies N < (5000/4327)*Z + (287/100)*Z^(1/3).",
+    "zh": "对任意核电荷 Z >= 2、径向常数下界 beta_rad >= 4327/5000 且满足 s = 2 费米子输入包 HPSAtomInputS2 的体系，电子数满足 N < (5000/4327)*Z + (287/100)*Z^(1/3)。"
+  },
+  "Conjectures.UniversalIonization.HPSAlgebraOther.HPSAtomInputS2.nonempty_witness": {
+    "en": "There exist parameters Z >= 2, a natural number N, and real numbers alpha, beta, and beta_rad with 4327/5000 <= beta_rad <= 1 that satisfy all hypotheses of the s = 2 fermionic input package HPSAtomInputS2, confirming it is non-vacuous.",
+    "zh": "存在满足 Z >= 2 的核电荷数 Z、自然数 N、实数 alpha 与 beta，以及满足 4327/5000 <= beta_rad <= 1 的实数 beta_rad，同时符合 s = 2 费米子输入包 HPSAtomInputS2 的全部条件，从而证明该条件组非空。"
+  },
+  "Conjectures.UniversalIonization.HPSAlgebraOther.BGBBosonInputS2.nonempty_witness": {
+    "en": "There exist parameters Z >= 12, a natural number N, and real constants alpha, beta, beta_rad, C_IE, and D with beta_rad in [4327/5000, 1], C_IE <= 1242/10000, and D <= 4433118/10000000 satisfying the s = 2 bosonic input package BGBBosonInputS2, proving it is non-vacuous.",
+    "zh": "存在满足 Z >= 12 的核电荷数 Z、自然数 N，以及满足 beta_rad 属于 [4327/5000, 1]、C_IE <= 1242/10000、D <= 4433118/10000000 的实常数 alpha、beta、beta_rad、C_IE、D，同时符合 s = 2 玻色子输入包 BGBBosonInputS2 的全部条件，从而证明该条件组非空。"
+  },
+  "Conjectures.UniversalIonization.HPSAlgebraOther.bgb_s2_boson_general_bound": {
+    "en": "For any s = 2 bosonic input BGBBosonInputS2 with Z > 0, N*kappa >= 3/4, positive bounds kappa <= beta_rad, C_IE <= Cbar, and 0 <= D <= Dbar, and any positive slope x0 >= 1/kappa + (3/(4*kappa))*sqrt(Cbar/x0), the boson count obeys N < x0*Z + ((3*Dbar/(8*kappa*sqrt(2*Cbar)))*(2 + 1/Z)^(5/6) + (9/2)^(1/3)*kappa^(-2/3)*(2 + 1/Z)^(1/3))*Z^(1/3).",
+    "zh": "对任意满足 Z > 0、N*kappa >= 3/4、0 < kappa <= beta_rad、C_IE <= Cbar（Cbar > 0）、D <= Dbar（Dbar >= 0）的 s = 2 玻色子输入 BGBBosonInputS2，以及满足 x0 >= 1/kappa + (3/(4*kappa))*sqrt(Cbar/x0) 的正斜率 x0，玻色子数满足 N < x0*Z + ((3*Dbar/(8*kappa*sqrt(2*Cbar)))*(2 + 1/Z)^(5/6) + (9/2)^(1/3)*kappa^(-2/3)*(2 + 1/Z)^(1/3))*Z^(1/3)。"
+  },
+  "Conjectures.UniversalIonization.HPSAlgebraOther.bgb_s2_boson_conditional_Z10": {
+    "en": "For any s = 2 bosonic input BGBBosonInputS2 with nuclear charge Z >= 10, radial lower bound beta_rad >= 4327/5000, C_IE <= 1242/10000, and D <= 4433118/10000000, the boson count satisfies N < (14126/10000)*Z + (3044/1000)*Z^(1/3).",
+    "zh": "对任意核电荷 Z >= 10、径向常数下界 beta_rad >= 4327/5000、C_IE <= 1242/10000、D <= 4433118/10000000 且满足 s = 2 玻色子输入 BGBBosonInputS2 的体系，玻色子数满足 N < (14126/10000)*Z + (3044/1000)*Z^(1/3)。"
+  },
+  "Conjectures.UniversalIonization.HPSAlgebraOther.bgb_s2_boson_conditional_Z12": {
+    "en": "For any s = 2 bosonic input BGBBosonInputS2 with nuclear charge Z >= 12, radial lower bound beta_rad >= 4327/5000, C_IE <= 1242/10000, and D <= 4433118/10000000, the boson count satisfies N < (14126/10000)*Z + (3033/1000)*Z^(1/3).",
+    "zh": "对任意核电荷 Z >= 12、径向常数下界 beta_rad >= 4327/5000、C_IE <= 1242/10000、D <= 4433118/10000000 且满足 s = 2 玻色子输入 BGBBosonInputS2 的体系，玻色子数满足 N < (14126/10000)*Z + (3033/1000)*Z^(1/3)。"
+  },
+  "Conjectures.UniversalIonization.MainTheorems.fermion_ionization_s3_m1_Z4": {
+    "en": "Combining the 1-term cosine sum-of-squares certificate betaRad 3 >= 91/100 with the s = 3 fermionic input package HPSAtomInputS3 at beta_rad = betaRad 3, any parameters (Z, N, alpha, beta) with Z >= 4 satisfying that input package obey N < (100/91)*Z + (393/100)*Z^(1/3).",
+    "zh": "将 1 项余弦平方和证书 betaRad 3 >= 91/100 与取 beta_rad = betaRad 3 的 s = 3 费米子输入包 HPSAtomInputS3 结合，对任意满足 Z >= 4 及该输入包的参数组 (Z, N, alpha, beta)，都有 N < (100/91)*Z + (393/100)*Z^(1/3)。"
+  },
+  "Conjectures.UniversalIonization.MainTheorems.fermion_ionization_s3_m6_Z4": {
+    "en": "Combining the 6-term cosine sum-of-squares certificate betaRad 3 >= 2297/2500 with the s = 3 fermionic input package HPSAtomInputS3 at beta_rad = betaRad 3, any parameters (Z, N, alpha, beta) with Z >= 4 satisfying that input package obey N < (2500/2297)*Z + (391/100)*Z^(1/3).",
+    "zh": "将 6 项余弦平方和证书 betaRad 3 >= 2297/2500 与取 beta_rad = betaRad 3 的 s = 3 费米子输入包 HPSAtomInputS3 结合，对任意满足 Z >= 4 及该输入包的参数组 (Z, N, alpha, beta)，都有 N < (2500/2297)*Z + (391/100)*Z^(1/3)。"
+  },
+  "Conjectures.UniversalIonization.MainTheorems.fermion_ionization_s3_m6_Z2": {
+    "en": "Combining the 6-term cosine sum-of-squares certificate betaRad 3 >= 2297/2500 with the s = 3 fermionic input package HPSAtomInputS3 at beta_rad = betaRad 3, any parameters (Z, N, alpha, beta) with Z >= 2 satisfying that input package obey N < (2500/2297)*Z + (396/100)*Z^(1/3).",
+    "zh": "将 6 项余弦平方和证书 betaRad 3 >= 2297/2500 与取 beta_rad = betaRad 3 的 s = 3 费米子输入包 HPSAtomInputS3 结合，对任意满足 Z >= 2 及该输入包的参数组 (Z, N, alpha, beta)，都有 N < (2500/2297)*Z + (396/100)*Z^(1/3)。"
+  },
+  "Conjectures.UniversalIonization.MainTheorems.fermion_ionization_s3_m6_Z1": {
+    "en": "Combining the 6-term cosine sum-of-squares certificate betaRad 3 >= 2297/2500 with the s = 3 fermionic input package HPSAtomInputS3 at beta_rad = betaRad 3, any parameters (Z, N, alpha, beta) with Z >= 1 satisfying that input package obey N < (2500/2297)*Z + (411/100)*Z^(1/3).",
+    "zh": "将 6 项余弦平方和证书 betaRad 3 >= 2297/2500 与取 beta_rad = betaRad 3 的 s = 3 费米子输入包 HPSAtomInputS3 结合，对任意满足 Z >= 1 及该输入包的参数组 (Z, N, alpha, beta)，都有 N < (2500/2297)*Z + (411/100)*Z^(1/3)。"
+  },
+  "Conjectures.UniversalIonization.MainTheorems.fermion_ionization_s2_m4_Z2": {
+    "en": "Combining the 4-term cosine sum-of-squares certificate betaRad 2 >= 4327/5000 with the s = 2 fermionic input package HPSAtomInputS2 at beta_rad = betaRad 2, any parameters (Z, N, alpha, beta) with Z >= 2 satisfying that input package obey N < (5000/4327)*Z + (287/100)*Z^(1/3).",
+    "zh": "将 4 项余弦平方和证书 betaRad 2 >= 4327/5000 与取 beta_rad = betaRad 2 的 s = 2 费米子输入包 HPSAtomInputS2 结合，对任意满足 Z >= 2 及该输入包的参数组 (Z, N, alpha, beta)，都有 N < (5000/4327)*Z + (287/100)*Z^(1/3)。"
+  },
+  "Conjectures.UniversalIonization.MainTheorems.boson_ionization_s2_m4_conditional_Z10": {
+    "en": "Combining the 4-term certificate betaRad 2 >= 4327/5000 with the s = 2 bosonic input package BGBBosonInputS2 at beta_rad = betaRad 2, for any constants C_IE <= 1242/10000 and D <= 4433118/10000000 and any parameters (Z, N, alpha, beta) with Z >= 10 satisfying that input package, one has N < (14126/10000)*Z + (3044/1000)*Z^(1/3).",
+    "zh": "将 4 项余弦平方和证书 betaRad 2 >= 4327/5000 与取 beta_rad = betaRad 2 的 s = 2 玻色子输入包 BGBBosonInputS2 结合，对任意常数 C_IE <= 1242/10000、D <= 4433118/10000000 及任意满足 Z >= 10 与该输入包的参数组 (Z, N, alpha, beta)，都有 N < (14126/10000)*Z + (3044/1000)*Z^(1/3)。"
+  },
+  "Conjectures.UniversalIonization.MainTheorems.boson_ionization_s2_m4_conditional_Z12": {
+    "en": "Combining the 4-term certificate betaRad 2 >= 4327/5000 with the s = 2 bosonic input package BGBBosonInputS2 at beta_rad = betaRad 2, for any constants C_IE <= 1242/10000 and D <= 4433118/10000000 and any parameters (Z, N, alpha, beta) with Z >= 12 satisfying that input package, one has N < (14126/10000)*Z + (3033/1000)*Z^(1/3).",
+    "zh": "将 4 项余弦平方和证书 betaRad 2 >= 4327/5000 与取 beta_rad = betaRad 2 的 s = 2 玻色子输入包 BGBBosonInputS2 结合，对任意常数 C_IE <= 1242/10000、D <= 4433118/10000000 及任意满足 Z >= 12 与该输入包的参数组 (Z, N, alpha, beta)，都有 N < (14126/10000)*Z + (3033/1000)*Z^(1/3)。"
+  },
+  "Conjectures.UniversalIonization.MainTheorems.hartree_ionization_s2_m4": {
+    "en": "Combining the 4-term cosine sum-of-squares certificate betaRad 2 >= 4327/5000 with the s = 2 Hartree input package HartreeInputS2 at beta_rad = betaRad 2 gives the linear ionization bound N_h <= (6250/4327)*Z.",
+    "zh": "将 4 项余弦平方和证书 betaRad 2 >= 4327/5000 与取 beta_rad = betaRad 2 的 s = 2 Hartree 输入包 HartreeInputS2 结合，可得线性电离上界 N_h <= (6250/4327)*Z。"
+  },
+  "Conjectures.UniversalIonization.MainTheorems.fermion_s3_interface_nonempty": {
+    "en": "There exist parameters Z >= 4, a natural number N, and real numbers alpha and beta satisfying the s = 3 fermionic interface HPSAtomInputS3 with the actual radial constant betaRad 3.",
+    "zh": "存在满足 Z >= 4 的核电荷数 Z、自然数 N 及实数 alpha、beta，使带真实径向常数 betaRad 3 的 s = 3 费米子接口 HPSAtomInputS3 成立，从而证明主定理接口非空。"
+  },
+  "Conjectures.UniversalIonization.MainTheorems.fermion_s2_interface_nonempty": {
+    "en": "There exist parameters Z >= 2, a natural number N, and real numbers alpha and beta satisfying the s = 2 fermionic interface HPSAtomInputS2 with the actual radial constant betaRad 2.",
+    "zh": "存在满足 Z >= 2 的核电荷数 Z、自然数 N 及实数 alpha、beta，使带真实径向常数 betaRad 2 的 s = 2 费米子接口 HPSAtomInputS2 成立，从而证明主定理接口非空。"
+  },
+  "Conjectures.UniversalIonization.MainTheorems.boson_s2_interface_nonempty": {
+    "en": "There exist parameters Z >= 12, a natural number N, and real constants alpha, beta, C_IE <= 1242/10000, and D <= 4433118/10000000 satisfying the s = 2 bosonic interface BGBBosonInputS2 with the actual radial constant betaRad 2.",
+    "zh": "存在满足 Z >= 12 的核电荷数 Z、自然数 N 及满足 C_IE <= 1242/10000、D <= 4433118/10000000 的实常数 alpha、beta、C_IE、D，使带真实径向常数 betaRad 2 的 s = 2 玻色子接口 BGBBosonInputS2 成立，从而证明主定理接口非空。"
+  },
+  "Conjectures.UniversalIonization.MainTheorems.fermion_ionization_s3_m1_Z4_allN": {
+    "en": "For any nuclear charge Z >= 4 and every natural number N (including N <= 1), if N >= 2 implies the existence of alpha and beta satisfying HPSAtomInputS3 at betaRad 3, then the 1-term s = 3 certificate yields N < (100/91)*Z + (393/100)*Z^(1/3).",
+    "zh": "对任意核电荷 Z >= 4 与所有自然数 N（含 N <= 1），若当 N >= 2 时存在 alpha、beta 满足取 betaRad 3 的 HPSAtomInputS3，则由 1 项 s = 3 证书可得 N < (100/91)*Z + (393/100)*Z^(1/3)。"
+  },
+  "Conjectures.UniversalIonization.MainTheorems.fermion_ionization_s3_m6_Z4_allN": {
+    "en": "For any nuclear charge Z >= 4 and every natural number N (including N <= 1), if N >= 2 implies the existence of alpha and beta satisfying HPSAtomInputS3 at betaRad 3, then the 6-term s = 3 certificate yields N < (2500/2297)*Z + (391/100)*Z^(1/3).",
+    "zh": "对任意核电荷 Z >= 4 与所有自然数 N（含 N <= 1），若当 N >= 2 时存在 alpha、beta 满足取 betaRad 3 的 HPSAtomInputS3，则由 6 项 s = 3 证书可得 N < (2500/2297)*Z + (391/100)*Z^(1/3)。"
+  },
+  "Conjectures.UniversalIonization.MainTheorems.fermion_ionization_s3_m6_Z2_allN": {
+    "en": "For any nuclear charge Z >= 2 and every natural number N (including N <= 1), if N >= 2 implies the existence of alpha and beta satisfying HPSAtomInputS3 at betaRad 3, then the 6-term s = 3 certificate yields N < (2500/2297)*Z + (396/100)*Z^(1/3).",
+    "zh": "对任意核电荷 Z >= 2 与所有自然数 N（含 N <= 1），若当 N >= 2 时存在 alpha、beta 满足取 betaRad 3 的 HPSAtomInputS3，则由 6 项 s = 3 证书可得 N < (2500/2297)*Z + (396/100)*Z^(1/3)。"
+  },
+  "Conjectures.UniversalIonization.MainTheorems.fermion_ionization_s3_m6_Z1_allN": {
+    "en": "For any nuclear charge Z >= 1 and every natural number N (including N <= 1), if N >= 2 implies the existence of alpha and beta satisfying HPSAtomInputS3 at betaRad 3, then the 6-term s = 3 certificate yields N < (2500/2297)*Z + (411/100)*Z^(1/3).",
+    "zh": "对任意核电荷 Z >= 1 与所有自然数 N（含 N <= 1），若当 N >= 2 时存在 alpha、beta 满足取 betaRad 3 的 HPSAtomInputS3，则由 6 项 s = 3 证书可得 N < (2500/2297)*Z + (411/100)*Z^(1/3)。"
+  },
+  "Conjectures.UniversalIonization.MainTheorems.fermion_ionization_s2_m4_Z2_allN": {
+    "en": "For any nuclear charge Z >= 2 and every natural number N (including N <= 1), if N >= 2 implies the existence of alpha and beta satisfying HPSAtomInputS2 at betaRad 2, then the 4-term s = 2 certificate yields N < (5000/4327)*Z + (287/100)*Z^(1/3).",
+    "zh": "对任意核电荷 Z >= 2 与所有自然数 N（含 N <= 1），若当 N >= 2 时存在 alpha、beta 满足取 betaRad 2 的 HPSAtomInputS2，则由 4 项 s = 2 证书可得 N < (5000/4327)*Z + (287/100)*Z^(1/3)。"
+  },
+  "Conjectures.UniversalIonization.MainTheorems.boson_ionization_s2_m4_conditional_Z10_allN": {
+    "en": "For any nuclear charge Z >= 10, constants C_IE <= 1242/10000 and D <= 4433118/10000000, and every natural number N (including N <= 1), if N >= 2 implies the existence of alpha and beta satisfying BGBBosonInputS2 at betaRad 2, then the 4-term s = 2 certificate yields N < (14126/10000)*Z + (3044/1000)*Z^(1/3).",
+    "zh": "对任意核电荷 Z >= 10、常数 C_IE <= 1242/10000 与 D <= 4433118/10000000 及所有自然数 N（含 N <= 1），若当 N >= 2 时存在 alpha、beta 满足取 betaRad 2 的 BGBBosonInputS2，则由 4 项 s = 2 证书可得 N < (14126/10000)*Z + (3044/1000)*Z^(1/3)。"
+  },
+  "Conjectures.UniversalIonization.MainTheorems.boson_ionization_s2_m4_conditional_Z12_allN": {
+    "en": "For any nuclear charge Z >= 12, constants C_IE <= 1242/10000 and D <= 4433118/10000000, and every natural number N (including N <= 1), if N >= 2 implies the existence of alpha and beta satisfying BGBBosonInputS2 at betaRad 2, then the 4-term s = 2 certificate yields N < (14126/10000)*Z + (3033/1000)*Z^(1/3).",
+    "zh": "对任意核电荷 Z >= 12、常数 C_IE <= 1242/10000 与 D <= 4433118/10000000 及所有自然数 N（含 N <= 1），若当 N >= 2 时存在 alpha、beta 满足取 betaRad 2 的 BGBBosonInputS2，则由 4 项 s = 2 证书可得 N < (14126/10000)*Z + (3033/1000)*Z^(1/3)。"
+  }
+}

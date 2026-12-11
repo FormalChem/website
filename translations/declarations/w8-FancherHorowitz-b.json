@@ -1,0 +1,126 @@
+{
+  "FancherHorowitz.multi_adjoint_trilinear_gap_all_N": {
+    "en": "For any parallel-channel multigraph with positive channel rates, any state potential, any channel sensitivity vector, and any spanning-tree family, the adjoint-observable inner product of the difference between the family's factor vector and the response vector collapses to an explicit sum over all individual channels weighted by source tree sum, channel rate, potential drop, and shifted factor.",
+    "zh": "对任意带正通道速率的平行通道多重有向图、任意状态势、任意通道灵敏度向量及任意生成树族，该树族因子向量与响应向量之差的伴随观测量内积可精确化简为对全部单个通道的求和，每项由源点树和、通道速率、势差与移位因子之积给出。"
+  },
+  "FancherHorowitz.multi_oneSidedBinaryCut_conjectureC_all_N": {
+    "en": "On any strongly connected parallel-channel multigraph and any nontrivial binary cut for which at least one side is strongly connected, every channel sensitivity vector admits a single dominant, uniquely constructable tree family that upper-bounds the cut-indicator adjoint response uniformly over all positive channel rates.",
+    "zh": "在任意强连通的平行通道多重有向图及其任意至少一侧强连通的非平凡二元割上，对每个通道灵敏度向量都存在同一个占优且唯一可构造的树族，使其对所有正通道速率一致地给出该割示性函数伴随响应的上界。"
+  },
+  "FancherHorowitz.not_gcs_K22_all_families": {
+    "en": "On the bidirected complete bipartite graph K₂,₂ with its bipartition cut and an explicit eight-arc sensitivity assignment, every spanning-tree family—even without dominance or uniqueness restrictions—violates global cut separation by having an outgoing cut arc with strictly smaller shifted factor than an incoming cut arc.",
+    "zh": "在带自然二部割与显式八弧灵敏度赋值的双向完全二部图 K₂,₂ 上，任意生成树族（即便不加占优性或唯一性限制）都会违反全局割分离条件，即总存在一条出割弧的移位因子严格小于某条入割弧的移位因子。"
+  },
+  "FancherHorowitz.oneSidedBinaryCut_conjectureC_all_N": {
+    "en": "On any strongly connected loopless directed graph and any nontrivial binary cut with at least one strongly connected side, every sensitivity vector admits a single dominant, uniquely constructable tree family that upper-bounds the cut-indicator adjoint response across all nonnegative edge rates.",
+    "zh": "在任意强连通无自环有向图及其任意至少一侧强连通的非平凡二元割上，对每个灵敏度向量都存在同一个占优且唯一可构造的树族，使其对所有非负边速率一致地给出该割示性函数伴随响应的上界。"
+  },
+  "FancherHorowitz.singletonCut_conjectureC_all_N": {
+    "en": "On any strongly connected loopless directed graph with at least two states, every singleton cut and sensitivity vector admit a single dominant, uniquely constructable tree family that upper-bounds the singleton-indicator adjoint response for all nonnegative edge rates.",
+    "zh": "在任意至少包含两个状态的强连通无自环有向图上，对每个单点割与灵敏度向量都存在同一个占优且唯一可构造的树族，使其对所有非负边速率一致地给出该单点示性函数伴随响应的上界。"
+  },
+  "FancherHorowitz.q3_erratum_refutation": {
+    "en": "On the bidirected 3-cube Q₃, there exists a dominant, uniquely constructable spanning-tree family whose binding-sensitivity factor at the empty corner strictly exceeds 2 and at the fully occupied corner is strictly below 5, and whose covariance with the bound-fraction observable in the symmetric two-state limit is strictly below 3/4, refuting the source paper's 3/4 lower-bound claim.",
+    "zh": "在双向三维立方体图 Q₃ 上，存在一个占优且唯一可构造的生成树族，其在全空与全占顶角处的结合灵敏度因子分别严格大于 2 且严格小于 5，并且在对称双态极限下与结合分数观测量的协方差严格小于 3/4，从而反驳了原论文关于 3/4 下界的断言。"
+  },
+  "FancherHorowitz.q3_finite_rate_refutes_three_quarters": {
+    "en": "On the bidirected 3-cube Q₃, for every positive tolerance there exist strictly positive edge rates with positive tree sums whose steady-state distribution approximates the symmetric two-state limit within that tolerance at every vertex while keeping the bound-fraction response strictly below 3/4.",
+    "zh": "在双向三维立方体图 Q₃ 上，对任意正误差限都存在树和为正的严格正边速率，使其稳态分布对每个顶点都在该误差限内逼近对称双态极限，同时结合分数观测量的响应严格小于 3/4。"
+  },
+  "FancherHorowitz.q3_finite_rate_sensitivity_approx_quarter": {
+    "en": "On the bidirected 3-cube Q₃, for any positive tolerances on both the steady state and the response, there exist strictly positive edge rates with positive tree sums whose steady state is arbitrarily close to the symmetric two-state limit and whose bound-fraction response is arbitrarily close to 1/4.",
+    "zh": "在双向三维立方体图 Q₃ 上，对稳态与响应的任意正误差限，都存在树和为正的严格正边速率，使其稳态分布任意逼近对称双态极限，同时结合分数观测量的响应任意逼近 1/4。"
+  },
+  "FancherHorowitz.L_n5_separation_gap": {
+    "en": "For the minimal five-state, eight-arc counterexample graph and its explicit positive rate assignment, the normalized separating-functional violation of the edge-marginal matrix equals exactly 13/7125.",
+    "zh": "对这个极小五态八弧反例图及其显式正速率赋值，边边缘概率矩阵在分离泛函上的归一化违背量精确等于 13/7125。"
+  },
+  "FancherHorowitz.not_conjectureA_G_n5": {
+    "en": "The uncentered rate-only Conjecture A fails on the minimal five-state, eight-arc directed graph under its explicit positive rate assignment.",
+    "zh": "未中心化的纯速率猜想 A 在该极小五态八弧有向图及其显式正速率赋值下不成立。"
+  },
+  "FancherHorowitz.not_conjectureB_G_n5": {
+    "en": "The centered perturbation-independent Conjecture B fails on the minimal five-state, eight-arc directed graph under its explicit positive rate assignment.",
+    "zh": "中心化的扰动无关猜想 B 在该极小五态八弧有向图及其显式正速率赋值下不成立。"
+  },
+  "FancherHorowitz.not_conjectureB_completeGraph_all_ge_five": {
+    "en": "For every state count N of at least 5, the complete loopless bidirected graph on N states admits strictly positive edge rates with positive tree sums that simultaneously refute both Conjecture A and Conjecture B.",
+    "zh": "对任意不小于 5 的状态数 N，N 个状态的完全无自环双向图都存在树和为正的严格正边速率，同时反驳猜想 A 与猜想 B。"
+  },
+  "FancherHorowitz.conjectureADom_singleBranching": {
+    "en": "On any strongly connected loopless directed graph in which at most one vertex has out-degree greater than one, every strictly positive rate assignment satisfies the dominant-family Conjecture A via a Plackett-Luce permutation mixture.",
+    "zh": "在任意至多只有一个顶点出度大于 1 的强连通无自环有向图上，每个严格正速率赋值都通过 Plackett-Luce 排列混合满足占优树族版本的猜想 A。"
+  },
+  "FancherHorowitz.multiConjectures_bicyclic": {
+    "en": "On any strongly connected parallel-channel multigraph with at least two states and at most N + 1 total channels, every strictly positive channel-rate assignment satisfies MultiConjectureADom (the dominant-family form) together with MultiConjectures A, B, and C for all sensitivity vectors.",
+    "zh": "在任意至少包含两个状态且总通道数不超过 N + 1 的强连通平行通道多重有向图上，每个严格正通道速率赋值都同时满足多重图版本的占优树族形式 MultiConjectureADom，以及对所有灵敏度向量的多重图猜想 A、B 与 C。"
+  },
+  "FancherHorowitz.multiConjectures_singleBranching_all_multigraphs": {
+    "en": "On any strongly connected parallel-channel multigraph whose underlying directed graph has at most one vertex of out-degree greater than one, every strictly positive channel-rate assignment satisfies MultiConjectureADom (the dominant-family form) together with MultiConjectures A, B, and C for all sensitivity vectors.",
+    "zh": "在任意底层有向图至多只有一个顶点出度大于 1 的强连通平行通道多重有向图上，每个严格正通道速率赋值都同时满足多重图版本的占优树族形式 MultiConjectureADom，以及对所有灵敏度向量的多重图猜想 A、B 与 C。"
+  },
+  "FancherHorowitz.pl_first_hit_prob": {
+    "en": "For positive weights over any linearly ordered field and any nonempty subset of items, the total Plackett-Luce probability that a given item appears first among the subset equals its weight divided by the sum of weights in that subset.",
+    "zh": "对任意线性有序域上的正权重及任意非空元素子集，在 Plackett-Luce 分布下某指定元素在该子集中最先出现的总概率等于其权重除以该子集所有元素的权重之和。"
+  },
+  "FancherHorowitz.conjectureC_G_n5": {
+    "en": "The centered fixed-rate, fixed-perturbation Conjecture C holds on the five-state counterexample graph G_n5 for every strictly positive rate assignment and every real sensitivity vector.",
+    "zh": "中心化的固定速率与固定扰动猜想 C 在五态反例图 G_n5 上对所有严格正速率赋值和所有实灵敏度向量恒成立。"
+  },
+  "FancherHorowitz.conjectureC_prime_G_n5": {
+    "en": "On the five-state counterexample graph G_n5, for every strictly positive rate assignment and every real sensitivity vector, the uncentered response vector lies in the convex hull of the factor vectors of uniquely constructable spanning-tree families.",
+    "zh": "在五态反例图 G_n5 上，对所有严格正速率赋值和所有实灵敏度向量，未中心化响应向量都落在唯一可构造生成树族的因子向量的凸包内。"
+  },
+  "FancherHorowitz.strict_separation_AB_vs_C": {
+    "en": "There exists a loopless five-state directed graph on which Conjectures A and B both fail at some strictly positive rate assignment with positive tree sums, whereas Conjecture C holds universally for every strictly positive rate assignment and every sensitivity vector, strictly separating A and B from C.",
+    "zh": "存在一个五态无自环有向图，在某组树和为正的严格正速率下同时反驳猜想 A 与猜想 B，但猜想 C 对其所有严格正速率赋值与所有灵敏度向量均普遍成立，从而严格分离了猜想 A、B 与猜想 C。"
+  },
+  "FancherHorowitz.conjectureA_of_spanning_supergraph": {
+    "en": "Whenever Conjecture A holds at all strictly positive rates on a directed graph, it also holds at all strictly positive rates on every spanning subgraph that retains at least one rooted in-tree at every vertex.",
+    "zh": "只要猜想 A 在某个有向图的所有严格正速率下都成立，它就在该图的任意在每个顶点都保留至少一棵有根入树的生成子图的所有严格正速率下同样成立。"
+  },
+  "FancherHorowitz.conjectureADom_K23": {
+    "en": "On the bidirected complete bipartite graph K₂,₃, every strictly positive edge-rate assignment satisfies the dominant-family Conjecture A.",
+    "zh": "在双向完全二部图 K₂,₃ 上，每个严格正边速率赋值都满足占优树族版本的猜想 A。"
+  },
+  "FancherHorowitz.conjectureADom_Theta123": {
+    "en": "On the bidirected five-vertex theta graph Θ(1,2,3) formed by a bidirected 5-cycle with a bidirected chord, every strictly positive edge-rate assignment satisfies the dominant-family Conjecture A.",
+    "zh": "在由双向五元环加一条双向弦构成的五顶点 Theta 图 Θ(1,2,3) 上，每个严格正边速率赋值都满足占优树族版本的猜想 A。"
+  },
+  "FancherHorowitz.G_n5_hasK4Minor": {
+    "en": "The underlying undirected graph of the minimal five-state counterexample digraph G_n5 contains a K₄ minor.",
+    "zh": "极小五态反例有向图 G_n5 的底层无向图包含一个 K₄ 图子式。"
+  },
+  "FancherHorowitz.P_mat_balFlux": {
+    "en": "Whenever all rooted tree sums of a directed graph are positive, replacing the edge rates by the corresponding Kirchhoff-balanced fluxes leaves the spanning-tree edge-marginal matrix completely unchanged.",
+    "zh": "只要有向图的所有有根树和均为正，将边速率替换为对应的基尔霍夫平衡通量后，生成树边边缘概率矩阵在所有根与弧上都完全不变。"
+  },
+  "FancherHorowitz.balancedFlux_conjectureADom_noK4Minor": {
+    "en": "On any loopless directed graph whose underlying undirected graph is K₄-minor-free (equivalently, of treewidth at most two), every nonnegative Kirchhoff-balanced flux supported on the graph with at least one positive tree sum decomposes its edge-marginal matrix as a convex combination of dominant spanning-tree families.",
+    "zh": "在任意底层无向图不含 K₄ 子式（等价于树宽不超过 2）的无自环有向图上，每个支撑在该图上且至少有一个树和为正的非负基尔霍夫平衡通量，其边边缘概率矩阵都可分解为占优生成树族的凸组合。"
+  },
+  "FancherHorowitz.conjectureADom_noK4Minor": {
+    "en": "On every strongly connected loopless directed graph whose underlying undirected graph excludes the K₄ minor (treewidth at most two), every strictly positive edge-rate assignment satisfies the dominant-family Conjecture A.",
+    "zh": "在每个底层无向图不含 K₄ 子式（树宽不超过 2）的强连通无自环有向图上，所有严格正边速率赋值都满足占优树族版本的猜想 A。"
+  },
+  "FancherHorowitz.multiConjectures_noK4Minor": {
+    "en": "On every strongly connected parallel-channel multigraph whose underlying undirected graph is K₄-minor-free (treewidth at most two), every strictly positive channel-rate assignment satisfies the multigraph Conjectures A, B, and C for all sensitivity vectors.",
+    "zh": "在每个底层无向图不含 K₄ 子式（树宽不超过 2）的强连通平行通道多重有向图上，所有严格正通道速率赋值都同时满足多重图版本的猜想 A、猜想 B 以及对所有灵敏度向量的猜想 C。"
+  },
+  "FancherHorowitz.noK4Minor_exists_deg_le_two": {
+    "en": "Every nonempty finite simple graph with no K₄ minor contains at least one vertex of degree at most two.",
+    "zh": "每个不含 K₄ 子式的非空有限简单图都至少包含一个度数不超过 2 的顶点。"
+  },
+  "FancherHorowitz.noK4Minor_of_contract": {
+    "en": "Contracting connected vertex fibers of a K₄-minor-free graph yields a quotient graph that also excludes the K₄ minor whenever every quotient edge lifts to an edge between the corresponding fibers.",
+    "zh": "将不含 K₄ 子式的图按连通顶点纤维收缩后，只要商图的每条边都可提升为对应纤维之间的一条原图边，所得商图也同样不含 K₄ 子式。"
+  },
+  "FancherHorowitz.noK4Minor_of_subgraph": {
+    "en": "Every subgraph of a K₄-minor-free graph is itself K₄-minor-free.",
+    "zh": "不含 K₄ 子式的图的任意子图本身也不含 K₄ 子式。"
+  },
+  "FancherHorowitz.sharp_minor_threshold_AB": {
+    "en": "The K₄-minor threshold for Conjectures A and B is sharp: both conjectures hold at all positive rates on every strongly connected K₄-minor-free parallel-channel multigraph of any size, whereas there exists a strongly connected five-state loopless directed graph containing a K₄ minor with strictly positive rates that refute both A and B.",
+    "zh": "猜想 A 与猜想 B 的 K₄ 子式阈值是紧的：在任意规模、底层无向图不含 K₄ 子式的强连通平行通道多重有向图上，两者对所有正通道速率均成立；而存在一个含 K₄ 子式的五态强连通无自环有向图及严格正速率，同时反驳猜想 A 与猜想 B。"
+  }
+}

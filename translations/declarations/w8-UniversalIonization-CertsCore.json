@@ -1,0 +1,110 @@
+{
+  "Conjectures.UniversalIonization.IntervalArith.fdiv_sound": {
+    "en": "For any integers a and b with b > 0, the integer floor-division operation fdiv a b is at most the real quotient a / b.",
+    "zh": "对任意整数 a 和正整数 b，整数向下取整除法 fdiv a b 不超过实数商 a / b。"
+  },
+  "Conjectures.UniversalIonization.IntervalArith.cdiv_sound": {
+    "en": "For any integers a and b with b > 0, the real quotient a / b is at most the integer ceiling-division operation cdiv a b.",
+    "zh": "对任意整数 a 和正整数 b，实数商 a / b 不超过整数向上取整除法 cdiv a b。"
+  },
+  "Conjectures.UniversalIonization.IntervalArith.expFixed_sound": {
+    "en": "For any integers p and q with q > 0 satisfying the range-reduction bound 4 * |p| <= 2^20 * q, the fixed-point interval (lo, hi) returned by expFixed p q brackets exp(p / q) between lo / scaleS and hi / scaleS.",
+    "zh": "对满足 q > 0 且 4 * |p| <= 2^20 * q 的任意整数 p 与 q，定点数区间函数 expFixed p q 返回的 (lo, hi) 将 exp(p / q) 夹在 lo / scaleS 与 hi / scaleS 之间。"
+  },
+  "Conjectures.UniversalIonization.IntervalArith.cosFixed_sound": {
+    "en": "For any integers p and q with q > 0 satisfying the range-reduction bound 4 * |p| <= 2^20 * q, the fixed-point interval (lo, hi) returned by cosFixed p q brackets cos(p / q) between lo / scaleS and hi / scaleS.",
+    "zh": "对满足 q > 0 且 4 * |p| <= 2^20 * q 的任意整数 p 与 q，定点数区间函数 cosFixed p q 返回的 (lo, hi) 将 cos(p / q) 夹在 lo / scaleS 与 hi / scaleS 之间。"
+  },
+  "Conjectures.UniversalIonization.IntervalArith.exp_three_gt_twenty": {
+    "en": "The real exponential exp(3) is strictly greater than 20.",
+    "zh": "实数指数函数值 exp(3) 严格大于 20。"
+  },
+  "Conjectures.UniversalIonization.IntervalArith.exp_three_lt_twentyone": {
+    "en": "The real exponential exp(3) is strictly less than 21.",
+    "zh": "实数指数函数值 exp(3) 严格小于 21。"
+  },
+  "Conjectures.UniversalIonization.SecantConcavity.secant_concavity_lower_bound": {
+    "en": "If a twice-differentiable real function f on a closed interval [a, b] has second derivative bounded above by a nonnegative constant M2 throughout [a, b], then at every point t in [a, b] its value f(t) is at least min(f(a), f(b)) - M2 * (b - a)^2 / 8.",
+    "zh": "若实函数 f 在闭区间 [a, b] 上二阶可导且二阶导数在整个区间上不超过非负常数 M2，则对 [a, b] 中任意一点 t，都有 f(t) >= min(f(a), f(b)) - M2 * (b - a)^2 / 8。"
+  },
+  "Conjectures.UniversalIonization.SecantConcavity.checkLeaves_sound": {
+    "en": "Whenever the computable leaf checker checkLeaves succeeds on a cosine certificate c and rational grid nodes, and ((1 - kn/kd)/2)*21 + bExp^2/2 + sum(c_i * w_i^2) <= c.m2 holds, the certificate witness function certH is nonnegative everywhere on [0, 3].",
+    "zh": "只要可计算的叶子检验器 checkLeaves 在余弦证书 c 与有理网格节点列表 nodes 上返回真，且 c.m2 上界不等式 ((1 - kn/kd)/2)*21 + bExp^2/2 + sum(c_i * w_i^2) <= c.m2 成立，该证书的见证函数 certH 就在整个 [0, 3] 区间上非负。"
+  },
+  "Conjectures.UniversalIonization.SecantConcavity.certH_nonneg_of_checkLeaves": {
+    "en": "Whenever checkLeaves succeeds on a cosine certificate c and grid nodes, ((1 - kn/kd)/2)*21 + bExp^2/2 + sum(c_i * w_i^2) <= c.m2 holds, and the tail condition ((1 - kn/kd)/2)*20 - (kn/kd)/40 - sum(c_i) >= 0 holds, the witness function certH is nonnegative for all real u >= 0.",
+    "zh": "只要 checkLeaves 在余弦证书 c 与网格节点 nodes 上通过检验、满足 ((1 - kn/kd)/2)*21 + bExp^2/2 + sum(c_i * w_i^2) <= c.m2，且尾部条件 ((1 - kn/kd)/2)*20 - (kn/kd)/40 - sum(c_i) >= 0 成立，见证函数 certH 就对一切非负实数 u >= 0 均非负。"
+  },
+  "Conjectures.UniversalIonization.CosineSOSCore.pointwise_cosine_sos_s3": {
+    "en": "For kappa <= 1 and cosine terms whose bExp = 2 witness function witnessH 2 kappa terms is nonnegative on [0, infinity), the weighted cosine-sine feature sum built from phi3 and psi3 is bounded pointwise for all r, t >= 0 by radialKernel 3 r t - kappa * (r^2 + t^2) / 2.",
+    "zh": "对满足 kappa <= 1 且对应 bExp = 2 的见证函数 witnessH 2 kappa terms 在 [0, +infty) 上非负的余弦项列表，由 phi3 与 psi3 构成的加权特征和在任意 r, t >= 0 处逐点不超过 radialKernel 3 r t - kappa * (r^2 + t^2) / 2。"
+  },
+  "Conjectures.UniversalIonization.CosineSOSCore.pointwise_cosine_sos_s2": {
+    "en": "For kappa <= 1 and cosine terms whose bExp = 3 witness function witnessH 3 kappa terms is nonnegative on [0, infinity), the weighted cosine-sine feature sum built from phi2 and psi2 is bounded pointwise for all r, t >= 0 by radialKernel 2 r t - kappa * (r + t) / 2.",
+    "zh": "对满足 kappa <= 1 且对应 bExp = 3 的见证函数 witnessH 3 kappa terms 在 [0, +infty) 上非负的余弦项列表，由 phi2 与 psi2 构成的加权特征和在任意 r, t >= 0 处逐点不超过 radialKernel 2 r t - kappa * (r + t) / 2。"
+  },
+  "Conjectures.UniversalIonization.CosineSOSCore.discrete_sum_full_s3": {
+    "en": "Given kappa <= 1 and nonnegative-weight cosine terms with witnessH 2 kappa terms >= 0 on [0, infinity), the full double sum of radialKernel 3 (r i) (r j) over any N nonnegative radii r_1, ..., r_N is at least kappa * N times the sum of r_i^2.",
+    "zh": "给定 kappa <= 1 与权重非负且满足 witnessH 2 kappa terms 在 [0, +infty) 上非负的余弦项列表，对任意 N 个非负半径 r_1, ..., r_N，radialKernel 3 (r i) (r j) 的全部双重和至少为 kappa * N 乘以各 r_i^2 之和。"
+  },
+  "Conjectures.UniversalIonization.CosineSOSCore.discrete_sum_offdiag_s3": {
+    "en": "Under the s = 3 cosine-SOS certificate hypotheses (kappa <= 1, nonnegative weights, and witnessH 2 kappa terms >= 0 on [0, infinity)), the off-diagonal sum of radialKernel 3 (r i) (r j) over all distinct pairs i != j of N nonnegative radii is at least (kappa * (N - 1) - sum of weights) times the sum of r_i^2.",
+    "zh": "在 s = 3 的余弦平方和证书条件（kappa <= 1、权重非负且 witnessH 2 kappa terms 在 [0, +infty) 上非负）下，对任意 N 个非负半径，radialKernel 3 (r i) (r j) 在所有不同下标对 i != j 上的非对角之和至少为 (kappa * (N - 1) - 权重之和) 乘以各 r_i^2 之和。"
+  },
+  "Conjectures.UniversalIonization.CosineSOSCore.discrete_sum_full_s2": {
+    "en": "Given kappa <= 1 and nonnegative-weight cosine terms with witnessH 3 kappa terms >= 0 on [0, infinity), the full double sum of radialKernel 2 (r i) (r j) over any N nonnegative radii r_1, ..., r_N is at least kappa * N times the sum of r_i.",
+    "zh": "给定 kappa <= 1 与权重非负且满足 witnessH 3 kappa terms 在 [0, +infty) 上非负的余弦项列表，对任意 N 个非负半径 r_1, ..., r_N，radialKernel 2 (r i) (r j) 的全部双重和至少为 kappa * N 乘以各 r_i 之和。"
+  },
+  "Conjectures.UniversalIonization.CosineSOSCore.discrete_sum_offdiag_s2": {
+    "en": "Under the s = 2 cosine-SOS certificate hypotheses (kappa <= 1, nonnegative weights, and witnessH 3 kappa terms >= 0 on [0, infinity)), the off-diagonal sum of radialKernel 2 (r i) (r j) over all distinct pairs i != j of N nonnegative radii is at least (kappa * (N - 1) - sum of weights) times the sum of r_i.",
+    "zh": "在 s = 2 的余弦平方和证书条件（kappa <= 1、权重非负且 witnessH 3 kappa terms 在 [0, +infty) 上非负）下，对任意 N 个非负半径，radialKernel 2 (r i) (r j) 在所有不同下标对 i != j 上的非对角之和至少为 (kappa * (N - 1) - 权重之和) 乘以各 r_i 之和。"
+  },
+  "Conjectures.UniversalIonization.CosineSOSCore.betaRad_le_one": {
+    "en": "For every natural number s, the optimal radial-kernel constant betaRad s (infimum of the radial quotient over admissible probability measures on R^3) is at most 1.",
+    "zh": "对任意自然数 s，径向核最优常数 betaRad s（三维空间中容许概率测度上径向商的下确界）都不超过 1。"
+  },
+  "Conjectures.UniversalIonization.CosineSOSCore.betaRad_ge_of_cert_s3": {
+    "en": "Any kappa <= 1 supported by nonnegative-weight cosine terms whose bExp = 2 witness function witnessH 2 kappa terms is nonnegative on [0, infinity) provides a lower bound kappa <= betaRad 3.",
+    "zh": "若常数 kappa <= 1 存在一组权重非负的余弦项，使其 bExp = 2 的见证函数 witnessH 2 kappa terms 在 [0, +infty) 上非负，则 kappa <= betaRad 3。"
+  },
+  "Conjectures.UniversalIonization.CosineSOSCore.betaRad_ge_of_cert_s2": {
+    "en": "Any kappa <= 1 supported by nonnegative-weight cosine terms whose bExp = 3 witness function witnessH 3 kappa terms is nonnegative on [0, infinity) provides a lower bound kappa <= betaRad 2.",
+    "zh": "若常数 kappa <= 1 存在一组权重非负的余弦项，使其 bExp = 3 的见证函数 witnessH 3 kappa terms 在 [0, +infty) 上非负，则 kappa <= betaRad 2。"
+  },
+  "Conjectures.UniversalIonization.CertC1.check_C1_s3_m1": {
+    "en": "The computable interval-and-concavity verifier checkLeaves returns true for the one-term s = 3 certificate certC1 (kappa = 91/100) over its rational partition nodesC1.",
+    "zh": "可计算的区间与凹性检验器 checkLeaves 对单项 s = 3 证书 certC1（kappa = 91/100）及其有理网格 nodesC1 返回真。"
+  },
+  "Conjectures.UniversalIonization.CertC1.cert_c1_nonneg": {
+    "en": "For certificate C1 (one cosine term, bExp = 2, kappa = 91/100), the witness function witnessH 2 (91/100) (certTermsReal certC1) u is nonnegative for all real u >= 0.",
+    "zh": "对证书 C1（1 个余弦项，bExp = 2，kappa = 91/100），见证函数 witnessH 2 (91/100) (certTermsReal certC1) u 对一切非负实数 u >= 0 均非负。"
+  },
+  "Conjectures.UniversalIonization.CertC1.betaRad_s3_ge_c1": {
+    "en": "Certificate C1 establishes the explicit lower bound 91/100 (0.91) <= betaRad 3 for the s = 3 radial-kernel constant.",
+    "zh": "证书 C1 为 s = 3 的径向核常数建立了显式下界 91/100（0.91）<= betaRad 3。"
+  },
+  "Conjectures.UniversalIonization.CertC2.check_C2_s3_m6": {
+    "en": "The computable interval-and-concavity verifier checkLeaves returns true for the six-term s = 3 certificate certC2 (kappa = 2297/2500) over its rational partition nodesC2.",
+    "zh": "可计算的区间与凹性检验器 checkLeaves 对六项 s = 3 证书 certC2（kappa = 2297/2500）及其有理网格 nodesC2 返回真。"
+  },
+  "Conjectures.UniversalIonization.CertC2.cert_c2_nonneg": {
+    "en": "For certificate C2 (six cosine terms, bExp = 2, kappa = 2297/2500), the witness function witnessH 2 (2297/2500) (certTermsReal certC2) u is nonnegative for all real u >= 0.",
+    "zh": "对证书 C2（6 个余弦项，bExp = 2，kappa = 2297/2500），见证函数 witnessH 2 (2297/2500) (certTermsReal certC2) u 对一切非负实数 u >= 0 均非负。"
+  },
+  "Conjectures.UniversalIonization.CertC2.betaRad_s3_ge_c2": {
+    "en": "Certificate C2 improves the explicit lower bound for the s = 3 radial-kernel constant to 2297/2500 (0.9188) <= betaRad 3.",
+    "zh": "证书 C2 将 s = 3 的径向核常数显式下界提升至 2297/2500（0.9188）<= betaRad 3。"
+  },
+  "Conjectures.UniversalIonization.CertC3.check_C3_s2_m4": {
+    "en": "The computable interval-and-concavity verifier checkLeaves returns true for the four-term s = 2 certificate certC3 (kappa = 4327/5000) over its rational partition nodesC3.",
+    "zh": "可计算的区间与凹性检验器 checkLeaves 对四项 s = 2 证书 certC3（kappa = 4327/5000）及其有理网格 nodesC3 返回真。"
+  },
+  "Conjectures.UniversalIonization.CertC3.cert_c3_nonneg": {
+    "en": "For certificate C3 (four cosine terms, bExp = 3, kappa = 4327/5000), the witness function witnessH 3 (4327/5000) (certTermsReal certC3) u is nonnegative for all real u >= 0.",
+    "zh": "对证书 C3（4 个余弦项，bExp = 3，kappa = 4327/5000），见证函数 witnessH 3 (4327/5000) (certTermsReal certC3) u 对一切非负实数 u >= 0 均非负。"
+  },
+  "Conjectures.UniversalIonization.CertC3.betaRad_s2_ge_c3": {
+    "en": "Certificate C3 establishes the explicit lower bound 4327/5000 (0.8654) <= betaRad 2 for the s = 2 radial-kernel constant.",
+    "zh": "证书 C3 为 s = 2 的径向核常数建立了显式下界 4327/5000（0.8654）<= betaRad 2。"
+  }
+}

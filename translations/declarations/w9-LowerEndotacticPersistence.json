@@ -1,0 +1,58 @@
+{
+  "LowerEndotacticPersistence.isLowerEndotactic_iff_witness": {
+    "en": "A real reaction network is lower-endotactic if and only if for every nonnegative direction vector r and every reaction whose reaction vector has negative dot product with r, there exists another reaction with positive r-drift whose source complex has strictly smaller r-inner product than the first reaction's source.",
+    "zh": "一个实反应网络是下内向的，当且仅当对任意非负方向向量 r 及任意与 r 内积为负的反应，都存在另一个与 r 内积为正的反应，且该反应的源复合物与 r 的内积严格小于前者的源复合物。"
+  },
+  "LowerEndotacticPersistence.exists_single_strict_witness_of_lowerEndotactic": {
+    "en": "In a lower-endotactic real reaction network, whenever a nonnegative direction vector r admits at least one reaction with negative r-drift, there is a single reaction with positive r-drift whose source complex has strictly smaller r-inner product than the source of every reaction with negative r-drift.",
+    "zh": "在下内向实反应网络中，只要某个非负方向向量 r 存在至少一个沿 r 方向漂移为负的反应，就存在单个沿 r 方向漂移为正的反应，其源复合物与 r 的内积同时严格小于所有负漂移反应的源复合物。"
+  },
+  "LowerEndotacticPersistence.caratheodory_affineMinimum_monotoneOn": {
+    "en": "Along a curve on [0, T] given coordinatewise as the integral of an interval-integrable velocity field v, the pointwise minimum of a nonempty finite family of affine functionals is nondecreasing on [0, T] whenever every minimizing affine functional has nonnegative drift dot(a_j, v(t)) >= 0 almost everywhere on (0, T).",
+    "zh": "沿区间 [0, T] 上由区间可积速度场 v 逐分量积分生成的曲线，若在 (0, T) 上几乎处处对每个取到最小值的仿射泛函都有非负漂移 dot(a_j, v(t)) >= 0，则这组非空有限仿射泛函的逐点最小值在 [0, T] 上单调不减。"
+  },
+  "LowerEndotacticPersistence.uniform_persistence_of_lowerEndotactic_caratheodory": {
+    "en": "For any lower-endotactic real reaction network in positive dimension, any positive rate bounds kmin <= kmax, and any state box [delta_0, M] with 0 < delta_0 <= M, there is a uniform positive lower bound epsilon such that every Caratheodory solution with admissible rates in [kmin, kmax], initial concentrations in [delta_0, M], and global upper bound M remains at least epsilon in every species for all t >= 0.",
+    "zh": "对任意正维度的下内向实反应网络、任意正速率界 kmin <= kmax 以及满足 0 < delta_0 <= M 的状态盒 [delta_0, M]，存在统一的正下界 epsilon，使得每条速率在 [kmin, kmax] 内可容许、初值位于 [delta_0, M] 且全局不超过 M 的 Caratheodory 解在所有时刻 t >= 0 对所有物种都满足浓度不低于 epsilon。"
+  },
+  "LowerEndotacticPersistence.liminf_pos_of_lowerEndotactic_caratheodory": {
+    "en": "In any lower-endotactic real reaction network of positive dimension, every bounded positive Caratheodory solution with an admissible time-varying rate history admits a positive constant epsilon such that each species has asymptotic lower limit as t tends to infinity of at least epsilon.",
+    "zh": "在任意正维度的下内向实反应网络中，每条具有可容许时变速率历史的有界正 Caratheodory 解都存在正常数 epsilon，使得每个物种在 t 趋于正无穷时的下极限不低于 epsilon。"
+  },
+  "LowerEndotacticPersistence.bounded_persistent_of_lowerEndotactic": {
+    "en": "For any positive-dimensional classical mass-action reaction network with nonnegative-integer complexes whose embedding into real complex space is lower-endotactic and any positive constant rate vector, every bounded global positive forward solution stays above its own positive lower bound epsilon across all species and all t >= 0.",
+    "zh": "对任意正维度且带非负整数复合物的经典质量作用反应网络，若其嵌入实复合物空间后得到的实反应网络是下内向的，则对任意正定常速率向量，每条有界全局正向前解都各自存在正常数下界 epsilon，在所有时刻 t >= 0 对所有物种成立。"
+  },
+  "LowerEndotacticPersistence.blowup3D_isLowerEndotactic": {
+    "en": "The three-dimensional seven-reaction blow-up example network is lower-endotactic.",
+    "zh": "该三维七反应爆破反例网络是下内向的。"
+  },
+  "LowerEndotacticPersistence.blowup3D_not_ordinaryEndotactic": {
+    "en": "The three-dimensional blow-up example network is not ordinary endotactic.",
+    "zh": "该三维爆破反例网络不是普通内向网络。"
+  },
+  "LowerEndotacticPersistence.blowup3D_not_weaklyReversible": {
+    "en": "The classical integer-complex formulation of the three-dimensional blow-up example network is not weakly reversible.",
+    "zh": "该三维爆破反例网络的经典整数复合物形式不是弱可逆的。"
+  },
+  "LowerEndotacticPersistence.blowup3D_no_global_positive_solution_from_blowup_seed": {
+    "en": "For the three-dimensional blow-up example network with its fixed positive rate constants, there is no global positive forward mass-action solution starting from the initial state (1, 1, 4).",
+    "zh": "在给定正速率常数下，该三维爆破反例网络从初值 (1, 1, 4) 出发不存在全局正的质量作用向前解。"
+  },
+  "LowerEndotacticPersistence.blowup3D_has_bounded_solution_and_persistent": {
+    "en": "The three-dimensional blow-up example network admits a bounded global positive forward solution from initial state (1, 1, 1) under its fixed rates, and for every positive constant rate vector every bounded global positive forward solution admits its own positive lower bound epsilon (which may depend on the solution and rates) holding across all species and all t >= 0.",
+    "zh": "该三维爆破反例网络在给定速率下从初值 (1, 1, 1) 出发存在有界全局正向前解，且对任意正定常速率向量，每条有界全局正向前解都各自存在正常数下界 epsilon（可依赖于该解与速率），在所有时刻 t >= 0 对所有物种成立。"
+  },
+  "LowerEndotacticPersistence.gmas_regime2A_linkage_persistence": {
+    "en": "For a positive-dimensional generalized mass-action network whose reaction classes are each lower-endotactic and whose kinetic-order vectors are classwise positive-scaled affine transforms of a common positive diagonal rescaling of the stoichiometric sources (GMAS regime 2A), every bounded positive Caratheodory solution with admissible rates in [kmin, kmax] and initial state in [delta_0, M] stays uniformly bounded below by a common constant epsilon > 0.",
+    "zh": "对正维度的广义质量作用网络（GMAS），若各反应类均为类内下内向，且动力学阶向量在各反应类内都是化学计量源经同一正对角缩放后的正比例仿射变换（GMAS 机制 2A），则在任意可容许速率盒 [kmin, kmax] 与初值盒 [delta_0, M] 上，所有有界正 Caratheodory 解都一致保持在某个共同正常数 epsilon 之上。"
+  },
+  "LowerEndotacticPersistence.gmas_regime2A_global_persistence": {
+    "en": "For a positive-dimensional generalized mass-action network whose stoichiometric network is lower-endotactic and whose kinetic-order vectors all follow a single global positive-scaled affine transform of a positive diagonal rescaling of the stoichiometric sources, all bounded positive Caratheodory solutions over any admissible rate box [kmin, kmax] and state box [delta_0, M] share a uniform positive lower bound epsilon.",
+    "zh": "对正维度的广义质量作用网络，若其化学计量网络整体下内向，且所有反应的动力学阶向量都由化学计量源经同一正对角缩放后的统一正比例仿射变换给出，则在任意可容许速率盒 [kmin, kmax] 与状态盒 [delta_0, M] 上，所有有界正 Caratheodory 解共享一个统一的正下界 epsilon。"
+  },
+  "LowerEndotacticPersistence.gmas_regime2A_3D_example": {
+    "en": "For the concrete three-dimensional two-class inhibitory generalized mass-action network in regime 2A, all bounded positive Caratheodory solutions with admissible rates in [kmin, kmax], initial concentrations in [delta_0, M], and global upper bound M stay uniformly bounded below by a common positive constant epsilon.",
+    "zh": "对 GMAS 机制 2A 下的具体三维两类抑制型广义质量作用网络，在任意可容许速率盒 [kmin, kmax]、初值盒 [delta_0, M] 与全局上界 M 下，所有有界正 Caratheodory 解都一致保持在某个共同正下界 epsilon 之上。"
+  }
+}

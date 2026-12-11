@@ -1,0 +1,106 @@
+{
+  "Conjectures.ElectrocatalysisGlobalLimits.Statement.c0_exp_weighted_jensen": {
+    "en": "For any finite family of strictly positive weights summing to 1, the exponential of the weighted average of real numbers is at most the weighted average of their exponentials.",
+    "zh": "对任意一组和为 1 的严格正权重，一组实数加权平均的指数不超过它们各自指数的加权平均。"
+  },
+  "Conjectures.ElectrocatalysisGlobalLimits.Statement.c0_exp_weighted_jensen_eq_iff": {
+    "en": "In the weighted exponential Jensen inequality with strictly positive weights summing to 1, equality holds if and only if all numbers in the family are equal.",
+    "zh": "在权重严格为正且和为 1 的加权指数 Jensen 不等式中，等号成立当且仅当该组实数全部相等。"
+  },
+  "Conjectures.ElectrocatalysisGlobalLimits.Statement.c1_unicyclic_steady_exists_unique": {
+    "en": "Any m-step unicyclic reaction network with positive forward and reverse rate constants admits a unique normalized steady-state coverage vector and uniform net turnover flux, with every intermediate coverage strictly positive.",
+    "zh": "任何具有正前向和正逆向速率常数的 m 步单环反应网络，都存在唯一的归一化稳态覆盖度分布与统一的净周转通量，且各中间体覆盖度均严格为正。"
+  },
+  "Conjectures.ElectrocatalysisGlobalLimits.Statement.c2_christiansenTerm_eq_exp": {
+    "en": "For an m-step unicyclic electrocatalytic cycle under Butler-Volmer kinetics, each Christiansen matrix term at overpotential η equals the exponential of its zero-overpotential log term minus its cumulative slope factor times f and η.",
+    "zh": "在 Butler-Volmer 动力学下的 m 步单环电催化循环中，过电势 η 处的每个 Christiansen 矩阵项都等于其零过电势对数项减去累积斜率因子乘以 f 与 η 后的指数。"
+  },
+  "Conjectures.ElectrocatalysisGlobalLimits.Statement.c2_flux_eq_exp_ratio": {
+    "en": "The steady-state net turnover flux of an m-step unicyclic electrocatalytic cycle equals the thermodynamic driving factor 1 - exp(-n_total * f * η) divided by the double sum of all exponential Christiansen terms.",
+    "zh": "m 步单环电催化循环的稳态净周转通量，等于热力学驱动因子 1 - exp(-n_total * f * η) 除以所有指数形式 Christiansen 项的二重求和。"
+  },
+  "Conjectures.ElectrocatalysisGlobalLimits.Statement.c3_compat_oer_denom": {
+    "en": "For any 4-step unicyclic cycle with positive forward and reverse rate constants, multiplying the Christiansen denominator by the product of all four forward rates recovers the 4-step OER spanning-tree denominator.",
+    "zh": "对任意具有正前向和正逆向速率常数的四步单环网络，将 Christiansen 分母乘以四个前向速率之积即得四步析氧反应（OER）的生成树分母。"
+  },
+  "Conjectures.ElectrocatalysisGlobalLimits.Statement.c3_compat_oer_netFlux": {
+    "en": "For any 4-step unicyclic cycle with positive forward and reverse rate constants, the general unicyclic net turnover flux agrees identically with the 4-step OER net flux.",
+    "zh": "对任意具有正前向和正逆向速率常数的四步单环网络，一般单环净周转通量与四步 OER 净通量恒等。"
+  },
+  "Conjectures.ElectrocatalysisGlobalLimits.Statement.c3_compat_oer_flux": {
+    "en": "When a 4-step unicyclic electrocatalytic model transfers one electron per step, its overpotential-dependent flux coincides with the 4-step Butler-Volmer OER net flux under the induced parameter mapping.",
+    "zh": "当四步单环电催化模型每步转移一个电子时，其随过电势变化的通量与对应参数映射下的四步 Butler-Volmer OER 净通量完全一致。"
+  },
+  "Conjectures.ElectrocatalysisGlobalLimits.Statement.thm1a_sabatier_global_ceiling": {
+    "en": "In an m-step unicyclic electrocatalytic cycle with one electron per step, uniform transfer coefficient α, and positive overpotential η, the steady-state turnover flux never exceeds the global Sabatier ceiling.",
+    "zh": "在每步转移一个电子、转移系数统一为 α 且过电势 η 为正的 m 步单环电催化循环中，稳态周转通量不超过全局 Sabatier 上限。"
+  },
+  "Conjectures.ElectrocatalysisGlobalLimits.Statement.thm1a_sabatier_ceiling_eq_m1": {
+    "en": "For a 1-step electrocatalytic cycle with unit electron transfer, transfer coefficient α, and positive overpotential η, the steady-state flux attains the global Sabatier ceiling identically.",
+    "zh": "对每步转移一个电子、转移系数为 α 且过电势 η 为正的单步电催化循环，稳态通量恒等于全局 Sabatier 上限。"
+  },
+  "Conjectures.ElectrocatalysisGlobalLimits.Statement.thm1a_sabatier_ceiling_eq_iff": {
+    "en": "For a multi-step cycle with at least two steps, unit electron transfer, uniform transfer coefficient α, and positive overpotential η, the flux achieves the global Sabatier ceiling if and only if all intermediate equilibrium free energies are equal and all intrinsic activation rate prefactors ν_i * exp(-β * Ea_i) are equal.",
+    "zh": "对步数不少于 2、每步转移一个电子、转移系数统一为 α 且过电势 η 为正的多步循环，通量达到全局 Sabatier 上限当且仅当所有中间体的平衡自由能相等且各步本征活化速率因子 ν_i * exp(-β * Ea_i) 相等。"
+  },
+  "Conjectures.ElectrocatalysisGlobalLimits.Statement.thm1a_sabatier_single_term_ratio": {
+    "en": "At the Sabatier optimum where all intermediate free energies and intrinsic activation rate factors match, the ratio of the single-term rate-determining-step flux estimate to the exact flux equals m * (1 - exp(-m * f * η)) / (1 - exp(-f * η)).",
+    "zh": "在所有中间体自由能与本征活化速率因子均相等的 Sabatier 最优点处，单步控速近似通量与精确通量之比等于 m * (1 - exp(-m * f * η)) / (1 - exp(-f * η))。"
+  },
+  "Conjectures.ElectrocatalysisGlobalLimits.Statement.thm1a_sabatier_single_term_ratio_bounds": {
+    "en": "At the Sabatier optimum of any cycle with at least two steps and positive overpotential η, the single-term flux approximation strictly overestimates the true flux by a factor between m and m^2.",
+    "zh": "在步数不少于 2 且过电势 η 为正的循环的 Sabatier 最优点处，单步近似通量对真实通量的高估倍数严格介于 m 与 m^2 之间。"
+  },
+  "Conjectures.ElectrocatalysisGlobalLimits.Statement.thm1a_het_denom_lower": {
+    "en": "For a multi-step cycle with unit electron transfer and heterogeneous transfer coefficients α_i strictly between 0 and 1, the Christiansen denominator is bounded below by the sum of a forward and a reverse exponential term governed by the harmonic means of α_i and 1 - α_i.",
+    "zh": "对步数不少于 2、每步单电子转移且各步转移系数 α_i 严格介于 0 与 1 之间的循环，Christiansen 分母不小于由 α_i 和 1 - α_i 的调和均值所决定的前向与逆向指数项之和。"
+  },
+  "Conjectures.ElectrocatalysisGlobalLimits.Statement.thm1a_het_global_ceiling": {
+    "en": "Under heterogeneous transfer coefficients α_i in (0, 1) and positive overpotential η, the steady-state flux of a multi-step single-electron cycle is bounded above by the driving factor divided by the harmonic-mean forward-plus-reverse denominator lower bound.",
+    "zh": "在各步转移系数 α_i 属于 (0, 1) 且过电势 η 为正的多步单电子循环中，稳态通量不超过驱动因子除以由调和均值给出的前向加逆向分母下界。"
+  },
+  "Conjectures.ElectrocatalysisGlobalLimits.Statement.thm1a_het_fwd_ceiling_strict": {
+    "en": "Dropping the reverse harmonic-mean denominator term yields a strict upper bound on the steady-state flux of a heterogeneous multi-step single-electron cycle at positive overpotential η, scaling exponentially with the harmonic mean of α_i.",
+    "zh": "舍去逆向调和均值分母项后，可得到异质多步单电子循环在正过电势 η 下稳态通量的严格上界，其随 α_i 的调和均值呈指数增长。"
+  },
+  "Conjectures.ElectrocatalysisGlobalLimits.Statement.thm1b_oer_lsr_high_ceiling": {
+    "en": "For a 4-step single-electron OER cycle with uniform kinetic prefactor ν_0, activation energy Ea_0, transfer coefficient α, and fixed linear-scaling gap G_0(3) - G_0(1) = δ, the flux at positive overpotential η is strictly bounded above by the high-overpotential LSR ceiling scaling as exp(-(α/2)*β*δ + α*f*η).",
+    "zh": "对每步单电子转移、具有统一指前因子 ν_0、活化能 Ea_0、转移系数 α 且线性标度差值 G_0(3) - G_0(1) = δ 的四步 OER 循环，正过电势 η 处的通量严格低于按 exp(-(α/2)*β*δ + α*f*η) 标度的高过电势线性标度关系（LSR）上限。"
+  },
+  "Conjectures.ElectrocatalysisGlobalLimits.Statement.thm1b_oer_lsr_low_ceiling": {
+    "en": "Under the same uniform 4-step OER scaling constraint with α strictly between 0 and 1, the flux at positive overpotential η is strictly bounded above by the low-overpotential LSR ceiling carrying weight α^α * (1 - α)^(1 - α) and scaling as exp(-α*β*δ + 2*α*f*η).",
+    "zh": "在相同均匀四步 OER 标度约束且 α 严格介于 0 与 1 之间时，正过电势 η 处的通量严格低于带有权重 α^α * (1 - α)^(1 - α) 并按 exp(-α*β*δ + 2*α*f*η) 标度的低过电势线性标度关系（LSR）上限。"
+  },
+  "Conjectures.ElectrocatalysisGlobalLimits.Statement.thm1b_oer_lsr_crossover_iff": {
+    "en": "For α in (0, 1), the high-overpotential and low-overpotential 4-step OER LSR ceiling envelopes intersect at dimensionless overpotential u if and only if u equals the defined crossover value oerLSRCrossover.",
+    "zh": "当 α 属于 (0, 1) 时，四步 OER 的高过电势与低过电势线性标度关系（LSR）上限包络线在无量纲过电势 u 处相交，当且仅当 u 等于所定义的交叉点 oerLSRCrossover。"
+  },
+  "Conjectures.ElectrocatalysisGlobalLimits.Statement.thm1b_oer_lsr_crossover_half_iff": {
+    "en": "For α in (0, 1), the dimensionless overpotential crossover between the low- and high-overpotential 4-step OER LSR ceilings equals β*δ/2 if and only if the transfer coefficient α is exactly 1/2.",
+    "zh": "当 α 属于 (0, 1) 时，四步 OER 高低过电势线性标度关系（LSR）上限之间的无量纲过电势交叉点等于 β*δ/2，当且仅当转移系数 α 恰为 1/2。"
+  },
+  "Conjectures.ElectrocatalysisGlobalLimits.Statement.thm1b_oer_lsr_half_ceiling": {
+    "en": "When α = 1/2 in a uniform 4-step OER cycle subject to the scaling gap δ, the steady-state flux at positive overpotential η is strictly bounded above by a unified smooth ceiling with denominator sqrt(1 + exp(β*δ/2 - f*η)) that interpolates the low- and high-overpotential regimes.",
+    "zh": "在受标度差值 δ 约束且 α = 1/2 的均匀四步 OER 循环中，正过电势 η 处的稳态通量严格低于一个以 sqrt(1 + exp(β*δ/2 - f*η)) 为分母、平滑连接高低过电势区间的统一上限。"
+  },
+  "Conjectures.ElectrocatalysisGlobalLimits.Statement.thm1b_oer_lsr_half_ceiling_ratio": {
+    "en": "For a uniform 4-step OER cycle with α = 1/2 and scaling gap δ at positive overpotential η, the ratio of the actual flux to the unconstrained Sabatier ceiling is strictly less than ((1 - exp(-4*u)) / (1 - exp(-u))) * (2 * exp(-β*δ/4) / sqrt(1 + exp(β*δ/2 - u))), where u = f*η.",
+    "zh": "对 α = 1/2、标度差值为 δ 的均匀四步 OER 循环，在正过电势 η 处，实际通量与无约束 Sabatier 上限之比严格小于 ((1 - exp(-4*u)) / (1 - exp(-u))) * (2 * exp(-β*δ/4) / sqrt(1 + exp(β*δ/2 - u)))，其中 u = f*η。"
+  },
+  "Conjectures.ElectrocatalysisGlobalLimits.Statement.thm1b_oer_lsr_half_ceiling_ratio_tendsto": {
+    "en": "As the dimensionless overpotential u tends to infinity, the α = 1/2 OER scaling-penalty ratio bound converges to the asymptotic factor 2 * exp(-β*δ/4).",
+    "zh": "当无量纲过电势 u 趋于正无穷时，α = 1/2 时的 OER 标度惩罚比值上界收敛到渐近因子 2 * exp(-β*δ/4)。"
+  },
+  "Conjectures.ElectrocatalysisGlobalLimits.Statement.thm1b_oer_lsr_three_term_doubling": {
+    "en": "In a uniform 4-step OER cycle with α = 1/2 and scaling gap δ, tuning the intermediate free-energy difference G_0(2) - G_0(1) to δ/2 - log(1 + exp(β*δ/2 - f*η))/β balances the (1,1) and (2,1) Christiansen terms against the (2,2) term so that the three terms sum to exactly twice the (2,2) term.",
+    "zh": "在 α = 1/2 且标度差值为 δ 的均匀四步 OER 循环中，当中间体自由能差 G_0(2) - G_0(1) 调节至 δ/2 - log(1 + exp(β*δ/2 - f*η))/β 时，(1,1) 与 (2,1) 两项 Christiansen 项之和恰等于 (2,2) 项，从而这三项之和恰好是 (2,2) 项的两倍。"
+  },
+  "Conjectures.ElectrocatalysisGlobalLimits.Statement.thm1b_oer_lsr_single_term_gt_two_iff": {
+    "en": "For any 4-step electrocatalytic cycle at positive overpotential η, the single-term flux approximation exceeds twice the true flux if and only if the residual Christiansen denominator outside twice the (2,2) term exceeds twice the gap between the maximum term and the (2,2) term.",
+    "zh": "对正过电势 η 下的任意四步电催化循环，单步近似通量超过真实通量的两倍，当且仅当 Christiansen 分母减去两倍 (2,2) 项后的余量大于最大项与 (2,2) 项之差的两倍。"
+  },
+  "Conjectures.ElectrocatalysisGlobalLimits.Statement.thm1b_oer_lsr_centered_single_term_gt_two": {
+    "en": "For a uniform 4-step OER cycle with α = 1/2, nonnegative scaling gap δ, centered intermediate energies G_0 = (0, -δ/2, -log(1 + exp(β*δ/2 - f*η))/β, δ/2), and positive overpotential η, the single-term flux approximation strictly exceeds twice the true steady-state flux.",
+    "zh": "对 α = 1/2、标度差值 δ 非负且中间体自由能取居中配置 G_0 = (0, -δ/2, -log(1 + exp(β*δ/2 - f*η))/β, δ/2) 的均匀四步 OER 循环，在正过电势 η 处，单步近似通量严格超过真实稳态通量的两倍。"
+  }
+}

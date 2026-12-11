@@ -1,0 +1,94 @@
+{
+  "BeIonization.Bernstein.checkBernstein1D_sound": {
+    "en": "If the one-dimensional Bernstein certificate checker accepts a rational polynomial on a closed rational interval [lo, hi], then the polynomial evaluates to a nonnegative real number at every point x in [lo, hi].",
+    "zh": "若一维 Bernstein 证书检验器在闭有理区间 [lo, hi] 上通过某有理系数多项式，则该多项式在 [lo, hi] 内每一点 x 处的实数值均非负。"
+  },
+  "BeIonization.Bernstein.shiftPoly_eval": {
+    "en": "Evaluating a rational polynomial shifted by a rational offset lo at any real number x produces the same value as evaluating the original polynomial at lo + x.",
+    "zh": "将有理系数多项式按有理偏移量 lo 平移后在任意实数 x 处求值，其结果等于原多项式在 lo + x 处的值。"
+  },
+  "BeIonization.Bernstein.shiftPoly_nonneg": {
+    "en": "If every coefficient of a rational polynomial shifted by a rational lower endpoint lo is nonnegative, then the original polynomial is nonnegative for all real x >= lo.",
+    "zh": "若某有理系数多项式按有理下端点 lo 平移后的全部系数均非负，则原多项式对所有满足 x >= lo 的实数 x 都非负。"
+  },
+  "BeIonization.Bernstein.checkBernstein2D_sound": {
+    "en": "If the two-dimensional Bernstein certificate checker accepts a bivariate rational polynomial on a closed rational rectangle [v0, v1] x [w0, w1], then the polynomial is nonnegative at every real point (v, w) in that rectangle.",
+    "zh": "若二维 Bernstein 证书检验器在闭有理矩形 [v0, v1] x [w0, w1] 上通过某二元有理系数多项式，则该多项式在该矩形内每一点 (v, w) 处都非负。"
+  },
+  "BeIonization.Bernstein.boxes_sound": {
+    "en": "If a finite list of rational boxes covers the unit square [0, 1] x [0, 1] and the two-dimensional Bernstein checker accepts a bivariate rational polynomial on every box, then the polynomial is nonnegative throughout [0, 1] x [0, 1].",
+    "zh": "若有限个有理矩形盒覆盖单位正方形 [0, 1] x [0, 1]，且二维 Bernstein 检验器在每个盒上都通过某二元有理系数多项式，则该多项式在整个 [0, 1] x [0, 1] 上非负。"
+  },
+  "BeIonization.Bernstein.checkSubdivided_sound": {
+    "en": "If the recursive homogeneous Bernstein subdivision checker up to a given depth accepts an integer-coefficient polynomial, then evaluating that polynomial at any nonnegative real number t >= 0 yields a nonnegative value.",
+    "zh": "若递归齐次 Bernstein 细分检验器在给定深度内通过某整系数多项式，则该多项式在任意非负实数 t >= 0 处的取值都非负。"
+  },
+  "BeIonization.NeutralBeTrial.orthogonality_moments": {
+    "en": "For the neutral beryllium trial exponents alpha = 4 and gamma = 1, the Gram-Schmidt overlap moment combination moment(3, 5) - projection(4, 1) * moment(2, 8) equals zero exactly.",
+    "zh": "对中性铍试探轨道指数 alpha = 4 与 gamma = 1，格拉姆-施密特正交化所需的指数矩组合 moment(3, 5) - projection(4, 1) * moment(2, 8) 精确为零。"
+  },
+  "BeIonization.NeutralBeTrial.orthogonality_1s_2s": {
+    "en": "The radial Lebesgue integral over (0, infinity) of r^2 * exp(-4r) * (r*exp(-r) - projection(4, 1)*exp(-4r)) equals zero, establishing exact orthogonality between the 1s and orthogonalized 2s trial orbitals for neutral beryllium.",
+    "zh": "在 (0, 正无穷) 上对 r^2 * exp(-4r) * (r*exp(-r) - projection(4, 1)*exp(-4r)) 的径向勒贝格积分为零，确立了中性铍 1s 试探轨道与正交化 2s 试探轨道的精确正交性。"
+  },
+  "BeIonization.NeutralBeTrial.slater1s22s2Energy_4_1_eq": {
+    "en": "The closed-shell 1s^2 2s^2 Slater-Condon trial energy of neutral beryllium at exponents alpha = 4 and gamma = 1 equals the exact rational value -5340487529285657357740361 / 369386059221814466028288 Hartree.",
+    "zh": "在指数 alpha = 4 与 gamma = 1 处，中性铍闭壳层 1s^2 2s^2 Slater-Condon 试探能量精确等于有理数 -5340487529285657357740361 / 369386059221814466028288 哈特里。"
+  },
+  "BeIonization.NeutralBeTrial.neutral_be_upper_bound": {
+    "en": "The neutral beryllium 1s^2 2s^2 Slater-Condon trial energy at exponents alpha = 4 and gamma = 1 is at most -289/20 (-14.45) Hartree.",
+    "zh": "指数 alpha = 4 与 gamma = 1 处的中性铍 1s^2 2s^2 Slater-Condon 试探能量不超过 -289/20（即 -14.45）哈特里。"
+  },
+  "BeIonization.HomogeneousBe7.minorant_square_nonneg": {
+    "en": "For all real numbers v and w in [0, 1], the coercivity polynomial inequality (1 - v/2)^2 - (1 - v*w) * minorant(v, w)^2 >= 0 holds, certifying the Legendre-polynomial two-body minorant across the unit square.",
+    "zh": "对 [0, 1] 中任意实数 v 与 w，强制性多项式不等式 (1 - v/2)^2 - (1 - v*w) * minorant(v, w)^2 >= 0 均成立，从而在整个单位正方形上认证了勒让德多项式二体下界。"
+  },
+  "BeIonization.HomogeneousBe7.laplace_legendre_pair_bound": {
+    "en": "For any N points x_1, ..., x_N in R^3, any positive integer k > 0, and any Legendre degree l equal to 1, 2, or 3, the sum over unordered pairs i < j of the angular-radial Laplace-Legendre kernel is bounded below by minus the sum of their Euclidean norms.",
+    "zh": "对三维欧氏空间中任意 N 个点 x_1, ..., x_N、任意正整数 k > 0 以及 1、2 或 3 阶勒让德多项式，所有无序点对 i < j 上的角径向拉普拉斯-勒让德核之和不小于各点欧氏模长之和的相反数。"
+  },
+  "BeIonization.HomogeneousBe7.cauchy_pair_bound": {
+    "en": "For any N >= 2 pairwise distinct points x_1, ..., x_N in R^3, the pairwise reciprocal-distance sum over i < j of 1/|x_i - x_j| is at least N^2 * (N - 1) / (4 * sum of |x_i|).",
+    "zh": "对三维欧氏空间中任意 N >= 2 个两两不同的点 x_1, ..., x_N，所有点对 i < j 的倒距离 1/|x_i - x_j| 之和至少为 N^2 * (N - 1) 除以 4 倍的各点模长之和。"
+  },
+  "BeIonization.HomogeneousBe7.constant_screen_ge_seven": {
+    "en": "For every N >= 7 and any N pairwise distinct points x_1, ..., x_N in R^3, the quadratically weighted pair repulsion sum over i < j of (|x_i|^2 + |x_j|^2 + 1/2)/|x_i - x_j| minus 4 times the sum of |x_i| is at least (4/7) * N, establishing the uniform constant screen g = 4/7.",
+    "zh": "对任意 N >= 7 及三维欧氏空间中任意 N 个两两不同的点 x_1, ..., x_N，所有点对 i < j 的二次加权排斥 (|x_i|^2 + |x_j|^2 + 1/2)/|x_i - x_j| 之和减去 4 倍各点模长之和至少为 (4/7) * N，从而确立了对所有 N >= 7 一致成立的常数屏蔽 g = 4/7。"
+  },
+  "BeIonization.RadialRiccati.riccatiCertValid_of_check": {
+    "en": "If the computable Boolean Riccati certificate checker accepts a rational RiccatiCert, then that certificate satisfies all structural and junction conditions together with nonnegativity of its segment polynomials on every knot interval and its tail polynomial from the final knot radius to infinity.",
+    "zh": "若可计算的布尔型 Riccati 证书检验器通过某个有理 RiccatiCert，则该证书满足全部结构与衔接条件，且其各分段多项式在对应节点区间上非负、尾部多项式从末端节点半径到正无穷也非负。"
+  },
+  "BeIonization.RiccatiData.certS0_valid": {
+    "en": "The rational s-wave (ell = 0) Riccati supersolution certificate certS0 at threshold tau = -102/25 with 0 interior cuts satisfies all validity conditions, supporting the bound of zero negative radial eigenvalues below -102/25.",
+    "zh": "角动量 ell = 0、阈值 tau = -102/25 且含 0 个内部切点的有理 s 波 Riccati 上解证书 certS0 满足全部有效性条件，用于支持阈值 -102/25 以下无负径向本征值的上界。"
+  },
+  "BeIonization.RiccatiData.certS1_valid": {
+    "en": "The rational s-wave (ell = 0) Riccati supersolution certificate certS1 at threshold tau = -81/100 with 1 interior cut at r = 11/21 satisfies all validity conditions, supporting the bound of at most 1 radial eigenvalue below -81/100.",
+    "zh": "角动量 ell = 0、阈值 tau = -81/100 且在 r = 11/21 处含 1 个内部切点的有理 s 波 Riccati 上解证书 certS1 满足全部有效性条件，用于支持阈值 -81/100 以下至多有 1 个径向本征值的上界。"
+  },
+  "BeIonization.RiccatiData.certS2_valid": {
+    "en": "The rational s-wave (ell = 0) Riccati supersolution certificate certS2 at threshold tau = -2/5 with 2 interior cuts at r = 1/2 and r = 40/9 satisfies all validity conditions, supporting the bound of at most 2 radial eigenvalues below -2/5.",
+    "zh": "角动量 ell = 0、阈值 tau = -2/5 且在 r = 1/2 与 r = 40/9 处含 2 个内部切点的有理 s 波 Riccati 上解证书 certS2 满足全部有效性条件，用于支持阈值 -2/5 以下至多有 2 个径向本征值的上界。"
+  },
+  "BeIonization.RiccatiData.certP0_valid": {
+    "en": "The rational p-wave (ell = 1) Riccati supersolution certificate certP0 at threshold tau = -2/5 with 0 interior cuts satisfies all validity conditions, supporting the bound of zero negative radial eigenvalues below -2/5 at ell = 1.",
+    "zh": "角动量 ell = 1、阈值 tau = -2/5 且含 0 个内部切点的有理 p 波 Riccati 上解证书 certP0 满足全部有效性条件，用于支持 ell = 1 在阈值 -2/5 以下无负径向本征值的上界。"
+  },
+  "BeIonization.be_nonbinding_ge_seven": {
+    "en": "Conditional on an AtomicSpectralModel M for beryllium (Z = 4), for every electron count N >= 7 the ground-state energy infimum satisfies E(N) = E(N - 1) and the N-electron Hamiltonian admits no nonzero L^2 eigenfunction at or below the threshold E(N - 1).",
+    "zh": "在铍原子（Z = 4）的 AtomicSpectralModel 模型 M 下，对任意电子数 N >= 7，基态能量下确界满足 E(N) = E(N - 1)，且 N 电子哈密顿量在阈值 E(N - 1) 及以下不存在非零 L^2 本征函数。"
+  },
+  "BeIonization.be_nonbinding_seven": {
+    "en": "Conditional on an AtomicSpectralModel M for beryllium (Z = 4), the 7-electron ion Be^(3-) satisfies E(7) = E(6) and admits no nonzero L^2 eigenfunction at or below the threshold E(6).",
+    "zh": "在铍原子（Z = 4）的 AtomicSpectralModel 模型 M 下，7 电子体系 Be^(3-) 满足 E(7) = E(6)，且在阈值 E(6) 及以下不存在非零 L^2 本征函数。"
+  },
+  "BeIonization.be_nonbinding_eight": {
+    "en": "Conditional on an AtomicSpectralModel M for beryllium (Z = 4), the 8-electron ion Be^(4-) satisfies E(8) = E(7) and admits no nonzero L^2 eigenfunction at or below the threshold E(7).",
+    "zh": "在铍原子（Z = 4）的 AtomicSpectralModel 模型 M 下，8 电子体系 Be^(4-) 满足 E(8) = E(7)，且在阈值 E(7) 及以下不存在非零 L^2 本征函数。"
+  },
+  "BeIonization.be_ionization_bound_le_six": {
+    "en": "Conditional on an AtomicSpectralModel M for beryllium (Z = 4), any electron count N with strict binding E(N) < E(N - 1) satisfies N <= 6, yielding the beryllium ionization bound N_c(4) <= 6.",
+    "zh": "在铍原子（Z = 4）的 AtomicSpectralModel 模型 M 下，任何满足严格束缚 E(N) < E(N - 1) 的电子数 N 都满足 N <= 6，从而给出铍原子的电离界 N_c(4) <= 6。"
+  }
+}

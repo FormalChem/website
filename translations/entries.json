@@ -278,5 +278,20 @@
  },
  "Conjecture-Clar-ZZ-Unimodality": {
   "title": "苯系的 Clar（ZZ）多项式：猫型稠合体系的块图恒等式、对数凹性的无界失效、Darroch 众数界，以及无穷的周稠合族"
+ },
+ "Conjecture-FancherHorowitz-TUR": {
+  "title": "Fancher–Horowitz 非平衡响应猜想的状态数与图子式的紧阈值、极小正速率反例、固定 (W,d) 灵敏度界的伴随对偶及 Q3 极小灵敏度勘误"
+ },
+ "Conjecture-Be-IonizationBound": {
+  "title": "铍原子电离界 N_c(4) <= 6：基于 AtomicSpectralModel 条件，通过常屏蔽二次项消去、11 叶 Bernstein 屏蔽证书与四条有理 Riccati 上解"
+ },
+ "Conjecture-UniversalIonization": {
+  "title": "径向过剩电荷的余弦平方和证书与条件性非渐近电离界"
+ },
+ "Conjecture-ElectrocatalysisGlobalLimits": {
+  "title": "非平衡多步电催化中的严格全局动力学-热力学极限"
+ },
+ "Conjecture-LowerEndotacticPersistence": {
+  "title": "下内向反应网络在任意正维度下有界正轨迹的一致持久性"
  }
 }

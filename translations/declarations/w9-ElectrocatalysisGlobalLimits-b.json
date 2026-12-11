@@ -1,0 +1,102 @@
+{
+  "Conjectures.ElectrocatalysisGlobalLimits.Statement.thm2a_hasDerivAt_neg_log_denom": {
+    "en": "For any m-step unicyclic electrocatalytic network, the derivative of the negative logarithm of its Christiansen denominator with respect to overpotential η equals the inverse thermal voltage f times the Gibbs-averaged apparent transfer coefficient α̃(η).",
+    "zh": "对任意 m 步单环电催化网络，其 Christiansen 分母的负对数关于过电势 η 的导数等于反热电压 f 乘以 Gibbs 加权平均表观传递系数 α̃(η)。"
+  },
+  "Conjectures.ElectrocatalysisGlobalLimits.Statement.thm2a_hasDerivAt_log_flux": {
+    "en": "At any positive overpotential η, the derivative of the logarithm of the net unicyclic electrocatalytic flux equals the inverse thermal voltage f times the apparent transfer coefficient α_app(η) that incorporates the Nernst back-reaction term.",
+    "zh": "在任意正过电势 η 处，单环电催化净通量的对数关于过电势的导数等于反热电压 f 乘以计入 Nernst 逆反应项的表观传递系数 α_app(η)。"
+  },
+  "Conjectures.ElectrocatalysisGlobalLimits.Statement.thm2a_alphaTilde_mem_Icc_of_bounds": {
+    "en": "If every pairwise effective transfer coefficient X(i, j) of a unicyclic electrocatalytic network lies in the closed interval [a, b], then its Gibbs-averaged transfer coefficient α̃(η) also lies in [a, b] at every overpotential η.",
+    "zh": "若单环电催化网络中每一对步骤的有效传递系数 X(i, j) 都位于闭区间 [a, b] 内，则其 Gibbs 平均传递系数 α̃(η) 在任意过电势 η 处也都位于 [a, b] 内。"
+  },
+  "Conjectures.ElectrocatalysisGlobalLimits.Statement.thm2a_alphaTilde_envelope_unit_n": {
+    "en": "When every elementary step of an m-step unicyclic electrocatalytic network transfers one electron and has symmetry factor α_i in [αMin, αMax], the Gibbs-averaged transfer coefficient α̃(η) is bounded between αMin and (m - 1) + αMax at all overpotentials η.",
+    "zh": "当 m 步单环电催化网络的每一步基元反应均转移 1 个电子且对称因子 α_i 均位于 [αMin, αMax] 内时，Gibbs 平均传递系数 α̃(η) 在所有过电势 η 处都介于 αMin 与 (m - 1) + αMax 之间。"
+  },
+  "Conjectures.ElectrocatalysisGlobalLimits.Statement.thm2a_log_flux_deriv_pos_of_nonneg": {
+    "en": "For a unicyclic electrocatalytic network with nonnegative step electron counts and nonnegative symmetry factors, the logarithmic flux derivative f * α_app(η) is strictly positive at every positive overpotential η.",
+    "zh": "对各步电子转移数与对称因子均非负的单环电催化网络，通量对数导数 f * α_app(η) 在任意正过电势 η 处都严格为正。"
+  },
+  "Conjectures.ElectrocatalysisGlobalLimits.Statement.thm2b_hasDerivAt_alphaTilde": {
+    "en": "For any m-step unicyclic electrocatalytic network, the derivative of the Gibbs-averaged transfer coefficient α̃(η) with respect to overpotential η equals minus the inverse thermal voltage f times the Gibbs variance of the effective transfer coefficients.",
+    "zh": "对任意 m 步单环电催化网络，Gibbs 平均传递系数 α̃(η) 关于过电势 η 的导数等于负的反热电压 f 乘以有效传递系数的 Gibbs 方差。"
+  },
+  "Conjectures.ElectrocatalysisGlobalLimits.Statement.thm2b_slopeVar_eq_zero_iff": {
+    "en": "In a unicyclic electrocatalytic network, the Gibbs variance of the effective transfer coefficients vanishes at an overpotential η if and only if the cycle consists of a single step (m = 1).",
+    "zh": "在单环电催化网络中，有效传递系数的 Gibbs 方差在过电势 η 处为零，当且仅当该反应环仅包含单一步骤（m = 1）。"
+  },
+  "Conjectures.ElectrocatalysisGlobalLimits.Statement.thm2b_slopeVar_pos_iff": {
+    "en": "In a unicyclic electrocatalytic network, the Gibbs variance of the effective transfer coefficients is strictly positive at any overpotential η if and only if the cycle has at least two elementary steps.",
+    "zh": "在单环电催化网络中，有效传递系数的 Gibbs 方差在任意过电势 η 处严格为正，当且仅当该反应环至少包含两步基元反应。"
+  },
+  "Conjectures.ElectrocatalysisGlobalLimits.Statement.thm2b_log_flux_second_deriv_eq": {
+    "en": "At any positive overpotential η, the second derivative of the logarithm of the unicyclic net flux equals f² times the negative sum of the Gibbs slope variance and the Nernst back-reaction curvature term nTotal² * exp(nTotal * f * η) / (exp(nTotal * f * η) - 1)².",
+    "zh": "在任意正过电势 η 处，单环净通量对数关于过电势的二阶导数等于 f² 乘以 Gibbs 斜率方差与 Nernst 逆反应曲率项 nTotal² * exp(nTotal * f * η) / (exp(nTotal * f * η) - 1)² 之和的相反数。"
+  },
+  "Conjectures.ElectrocatalysisGlobalLimits.Statement.thm2b_log_flux_second_deriv_neg": {
+    "en": "For every m-step unicyclic electrocatalytic network, the second derivative of the logarithm of the net flux with respect to overpotential is strictly negative at every positive overpotential η, proving strict log-concavity of the polarization curve.",
+    "zh": "对任意 m 步单环电催化网络，净通量对数关于过电势的二阶导数在所有正过电势 η 处均严格为负，表明极化曲线的对数严格凹。"
+  },
+  "Conjectures.ElectrocatalysisGlobalLimits.Statement.thm2b_tafelSlope_lt_of_alphaApp_pos": {
+    "en": "For two positive overpotentials η₁ < η₂ in a unicyclic electrocatalytic network, if the apparent transfer coefficient is positive at η₂, then the instantaneous Tafel slope at η₁ is strictly smaller than at η₂.",
+    "zh": "对单环电催化网络中的两个正过电势 η₁ < η₂，若 η₂ 处的表观传递系数为正，则 η₁ 处的瞬时 Tafel 斜率严格小于 η₂ 处。"
+  },
+  "Conjectures.ElectrocatalysisGlobalLimits.Statement.thm2b_tafelSlope_strictMonoOn": {
+    "en": "When all step electron counts and symmetry factors of a unicyclic electrocatalytic network are nonnegative, the instantaneous Tafel slope is strictly increasing across all positive overpotentials.",
+    "zh": "当单环电催化网络中所有步骤的电子转移数与对称因子均非负时，瞬时 Tafel 斜率在整个正过电势区间上严格递增。"
+  },
+  "Conjectures.ElectrocatalysisGlobalLimits.Statement.thm2b_alphaTilde_deriv_popoviciu_bounds": {
+    "en": "If every effective transfer coefficient X(i, j) of a unicyclic electrocatalytic network lies in [a, b], then Popoviciu's variance bound confines the scaled derivative (1 / f) * dα̃/dη to the interval [-(b - a)² / 4, 0] at every overpotential η.",
+    "zh": "若单环电催化网络中所有有效传递系数 X(i, j) 均位于 [a, b] 内，则由 Popoviciu 方差界可知，归一化导数 (1 / f) * dα̃/dη 在任意过电势 η 处都落在区间 [-(b - a)² / 4, 0] 内。"
+  },
+  "Conjectures.ElectrocatalysisGlobalLimits.Statement.thm2b_alphaTilde_deriv_popoviciu_unit_n": {
+    "en": "When every step of an m-step unicyclic electrocatalytic network transfers one electron and has symmetry factor in [αMin, αMax], the scaled derivative (1 / f) * dα̃/dη is bounded below by -((m - 1) + αMax - αMin)² / 4 at every overpotential η.",
+    "zh": "当 m 步单环电催化网络的每一步均转移 1 个电子且对称因子位于 [αMin, αMax] 内时，归一化导数 (1 / f) * dα̃/dη 在任意过电势 η 处均不小于 -((m - 1) + αMax - αMin)² / 4。"
+  },
+  "Conjectures.ElectrocatalysisGlobalLimits.Statement.thm2c_parallel_log_sum_second_deriv_identity": {
+    "en": "For two strictly positive differentiable currents J1 and J2 in parallel with logarithmic slopes f * a1, f * a2 and logarithmic curvatures f² * c1, f² * c2 at η, the second derivative of log(J1 + J2) equals f² times the current-weighted average of c1 and c2 plus the nonnegative switching variance term (J1 / (J1 + J2)) * (J2 / (J1 + J2)) * (a1 - a2)².",
+    "zh": "对两条并联的严格正可微电流 J1 与 J2，若二者在 η 处的对数斜率为 f * a1、f * a2 且对数曲率为 f² * c1、f² * c2，则 log(J1 + J2) 的二阶导数等于 f² 乘以 c1 与 c2 按电流份额加权的平均再加上非负的通道切换方差项 (J1 / (J1 + J2)) * (J2 / (J1 + J2)) * (a1 - a2)²。"
+  },
+  "Conjectures.ElectrocatalysisGlobalLimits.Statement.thm2c_parallel_two_cycle_positive_curvature_witness": {
+    "en": "There exist two explicit thermoneutral 4-step unicyclic pathways whose individual log-fluxes are strictly concave at the witness overpotential η₀ = ln 64, yet whose parallel total flux has strictly positive log-curvature equal to 1/16 - 64/63².",
+    "zh": "存在两条显式的热中性四步单环通道，它们各自在见证过电势 η₀ = ln 64 处的通量对数二阶导数均严格为负，但其并联总通量的对数曲率恰等于 1/16 - 64/63² 且严格为正。"
+  },
+  "Conjectures.ElectrocatalysisGlobalLimits.Statement.thm3a_co2rrVF_sum_eq_zero": {
+    "en": "In the five-species shared-site CO₂RR/HER mass-action kinetic model, the five components of the coverage vector field (for vacant sites, *H, *CO, *CHO, and *OCCOH) sum identically to zero, expressing exact catalytic site conservation.",
+    "zh": "在五物种共享活性位点的 CO₂RR/HER 质量作用动力学模型中，空位、*H、*CO、*CHO 与 *OCCOH 五个覆盖度变化率分量之和恒为零，体现了精确的催化活性位点守恒。"
+  },
+  "Conjectures.ElectrocatalysisGlobalLimits.Statement.thm3a_co2rr_unique_positive_steady_state": {
+    "en": "For any positive rate parameters of the five-species CO₂RR/HER network, the closed-form steady-state coverages are all strictly positive, sum to one, satisfy the reduced quadratic equation Q2 * θ_CO² + Q1 * θ_CO = 1 and all five steady-state balance equations, and form the unique nonnegative unit-coverage steady state.",
+    "zh": "对五物种 CO₂RR/HER 网络的任意正速率参数，闭式稳态覆盖度五分量均严格为正、总和为 1、满足约化二次方程 Q2 * θ_CO² + Q1 * θ_CO = 1 及全部五个稳态平衡方程，且是总覆盖度为 1 的唯一非负稳态。"
+  },
+  "Conjectures.ElectrocatalysisGlobalLimits.Statement.thm3b_co2rr_selectivity_upper_bound": {
+    "en": "In the shared-site CO₂RR/HER network, the steady-state C2/C1 branching ratio R obeys R + 2R² < χ and is strictly bounded above by the equivalent closed forms 2χ / (1 + √(1 + 8χ)) and (√(1 + 8χ) - 1) / 4, as well as by the bare rate-constant ratio k2 / k1.",
+    "zh": "在共享位点 CO₂RR/HER 网络中，稳态 C2/C1 分支比 R 满足 R + 2R² < χ，并且严格小于两个等价闭式上界 2χ / (1 + √(1 + 8χ)) 与 (√(1 + 8χ) - 1) / 4 以及裸速率常数之比 k2 / k1。"
+  },
+  "Conjectures.ElectrocatalysisGlobalLimits.Statement.thm3b_co2rr_carbon_selectivity_bound": {
+    "en": "In the shared-site CO₂RR/HER network, the steady-state C2 carbon selectivity is strictly bounded above by 1 - 2 / (1 + √(1 + 8χ)), where χ is the dimensionless bimolecular dimerization competition number.",
+    "zh": "在共享位点 CO₂RR/HER 网络中，稳态 C2 碳选择性严格小于 1 - 2 / (1 + √(1 + 8χ))，其中 χ 为无量纲双分子二聚竞争数。"
+  },
+  "Conjectures.ElectrocatalysisGlobalLimits.Statement.thm3b_co2rr_selectivity_eps_tight": {
+    "en": "For every positive competition number χ₀ and every relative tolerance ε in (0, 1), there exist positive CO₂RR/HER rate parameters with χ = χ₀ whose C2/C1 branching ratio exceeds (1 - ε) times the universal ceiling 2χ₀ / (1 + √(1 + 8χ₀)), proving that the upper bound is tight.",
+    "zh": "对任意正竞争数 χ₀ 及任意相对容差 ε ∈ (0, 1)，都存在满足 χ = χ₀ 的正 CO₂RR/HER 速率参数，使其 C2/C1 分支比大于普适上界 2χ₀ / (1 + √(1 + 8χ₀)) 的 (1 - ε) 倍，证明该上界是紧的。"
+  },
+  "Conjectures.ElectrocatalysisGlobalLimits.Statement.thm3c_co2rr_gammaNL_mem": {
+    "en": "Under Butler-Volmer potential-dependent kinetics for the CO₂RR/HER network, the nonlinear dimerization coverage weight γ_nl(η) = Q2(η) * θ_CO(η)² lies strictly between 0 and 1 at every overpotential η.",
+    "zh": "在采用 Butler-Volmer 电势依赖动力学的 CO₂RR/HER 网络中，非线性二聚覆盖权重 γ_nl(η) = Q2(η) * θ_CO(η)² 在任意过电势 η 处都严格位于 0 与 1 之间。"
+  },
+  "Conjectures.ElectrocatalysisGlobalLimits.Statement.thm3c_co2rr_her_log_deriv_bounds": {
+    "en": "In the Butler-Volmer CO₂RR/HER model, the scaled logarithmic overpotential derivatives of both the effective HER coverage ratio r_H and the enhancement factor 1 + r_H are bounded within [-1, 1] at every overpotential η.",
+    "zh": "在 Butler-Volmer 形式的 CO₂RR/HER 模型中，有效析氢覆盖比 r_H 以及增强因子 1 + r_H 的归一化对数过电势导数在任意过电势 η 处均被限制在 [-1, 1] 区间内。"
+  },
+  "Conjectures.ElectrocatalysisGlobalLimits.Statement.thm3c_co2rr_elasticity_identity": {
+    "en": "Along the Butler-Volmer steady-state branch of the CO₂RR/HER network, the logarithmic overpotential derivative of *CO coverage equals -f * ((1 - γ_nl) * q1' + γ_nl * q2') / (1 + γ_nl), and that of the C2/C1 branching ratio adds the direct transfer-coefficient difference f * (α2 - α1) to the same elasticity term.",
+    "zh": "沿 CO₂RR/HER 网络的 Butler-Volmer 稳态分支，*CO 覆盖度对数关于过电势的导数等于 -f * ((1 - γ_nl) * q1' + γ_nl * q2') / (1 + γ_nl)，而 C2/C1 分支比的对数导数在此弹性项基础上叠加上直接传递系数之差 f * (α2 - α1)。"
+  },
+  "Conjectures.ElectrocatalysisGlobalLimits.Statement.thm3c_co2rr_selectivity_sensitivity_envelope": {
+    "en": "At every overpotential η in the Butler-Volmer CO₂RR/HER model, the scaled logarithmic overpotential sensitivity of the C2/C1 branching ratio is confined between (α2 - α1) - max(q1Max, q2Max / 2) and (α2 - α1) - min(q1Min, q2Min / 2).",
+    "zh": "在 Butler-Volmer 形式的 CO₂RR/HER 模型中，C2/C1 分支比的归一化对数过电势灵敏度在任意过电势 η 处都位于 (α2 - α1) - max(q1Max, q2Max / 2) 与 (α2 - α1) - min(q1Min, q2Min / 2) 构成的包络区间内。"
+  }
+}

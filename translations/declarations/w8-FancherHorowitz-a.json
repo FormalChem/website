@@ -1,0 +1,130 @@
+{
+  "FancherHorowitz.adjObs_surjective_zeroSum": {
+    "en": "On any nonempty strongly connected directed graph with positive arc rates, every vertex observable whose entries sum to zero is the adjoint observable of some vertex potential.",
+    "zh": "在任何具有正弧速率的非空强连通有向图上，每个分量之和为零的顶点观测量都可表示为某个顶点势的伴随观测量。"
+  },
+  "FancherHorowitz.balLaplacian_strictly_accretive": {
+    "en": "On a strongly connected directed graph with positive arc rates, the balanced-Laplacian quadratic form pairing a vertex potential with its adjoint observable is always nonnegative and vanishes if and only if the potential is constant across all vertices.",
+    "zh": "在具有正弧速率的强连通有向图上，将顶点势与其伴随观测量配对得到的平衡拉普拉斯二次型恒非负，且当且仅当该势在所有顶点上取常数值时为零。"
+  },
+  "FancherHorowitz.conjectureC_iff_forall_adjObs_bound": {
+    "en": "On a nonempty strongly connected directed graph with positive arc rates and a fixed edge-sensitivity vector, Conjecture C holds if and only if for every vertex potential some uniquely constructable tree family has a factor inner product with the adjoint observable that bounds the response inner product from above.",
+    "zh": "在具有正弧速率和固定边灵敏度向量的非空强连通有向图上，猜想 C 成立当且仅当对任意顶点势，都存在一个唯一可构造树族，使其因子向量与伴随观测量的内积不小于响应向量与该伴随观测量的内积。"
+  },
+  "FancherHorowitz.conjectureC_iff_forall_eq8": {
+    "en": "On a nonempty strongly connected directed graph with positive arc rates and a fixed edge-sensitivity vector, Conjecture C holds if and only if for every vertex observable Q there exists a uniquely constructable tree family whose steady-state covariance with Q upper-bounds the steady-state weighted logarithmic response of Q in Eq. (8).",
+    "zh": "在具有正弧速率和固定边灵敏度向量的非空强连通有向图上，猜想 C 成立当且仅当对任意顶点观测量 Q，都存在一个唯一可构造树族，使其与 Q 的稳态协方差给出式 (8) 中 Q 的稳态加权对数响应的上界。"
+  },
+  "FancherHorowitz.globalW_potential_implies_adjObs_bound": {
+    "en": "If a fixed vertex potential, a convex mixture of uniquely constructable tree families, and an auxiliary vertex potential satisfy the edgewise potential inequality on every arc, then at every nonnegative rate assignment the adjoint response is bounded above by the mixture average and therefore by some uniquely constructable tree family.",
+    "zh": "若固定的顶点势、唯一可构造树族的凸组合以及辅助顶点势在每条弧上都满足逐边势不等式，则对任意非负弧速率，伴随响应均不超过该凸组合平均值，从而也不超过某个唯一可构造树族对应的上界。"
+  },
+  "FancherHorowitz.oneSidedBinaryCut_eq8_all_N": {
+    "en": "For any nontrivial binary cut of a loopless strongly connected directed graph in which at least one side admits induced spanning in-trees rooted at every vertex of that side, a single strictly dominant and uniquely constructable tree family satisfies the Eq. (8) covariance bound for the cut-flux observable simultaneously at all positive arc rates.",
+    "zh": "对无自环强连通有向图的任意非平凡二分割，只要至少一侧在诱导子图中对侧内每个顶点都存在以该顶点为根的生成入树，就存在同一个严格占优且唯一可构造的树族，对所有正弧速率同时满足割通量观测量的式 (8) 协方差界。"
+  },
+  "FancherHorowitz.conjectureA_bidirCycle": {
+    "en": "On any bidirected cycle with at least three vertices and strictly positive arc rates, Conjecture A holds, meaning the tree-edge marginals form a convex combination of uniquely constructable tree families.",
+    "zh": "在任意顶点数不少于 3 且弧速率严格为正的双向圈上，猜想 A 成立，即树边边缘分布可表示为唯一可构造树族的凸组合。"
+  },
+  "FancherHorowitz.isUniquelyConstructable_bidirCycle_iff": {
+    "en": "On a bidirected cycle with at least three vertices, a tree family is uniquely constructable if and only if it is determined by a nonempty set of gap positions via either the clockwise-first or counterclockwise-first gap selection rule.",
+    "zh": "在顶点数不少于 3 的双向圈上，一个树族是唯一可构造的，当且仅当它由某个非空缺口集合按顺时针首个缺口或逆时针首个缺口规则确定。"
+  },
+  "FancherHorowitz.adjoint_edge_identity_all_N": {
+    "en": "For any nonnegative arc rates and any vertex potential on a finite directed graph, the inner product of the adjoint observable with the tree-edge marginal column of an arc from a to b equals the balanced rooted-tree flux on that arc times the potential difference from a to b.",
+    "zh": "对有限有向图上的任意非负弧速率和任意顶点势，伴随观测量与弧 (a, b) 对应树边边缘列的内积等于该弧上的平衡有根树通量乘以顶点 b 与顶点 a 的势差。"
+  },
+  "FancherHorowitz.adjoint_trilinear_identity_all_N": {
+    "en": "For any nonnegative arc rates, vertex potential, and edge-sensitivity vector on a finite directed graph, the inner product of the adjoint observable with the response vector equals the trilinear sum over all arcs of balanced flux, potential difference, and edge sensitivity.",
+    "zh": "对有限有向图上的任意非负弧速率、顶点势与边灵敏度向量，伴随观测量与响应向量的内积等于对所有弧求和的平衡通量、势差与边灵敏度的三线性乘积之和。"
+  },
+  "FancherHorowitz.binaryCut_conjectureC_all_N": {
+    "en": "For any nontrivial binary cut of a directed graph that has crossing arcs in both directions and induced spanning in-trees rooted at every vertex on both sides, a single strictly dominant and uniquely constructable tree family upper-bounds the cut-indicator adjoint response simultaneously at all nonnegative arc rates.",
+    "zh": "对有向图的任意非平凡二分割，若两侧之间双向均有跨割弧且两侧诱导子图对各自每个顶点都存在生成入树，则存在同一个严格占优且唯一可构造的树族，对所有非负弧速率同时给出割示性函数伴随响应的上界。"
+  },
+  "FancherHorowitz.kirchhoff_stationary_all_N": {
+    "en": "For any finite directed graph and real arc weights, the rooted-tree sums obey Kirchhoff stationarity at every vertex: the total incoming weight from predecessors weighted by their tree sums equals the vertex's total outgoing rate multiplied by its own tree sum.",
+    "zh": "对任意有限有向图和实弧权重，有根树权重和在每个顶点处都满足基尔霍夫稳态恒等式：各前驱顶点的树权重和分别乘以对应入弧权重后再求和，等于该顶点的总出弧速率乘以其自身的树权重和。"
+  },
+  "FancherHorowitz.bidirected_allCuts_N_le_five": {
+    "en": "For every nontrivial binary cut of a loopless strongly connected bidirected graph with at most five vertices and any edge-sensitivity vector, a single strictly dominant tree family satisfies the binary-cut adjoint response bound simultaneously at all positive arc rates.",
+    "zh": "对顶点数不超过 5 的无自环强连通双向图的任意非平凡二分割及任意边灵敏度向量，都存在同一个严格占优树族，对所有正弧速率同时满足二分割伴随响应上界。"
+  },
+  "FancherHorowitz.bidirected_twoComponent_binaryCut_all_N": {
+    "en": "For any nontrivial binary cut of a loopless strongly connected bidirected graph in which at least one side decomposes into at most two connected components, a single strictly dominant tree family satisfies the binary-cut adjoint response bound uniformly across all positive arc rates.",
+    "zh": "对无自环强连通双向图的任意非平凡二分割，只要至少一侧在诱导子图中最多分解为两个连通分量，就存在同一个严格占优树族，对所有正弧速率一致满足二分割伴随响应上界。"
+  },
+  "FancherHorowitz.bipartite_minSideTwo_conjectureC_all_N": {
+    "en": "On any loopless strongly connected directed graph that is purely bipartite across a nontrivial cut with a two-vertex side, for every edge-sensitivity vector there exist a strictly dominant tree family and an edgewise Bellman-Ford potential certifying the binary-cut adjoint response bound at all positive arc rates.",
+    "zh": "在沿某个有一侧恰含 2 个顶点的非平凡割呈纯二部结构的无自环强连通有向图上，对任意边灵敏度向量都存在严格占优树族及逐边 Bellman-Ford 势函数，从而在所有正弧速率下保证二分割伴随响应上界成立。"
+  },
+  "FancherHorowitz.bipartite_minSideTwo_eq8_all_N": {
+    "en": "On any loopless strongly connected directed graph that is purely bipartite across a nontrivial cut with a two-vertex side, a single strictly dominant and uniquely constructable tree family satisfies the Eq. (8) covariance bound for the cut-flux observable simultaneously at all positive arc rates.",
+    "zh": "在沿某个有一侧恰含 2 个顶点的非平凡割呈纯二部结构的无自环强连通有向图上，存在同一个严格占优且唯一可构造的树族，对所有正弧速率同时满足割通量观测量的式 (8) 协方差界。"
+  },
+  "FancherHorowitz.bipartite_voronoiSC_conjectureC_all_N": {
+    "en": "On a strongly connected directed graph purely bipartite across a nontrivial cut whose maximizing Voronoi graph on one side is strongly connected, there exist a strictly dominant tree family and an edgewise Bellman-Ford potential certifying the binary-cut adjoint response bound at all positive arc rates.",
+    "zh": "在沿某个非平凡割呈纯二部结构的强连通有向图上，若一侧的最大化 Voronoi 图是强连通的，则存在严格占优树族及逐边 Bellman-Ford 势函数，在所有正弧速率下保证二分割伴随响应上界成立。"
+  },
+  "FancherHorowitz.multi_bipartite_minSideTwo_conjectureC_all_N": {
+    "en": "For any parallel-channel multidigraph whose underlying graph is strongly connected and purely bipartite across a nontrivial cut with a two-vertex side, a single strictly dominant and uniquely constructable multigraph tree family upper-bounds the cut-indicator adjoint response simultaneously for all positive channel rates.",
+    "zh": "对底层图强连通且沿某个有一侧恰含 2 个顶点的非平凡割呈纯二部结构的平行通道多重有向图，存在同一个严格占优且唯一可构造的多重图树族，对所有正通道速率同时给出割示性函数伴随响应的上界。"
+  },
+  "FancherHorowitz.conjectureADom_bidirCycle": {
+    "en": "On any bidirected cycle with at least three vertices and strictly positive arc rates, the tree-edge marginals decompose as a convex mixture supported exclusively on strictly dominant tree families.",
+    "zh": "在顶点数不少于 3 且弧速率严格为正的任意双向圈上，树边边缘分布可分解为仅支承在严格占优树族上的凸组合。"
+  },
+  "FancherHorowitz.conjectureADom_wedge": {
+    "en": "If two loopless directed graphs each satisfy the strictly dominant convex-mixture property at all positive arc rates, then gluing them together at a shared cut vertex preserves that property for all positive arc rates on the resulting wedge graph.",
+    "zh": "若两个无自环有向图在所有正弧速率下均满足严格占优树族凸组合性质，则将它们在一个公共割点处黏合所得的楔图在所有正弧速率下仍保持该性质。"
+  },
+  "FancherHorowitz.conjectures_cactus_spanning_subgraph": {
+    "en": "On every strongly connected spanning subgraph of a graph constructed from bidirected cactus blocks, Conjectures A, B, and C all hold for every positive arc-rate assignment and every edge-sensitivity vector.",
+    "zh": "对由双向仙人掌块构造出的图的任意强连通生成子图，在所有正弧速率和任意边灵敏度向量下，猜想 A、猜想 B 与猜想 C 全部成立。"
+  },
+  "FancherHorowitz.conjectureADom_detailedBalance": {
+    "en": "On any loopless bidirected graph with positive arc rates, positive rooted-tree sums at every vertex, and rates satisfying detailed balance, the tree-edge marginals form a convex mixture of strictly dominant tree families.",
+    "zh": "在弧速率为正、每个顶点的有根树权重和均为正且满足细致平衡条件的任意无自环双向图上，树边边缘分布可表示为严格占优树族的凸组合。"
+  },
+  "FancherHorowitz.conjectureA_iff_conjectureB": {
+    "en": "Whenever every vertex of a finite directed graph has a positive rooted-tree sum, the uncentered rate-only formulation Conjecture A is logically equivalent to the steady-state-centered perturbation-independent formulation Conjecture B.",
+    "zh": "只要有限有向图的每个顶点都具有正的有根树权重和，未中心化的纯速率形式猜想 A 与稳态中心化且独立于微扰的形式猜想 B 逻辑等价。"
+  },
+  "FancherHorowitz.conjectureADom_generalizedTheta": {
+    "en": "On any generalized theta graph formed by at least two internally disjoint bidirected paths between two poles with at most one path of length one, every positive arc-rate assignment yields tree-edge marginals that are a convex mixture of strictly dominant tree families.",
+    "zh": "在由连接两极的至少两条内部不相交双向路径构成、且长度为一的路径至多一条的任意广义 theta 图上，任意正弧速率对应的树边边缘分布都是严格占优树族的凸组合。"
+  },
+  "FancherHorowitz.conjectures_K2k": {
+    "en": "On the complete bidirected bipartite graph K(2,k) with k at least 2, Conjectures A, B, and C all hold for every positive arc-rate assignment and every edge-sensitivity vector.",
+    "zh": "对满足 k 至少为 2 的完全双向二部图 K(2,k)，在所有正弧速率和任意边灵敏度向量下，猜想 A、猜想 B 与猜想 C 全部成立。"
+  },
+  "FancherHorowitz.multiConjectures_K2k_all_multigraphs": {
+    "en": "On any parallel-channel multidigraph whose underlying graph is a strongly connected spanning subgraph of the complete bipartite graph K(2,k) with k at least 2, the multigraph versions of Conjectures A, B, and C hold for all positive channel rates and all channel-sensitivity vectors.",
+    "zh": "对底层图为完全二部图 K(2,k)（k 至少为 2）之强连通生成子图的任意平行通道多重有向图，在所有正通道速率和任意通道灵敏度向量下，多重图版本的猜想 A、猜想 B 与猜想 C 全部成立。"
+  },
+  "FancherHorowitz.multiConjectureA_iff_multiConjectureB": {
+    "en": "On any finite parallel-channel multidigraph with real channel rates, the uncentered multigraph formulation MultiConjectureA is logically equivalent to the steady-state-centered perturbation-independent formulation MultiConjectureB.",
+    "zh": "对任意带实通道速率的有限平行通道多重有向图，未中心化的多重图形式 MultiConjectureA 与稳态中心化且独立于微扰的形式 MultiConjectureB 逻辑等价。"
+  },
+  "FancherHorowitz.multiConjectures_at_most_four_states": {
+    "en": "On every strongly connected parallel-channel multidigraph with at most four states, the multigraph versions of Conjectures A, B, and C hold for all positive channel rates and all channel-sensitivity vectors.",
+    "zh": "对顶点数不超过 4 的任意强连通平行通道多重有向图，在所有正通道速率和任意通道灵敏度向量下，多重图版本的猜想 A、猜想 B 与猜想 C 全部成立。"
+  },
+  "FancherHorowitz.multiConjectures_bidirCycle_all_multigraphs": {
+    "en": "On any parallel-channel multidigraph whose underlying graph is a relabeled bidirected cycle on at least three states, the multigraph versions of Conjectures A, B, and C hold for all positive channel rates and all channel-sensitivity vectors.",
+    "zh": "对底层图与顶点数不少于 3 的双向圈同构的任意平行通道多重有向图，在所有正通道速率和任意通道灵敏度向量下，多重图版本的猜想 A、猜想 B 与猜想 C 全部成立。"
+  },
+  "FancherHorowitz.conjectureADom_K4": {
+    "en": "On the complete four-state loopless directed graph with any strictly positive arc rates, the tree-edge marginals decompose as a convex mixture of strictly dominant tree families.",
+    "zh": "在带任意严格正弧速率的 4 状态无自环完全有向图上，树边边缘分布可分解为严格占优树族的凸组合。"
+  },
+  "FancherHorowitz.conjectures_four_state_of_strongly_connected": {
+    "en": "On every loopless strongly connected four-state directed graph, Conjectures A, B, and C hold for all positive arc rates and all edge-sensitivity vectors.",
+    "zh": "对任意 4 状态无自环强连通有向图，在所有正弧速率和任意边灵敏度向量下，猜想 A、猜想 B 与猜想 C 全部成立。"
+  },
+  "FancherHorowitz.sharp_dimension_threshold_AB": {
+    "en": "Conjectures A and B hold universally on all loopless strongly connected N-state directed graphs with positive arc rates if and only if N is at most 4, and for every N at least 5 the complete N-state directed graph admits positive arc rates with positive rooted-tree sums that refute both Conjecture A and Conjecture B.",
+    "zh": "猜想 A 与猜想 B 对所有带正弧速率的 N 状态无自环强连通有向图普遍成立当且仅当 N 不超过 4，且对任意不小于 5 的 N，N 状态完全有向图都存在使各顶点有根树权重和为正的正弧速率同时反驳猜想 A 和猜想 B。"
+  }
+}
